@@ -1,0 +1,595 @@
+(function(){
+'use strict';
+var ORDER=['port','info','mat','adm','const','penal','gcm','extra','dh'];
+var DISC=ORDER.map(function(id){return window.__D.find(function(d){return d.id===id})}).filter(Boolean);
+var T=[],QMAP={},TOTALQ=0,N=0;
+DISC.forEach(function(d){d.topicos.forEach(function(t,i){
+  var key=t.k||d.id+'-'+i;t.key=key;
+  var o={d:d,i:i,t:t,key:key,n:++N};T.push(o);
+  o.sets=[t.q];if(t.q2)o.sets.push(t.q2);
+  o.sets.forEach(function(s,si){s.forEach(function(q,j){q.id=key+'-'+(si*5+j);QMAP[q.id]={q:q,o:o};TOTALQ++})});
+})});
+function curQ(o){var s=(S.top[o.key]||{}).set||0;return o.sets[s]||o.sets[0]}
+function allQ(o){return [].concat.apply([],o.sets)}
+var TBY={};T.forEach(function(o){TBY[o.key]=o});
+var IV=[1,3,7,14,30];
+var KEY='matriz-mucambo-v1';
+function blank(){return {v:1,top:{},ans:{},err:{},fix:{},flag:{},sims:[],run:null,at:0}}
+var S=blank(),storeMode='local',dbDoc=null,DL=null;
+try{var raw=localStorage.getItem(KEY);if(raw){S=Object.assign(blank(),JSON.parse(raw))}}catch(e){}
+var HOSTTHEME=document.documentElement.getAttribute('data-theme'),TKEY='matriz-mucambo-theme',LSTHEME=null;
+try{LSTHEME=localStorage.getItem(TKEY)}catch(e){}
+var TICON={auto:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17" /><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>',
+dark:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>',
+light:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>'};
+var TNAME={auto:'automático (segue o aparelho)',dark:'escuro',light:'claro'},TNEXT={auto:'dark',dark:'light',light:'auto'};
+function themePref(){var t=S.theme||LSTHEME||'auto';return TNAME[t]?t:'auto'}
+function applyTheme(){
+  var t=themePref(),el=document.documentElement;
+  if(t==='auto'){if(HOSTTHEME)el.setAttribute('data-theme',HOSTTHEME);else el.removeAttribute('data-theme')}
+  else el.setAttribute('data-theme',t);
+  var b=document.getElementById('themeBtn');
+  if(b){b.innerHTML=TICON[t];var lab='Tema '+TNAME[t]+'. Tocar para mudar para '+TNAME[TNEXT[t]].replace(' (segue o aparelho)','')+'.';b.setAttribute('aria-label',lab);b.title=lab}
+}
+var saveTimer=null;
+function save(){
+  S.at=Date.now();
+  try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+  if(dbDoc){clearTimeout(saveTimer);saveTimer=setTimeout(function(){try{dbDoc.set(JSON.parse(JSON.stringify(S))).catch(function(){})}catch(e){}},900)}
+}
+function lim(p){return Promise.race([Promise.resolve(p),new Promise(function(r){setTimeout(function(){r(null)},10000)})])}
+function initStore(){
+  if(!window.claude||!window.claude.use)return;
+  (async function(){
+    try{
+      var db=await lim(window.claude.use('db')),user=await lim(window.claude.use('user'));
+      try{DL=await lim(window.claude.use('downloads'))}catch(e){}
+      if(!db||!user){render();return}
+      var id=await lim(user.id());if(!id){render();return}
+      var ref=db.doc('data/users/'+id+'/state');
+      var snap=await lim(ref.get());if(!snap){render();return}
+      dbDoc=ref;storeMode='cloud';
+      if(snap.exists){var r=snap.data();if(r&&(r.at||0)>S.at){S=Object.assign(blank(),JSON.parse(JSON.stringify(r)));try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}else{save()}}
+      else{save()}
+      render();
+    }catch(e){render()}
+  })();
+}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function pad(n){return n<10?'0'+n:''+n}
+function iso(d){return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())}
+function today(){return iso(new Date())}
+function addDays(n){var d=new Date();d.setDate(d.getDate()+n);return iso(d)}
+function br(s){var p=s.split('-');return p[2]+'/'+p[1]}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var x=a[i];a[i]=a[j];a[j]=x}return a}
+function pct(a,b){return b?Math.round(100*a/b):0}
+var L='ABCD';
+
+/* estado derivado */
+function topicAns(o){var a=0,c=0;curQ(o).forEach(function(q){var r=S.ans[q.id];if(r){a++;if(r.ok)c++}});return {a:a,c:c}}
+function topicErr(o){return allQ(o).some(function(q){return S.err[q.id]})}
+function isDue(k){var t=S.top[k];return !!(t&&t.due&&t.due<=today())}
+function status(o){
+  var t=S.top[o.key]||{},rev=t.rev||0,ta=topicAns(o);
+  if(rev>=3&&ta.a>=5&&ta.c>=4)return 3;
+  if(rev>=1)return 2;
+  if(t.open||ta.a>0)return 1;
+  return 0;
+}
+var SN=['Novo','Em andamento','Revisado','Dominado'];
+function totals(){
+  var rev=0,due=0,a=0,c=0,dom=0;
+  T.forEach(function(o){var s=status(o);if(s>=2)rev++;if(s===3)dom++;if(isDue(o.key))due++});
+  Object.keys(S.ans).forEach(function(k){if(QMAP[k]){a++;if(S.ans[k].ok)c++}});
+  return {rev:rev,due:due,a:a,c:c,dom:dom,err:Object.keys(S.err).filter(function(k){return QMAP[k]}).length};
+}
+function nextTopic(){
+  var dues=T.filter(function(o){return isDue(o.key)}).sort(function(x,y){return S.top[x.key].due<S.top[y.key].due?-1:1});
+  if(dues.length)return {o:dues[0],why:'revisão vencida'};
+  var n0=T.find(function(o){return status(o)===1});
+  if(n0)return {o:n0,why:'em andamento'};
+  var nn=PLANORD.find(function(o){return status(o)===0});
+  if(nn)return {o:nn,why:'novo'};
+  return null;
+}
+
+/* sessão (não persistida) */
+var OPEN={},TMP={},ELIM={},ERRLIST=[],FLAGLIST=[],SIM=null,CFG={scope:'all',n:20},CONFIRM=false,FILT={q:'',s:'all'},IDX=null;
+function isMob(){return !!(window.matchMedia&&window.matchMedia('(max-width:520px)').matches)}
+function norm(x){return String(x).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+function filtActive(){return !!(FILT.q.trim()||FILT.s!=='all')}
+function applyFilter(){
+  var tiles=document.querySelectorAll('.tile');if(!tiles.length)return;
+  if(!IDX){IDX={};T.forEach(function(o){IDX[o.key]=norm(pad(o.n)+' '+o.t.t+' '+o.d.nome+' '+o.t.r.join(' ')+' '+o.t.p.join(' '))})}
+  var terms=norm(FILT.q.trim()).split(/\s+/).filter(Boolean),shown=0,st=FILT.s;
+  tiles.forEach(function(t){
+    var txt=IDX[t.getAttribute('data-k')]||'',ok=terms.every(function(w){return txt.indexOf(w)>=0}),sv=parseInt(t.getAttribute('data-s'),10);
+    if(ok&&st!=='all'){
+      if(st==='due')ok=t.classList.contains('due');else if(st==='err')ok=!!t.querySelector('.edot');
+      else if(st==='rev')ok=sv>=2;else ok=String(sv)===st}
+    t.hidden=!ok;if(ok)shown++});
+  var act=filtActive();
+  document.querySelectorAll('details.dd').forEach(function(d){var n=d.querySelectorAll('.tile:not([hidden])').length;d.hidden=!n;if(act&&n)d.open=true});
+  document.querySelectorAll('.grp').forEach(function(g){var nx=g.nextElementSibling,any=false;while(nx&&nx.tagName==='DETAILS'){if(!nx.hidden)any=true;nx=nx.nextElementSibling}g.hidden=!any});
+  var c=document.getElementById('fcount');if(c)c.textContent=act?(shown?shown+' de '+T.length+' tópicos':'Nenhum tópico encontrado. Tente outra palavra ou limpe o filtro.'):'';
+}
+
+function qHTML(q,qid,chosen,ctx){
+  var done=chosen!==undefined&&chosen!==null;
+  var h='<article class="q" id="q-'+qid+'"><p class="qt">'+esc(q.q)+'</p><div class="opts" role="group" aria-label="Alternativas">';
+  q.a.forEach(function(o,i){
+    var cls='';
+    if(done){if(i===q.c)cls=' ok';else if(i===chosen)cls=' bad'}
+    var cut=!done&&ctx!=='noop'&&!!(ELIM[qid]&&ELIM[qid][o]);
+    var ob='<button class="opt'+cls+'" data-act="'+ctx+'" data-qid="'+qid+'" data-i="'+i+'"'+(done?' aria-disabled="true"':'')+'><span class="L">'+L[i]+'</span><span>'+esc(o)+(done&&i===q.c?' (correta)':'')+(done&&i===chosen&&i!==q.c?' (sua resposta)':'')+(cut?'<span class="sr"> (cortada)</span>':'')+'</span></button>';
+    if(done||ctx==='noop')h+=ob;
+    else h+='<div class="orow'+(cut?' cut':'')+'">'+ob+'<button type="button" class="cutb" data-act="cut" data-qid="'+qid+'" data-i="'+i+'" aria-pressed="'+cut+'" aria-label="'+(cut?'Restaurar':'Cortar')+' alternativa '+L[i]+'" title="'+(cut?'Restaurar':'Cortar')+' alternativa">✂</button></div>';
+  });
+  h+='</div>';
+  if(ctx!=='noop'&&QMAP[qid]){var fl=!!S.flag[qid];h+='<button type="button" class="flagbtn" data-act="flag" data-qid="'+qid+'" aria-pressed="'+fl+'">'+(fl?'★ Marcada para rever':'☆ Marcar para rever')+'</button>'}
+  if(done)h+='<div class="exp '+(chosen===q.c?'ok':'bad')+'" role="status" tabindex="-1"><b>'+(chosen===q.c?'Correto.':'Errado. Gabarito: '+L[q.c]+'.')+'</b> '+esc(q.e)+'</div>';
+  return h+'</article>';
+}
+
+/* views */
+/* plano e cronograma */
+var WD=['dom','seg','ter','qua','qui','sex','sáb'],WDL=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'],FINAL=14;
+var PLANORD=(function(){
+  var q=DISC.map(function(d){var l=T.filter(function(o){return o.d===d});return {l:l,n:l.length,i:0}}),out=[];
+  while(out.length<T.length){
+    var best=null,bv=-1;
+    q.forEach(function(x){if(x.i<x.n){var v=(x.n-x.i)/x.n;if(v>bv+1e-9){bv=v;best=x}}});
+    out.push(best.l[best.i++]);
+  }
+  return out;
+})();
+function PL(){
+  var p=S.plan||{},g=parseInt(p.goal,10),dy=Array.isArray(p.days)?p.days.filter(function(x){return x>=0&&x<=6}):[];
+  if(!dy.length)dy=[1,2,3,4,5,6];
+  return {date:/^\d{4}-\d\d-\d\d$/.test(p.date||'')?p.date:'',days:dy,goal:(g>=1&&g<=12)?g:3,set:!!S.plan};
+}
+function pdate(s){var a=s.split('-');return new Date(+a[0],+a[1]-1,+a[2])}
+function addD(d,n){return new Date(d.getFullYear(),d.getMonth(),d.getDate()+n)}
+function doneToday(o){var t=S.top[o.key],td=today();return !!(t&&t.rev>=1&&(t.first===td||(t.rev===1&&t.last===td)))}
+function dlabel(d){return WD[d.getDay()]+', '+pad(d.getDate())+'/'+pad(d.getMonth()+1)}
+function dshort(d){return pad(d.getDate())+'/'+pad(d.getMonth()+1)}
+function tshort(o,n){var t=o.t.t;return pad(o.n)+' · '+(t.length>n?t.slice(0,n-2)+'…':t)}
+function planCalc(){
+  var p=PL(),now=new Date(),t0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  var exam=p.date?pdate(p.date):null,cut=exam?addD(exam,-FINAL):null;
+  var dn=T.filter(doneToday),pend=PLANORD.filter(function(o){return status(o)<2});
+  var R=pend.length+dn.length,days=0,i;
+  if(cut){for(i=0;i<500;i++){var d=addD(t0,i);if(d>=cut)break;if(p.days.indexOf(d.getDay())>=0)days++}}
+  var goal,warn='';
+  if(cut){
+    if(R===0)goal=0;
+    else if(days<=0){goal=0;warn='short'}
+    else{goal=Math.ceil(R/days);if(goal>12){goal=12;warn='fast'}}
+  }else goal=p.goal;
+  var phase=exam&&t0>=cut?(t0>exam?'past':'final'):'content';
+  return {p:p,t0:t0,exam:exam,cut:cut,days:days,R:R,goal:goal,warn:warn,phase:phase,isStudy:p.days.indexOf(t0.getDay())>=0,dn:dn,pend:pend};
+}
+function todayNew(c){
+  if(c.phase!=='content'||!c.isStudy)return c.dn.slice();
+  return c.dn.concat(c.pend.slice(0,Math.max(0,c.goal-c.dn.length)));
+}
+function planSchedule(c){
+  var p=c.p,OFF=[1,4,11,25,55],map={},rows=[],pq=c.pend.slice(),i,lastAssign=0;
+  function slot(k){return map[k]||(map[k]={n:[],r:[]})}
+  var maxN=c.exam?Math.max(1,Math.min(400,Math.round((c.exam-c.t0)/864e5)+1)):160;
+  T.forEach(function(o){var t=S.top[o.key];if(t&&t.due){slot(t.due<today()?today():t.due).r.push({o:o,p:false})}});
+  for(i=0;i<maxN;i++){
+    var d=addD(c.t0,i),k=iso(d),study=p.days.indexOf(d.getDay())>=0,inFinal=c.cut&&d>=c.cut,assigned=[],fresh=[];
+    if(i===0){
+      var tn=todayNew(c);assigned=tn.slice();fresh=tn.filter(function(o){return !doneToday(o)});
+      fresh.forEach(function(o){var ix=pq.indexOf(o);if(ix>=0)pq.splice(ix,1)});
+    }else if(study&&!inFinal){assigned=pq.splice(0,c.goal);fresh=assigned}
+    if(fresh.length)lastAssign=i;
+    slot(k).n=assigned;
+    fresh.forEach(function(o){OFF.forEach(function(off){var j=i+off;if(j<maxN)slot(iso(addD(c.t0,j))).r.push({o:o,p:true})})});
+  }
+  var endI=c.exam?maxN-1:Math.min(maxN-1,lastAssign+14);
+  for(i=0;i<=endI;i++){
+    var d2=addD(c.t0,i),k2=iso(d2),s=map[k2]||{n:[],r:[]};
+    rows.push({d:d2,k:k2,n:s.n,r:s.r,study:p.days.indexOf(d2.getDay())>=0,fin:!!(c.cut&&d2>=c.cut&&d2<c.exam),exam:!!(c.exam&&iso(c.exam)===k2),today:i===0});
+  }
+  return {rows:rows,left:pq.length,last:lastAssign};
+}
+function planCard(){
+  var c=planCalc(),nw=todayNew(c),dues=T.filter(function(o){return isDue(o.key)}).length;
+  var h='<section class="plan-box" aria-labelledby="ph1"><div class="ph"><h2 id="ph1">Plano de hoje</h2><span class="kick">'+dlabel(c.t0)+'</span></div>';
+  if(c.phase==='past'){h+='<p class="muted">A data da prova que você informou já passou. Ajuste em Plano.</p>'}
+  else if(c.phase==='final'){
+    var dl=Math.round((c.exam-c.t0)/864e5);
+    h+='<p>'+(dl===0?'Hoje é o dia da prova. Bom trabalho!':'Fase final: faltam '+dl+' dia'+(dl===1?'':'s')+' para a prova. Sem conteúdo novo: faça um simulado, zere o caderno de erros e refaça as revisões vencidas.')+'</p><div class="row"><a class="btn pri" href="#simulado">Fazer simulado</a><a class="btn flat" href="#erros">Caderno de erros</a></div>';
+  }else if(!c.isStudy){
+    h+='<p class="muted">Hoje é folga no seu plano.'+(dues?' As '+dues+' revisões vencidas continuam valendo.':'')+'</p>';
+  }else if(!nw.length){
+    h+='<p>'+(c.R===0?'Você já passou por todos os tópicos. Foque em revisões, erros e simulados.':'O prazo até a fase final é curto demais para tópicos novos. Use as revisões e os simulados.')+'</p>';
+  }else{
+    var nd=nw.filter(doneToday).length;
+    h+='<p class="pcount"><b>'+nd+' de '+nw.length+'</b> tópicos novos concluídos hoje'+(dues?' · '+dues+' revis'+(dues===1?'ão':'ões')+' vencida'+(dues===1?'':'s')+' abaixo':'')+'</p><div class="bar" aria-hidden="true"><i style="width:'+pct(nd,nw.length)+'%"></i></div><div class="ptasks">';
+    nw.forEach(function(o){var dn2=doneToday(o);h+='<a class="ptask'+(dn2?' done':'')+'" href="#t-'+o.key+'"><b>'+(dn2?'✓':pad(o.n))+'</b><span>'+esc(o.t.t)+'<small>'+esc(o.d.curto)+(dn2?' · concluído':'')+'</small></span></a>'});
+    h+='</div>';
+  }
+  h+='<a class="lnk plink" href="#plano">'+(c.p.set?'Ver cronograma e ajustar o plano →':'Defina a data da prova e veja o cronograma →')+'</a></section>';
+  return h;
+}
+function vPlano(){
+  var c=planCalc(),p=c.p,h='<h1 class="ttl">Plano de estudos</h1>';
+  h+='<section class="panel"><h2>Seu ritmo</h2>';
+  h+='<label class="f" for="planDate">Data da prova (opcional)<input type="date" id="planDate" class="search" style="max-width:240px" value="'+esc(p.date)+'"></label>';
+  h+='<div class="f"><span id="pdl">Dias de estudo na semana</span><div class="chips" role="group" aria-labelledby="pdl">'+[1,2,3,4,5,6,0].map(function(w){return '<button type="button" class="chip" data-act="pday" data-key="'+w+'" aria-pressed="'+(p.days.indexOf(w)>=0)+'">'+WDL[w].slice(0,3)+'</button>'}).join('')+'</div></div>';
+  if(!p.date){h+='<label class="f" for="planGoal">Tópicos novos por dia<select id="planGoal">'+[1,2,3,4,5,6,8,10,12].map(function(n){return '<option value="'+n+'"'+(p.goal===n?' selected':'')+'>'+n+'</option>'}).join('')+'</select></label>'}
+  var sum='';
+  if(c.phase==='past')sum='A data informada já passou. Escolha outra data para recalcular.';
+  else if(c.exam){
+    sum='Faltam <b>'+c.R+'</b> tópicos para passar pelo menos uma vez. Conteúdo novo até <b>'+dshort(addD(c.cut,-1))+'</b>, e os últimos '+FINAL+' dias ficam para simulados, caderno de erros e revisões. ';
+    if(c.phase==='final')sum='Você já está na fase final (últimos '+FINAL+' dias): simulados, caderno de erros e revisões. ';
+    else if(c.warn==='short')sum+='Não há dias de estudo antes da fase final: priorize as disciplinas de maior peso e use as revisões.';
+    else if(c.warn==='fast')sum+='Mesmo com 12 tópicos por dia, faltariam '+(c.R-12*c.days)+' tópicos. Considere mais dias de estudo por semana.';
+    else sum+='Em '+c.days+' dia'+(c.days===1?'':'s')+' de estudo, o ritmo é de <b>'+c.goal+' tópico'+(c.goal===1?'':'s')+' novo'+(c.goal===1?'':'s')+' por dia</b>.';
+  }else sum='Faltam <b>'+c.R+'</b> tópicos. No ritmo de <b>'+c.goal+' por dia</b>, em '+p.days.length+' dia'+(p.days.length===1?'':'s')+' por semana, você termina o conteúdo novo por volta de <b id="pend">…</b>. Informe a data da prova para o app calcular o ritmo sozinho.';
+  h+='<p class="plan-sum" role="status">'+sum+'</p></section>';
+  var sc=planSchedule(c);
+  if(!c.exam){var lr=sc.rows.filter(function(r){return r.n.length&&r.k>=today()});}
+  h+='<h2 class="grp">Cronograma</h2><p class="muted" style="margin:0 0 12px">Os tópicos novos vêm intercalados entre as disciplinas, na proporção do tamanho de cada uma. Em ↻ ficam as revisões já agendadas e as projetadas, supondo que você conclua cada tópico no dia marcado. O cronograma se recalcula conforme você avança.</p>';
+  var weeks=[],cur=null;
+  sc.rows.forEach(function(r){
+    var wd=(r.d.getDay()+6)%7,ws=addD(r.d,-wd),wk=iso(ws);
+    if(!cur||cur.k!==wk){cur={k:wk,ws:ws,rows:[]};weeks.push(cur)}
+    cur.rows.push(r);
+  });
+  weeks.forEach(function(w,wi){
+    var nn=0;w.rows.forEach(function(r){nn+=r.n.length});
+    h+='<details class="dr pweek" data-id="pw-'+w.k+'"'+((OPEN['pw-'+w.k]===undefined?wi===0:OPEN['pw-'+w.k])?' open':'')+'><summary>Semana de '+dshort(w.ws)+'<span class="cnt"> · '+nn+' tópico'+(nn===1?'':'s')+' novo'+(nn===1?'':'s')+'</span></summary><div class="dbody"><ul class="pdays">';
+    w.rows.forEach(function(r){
+      h+='<li class="pday'+(r.today?' today':'')+(r.exam?' exam':'')+'"><div class="pd"><b>'+WD[r.d.getDay()]+'</b> '+dshort(r.d)+(r.today?'<em>hoje</em>':'')+'</div><div class="pc">';
+      if(r.exam)h+='<p class="pnote"><b>Dia da prova</b></p>';
+      else if(r.fin)h+='<p class="pnote">Fase final: simulado, caderno de erros e revisões.</p>';
+      else if(r.n.length){r.n.forEach(function(o){h+='<a class="ptag'+(doneToday(o)?' done':'')+'" href="#t-'+o.key+'">'+(doneToday(o)?'✓ ':'')+esc(tshort(o,46))+'<small>'+esc(o.d.curto)+'</small></a>'})}
+      else if(!r.study)h+='<p class="pnote muted">Folga</p>';
+      else if(!r.r.length)h+='<p class="pnote muted">Sem tópicos novos</p>';
+      if(r.r.length){h+='<details class="prev"><summary>↻ '+r.r.length+' revis'+(r.r.length===1?'ão':'ões')+'</summary><ul>'+r.r.map(function(x){return '<li><a href="#t-'+x.o.key+'">'+esc(tshort(x.o,48))+'</a>'+(x.p?' <small class="muted">projetada</small>':'')+'</li>'}).join('')+'</ul></details>'}
+      h+='</div></li>';
+    });
+    h+='</ul></div></details>';
+  });
+  if(!sc.rows.length)h+='<div class="empty">Sem dias no cronograma.</div>';
+  PEND=(function(){var l=null;sc.rows.forEach(function(r){if(r.n.some(function(o){return !doneToday(o)})||(r.today&&r.n.length))l=r.d});return l})();
+  return h;
+}
+var PEND=null;
+function vMatriz(){
+  var tt=totals(),nx=nextTopic();
+  var h='<section class="hero"><h1>Matriz do edital</h1><p>O conteúdo programático do Anexo III em '+DISC.length+' disciplinas e '+T.length+' tópicos. Cada tópico traz as regras essenciais, as pegadinhas e 5 questões comentadas.</p>';
+  h+='<div class="stats"><div class="stat"><b>'+tt.rev+'/'+T.length+'</b><span>tópicos revisados</span></div><div class="stat"><b>'+(tt.a>=10?pct(tt.c,tt.a)+'%':'—')+'</b><span>de acerto</span></div><div class="stat"><b>'+tt.due+'</b><span>revisões vencidas</span></div></div><p class="hnote">'+tt.a+' de '+TOTALQ+' questões respondidas'+(tt.a<10?' · o % de acerto aparece depois de 10 respostas':'')+'.</p>';
+  if(nx)h+='<div class="next"><span class="nk">Próximo passo · '+nx.why+'</span><a class="btn pri" href="#t-'+nx.o.key+'">Continuar: '+esc(nx.o.t.t.length>70?nx.o.t.t.slice(0,68)+'…':nx.o.t.t)+' →</a></div>';
+  h+='</section>';
+  h+=planCard();
+  var dues=T.filter(function(o){return isDue(o.key)});
+  if(dues.length){h+='<section class="due-box" aria-labelledby="dh1"><h2 id="dh1">Revisar hoje ('+dues.length+')</h2><ul class="due-list">';
+    dues.forEach(function(o){h+='<li><a href="#t-'+o.key+'">'+pad(o.n)+' · '+esc(o.t.t.length>40?o.t.t.slice(0,38)+'…':o.t.t)+'</a></li>'});
+    h+='</ul></section>'}
+  h+='<div class="tools"><input type="search" id="fq" class="search" placeholder="Buscar tópico ou regra (ex.: crase, idosa)" aria-label="Buscar tópico" autocomplete="off" value="'+esc(FILT.q)+'"><div class="chips" role="group" aria-label="Filtrar por situação">';
+  [['all','Todos'],['0','Novos'],['1','Em andamento'],['rev','Revisados'],['due','Revisão vencida'],['err','Com erro']].forEach(function(p){h+='<button type="button" class="chip" data-act="fchip" data-key="'+p[0]+'" aria-pressed="'+(FILT.s===p[0])+'">'+p[1]+'</button>'});
+  h+='</div><p id="fcount" class="muted" role="status" aria-live="polite" style="margin:0"></p></div>';
+  h+='<div class="legend" aria-label="Legenda"><span><i class="sw"></i>Novo</span><span><i class="sw s1"></i>Em andamento</span><span><i class="sw s2"></i>Revisado</span><span><i class="sw s3"></i>Dominado</span><span><i class="sw due"></i>Revisão vencida</span><span><i class="edot" style="position:static"></i>Tem erro no caderno</span></div>';
+  var grp='';
+  DISC.forEach(function(d){
+    if(d.grupo!==grp){grp=d.grupo;h+='<h2 class="grp">'+esc(grp)+'</h2>'}
+    var os=T.filter(function(o){return o.d===d}),rv=os.filter(function(o){return status(o)>=2}).length;
+    var did='d-'+d.id,dopen=OPEN[did]===undefined?(!isMob()||(nx&&nx.o.d===d)||os.some(function(o){return status(o)===1||isDue(o.key)})):OPEN[did];
+    h+='<details class="dd disc" data-id="'+did+'"'+(dopen?' open':'')+'><summary><div class="dh"><h3>'+esc(d.nome)+'</h3><span class="cnt">'+rv+' de '+os.length+' revisados</span></div><div class="bar" aria-hidden="true"><i style="width:'+pct(rv,os.length)+'%"></i></div></summary><div class="grid">';
+    os.forEach(function(o){
+      var s=status(o),du=isDue(o.key),er=topicErr(o);
+      h+='<a class="tile s'+s+(du?' due':'')+'" data-k="'+o.key+'" data-s="'+s+'" title="'+esc(o.t.t)+'" href="#t-'+o.key+'" aria-label="Tópico '+o.n+': '+esc(o.t.t)+'. '+SN[s]+(du?', revisão vencida':'')+(er?', com erros no caderno':'')+'"><b>'+pad(o.n)+'</b><span>'+esc(o.t.t)+'</span>'+(du?'<em class="tag" style="font-style:normal">revisar</em>':'')+(er?'<i class="edot"></i>':'')+'</a>';
+    });
+    h+='</div></details>';
+  });
+  return h;
+}
+function drawer(id,title,body,def){
+  var open=OPEN[id]===undefined?def:OPEN[id];
+  return '<details class="dr" data-id="'+id+'"'+(open?' open':'')+'><summary>'+title+'</summary><div class="dbody">'+body+'</div></details>';
+}
+function vTopic(key){
+  var o=TBY[key];if(!o)return vMatriz();
+  var t=S.top[key]||{},ta=topicAns(o),du=isDue(key);
+  if(!t.open){S.top[key]=Object.assign(t,{open:1});save()}
+  var h='<a class="crumb" href="#matriz">← Matriz do edital</a><div class="kick">'+esc(o.d.nome)+' · tópico '+o.n+' de '+T.length+'</div><h1 class="ttl">'+esc(o.t.t)+'</h1>';
+  h+=drawer(key+'-r','Regras essenciais','<ul>'+o.t.r.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul><p class="note">Escrito por IA a partir do edital. Confira artigos, penas e prazos no texto oficial.</p>',true);
+  h+=drawer(key+'-p','Pegadinhas · '+o.t.p.length,'<ul class="pit">'+o.t.p.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>',true);
+  var qs='<p class="cuthint">Use ✂ ao lado de uma alternativa para riscar as que você eliminou. Isso só ajuda na leitura: não conta como resposta.</p>';curQ(o).forEach(function(q){var r=S.ans[q.id];qs+=qHTML(q,q.id,r&&r.ch!==undefined?r.ch:undefined,'ans')});
+  if(ta.a&&ta.a>=curQ(o).length){
+    var wr=[];curQ(o).forEach(function(q,j){var r=S.ans[q.id];if(r&&!r.ok)wr.push([q.id,j+1])});
+    var pc=pct(ta.c,ta.a),cls=pc>=80?'hi':(pc<60?'lo':''),msg=pc>=80?'Bom resultado. Se as regras estão firmes, marque o tópico como revisado na barra abaixo.':(pc>=60?'Quase lá. Releia as pegadinhas e refaça as que errou antes de marcar como revisado.':'Volte às regras e às pegadinhas antes de marcar como revisado. Se marcar assim mesmo, a próxima revisão é antecipada para amanhã.');
+    qs+='<div class="sum '+cls+'" role="status"><b class="n">'+ta.c+' de '+ta.a+' · '+pc+'%</b><p>'+msg+'</p>'+(wr.length?'<p>Erradas: '+wr.map(function(w){return '<button type="button" class="lnk" data-act="goq" data-qid="'+w[0]+'">questão '+w[1]+'</button>'}).join(', ')+'.</p>':'')+'</div>';
+  }
+  qs+='<div class="row"><span class="score">'+(ta.a?ta.c+' de '+ta.a+' certa'+(ta.a===1?'':'s'):'Nenhuma respondida')+'</span>'+(ta.a?'<button class="btn flat" data-act="redo" data-key="'+key+'">'+(o.sets.length>1?'Trocar por outras 5 questões':'Refazer as questões')+'</button>':'')+'</div>';
+  h+=drawer(key+'-q','Fixação · '+ta.a+' de '+curQ(o).length+' respondidas',qs,true);
+  var rev=t.rev||0;
+  h+='<div class="rev">';
+  if(rev&&!du)h+='<p><b>Revisado em '+br(t.last)+'.</b> Próxima revisão em '+br(t.due)+(t.fast?', antecipada porque o acerto nas questões ficou abaixo de 60%':'')+'.</p><button class="btn flat" data-act="unrev" data-key="'+key+'">Desmarcar</button>';
+  else if(rev&&du)h+='<p><b>Revisão vencida desde '+br(t.due)+'.</b> Releia as regras, refaça as questões e conclua a revisão na barra abaixo.</p>';
+  else h+='<p>Terminou de estudar este tópico? Marcar como revisado (na barra abaixo) agenda a próxima revisão para amanhã.</p>';
+  h+='</div>';
+  var pv=T[o.n-2],nx=T[o.n];
+  h+='<div class="pager">'+(pv?'<a class="btn flat" href="#t-'+pv.key+'">← '+pad(pv.n)+'</a>':'<span></span>')+(nx&&!(rev&&!du)?'<a class="btn" href="#t-'+nx.key+'">Próximo tópico '+pad(nx.n)+' →</a>':'')+'</div><div class="spacer"></div>';
+  var tot=curQ(o).length;
+  h+='<div class="dock" role="region" aria-label="Progresso do tópico"><div class="dk"><div class="dkt"><b>'+ta.a+'/'+tot+'</b> respondidas'+(ta.a?' · '+ta.c+' certa'+(ta.c===1?'':'s'):'')+'<div class="prog" aria-hidden="true"><i style="width:'+pct(ta.a,tot)+'%"></i></div></div>';
+  if(rev&&!du)h+=(nx?'<a class="btn pri" href="#t-'+nx.key+'">Próximo tópico →</a>':'<a class="btn pri" href="#matriz">Voltar à Matriz</a>');
+  else h+='<button class="btn pri" data-act="rev" data-key="'+key+'">'+(du?'Concluir revisão':'Marcar revisado')+'</button>';
+  h+='</div></div>';
+  return h;
+}
+function poolFor(scope){
+  var qs=[];
+  T.forEach(function(o){
+    var okScope=scope==='all'||scope==='due'&&isDue(o.key)||scope==='t:'+o.key||scope==='g1'&&o.d.grupo==='Conhecimentos gerais'||scope==='g2'&&o.d.grupo==='Conhecimentos específicos'||scope===o.d.id;
+    allQ(o).forEach(function(q){if(scope==='err'){if(S.err[q.id])qs.push({q:q,o:o})}else if(scope==='flag'){if(S.flag[q.id])qs.push({q:q,o:o})}else if(okScope)qs.push({q:q,o:o})});
+  });
+  return qs;
+}
+function restoreRun(){
+  var r=S.run;if(!r||!r.qs||!r.qs.length)return false;
+  var qs=[];for(var k=0;k<r.qs.length;k++){var it=r.qs[k],m=QMAP[it.id];if(!m)return false;
+    var q=m.q;qs.push({q:{id:q.id,q:q.q,e:q.e,a:it.ord.map(function(x){return q.a[x]}),c:it.ord.indexOf(q.c)},o:m.o,ord:it.ord,ch:it.ch===null||it.ch===undefined?undefined:it.ch})}
+  SIM={i:r.i,done:false,qs:qs,t0:r.t0};return true}
+function saveRun(){
+  if(!SIM||SIM.done){S.run=null;return}
+  S.run={i:SIM.i,t0:SIM.t0,qs:SIM.qs.map(function(c){return {id:c.q.id,ord:c.ord,ch:c.ch===undefined?null:c.ch}})};save()}
+function fmtT(ms){var s=Math.round(ms/1000),m=Math.floor(s/60);return m+'min '+pad(s%60)+'s'}
+function vSim(){
+  if(SIM&&SIM.done)return vSimResult();
+  if(SIM)return vSimRun();
+  if(S.run&&restoreRun())return vSimRun();
+  var tt=totals();
+  var h='<h1 class="ttl">Simulado</h1><section class="panel"><h2>Montar prova</h2>';
+  h+='<label class="f">Conteúdo<select id="cfgScope">';
+  var opts=[['all','Todas as disciplinas'],['g1','Conhecimentos gerais'],['g2','Conhecimentos específicos']].concat(DISC.map(function(d){return [d.id,d.nome]}));
+  if(tt.err)opts.push(['err','Só o meu caderno de erros ('+tt.err+')']);
+  var nflag=Object.keys(S.flag||{}).filter(function(k){return QMAP[k]&&S.flag[k]}).length;
+  if(nflag)opts.push(['flag','Só as questões marcadas para rever ('+nflag+')']);
+  if(tt.due)opts.push(['due','Só tópicos com revisão vencida ('+tt.due+')']);
+  opts.forEach(function(p){h+='<option value="'+p[0]+'"'+(CFG.scope===p[0]?' selected':'')+'>'+esc(p[1])+'</option>'});
+  DISC.forEach(function(d){h+='<optgroup label="Tópico a tópico · '+esc(d.curto)+'">';T.filter(function(o){return o.d===d}).forEach(function(o){var v='t:'+o.key;h+='<option value="'+v+'"'+(CFG.scope===v?' selected':'')+'>'+pad(o.n)+' · '+esc(o.t.t.length>60?o.t.t.slice(0,58)+'…':o.t.t)+'</option>'});h+='</optgroup>'});
+  h+='</select></label><label class="f">Número de questões<select id="cfgN">';
+  [5,10,20,30,50].forEach(function(n){h+='<option value="'+n+'"'+(CFG.n===n?' selected':'')+'>'+n+'</option>'});
+  h+='</select></label>';
+  var pool=poolFor(CFG.scope).length;
+  h+='<p class="muted">'+pool+' questões disponíveis nesse conteúdo. Ordem e alternativas são embaralhadas a cada prova.</p><button class="btn pri" data-act="simstart"'+(pool?'':' disabled')+'>Começar simulado</button></section>';
+  var last=S.sims.slice(-5).reverse();
+  if(last.length){h+='<section class="panel"><h2>Últimos simulados</h2><div class="tw"><table><thead><tr><th>Data</th><th>Acertos</th><th>%</th></tr></thead><tbody>';
+    last.forEach(function(s){h+='<tr><td>'+br(s.date)+'</td><td>'+s.ok+' de '+s.total+'</td><td>'+pct(s.ok,s.total)+'%</td></tr>'});
+    h+='</tbody></table></div></section>'}
+  return h;
+}
+function vSimRun(){
+  var c=SIM.qs[SIM.i],n=SIM.qs.length;
+  var h='<div class="kick">Simulado · '+esc(c.o.d.nome)+'</div><h1 class="ttl">Questão '+(SIM.i+1)+' de '+n+'</h1><div class="prog" aria-hidden="true"><i style="width:'+Math.round(100*(SIM.i+(c.ch!==undefined?1:0))/n)+'%"></i></div>';
+  h+=qHTML(c.q,c.q.id,c.ch,'sans');
+  h+='<div class="row">'+(c.ch!==undefined?'<button class="btn pri" data-act="simnext">'+(SIM.i+1===n?'Ver resultado':'Próxima questão')+'</button>':'')+'<button class="btn flat" data-act="simquit">Abandonar</button></div>'+(c.ch===undefined?'<p class="cuthint">Use ✂ para riscar as alternativas eliminadas.</p><p class="kbd">Atalho: tecle A, B, C ou D para responder; Shift + letra corta a alternativa.</p>':'');
+  return h;
+}
+function vSimResult(){
+  var ok=SIM.qs.filter(function(c){return c.ch===c.q.c}).length,n=SIM.qs.length,by={};
+  SIM.qs.forEach(function(c){var b=by[c.o.d.id]||(by[c.o.d.id]=[0,0]);b[1]++;if(c.ch===c.q.c)b[0]++});
+  var h='<h1 class="ttl">Resultado</h1><section class="panel"><div class="big">'+ok+'/'+n+'</div><p class="muted">'+pct(ok,n)+'% de acerto'+(SIM.ms?' em '+fmtT(SIM.ms):'')+'.</p><h2>Por disciplina</h2>';
+  DISC.forEach(function(d){var b=by[d.id];if(b)h+='<div class="drow"><span>'+esc(d.curto)+'</span><span class="bar"><i style="width:'+pct(b[0],b[1])+'%"></i></span><span>'+b[0]+'/'+b[1]+'</span></div>'});
+  h+='</section><div class="row"><button class="btn pri" data-act="simagain">Novo simulado</button><a class="btn" href="#erros">Ver caderno de erros</a></div>';
+  var rv='';SIM.qs.forEach(function(c,k){rv+='<div class="kick" style="margin-bottom:6px">'+(k+1)+'. '+esc(c.o.d.curto)+' · '+(c.ch===c.q.c?'acertou':'errou')+'</div>'+qHTML(c.q,'r'+k,c.ch,'noop')});
+  h+='<div style="margin-top:22px">'+drawer('simrev','Revisar as '+n+' questões',rv,false)+'</div>';
+  return h;
+}
+function vErros(){
+  var h='<h1 class="ttl">Caderno de erros</h1><p class="muted">Aqui ficam as questões que você errou e as que marcou para rever. Para sair da lista de erros, acerte a questão em dois dias diferentes.</p>';
+  if(!ERRLIST.length&&!FLAGLIST.length)return h+'<div class="empty">Nada guardado ainda. Erre uma questão, ou toque em “Marcar para rever” numa questão, e ela aparece aqui.</div>';
+  if(ERRLIST.length)h+='<h2 class="grp" style="margin-top:22px">Erros ('+ERRLIST.length+')</h2>';
+  var lastD='';
+  ERRLIST.forEach(function(id){
+    var m=QMAP[id];if(!m)return;
+    if(m.o.d.nome!==lastD){lastD=m.o.d.nome;h+='<h2 class="grp">'+esc(lastD)+'</h2>'}
+    h+='<div class="kick" style="margin-bottom:6px"><a href="#t-'+m.o.key+'">Tópico '+pad(m.o.n)+': '+esc(m.o.t.t)+'</a>'+(S.fix[id]&&S.err[id]?' · acerto confirmado em '+br(S.fix[id])+'; acerte de novo em outro dia para sair do caderno':'')+'</div>'+qHTML(m.q,id,TMP[id],'eans');
+  });
+  if(FLAGLIST.length){
+    h+='<h2 class="grp" style="margin-top:34px">Marcadas para rever ('+FLAGLIST.length+')</h2>';
+    FLAGLIST.forEach(function(id){var m=QMAP[id];if(!m)return;
+      h+='<div class="kick" style="margin-bottom:6px"><a href="#t-'+m.o.key+'">Tópico '+pad(m.o.n)+': '+esc(m.o.t.t)+'</a></div>'+qHTML(m.q,id,TMP[id],'fans')});
+  }
+  return h;
+}
+var IMP=null,IMPMSG='';
+var BUILD=window.__BUILD||{id:'local',at:'—'};
+var CANUPD=!(window.claude&&window.claude.use)&&/^https?:$/.test(location.protocol),UPDMSG='',UPDNEW=null,UPDLAST=0;
+function dlFile(name,text){
+  if(DL){try{DL.save({filename:name,data:text}).catch(function(){});return}catch(e){}}
+  try{var bl=new Blob([text],{type:'application/json'}),u=URL.createObjectURL(bl),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){a.remove();URL.revokeObjectURL(u)},800)}catch(e){}
+}
+function updBar(){
+  var el=document.getElementById('upd');if(!el)return;
+  if(UPDNEW){el.hidden=false;el.innerHTML='<span>Há uma versão nova do app.</span> <button type="button" class="btn pri" data-act="upd-go">Atualizar agora</button>'}
+  else{el.hidden=true;el.innerHTML=''}
+}
+function checkUpdate(manual){
+  if(!CANUPD)return;
+  var now=Date.now();if(!manual&&now-UPDLAST<60000)return;UPDLAST=now;
+  if(manual){UPDMSG='Verificando…';var m0=document.getElementById('updmsg');if(m0)m0.textContent=UPDMSG}
+  fetch('version.json?t='+now,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
+    if(j&&j.id&&j.id!==BUILD.id){UPDNEW=j;UPDMSG='Há uma versão nova ('+j.at+').'}
+    else{UPDNEW=null;UPDMSG='Você está na versão mais recente.'}
+    updBar();var m=document.getElementById('updmsg');if(m)m.textContent=UPDMSG;
+  }).catch(function(){if(manual){UPDMSG='Não consegui verificar agora. Confira a conexão.';var m=document.getElementById('updmsg');if(m)m.textContent=UPDMSG}});
+}
+function applyUpdate(){
+  save();
+  var u=location.pathname+'?v='+encodeURIComponent((UPDNEW&&UPDNEW.id)||Date.now())+(location.hash||'');
+  location.replace(u);
+}
+function vDados(){
+  var tt=totals();
+  var h='<h1 class="ttl">Dados</h1><section class="panel"><h2>Por disciplina</h2><div class="tw"><table class="dt"><thead><tr><th>Disciplina</th><th>Tópicos revisados</th><th>Acerto</th></tr></thead><tbody>';
+  DISC.forEach(function(d){
+    var os=T.filter(function(o){return o.d===d}),rv=os.filter(function(o){return status(o)>=2}).length,a=0,c=0;
+    os.forEach(function(o){var x=topicAns(o);a+=x.a;c+=x.c});
+    h+='<tr><td>'+esc(d.curto)+'</td><td><div class="mini"><span class="bar" aria-hidden="true"><i style="width:'+pct(rv,os.length)+'%"></i></span><b>'+rv+'/'+os.length+'</b></div></td><td><b>'+(a?pct(c,a)+'%':'—')+'</b>'+(a?' <small class="muted">'+c+'/'+a+'</small>':'')+'</td></tr>';
+  });
+  h+='</tbody></table></div></section><section class="panel"><h2>Próximas revisões</h2>';
+  var dl=T.filter(function(o){return S.top[o.key]&&S.top[o.key].due}).sort(function(x,y){return S.top[x.key].due<S.top[y.key].due?-1:1}).slice(0,10);
+  if(!dl.length)h+='<p class="muted">Nada agendado. Marque tópicos como revisados para criar a agenda (1, 3, 7, 14 e 30 dias).</p>';
+  else{h+='<div class="tw"><table><thead><tr><th>Quando</th><th>Tópico</th></tr></thead><tbody>';dl.forEach(function(o){h+='<tr><td>'+br(S.top[o.key].due)+(isDue(o.key)?' (vencida)':'')+'</td><td><a href="#t-'+o.key+'">'+pad(o.n)+' · '+esc(o.t.t)+'</a></td></tr>'});h+='</tbody></table></div>'}
+  h+='</section><section class="panel"><h2>Seu progresso</h2><p class="muted">'+(storeMode==='cloud'?'Salvo na sua conta do Claude, disponível em qualquer dispositivo.':'Salvo neste navegador. Se abrir em outro dispositivo, o progresso não acompanha.')+'</p><div class="row">';
+  h+='<button class="btn" data-act="export">Baixar progresso (JSON)</button><button class="btn" data-act="import">Importar progresso</button><input type="file" id="impFile" accept="application/json,.json" hidden>';
+  if(IMP){var ik=Object.keys(IMP.top||{}).filter(function(k){return IMP.top[k]&&IMP.top[k].rev}).length;h+='</div><div class="row"><p class="muted" role="status" style="margin:6px 0 0">Arquivo lido: '+ik+' tópicos revisados. Isso substitui o progresso atual.</p></div><div class="row"><button class="btn pri" data-act="import2">Substituir pelo arquivo</button><button class="btn flat" data-act="importno">Cancelar</button>'}
+  else if(IMPMSG)h+='</div><div class="row"><p class="muted" role="status" style="margin:6px 0 0">'+esc(IMPMSG)+'</p>';
+  if(!CONFIRM)h+='<button class="btn flat" data-act="reset">Zerar progresso</button>';
+  else h+='<button class="btn" style="border-color:var(--bad);color:var(--bad)" data-act="reset2">Confirmar: apagar tudo</button><button class="btn flat" data-act="resetno">Cancelar</button>';
+  h+='</div></section>';
+  h+='<section class="panel"><h2>Versão do app</h2><p class="muted">Versão '+esc(BUILD.id)+' de '+esc(BUILD.at)+'.'+(CANUPD?'':' A atualização automática vale quando o app é aberto pelo link do repositório.')+'</p>';
+  if(CANUPD)h+='<div class="row"><button class="btn" data-act="upd-check">Verificar atualização</button></div><p class="muted" id="updmsg" role="status" style="margin:8px 0 0">'+esc(UPDMSG)+'</p>';
+  h+='</section>';
+  return h;
+}
+
+var CURR=null,ROUTES=/^#(matriz|plano|simulado|erros|dados|t-.+)$/;
+function route(){var r=(CURR!==null?CURR:(location.hash||'#matriz')).slice(1)||'matriz';if(r.indexOf('t-')===0)return {v:'topic',k:r.slice(2)};return {v:r}}
+function render(){
+  applyTheme();
+  var r=route(),v=r.v,h;
+  if(v==='topic')h=vTopic(r.k);else if(v==='simulado')h=vSim();else if(v==='erros')h=vErros();else if(v==='dados')h=vDados();else if(v==='plano')h=vPlano();else{v='matriz';h=vMatriz()}
+  var y=window.scrollY;
+  document.getElementById('app').innerHTML=(v==='matriz'?h:'<div class="read">'+h+'</div>');
+  if(v==='matriz')applyFilter();
+  var pe=document.getElementById('pend');if(pe)pe.textContent=PEND?dshort(PEND):'—';
+  var tt=totals();
+  var items=[['matriz','Matriz'],['plano','Plano'],['simulado','Simulado'],['erros','Erros'],['dados','Dados']];
+  document.getElementById('nav').innerHTML=items.map(function(p){
+    var cur=(v===p[0]||(v==='topic'&&p[0]==='matriz'));
+    return '<a href="#'+p[0]+'"'+(cur?' aria-current="page"':'')+'>'+p[1]+(p[0]==='erros'&&tt.err?'<span class="pill" aria-label="'+tt.err+' erros">'+tt.err+'</span>':'')+'</a>';
+  }).join('');
+  window.scrollTo(0,y);
+}
+function onRoute(){
+  var r=route();
+  TMP={};CONFIRM=false;
+  if(r.v==='erros'){ERRLIST=Object.keys(S.err).filter(function(k){return QMAP[k]}).sort(function(a,b){return QMAP[a].o.n-QMAP[b].o.n});
+    FLAGLIST=Object.keys(S.flag||{}).filter(function(k){return QMAP[k]&&S.flag[k]&&!S.err[k]}).sort(function(a,b){return QMAP[a].o.n-QMAP[b].o.n})}
+  if(r.v!=='simulado'&&SIM&&SIM.done)SIM=null;
+  render();window.scrollTo(0,0);
+  var m=document.getElementById('main');if(m)m.focus({preventScroll:true});
+}
+function go(h){CURR=h;try{if(location.hash!==h)location.hash=h}catch(err){}onRoute()}
+window.addEventListener('hashchange',function(){var h=location.hash||'#matriz';if(CURR===h)return;CURR=h;onRoute()});
+document.addEventListener('toggle',function(e){var d=e.target;if(d&&d.classList&&(d.classList.contains('dr')||d.classList.contains('dd'))){if(d.classList.contains('dd')&&filtActive())return;OPEN[d.getAttribute('data-id')]=d.open}},true);
+document.addEventListener('change',function(e){
+  if(e.target.id==='impFile'){
+    var f=e.target.files&&e.target.files[0];if(!f)return;
+    var rd=new FileReader();
+    rd.onload=function(){try{var o=JSON.parse(rd.result);if(!o||typeof o!=='object'||typeof o.top!=='object'||o.top===null)throw 0;IMP=o;IMPMSG=''}catch(err){IMP=null;IMPMSG='Esse arquivo não é um progresso válido do Matriz Mucambo.'}render()};
+    rd.onerror=function(){IMP=null;IMPMSG='Não consegui ler o arquivo.';render()};
+    rd.readAsText(f);return;
+  }
+  if(e.target.id==='cfgScope'){CFG.scope=e.target.value;render()}
+  if(e.target.id==='cfgN'){CFG.n=parseInt(e.target.value,10)}
+  if(e.target.id==='planDate')planDateCommit(e.target.value,true);
+  if(e.target.id==='planGoal'){S.plan=Object.assign({},S.plan,{goal:parseInt(e.target.value,10)});save();render();var pg0=document.getElementById('planGoal');if(pg0)pg0.focus({preventScroll:true})}
+});
+var PDT=null;
+function planDateCommit(v,now){
+  clearTimeout(PDT);
+  var el=document.getElementById('planDate');
+  var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(v||'');
+  if(v&&(!m||+m[1]<new Date().getFullYear()||+m[1]>2100))return; /* data incompleta ou ano ainda sendo digitado */
+  if((v||'')===(S.plan&&S.plan.date||''))return;
+  var run=function(){
+    var cur=document.getElementById('planDate'),had=cur&&document.activeElement===cur;
+    S.plan=Object.assign({},S.plan,{date:v||''});save();render();
+    if(had){var n=document.getElementById('planDate');if(n)try{n.focus({preventScroll:true})}catch(err){}}
+  };
+  if(now&&el&&document.activeElement!==el)run();else PDT=setTimeout(run,now?900:1100);
+}
+document.addEventListener('input',function(e){if(e.target.id==='fq'){FILT.q=e.target.value;applyFilter()}if(e.target.id==='planDate')planDateCommit(e.target.value,false)});
+document.addEventListener('focusout',function(e){if(e.target.id==='planDate'){clearTimeout(PDT);planDateCommit(e.target.value,true)}});
+document.addEventListener('keydown',function(e){
+  if(e.ctrlKey||e.metaKey||e.altKey)return;var t=e.target&&e.target.tagName;if(t==='INPUT'||t==='SELECT'||t==='TEXTAREA')return;
+  if(route().v!=='simulado'||!SIM||SIM.done)return;
+  var k=e.key.toLowerCase(),i='abcd'.indexOf(k);if(i<0&&k>='1'&&k<='4')i=parseInt(k,10)-1;if(i<0)return;
+  if(e.shiftKey){var cb=document.querySelector('.cutb[data-i="'+i+'"]');if(cb){e.preventDefault();cb.click()}return}
+  var b=document.querySelector('.opt[data-i="'+i+'"]');if(b&&b.getAttribute('aria-disabled')!=='true'){e.preventDefault();b.click()}
+});
+function focusExp(id){var e=document.querySelector('#q-'+id+' .exp');if(e)e.focus({preventScroll:true})}
+function recordWrong(id){S.err[id]=(S.err[id]||0)+1}
+document.addEventListener('click',function(e){
+  var an=e.target.closest&&e.target.closest('a[href^="#"]');
+  if(an&&!an.hasAttribute('data-act')&&e.button===0&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey&&ROUTES.test(an.getAttribute('href'))){e.preventDefault();go(an.getAttribute('href'));return}
+  var b=e.target.closest('[data-act]');if(!b)return;
+  var a=b.getAttribute('data-act'),id=b.getAttribute('data-qid'),i=parseInt(b.getAttribute('data-i'),10),key=b.getAttribute('data-key');
+  if(a==='theme'){var nt=TNEXT[themePref()];S.theme=nt;LSTHEME=nt;try{localStorage.setItem(TKEY,nt)}catch(err){}save();applyTheme();return}
+  if(a==='pday'){var w=parseInt(key,10),dl=PL().days.slice(),ix=dl.indexOf(w);if(ix>=0){if(dl.length>1)dl.splice(ix,1)}else dl.push(w);S.plan=Object.assign({},S.plan,{days:dl});save();var y1=window.scrollY;render();window.scrollTo(0,y1);var pb=document.querySelector('[data-act=pday][data-key="'+w+'"]');if(pb)pb.focus({preventScroll:true});return}
+  if(a==='fchip'){FILT.s=key;render();return}
+  if(a==='flag'){S.flag=S.flag||{};if(S.flag[id])delete S.flag[id];else S.flag[id]=1;save();var y0=window.scrollY;render();window.scrollTo(0,y0);var nb2=document.querySelector('.flagbtn[data-qid="'+id+'"]');if(nb2)nb2.focus({preventScroll:true});return}
+  if(a==='cut'){
+    var insim=route().v==='simulado'&&SIM&&!SIM.done&&SIM.qs[SIM.i]&&SIM.qs[SIM.i].q.id===id,mq=insim?SIM.qs[SIM.i].q:(QMAP[id]?QMAP[id].q:null);if(!mq)return;
+    var tx=mq.a[i],eo=ELIM[id]||(ELIM[id]={}),row=b.closest('.orow');
+    if(eo[tx])delete eo[tx];else eo[tx]=1;
+    var on=!!eo[tx],lt=L[i];
+    if(row){row.classList.toggle('cut',on);var ot=row.querySelector('.opt > span:last-child'),sr=ot&&ot.querySelector('.sr');if(sr)sr.remove();if(ot&&on){var sp=document.createElement('span');sp.className='sr';sp.textContent=' (cortada)';ot.appendChild(sp)}}
+    b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',(on?'Restaurar':'Cortar')+' alternativa '+lt);b.title=(on?'Restaurar':'Cortar')+' alternativa';return}
+  if(a==='goq'){var qe=document.getElementById('q-'+id);if(qe){qe.scrollIntoView({block:'center'});qe.setAttribute('tabindex','-1');qe.focus({preventScroll:true})}return}
+  if(a==='ans'){
+    var m=QMAP[id];if(!m||(S.ans[id]&&S.ans[id].ch!==undefined))return;
+    var ok=i===m.q.c;S.ans[id]={ok:ok,ch:i,t:Date.now()};if(!ok)recordWrong(id);save();render();focusExp(id);
+  }else if(a==='eans'){
+    var m2=QMAP[id];if(!m2||TMP[id]!==undefined)return;
+    TMP[id]=i;var ok2=i===m2.q.c;S.ans[id]={ok:ok2,ch:i,t:Date.now()};
+    if(ok2){var f=S.fix[id];if(f&&f<today()){delete S.err[id];delete S.fix[id]}else S.fix[id]=f||today()}else{recordWrong(id);delete S.fix[id]}
+    save();render();focusExp(id);
+  }else if(a==='fans'){
+    var m3=QMAP[id];if(!m3||TMP[id]!==undefined)return;
+    TMP[id]=i;var ok4=i===m3.q.c;S.ans[id]={ok:ok4,ch:i,t:Date.now()};if(!ok4)recordWrong(id);
+    save();render();focusExp(id);
+  }else if(a==='redo'){
+    var ob=TBY[key],tt=S.top[key]||(S.top[key]={});
+    if(ob.sets.length>1)tt.set=((tt.set||0)+1)%ob.sets.length;
+    curQ(ob).forEach(function(q){delete S.ans[q.id];delete ELIM[q.id]});
+    save();render();
+  }else if(a==='rev'){
+    var t=S.top[key]||{};t.rev=(t.rev||0)+1;t.last=today();var iv=IV[Math.min(t.rev-1,IV.length-1)],tq=topicAns(TBY[key]);
+    if(t.rev===1)t.first=today();t.fast=0;if(tq.a>=3&&tq.c/tq.a<0.6){iv=1;t.fast=1}
+    t.due=addDays(iv);t.open=1;S.top[key]=t;save();render();
+  }else if(a==='unrev'){
+    S.top[key]={open:1,rev:0};save();render();
+  }else if(a==='simstart'){
+    ELIM={};var pool=shuffle(poolFor(CFG.scope)).slice(0,CFG.n);
+    SIM={i:0,done:false,t0:Date.now(),qs:pool.map(function(p){
+      var ord=shuffle([0,1,2,3]);
+      var q={id:p.q.id,q:p.q.q,e:p.q.e,a:ord.map(function(k){return p.q.a[k]}),c:ord.indexOf(p.q.c)};
+      return {q:q,o:p.o,ord:ord}})};
+    saveRun();render();window.scrollTo(0,0);
+  }else if(a==='sans'){
+    var c=SIM.qs[SIM.i];if(c.ch!==undefined)return;
+    c.ch=i;saveRun();render();var nb=document.querySelector('[data-act=simnext]');if(nb)nb.focus({preventScroll:true});
+  }else if(a==='simnext'){
+    if(SIM.i+1<SIM.qs.length){SIM.i++;saveRun()}else{
+      var by={},ok3=0;
+      SIM.qs.forEach(function(c){var good=c.ch===c.q.c;if(good)ok3++;S.ans[c.q.id]={ok:good,t:Date.now()};if(!good)recordWrong(c.q.id);var d=c.o.d.id;by[d]=by[d]||[0,0];by[d][1]++;if(good)by[d][0]++});
+      SIM.ms=Date.now()-(SIM.t0||Date.now());S.run=null;S.sims.push({date:today(),total:SIM.qs.length,ok:ok3,by:by,ms:SIM.ms});if(S.sims.length>60)S.sims.shift();
+      SIM.done=true;save();
+    }
+    render();window.scrollTo(0,0);
+  }else if(a==='simquit'||a==='simagain'){SIM=null;S.run=null;save();render();window.scrollTo(0,0)}
+  else if(a==='export'){dlFile('progresso-matriz-mucambo.json',JSON.stringify(S,null,2))}
+  else if(a==='import'){var fi=document.getElementById('impFile');if(fi){fi.value='';fi.click()}}
+  else if(a==='import2'&&IMP){S=Object.assign(blank(),IMP);IMP=null;IMPMSG='Progresso importado.';save();render()}
+  else if(a==='importno'){IMP=null;IMPMSG='';render()}
+  else if(a==='upd-go'){applyUpdate()}
+  else if(a==='upd-check'){checkUpdate(true)}else if(a==='reset'){CONFIRM=true;render()}
+  else if(a==='resetno'){CONFIRM=false;render()}
+  else if(a==='reset2'){var th=S.theme,pln=S.plan;S=blank();if(th)S.theme=th;if(pln)S.plan=pln;CONFIRM=false;save();render()}
+});
+onRoute();
+initStore();
+checkUpdate(false);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)checkUpdate(false)});
+window.addEventListener('focus',function(){checkUpdate(false)});
+})();

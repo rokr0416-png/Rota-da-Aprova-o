@@ -1,0 +1,1189 @@
+{
+ "id": "adm",
+ "nome": "Direito Administrativo",
+ "curto": "Administrativo",
+ "grupo": "Conhecimentos específicos",
+ "topicos": [
+  {
+   "t": "Estado, Governo e Administração Pública: conceitos e fontes",
+   "r": [
+    "Elementos do Estado: povo, território e governo soberano. Poderes: Legislativo, Executivo e Judiciário, independentes e harmônicos (CF, art. 2º).",
+    "Governo é a função política de comando e direção; Administração Pública é o conjunto de órgãos, agentes e atividades que executam as decisões de governo. Natureza: múnus público. Fim: o bem comum.",
+    "Administração direta: União, Estados, DF, Municípios e seus órgãos. Indireta: autarquias, fundações públicas, empresas públicas e sociedades de economia mista.",
+    "Autarquia e fundação pública (de direito público): pessoa jurídica de direito público. Empresa pública e sociedade de economia mista: pessoa jurídica de direito privado; a sociedade de economia mista é sempre S.A. e tem maioria do capital votante com o poder público.",
+    "Descentralização: transferência de atividade para outra pessoa jurídica. Desconcentração: distribuição de competências dentro da mesma pessoa jurídica, entre órgãos.",
+    "Fontes do Direito Administrativo: a lei (fonte principal), a doutrina, a jurisprudência, os costumes e os princípios gerais. Regime jurídico-administrativo: supremacia e indisponibilidade do interesse público."
+   ],
+   "p": [
+    "Desconcentração cria órgãos, não pessoas jurídicas. Descentralização cria ou usa outra pessoa jurídica.",
+    "Sociedade de economia mista só pode ter forma de sociedade anônima; empresa pública pode ter qualquer forma admitida em direito.",
+    "Jurisprudência e doutrina são fontes secundárias; a lei é a principal."
+   ],
+   "q": [
+    {
+     "q": "São elementos do Estado:",
+     "a": [
+      "povo, território e governo soberano.",
+      "povo, Poderes e tributos.",
+      "território, moeda e exército.",
+      "governo, partidos e Constituição."
+     ],
+     "c": 0,
+     "e": "Os elementos clássicos são povo, território e governo soberano."
+    },
+    {
+     "q": "As autarquias integram a Administração:",
+     "a": [
+      "indireta e têm personalidade de direito privado.",
+      "direta e têm personalidade de direito privado.",
+      "indireta e têm personalidade de direito público.",
+      "direta e não têm personalidade jurídica."
+     ],
+     "c": 2,
+     "e": "Autarquias são entes da Administração indireta, com personalidade jurídica de direito público."
+    },
+    {
+     "q": "A distribuição interna de competências entre órgãos de uma mesma pessoa jurídica chama-se:",
+     "a": [
+      "descentralização.",
+      "desconcentração.",
+      "outorga.",
+      "delegação de serviço."
+     ],
+     "c": 1,
+     "e": "Na desconcentração a pessoa jurídica é a mesma. Na descentralização, a atividade passa a outra pessoa."
+    },
+    {
+     "q": "A principal fonte formal do Direito Administrativo é a:",
+     "a": [
+      "opinião pública.",
+      "jurisprudência.",
+      "doutrina.",
+      "lei."
+     ],
+     "c": 3,
+     "e": "A lei, em sentido amplo, é a principal fonte. Doutrina e jurisprudência auxiliam a interpretar."
+    },
+    {
+     "q": "A sociedade de economia mista é:",
+     "a": [
+      "órgão da Administração direta.",
+      "fundação pública de direito público, instituída por lei, sem fins lucrativos e sem fins econômicos.",
+      "autarquia com regime de direito público, criada por lei para exercer atividades típicas de Estado.",
+      "pessoa jurídica de direito privado, constituída sob a forma de sociedade anônima."
+     ],
+     "c": 3,
+     "e": "Tem personalidade de direito privado, forma de S.A. e maioria do capital votante com o poder público."
+    }
+   ],
+   "q2": [
+    {
+     "q": "Na teoria geral do Estado, o elemento humano, ligado juridicamente ao Estado pela nacionalidade, é o:",
+     "a": [
+      "território.",
+      "povo.",
+      "mercado.",
+      "governo."
+     ],
+     "c": 1,
+     "e": "Povo é o componente humano vinculado juridicamente ao Estado; população é conceito demográfico mais amplo."
+    },
+    {
+     "q": "A distribuição de competências dentro da mesma pessoa jurídica, entre seus órgãos, é:",
+     "a": [
+      "desconcentração.",
+      "descentralização.",
+      "delegação.",
+      "terceirização."
+     ],
+     "c": 0,
+     "e": "Na descentralização há outra pessoa jurídica."
+    },
+    {
+     "q": "A sociedade de economia mista é:",
+     "a": [
+      "fundação pública.",
+      "pessoa jurídica de direito público, criada por lei específica e com patrimônio inteiramente estatal.",
+      "pessoa jurídica de direito privado, sempre constituída sob a forma de S.A.",
+      "órgão da administração direta, sem personalidade jurídica própria, integrante da estrutura da União."
+     ],
+     "c": 2,
+     "e": "Tem maioria do capital votante com o poder público."
+    },
+    {
+     "q": "Fazem parte da Administração Pública indireta:",
+     "a": [
+      "somente ministérios e secretarias",
+      "autarquias, fundações públicas, empresas públicas e sociedades de economia mista.",
+      "União, Estados, Distrito Federal e Municípios",
+      "apenas as autarquias, únicas entidades com personalidade jurídica própria na Administração."
+     ],
+     "c": 1,
+     "e": "Estes últimos compõem a administração direta, com seus órgãos."
+    },
+    {
+     "q": "A principal fonte do Direito Administrativo é:",
+     "a": [
+      "a lei.",
+      "a jurisprudência.",
+      "a doutrina.",
+      "o costume."
+     ],
+     "c": 0,
+     "e": "A lei é a fonte primária."
+    }
+   ]
+  },
+  {
+   "t": "Princípios da Administração Pública",
+   "r": [
+    "Art. 37, caput, da CF: legalidade, impessoalidade, moralidade, publicidade e eficiência (a eficiência veio com a EC 19/1998).",
+    "Legalidade: a Administração só faz o que a lei autoriza; o particular pode fazer tudo o que a lei não proíbe.",
+    "Impessoalidade: atuação com finalidade pública, sem favorecimento. A publicidade de obras e serviços não pode conter nomes, símbolos ou imagens que caracterizem promoção pessoal (art. 37, §1º).",
+    "Moralidade: ética, probidade e boa-fé. Publicidade: transparência dos atos, com exceções legais (sigilo imprescindível à segurança da sociedade e do Estado).",
+    "Outros princípios: razoabilidade, proporcionalidade, motivação, segurança jurídica, supremacia e indisponibilidade do interesse público, continuidade do serviço público, autotutela, contraditório e ampla defesa.",
+    "Autotutela (Súmula 473 do STF): a Administração pode anular seus atos ilegais e revogar os inconvenientes ou inoportunos, respeitados os direitos adquiridos, com controle do Judiciário."
+   ],
+   "p": [
+    "A Súmula Vinculante 13 veda o nepotismo (parentes até o 3º grau em cargo de confiança): ofende moralidade e impessoalidade.",
+    "O princípio da legalidade para o particular é mais amplo que para o agente público.",
+    "Sigilo é exceção; publicidade é regra."
+   ],
+   "q": [
+    {
+     "q": "O princípio segundo o qual a Administração só pode fazer o que a lei autoriza é o da:",
+     "a": [
+      "moralidade.",
+      "publicidade.",
+      "legalidade.",
+      "eficiência."
+     ],
+     "c": 2,
+     "e": "Para o agente público, legalidade significa agir nos limites e conforme a lei."
+    },
+    {
+     "q": "A vedação de nomes, símbolos ou imagens que caracterizem promoção pessoal na publicidade oficial decorre principalmente do princípio da:",
+     "a": [
+      "eficiência.",
+      "continuidade.",
+      "razoabilidade.",
+      "impessoalidade."
+     ],
+     "c": 3,
+     "e": "O art. 37, §1º, da CF concretiza a impessoalidade: a publicidade é do órgão, não da autoridade."
+    },
+    {
+     "q": "O princípio acrescentado ao caput do art. 37 pela Emenda Constitucional 19/1998 foi o da:",
+     "a": [
+      "eficiência.",
+      "publicidade.",
+      "legalidade.",
+      "impessoalidade."
+     ],
+     "c": 0,
+     "e": "Legalidade, impessoalidade, moralidade e publicidade já constavam do texto original de 1988. A eficiência foi incluída em 1998."
+    },
+    {
+     "q": "A possibilidade de a Administração anular os próprios atos ilegais, sem precisar recorrer ao Judiciário, decorre do princípio da:",
+     "a": [
+      "moralidade.",
+      "autotutela.",
+      "especialidade.",
+      "reserva legal."
+     ],
+     "c": 1,
+     "e": "É o poder de controlar os próprios atos, conforme a Súmula 473 do STF."
+    },
+    {
+     "q": "A nomeação de cônjuge ou parente até o terceiro grau da autoridade para cargo em comissão da mesma pessoa jurídica, segundo a Súmula Vinculante 13, é:",
+     "a": [
+      "permitida em qualquer hipótese",
+      "vedada apenas na Administração direta, sem alcançar autarquias",
+      "permitida se o parente tiver curso superior e comprovada qualificação técnica para o cargo.",
+      "vedada, por violar a Constituição, em especial a moralidade e a impessoalidade."
+     ],
+     "c": 3,
+     "e": "A súmula veda o nepotismo nas Administrações direta e indireta de qualquer Poder."
+    }
+   ],
+   "q2": [
+    {
+     "q": "Segundo o art. 37, caput, da CF, a Administração obedecerá aos princípios de:",
+     "a": [
+      "legalidade, autotutela, hierarquia, publicidade e economicidade.",
+      "supremacia, razoabilidade, eficiência, motivação e moralidade.",
+      "legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+      "legalidade, finalidade, continuidade, publicidade e probidade."
+     ],
+     "c": 2,
+     "e": "CF, art. 37, caput."
+    },
+    {
+     "q": "O princípio da legalidade determina que a Administração:",
+     "a": [
+      "age livremente em atos discricionários.",
+      "só pode fazer o que a lei autoriza.",
+      "pode fazer tudo que a lei não proíbe.",
+      "pode descumprir lei inconstitucional por conta própria."
+     ],
+     "c": 1,
+     "e": "Para o particular vale o que a lei não proíbe."
+    },
+    {
+     "q": "A Súmula 473 do STF trata da:",
+     "a": [
+      "responsabilidade civil do Estado.",
+      "estabilidade do servidor.",
+      "prescrição de ações contra a Fazenda.",
+      "autotutela da Administração."
+     ],
+     "c": 3,
+     "e": "Anular atos ilegais e revogar os inoportunos."
+    },
+    {
+     "q": "A publicidade de obras e serviços públicos não pode conter nomes, símbolos ou imagens que caracterizem:",
+     "a": [
+      "promoção pessoal de autoridades ou servidores.",
+      "o brasão oficial do ente",
+      "a data de início e de conclusão da obra ou do serviço divulgado.",
+      "as cores do ente federativo"
+     ],
+     "c": 0,
+     "e": "CF, art. 37, §1º."
+    },
+    {
+     "q": "A eficiência foi incluída entre os princípios expressos do art. 37 pela:",
+     "a": [
+      "EC 45/2004.",
+      "EC 32/2001.",
+      "EC 19/1998.",
+      "Constituição de 1988, no texto original."
+     ],
+     "c": 2,
+     "e": "Reforma administrativa de 1998."
+    }
+   ]
+  },
+  {
+   "t": "Poderes administrativos",
+   "r": [
+    "Poder hierárquico: ordenar, coordenar, controlar e corrigir atividades; permite delegar e avocar competências, rever atos e aplicar sanções a subordinados.",
+    "Poder disciplinar: apurar e punir infrações funcionais de servidores e de quem tem vínculo especial com a Administração.",
+    "Poder regulamentar: expedir decretos e regulamentos para a fiel execução das leis, sem inovar na ordem jurídica nem contrariar a lei.",
+    "Poder de polícia: limitar o exercício de direitos individuais em benefício do interesse coletivo. Atributos: discricionariedade, autoexecutoriedade e coercibilidade.",
+    "Abuso de poder é o gênero e tem duas espécies: excesso de poder (agente age fora da competência) e desvio de finalidade (agente age com finalidade diversa da legal)."
+   ],
+   "p": [
+    "Delegar é transferir parte da competência; avocar é chamar para si competência de subordinado, em caráter excepcional.",
+    "A autoexecutoriedade do poder de polícia não é absoluta: exige previsão legal ou situação de urgência.",
+    "Decreto regulamentar não cria obrigação nova: quem cria é a lei."
+   ],
+   "q": [
+    {
+     "q": "O poder que permite ao superior rever, delegar e avocar atos de seus subordinados é o:",
+     "a": [
+      "regulamentar.",
+      "hierárquico.",
+      "de polícia.",
+      "disciplinar."
+     ],
+     "c": 1,
+     "e": "A hierarquia organiza a relação entre superiores e subordinados, com controle e correção."
+    },
+    {
+     "q": "São atributos do poder de polícia:",
+     "a": [
+      "discricionariedade, autoexecutoriedade e coercibilidade.",
+      "hierarquia, subordinação, disciplina e controle, típicos da organização interna dos órgãos.",
+      "gratuidade, sigilo, uniformidade e irrevogabilidade, aplicáveis a todos os atos da Administração.",
+      "tipicidade, presunção de legitimidade e vinculação"
+     ],
+     "c": 0,
+     "e": "A doutrina aponta discricionariedade, autoexecutoriedade e coercibilidade."
+    },
+    {
+     "q": "O abuso de poder compreende:",
+     "a": [
+      "apenas o excesso de poder, não o desvio.",
+      "apenas a omissão da Administração.",
+      "o excesso de poder e o desvio de finalidade.",
+      "apenas o desvio de finalidade, não o excesso."
+     ],
+     "c": 2,
+     "e": "Há excesso de poder quando o agente extrapola a competência e desvio de finalidade quando persegue fim diverso do legal."
+    },
+    {
+     "q": "O poder regulamentar autoriza a Administração a:",
+     "a": [
+      "revogar leis consideradas inconvenientes pelo chefe do Executivo, por decreto autônomo ordinário.",
+      "tipificar crimes e cominar penas por decreto",
+      "criar tributos por meio de decreto",
+      "editar decretos para a fiel execução das leis, sem inovar."
+     ],
+     "c": 3,
+     "e": "O regulamento detalha a lei; não pode criar direitos ou obrigações originárias."
+    },
+    {
+     "q": "A punição de um servidor por infração funcional, após processo administrativo, é manifestação do poder:",
+     "a": [
+      "de polícia.",
+      "regulamentar.",
+      "normativo.",
+      "disciplinar."
+     ],
+     "c": 3,
+     "e": "O poder disciplinar apura e pune infrações internas de servidores e de quem tem vínculo especial."
+    }
+   ],
+   "q2": [
+    {
+     "q": "O poder que permite delegar e avocar competências é o:",
+     "a": [
+      "hierárquico.",
+      "disciplinar.",
+      "de polícia.",
+      "regulamentar."
+     ],
+     "c": 0,
+     "e": "Poder hierárquico."
+    },
+    {
+     "q": "O poder regulamentar:",
+     "a": [
+      "autoriza criar crimes e penas por decreto, preenchendo lacunas deixadas pela legislação penal vigente.",
+      "é exclusivo do Poder Legislativo",
+      "permite expedir decretos para a fiel execução das leis, sem inovar nem contrariar a lei.",
+      "permite revogar leis por decreto do Chefe do Executivo, quando considerá-las inconvenientes ao governo."
+     ],
+     "c": 2,
+     "e": "CF, art. 84, IV."
+    },
+    {
+     "q": "O atributo do poder de polícia que permite à Administração executar suas decisões diretamente, sem prévia autorização judicial, é a:",
+     "a": [
+      "discricionariedade.",
+      "autoexecutoriedade.",
+      "hierarquia.",
+      "gratuidade."
+     ],
+     "c": 1,
+     "e": "Autoexecutoriedade: executar a medida de polícia sem precisar antes recorrer ao Judiciário."
+    },
+    {
+     "q": "Quando o agente atua fora de sua competência, há:",
+     "a": [
+      "delegação.",
+      "desvio de finalidade.",
+      "excesso de poder.",
+      "avocação."
+     ],
+     "c": 2,
+     "e": "Excesso de poder e desvio de finalidade são espécies de abuso de poder."
+    },
+    {
+     "q": "Atuar com finalidade diversa da prevista em lei caracteriza:",
+     "a": [
+      "poder hierárquico.",
+      "excesso de poder.",
+      "convalidação.",
+      "desvio de finalidade."
+     ],
+     "c": 3,
+     "e": "Espécie de abuso de poder."
+    }
+   ]
+  },
+  {
+   "t": "Ato administrativo: conceito, requisitos, atributos, classificação e espécies",
+   "r": [
+    "Ato administrativo é a manifestação de vontade da Administração (ou de quem exerça função administrativa) que cria, modifica ou extingue direitos, sob regime de direito público.",
+    "Requisitos (elementos): competência, finalidade, forma, motivo e objeto. Competência, finalidade e forma são sempre vinculados; motivo e objeto podem ser discricionários (mérito administrativo).",
+    "Atributos: presunção de legitimidade e veracidade, imperatividade, autoexecutoriedade (quando permitida) e tipicidade.",
+    "Classificação: vinculado ou discricionário; simples (um órgão), composto (duas manifestações no mesmo órgão, uma principal e outra de verificação) e complexo (vontades de órgãos diferentes formam um só ato); geral ou individual.",
+    "Espécies: normativos (decreto, regulamento, resolução), ordinatórios (portaria, instrução, circular, ordem de serviço), negociais (licença, autorização, permissão, admissão), enunciativos (certidão, atestado, parecer) e punitivos (multa, interdição).",
+    "Licença: ato vinculado e definitivo. Autorização: ato discricionário e precário."
+   ],
+   "p": [
+    "A presunção de legitimidade é relativa: vale até prova em contrário.",
+    "Teoria dos motivos determinantes: se o agente declara um motivo, o ato fica vinculado a ele.",
+    "Licença e autorização se confundem na prova: lembre da palavra-chave (vinculado × discricionário/precário)."
+   ],
+   "q": [
+    {
+     "q": "São requisitos do ato administrativo:",
+     "a": [
+      "motivo, hierarquia, objeto e delegação.",
+      "competência, finalidade, forma, motivo e objeto.",
+      "oportunidade, conveniência, forma, hierarquia e sigilo.",
+      "publicidade, eficiência, moralidade, legalidade e finalidade."
+     ],
+     "c": 1,
+     "e": "Os cinco elementos clássicos são competência, finalidade, forma, motivo e objeto."
+    },
+    {
+     "q": "A licença administrativa é ato:",
+     "a": [
+      "vinculado e definitivo.",
+      "discricionário e definitivo.",
+      "discricionário e precário.",
+      "normativo e geral."
+     ],
+     "c": 0,
+     "e": "Cumpridos os requisitos legais, a Administração deve conceder a licença. Ela não é revogável por conveniência."
+    },
+    {
+     "q": "A autorização, em regra, é ato:",
+     "a": [
+      "vinculado e definitivo.",
+      "discricionário e precário.",
+      "normativo e geral.",
+      "enunciativo."
+     ],
+     "c": 1,
+     "e": "Depende de juízo de conveniência e pode ser revogada, sem direito adquirido."
+    },
+    {
+     "q": "A presunção de legitimidade dos atos administrativos significa que eles:",
+     "a": [
+      "são sempre vinculados, sem qualquer margem de escolha do agente quanto a conveniência e oportunidade.",
+      "dispensam motivação",
+      "são considerados legais e verdadeiros até prova em contrário.",
+      "não podem ser anulados nem revistos"
+     ],
+     "c": 2,
+     "e": "A presunção é relativa (juris tantum): inverte o ônus da prova para quem contesta."
+    },
+    {
+     "q": "O ato que exige a manifestação de vontade de órgãos ou autoridades diferentes para formar um único ato é chamado de:",
+     "a": [
+      "simples.",
+      "normativo.",
+      "composto.",
+      "complexo."
+     ],
+     "c": 3,
+     "e": "No ato complexo, várias vontades se fundem em um só ato. No composto, há dois atos no mesmo órgão: um principal e outro de verificação."
+    }
+   ],
+   "q2": [
+    {
+     "q": "O vício de finalidade (desvio de poder) ocorre quando o agente:",
+     "a": [
+      "pratica o ato, ainda que competente, com fim diverso do previsto em lei ou do interesse público.",
+      "pratica ato com objeto juridicamente impossível.",
+      "deixa de observar a forma prescrita em lei ou a formalidade essencial para a validade do ato praticado.",
+      "pratica o ato sem competência legal, invadindo atribuições de outro agente ou de outro órgão da estrutura."
+     ],
+     "c": 0,
+     "e": "Desvio de finalidade: o agente é competente, mas busca fim alheio ao interesse público ou ao previsto na norma."
+    },
+    {
+     "q": "São sempre vinculados os requisitos:",
+     "a": [
+      "somente o motivo, que nunca admite apreciação pelo administrador na prática do ato.",
+      "motivo e objeto, que admitem juízo de conveniência e oportunidade do administrador.",
+      "apenas o objeto",
+      "competência, finalidade e forma."
+     ],
+     "c": 3,
+     "e": "Motivo e objeto podem ser discricionários."
+    },
+    {
+     "q": "A licença é ato:",
+     "a": [
+      "enunciativo.",
+      "discricionário e precário.",
+      "vinculado e definitivo.",
+      "normativo."
+     ],
+     "c": 2,
+     "e": "A autorização é discricionária e precária."
+    },
+    {
+     "q": "O ato que depende da manifestação de vontade de órgãos diferentes, formando um só ato, é:",
+     "a": [
+      "composto.",
+      "complexo.",
+      "simples.",
+      "normativo."
+     ],
+     "c": 1,
+     "e": "No composto há duas manifestações no mesmo órgão."
+    },
+    {
+     "q": "Certidão, atestado e parecer são atos:",
+     "a": [
+      "enunciativos.",
+      "normativos.",
+      "negociais.",
+      "punitivos."
+     ],
+     "c": 0,
+     "e": "Declaram situações ou opiniões."
+    }
+   ]
+  },
+  {
+   "t": "Invalidação: anulação, revogação e prescrição",
+   "r": [
+    "Anulação: retira o ato ilegal. Pode ser feita pela própria Administração (autotutela) ou pelo Judiciário. Efeitos retroativos (ex tunc).",
+    "Revogação: retira o ato legal, mas inconveniente ou inoportuno (mérito). Só a Administração pode revogar. Efeitos para o futuro (ex nunc), respeitados os direitos adquiridos.",
+    "Não se revogam atos vinculados, atos exauridos, atos consumados nem os que geraram direitos adquiridos.",
+    "Convalidação: correção de vício sanável (por exemplo, de forma não essencial), desde que não cause lesão ao interesse público nem a terceiros.",
+    "Na esfera federal, o direito da Administração de anular atos favoráveis aos destinatários decai em 5 anos, salvo má-fé (Lei 9.784/1999, art. 54).",
+    "Prescrição: perda da pretensão pelo decurso do tempo. Em regra, as ações pessoais contra a Fazenda Pública prescrevem em 5 anos (Decreto 20.910/1932)."
+   ],
+   "p": [
+    "Anulação = ilegalidade. Revogação = conveniência e oportunidade. O Judiciário anula, não revoga atos de outro Poder.",
+    "Revogação não tem efeito retroativo.",
+    "Prescrição atinge a pretensão (a ação); decadência atinge o próprio direito."
+   ],
+   "q": [
+    {
+     "q": "A retirada de um ato administrativo por vício de ilegalidade chama-se:",
+     "a": [
+      "cassação por conveniência.",
+      "anulação.",
+      "convalidação.",
+      "revogação."
+     ],
+     "c": 1,
+     "e": "Ilegalidade leva à anulação. Revogação decorre de conveniência e oportunidade."
+    },
+    {
+     "q": "A revogação de ato administrativo produz efeitos, em regra:",
+     "a": [
+      "apenas após decisão judicial.",
+      "retroativos (ex tunc).",
+      "sobre direitos adquiridos.",
+      "para o futuro (ex nunc)."
+     ],
+     "c": 3,
+     "e": "Como o ato era legal, seus efeitos passados são preservados."
+    },
+    {
+     "q": "Podem anular o ato administrativo ilegal:",
+     "a": [
+      "a própria Administração e o Poder Judiciário.",
+      "apenas o Poder Legislativo, por meio de decreto legislativo no exercício do controle externo.",
+      "apenas o Judiciário, mediante provocação, pois a Administração não pode rever os próprios atos.",
+      "apenas o Ministério Público"
+     ],
+     "c": 0,
+     "e": "A Administração anula pela autotutela (Súmula 473 do STF) e o Judiciário exerce o controle de legalidade."
+    },
+    {
+     "q": "Entre os atos abaixo, não pode ser revogado por conveniência e oportunidade o:",
+     "a": [
+      "ato discricionário precário.",
+      "ato de autorização.",
+      "ato vinculado.",
+      "ato ainda não exaurido."
+     ],
+     "c": 2,
+     "e": "Atos vinculados não admitem juízo de conveniência; só podem ser anulados, se ilegais."
+    },
+    {
+     "q": "Como regra, as ações pessoais contra a Fazenda Pública prescrevem em:",
+     "a": [
+      "2 anos.",
+      "5 anos.",
+      "20 anos.",
+      "10 anos."
+     ],
+     "c": 1,
+     "e": "O prazo geral é de 5 anos (Decreto 20.910/1932)."
+    }
+   ],
+   "q2": [
+    {
+     "q": "A anulação de um ato administrativo ilegal produz efeitos:",
+     "a": [
+      "nenhum efeito.",
+      "apenas para o futuro (ex nunc).",
+      "somente após o trânsito em julgado.",
+      "retroativos (ex tunc)."
+     ],
+     "c": 3,
+     "e": "Ato ilegal é anulado desde a origem."
+    },
+    {
+     "q": "A revogação recai sobre ato:",
+     "a": [
+      "legal, mas inconveniente ou inoportuno.",
+      "viciado quanto à competência, passível de convalidação.",
+      "ilegal, que deve ser anulado",
+      "nulo, por vício insanável desde a origem do ato."
+     ],
+     "c": 0,
+     "e": "Análise de mérito."
+    },
+    {
+     "q": "Quem pode revogar um ato administrativo?",
+     "a": [
+      "Apenas o Judiciário.",
+      "A Administração e o Judiciário.",
+      "Somente a Administração.",
+      "O Ministério Público."
+     ],
+     "c": 2,
+     "e": "O Judiciário só controla legalidade."
+    },
+    {
+     "q": "Não podem ser revogados:",
+     "a": [
+      "os atos vinculados e os que geraram direitos adquiridos.",
+      "os atos discricionários",
+      "as autorizações administrativas, atos discricionários e precários, revogáveis por conveniência.",
+      "os atos precários"
+     ],
+     "c": 0,
+     "e": "Atos vinculados, exauridos, consumados e que geraram direitos adquiridos."
+    },
+    {
+     "q": "No âmbito federal, a Administração decai do direito de anular atos favoráveis aos destinatários em:",
+     "a": [
+      "3 anos, contados da ciência do ato pela autoridade competente, ainda que exista má-fé.",
+      "10 anos, contados da data em que o ato foi praticado, mesmo havendo má-fé do beneficiário.",
+      "5 anos, salvo comprovada má-fé.",
+      "2 anos, contados da publicação do ato, sem ressalva de qualquer hipótese de má-fé."
+     ],
+     "c": 2,
+     "e": "Lei 9.784/1999, art. 54."
+    }
+   ]
+  },
+  {
+   "t": "Agentes públicos, cargo, emprego e função pública; órgãos públicos",
+   "r": [
+    "Agentes públicos: todos os que exercem função pública. Categorias: agentes políticos (prefeito, vereador), servidores públicos (estatutários, empregados públicos e temporários) e particulares em colaboração (jurados, mesários).",
+    "Cargo público: unidade de atribuições criada por lei, com denominação própria e remuneração; regime estatutário. Emprego público: vínculo celetista (CLT). Função pública: conjunto de atribuições, inclusive de confiança.",
+    "Servidor estatutário: vínculo regido por estatuto (lei). Servidor temporário: contratado para necessidade temporária de excepcional interesse público (CF, art. 37, IX).",
+    "Órgão público: centro de competências sem personalidade jurídica própria, integrante de uma pessoa jurídica (teoria do órgão).",
+    "Os atos do agente, quando no exercício da função, são imputados à pessoa jurídica que ele integra."
+   ],
+   "p": [
+    "Órgão não tem personalidade jurídica; autarquia tem.",
+    "Emprego público é celetista, mas exige concurso público.",
+    "Jurado e mesário são particulares em colaboração, não servidores."
+   ],
+   "q": [
+    {
+     "q": "Os órgãos públicos:",
+     "a": [
+      "têm personalidade jurídica própria, como as autarquias.",
+      "integram a pessoa jurídica e não têm personalidade jurídica própria.",
+      "só existem na Administração indireta, nunca na direta, em qualquer esfera.",
+      "são sempre pessoas de direito privado, instituídas pelo Estado."
+     ],
+     "c": 1,
+     "e": "Órgão é centro de competência. A personalidade pertence à pessoa jurídica de que ele faz parte."
+    },
+    {
+     "q": "O cargo público é:",
+     "a": [
+      "atividade exercida por particular em colaboração, sem vínculo funcional e sem remuneração própria.",
+      "vínculo regido pela CLT, com contrato de trabalho e FGTS",
+      "contratação temporária sem concurso público, para atender a necessidade excepcional da Administração.",
+      "unidade de atribuições criada por lei, com denominação própria e remuneração."
+     ],
+     "c": 3,
+     "e": "É o conceito clássico. Cargo exige lei para sua criação; emprego é regido pela CLT."
+    },
+    {
+     "q": "O empregado público é regido, em regra, pela:",
+     "a": [
+      "Lei 8.112/1990.",
+      "Lei Orgânica, sem vínculo.",
+      "CLT.",
+      "Constituição, sem concurso."
+     ],
+     "c": 2,
+     "e": "Empregado público tem regime celetista, mas ingressa por concurso."
+    },
+    {
+     "q": "Os jurados e os mesários eleitorais são classificados como:",
+     "a": [
+      "particulares em colaboração com o Poder Público.",
+      "servidores estatutários",
+      "empregados públicos",
+      "agentes políticos, ocupantes de cargos de direção do Estado, eleitos ou nomeados para o mandato."
+     ],
+     "c": 0,
+     "e": "Exercem função pública temporária, sem integrar a carreira do Estado."
+    },
+    {
+     "q": "A contratação temporária de servidores, prevista no art. 37, IX, da CF, destina-se a:",
+     "a": [
+      "qualquer atividade permanente da Administração Pública.",
+      "cargos em comissão, de livre nomeação e exoneração pelo gestor.",
+      "substituir o concurso para cargos efetivos e permanentes.",
+      "necessidade temporária de excepcional interesse público."
+     ],
+     "c": 3,
+     "e": "É exceção à regra do concurso e exige lei, prazo e excepcional interesse público."
+    }
+   ],
+   "q2": [
+    {
+     "q": "O vínculo celetista com a Administração caracteriza:",
+     "a": [
+      "mandato.",
+      "emprego público.",
+      "função de confiança.",
+      "cargo público."
+     ],
+     "c": 1,
+     "e": "Regime da CLT."
+    },
+    {
+     "q": "Cargo público é:",
+     "a": [
+      "unidade de atribuições criada por lei, com denominação própria e remuneração.",
+      "vínculo contratual sempre precário, regido pela CLT e sem exigência de criação em lei específica.",
+      "vínculo celetista, próprio de empregados públicos contratados por concurso, sem estabilidade.",
+      "conjunto de atribuições sem lei"
+     ],
+     "c": 0,
+     "e": "Regime estatutário."
+    },
+    {
+     "q": "Mesários e jurados são exemplos de:",
+     "a": [
+      "servidores estatutários, titulares de cargos efetivos providos por concurso público de provas.",
+      "particulares em colaboração com o Poder Público.",
+      "empregados públicos",
+      "agentes políticos, ocupantes de cargos de direção do Estado, eleitos ou nomeados para o mandato."
+     ],
+     "c": 1,
+     "e": "Exercem função pública sem vínculo."
+    },
+    {
+     "q": "O órgão público:",
+     "a": [
+      "é sempre autarquia.",
+      "é pessoa jurídica de direito privado.",
+      "possui personalidade jurídica própria.",
+      "não possui personalidade jurídica própria."
+     ],
+     "c": 3,
+     "e": "Teoria do órgão."
+    },
+    {
+     "q": "Servidores temporários são contratados para:",
+     "a": [
+      "funções de confiança",
+      "qualquer vaga existente no quadro permanente",
+      "necessidade temporária de excepcional interesse público.",
+      "cargos em comissão, de livre nomeação e exoneração, destinados a direção, chefia e assessoramento."
+     ],
+     "c": 2,
+     "e": "CF, art. 37, IX."
+    }
+   ]
+  },
+  {
+   "t": "Licitações, contratos administrativos e serviços públicos",
+   "r": [
+    "A Lei 14.133/2021 é a atual Lei de Licitações e Contratos. Ela substituiu a Lei 8.666/1993, a Lei do Pregão (10.520/2002) e o RDC.",
+    "Modalidades (art. 28): pregão, concorrência, concurso, leilão e diálogo competitivo. O pregão é usado para bens e serviços comuns.",
+    "Princípios: legalidade, impessoalidade, moralidade, publicidade, eficiência, interesse público, probidade, igualdade, planejamento, transparência, vinculação ao edital, julgamento objetivo, segurança jurídica, razoabilidade, competitividade, proporcionalidade, economicidade e desenvolvimento nacional sustentável.",
+    "Contratação direta: dispensa (a competição é possível, mas a lei autoriza dispensar) e inexigibilidade (competição inviável).",
+    "Contratos administrativos: cláusulas exorbitantes (alteração e rescisão unilaterais, fiscalização, aplicação de sanções), com equilíbrio econômico-financeiro.",
+    "Serviço público adequado: regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia e modicidade das tarifas (Lei 8.987/1995)."
+   ],
+   "p": [
+    "Vinculação ao instrumento convocatório: o edital é a lei da licitação.",
+    "Dispensa ≠ inexigibilidade: na inexigibilidade a competição é inviável.",
+    "Continuidade do serviço público não impede o corte por inadimplemento com aviso prévio, nos casos legais."
+   ],
+   "q": [
+    {
+     "q": "A lei que hoje disciplina as licitações e os contratos administrativos é a:",
+     "a": [
+      "Lei 9.784/1999.",
+      "Lei 8.429/1992.",
+      "Lei 14.133/2021.",
+      "Lei 8.112/1990."
+     ],
+     "c": 2,
+     "e": "A Nova Lei de Licitações e Contratos é a Lei 14.133/2021."
+    },
+    {
+     "q": "O pregão é a modalidade de licitação adequada para a contratação de:",
+     "a": [
+      "bens e serviços comuns.",
+      "alienação de bens imóveis.",
+      "obras de grande vulto.",
+      "serviços técnicos de natureza predominantemente intelectual."
+     ],
+     "c": 0,
+     "e": "O pregão é para bens e serviços comuns, definidos por padrões usuais de mercado."
+    },
+    {
+     "q": "A inexigibilidade de licitação ocorre quando:",
+     "a": [
+      "o prazo de proposta é curto.",
+      "há inviabilidade de competição.",
+      "o objeto é ilegal.",
+      "o valor da contratação é baixo."
+     ],
+     "c": 1,
+     "e": "Se não há como competir (por exemplo, fornecedor exclusivo), a licitação é inexigível."
+    },
+    {
+     "q": "O princípio que obriga a Administração e os licitantes a seguirem as regras do edital é o da:",
+     "a": [
+      "preclusão administrativa.",
+      "oralidade.",
+      "autotutela.",
+      "vinculação ao edital."
+     ],
+     "c": 3,
+     "e": "O edital é a norma do certame e vincula as partes."
+    },
+    {
+     "q": "A exigência de que o serviço público não seja interrompido, salvo nos casos legais, traduz o princípio da:",
+     "a": [
+      "impessoalidade.",
+      "continuidade.",
+      "modicidade.",
+      "atualidade."
+     ],
+     "c": 1,
+     "e": "A continuidade garante que serviços essenciais sejam prestados de forma regular e ininterrupta."
+    }
+   ],
+   "q2": [
+    {
+     "q": "A Lei 14.133/2021 substituiu, entre outras:",
+     "a": [
+      "a Lei 8.429/1992",
+      "a Lei 9.784/1999, que regula o processo administrativo no âmbito da Administração federal.",
+      "a Lei 8.987/1995, que trata das concessões e permissões de serviços públicos em geral.",
+      "a Lei 8.666/1993 e a Lei do Pregão (10.520/2002)."
+     ],
+     "c": 3,
+     "e": "Nova Lei de Licitações e Contratos."
+    },
+    {
+     "q": "O pregão é a modalidade usada para:",
+     "a": [
+      "venda de bens públicos.",
+      "escolha de trabalho técnico ou artístico.",
+      "aquisição de bens e serviços comuns.",
+      "obras de grande vulto."
+     ],
+     "c": 2,
+     "e": "Lei 14.133/2021."
+    },
+    {
+     "q": "A licitação é inexigível quando:",
+     "a": [
+      "a competição é inviável.",
+      "o valor é baixo.",
+      "há urgência de qualquer natureza.",
+      "o objeto é qualquer."
+     ],
+     "c": 0,
+     "e": "Na dispensa a competição é possível."
+    },
+    {
+     "q": "As cláusulas exorbitantes permitem à Administração:",
+     "a": [
+      "anular a lei que embasou o contrato",
+      "alterar e rescindir unilateralmente o contrato, fiscalizar e aplicar sanções.",
+      "descumprir o equilíbrio econômico-financeiro, quando houver interesse público superveniente.",
+      "contratar sem licitação, em qualquer hipótese"
+     ],
+     "c": 1,
+     "e": "São prerrogativas do poder público."
+    },
+    {
+     "q": "O leilão é a modalidade usada para:",
+     "a": [
+      "alienar bens móveis e imóveis.",
+      "escolher trabalho técnico",
+      "comprar bens comuns",
+      "contratar obras e serviços de engenharia de grande porte."
+     ],
+     "c": 0,
+     "e": "Art. 6º, XL, da Lei 14.133/2021."
+    }
+   ]
+  },
+  {
+   "t": "Improbidade administrativa e processo administrativo",
+   "r": [
+    "Lei 8.429/1992, alterada pela Lei 14.230/2021. Atos de improbidade: enriquecimento ilícito (art. 9º), prejuízo ao erário (art. 10) e violação de princípios (art. 11).",
+    "Após a Lei 14.230/2021, só há improbidade com dolo; não existe mais a modalidade culposa.",
+    "Sanções (art. 12): enriquecimento ilícito (art. 9º): perda dos bens acrescidos e da função, suspensão dos direitos políticos até 14 anos, multa igual ao acréscimo e proibição de contratar até 14 anos. Prejuízo ao erário (art. 10): suspensão dos direitos políticos até 12 anos, multa igual ao dano e proibição de contratar até 12 anos. Violação de princípios (art. 11): apenas multa civil de até 24 vezes a remuneração e proibição de contratar até 4 anos, sem perda da função e sem suspensão dos direitos políticos. As sanções só são executadas após o trânsito em julgado. Os rols dos arts. 9º e 10 são exemplificativos; o do art. 11 é fechado.",
+    "Prescrição da pretensão de aplicar as sanções: 8 anos, contados do fato ou, nas infrações permanentes, do dia em que cessou a permanência.",
+    "Processo administrativo (Lei 9.784/1999, esfera federal): legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência.",
+    "Prazo do recurso administrativo: 10 dias da ciência ou divulgação oficial da decisão. Prazo para decidir: até 30 dias após a instrução, prorrogável por motivo expresso."
+   ],
+   "p": [
+    "Improbidade exige dolo desde a Lei 14.230/2021.",
+    "O processo administrativo respeita contraditório e ampla defesa (CF, art. 5º, LV).",
+    "A Lei 9.784/1999 é federal; Estados e Municípios podem ter normas próprias."
+   ],
+   "q": [
+    {
+     "q": "O ato de improbidade que importa enriquecimento ilícito está previsto no art.:",
+     "a": [
+      "11 da Lei 8.429/1992.",
+      "10 da Lei 8.429/1992.",
+      "12 da Lei 8.429/1992.",
+      "9º da Lei 8.429/1992."
+     ],
+     "c": 3,
+     "e": "O art. 9º trata do enriquecimento ilícito; o art. 10, do prejuízo ao erário; o art. 11, da violação de princípios."
+    },
+    {
+     "q": "Após a Lei 14.230/2021, a configuração de ato de improbidade exige:",
+     "a": [
+      "apenas culpa.",
+      "apenas prejuízo ao erário.",
+      "dolo.",
+      "qualquer ato ilegal."
+     ],
+     "c": 2,
+     "e": "A reforma eliminou a modalidade culposa. O elemento subjetivo exigido é o dolo."
+    },
+    {
+     "q": "Em relação ao art. 11 da Lei 8.429/1992, a sanção de suspensão dos direitos políticos:",
+     "a": [
+      "não está prevista.",
+      "é aplicável por até 14 anos.",
+      "é sempre perpétua.",
+      "é aplicável por até 12 anos."
+     ],
+     "c": 0,
+     "e": "Nos casos de violação de princípios, as sanções são multa civil e proibição de contratar, sem suspensão de direitos políticos."
+    },
+    {
+     "q": "O prazo para interposição de recurso administrativo, segundo a Lei 9.784/1999, é de:",
+     "a": [
+      "30 dias.",
+      "60 dias.",
+      "3 dias.",
+      "10 dias."
+     ],
+     "c": 3,
+     "e": "Salvo disposição legal específica, o prazo é de 10 dias contados da ciência da decisão."
+    },
+    {
+     "q": "No processo administrativo, são garantias essenciais do administrado:",
+     "a": [
+      "sigilo absoluto e rito sumário.",
+      "decisão sem provas.",
+      "contraditório e ampla defesa.",
+      "dispensa de motivação."
+     ],
+     "c": 2,
+     "e": "O art. 5º, LV, da CF assegura contraditório e ampla defesa em processos administrativos."
+    }
+   ],
+   "q2": [
+    {
+     "q": "Após a Lei 14.230/2021, a improbidade administrativa exige:",
+     "a": [
+      "apenas culpa.",
+      "dolo.",
+      "culpa grave.",
+      "responsabilidade objetiva."
+     ],
+     "c": 1,
+     "e": "Foi extinta a modalidade culposa."
+    },
+    {
+     "q": "O prazo de prescrição para a aplicação das sanções por improbidade é de:",
+     "a": [
+      "5 anos.",
+      "10 anos.",
+      "8 anos.",
+      "3 anos."
+     ],
+     "c": 2,
+     "e": "Lei 8.429/1992, art. 23."
+    },
+    {
+     "q": "Os atos que importam enriquecimento ilícito estão no:",
+     "a": [
+      "art. 11.",
+      "art. 9º.",
+      "art. 10.",
+      "art. 12."
+     ],
+     "c": 1,
+     "e": "Art. 9º: enriquecimento ilícito; art. 10: prejuízo ao erário; art. 11: princípios."
+    },
+    {
+     "q": "Na Lei 9.784/1999, o prazo para interposição de recurso administrativo é de:",
+     "a": [
+      "15 dias.",
+      "5 dias.",
+      "30 dias.",
+      "10 dias."
+     ],
+     "c": 3,
+     "e": "Art. 59."
+    },
+    {
+     "q": "Concluída a instrução, a Administração tem o prazo de até:",
+     "a": [
+      "30 dias para decidir, prorrogável por motivo expresso.",
+      "10 dias improrrogáveis",
+      "90 dias, contados da apresentação do recurso",
+      "60 dias improrrogáveis, contados do protocolo do requerimento do administrado interessado."
+     ],
+     "c": 0,
+     "e": "Art. 49."
+    }
+   ]
+  },
+  {
+   "t": "Serviços públicos: conceito, princípios, concessão, permissão e autorização",
+   "r": [
+    "Serviço público é a atividade material prestada pelo Estado, direta ou indiretamente, para satisfazer necessidades coletivas, sob regime predominantemente de direito público. Art. 175 da CF: incumbe ao Poder Público, na forma da lei, diretamente ou sob regime de concessão ou permissão, sempre através de licitação, a prestação de serviços públicos. A lei dispõe sobre o regime das empresas concessionárias e permissionárias, o caráter especial de seu contrato e de sua prorrogação, a política tarifária e a obrigação de manter serviço adequado.",
+    "Lei 8.987/1995, art. 6º: serviço adequado é o que satisfaz as condições de regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia na sua prestação e modicidade das tarifas. Não se caracteriza como descontinuidade a interrupção em situação de emergência ou após prévio aviso, quando motivada por razões de ordem técnica ou de segurança das instalações e por inadimplemento do usuário, considerado o interesse da coletividade.",
+    "Concessão de serviço público: delegação, feita pelo poder concedente, mediante licitação, na modalidade concorrência ou diálogo competitivo, à pessoa jurídica ou consórcio de empresas que demonstre capacidade para seu desempenho, por sua conta e risco e por prazo determinado. Permissão: delegação, a título precário, mediante licitação, da prestação de serviços públicos, feita pelo poder concedente à pessoa física ou jurídica que demonstre capacidade para seu desempenho, por sua conta e risco; formalizada mediante contrato de adesão, com precariedade e revogabilidade unilateral. Autorização: ato administrativo unilateral, discricionário e precário.",
+    "Classificações: serviços próprios (executados pelo Estado) e impróprios; exclusivos e não exclusivos; uti universi (gerais, indivisíveis, custeados por impostos, como iluminação pública) e uti singuli (individuais, divisíveis, remunerados por taxa ou tarifa). Tarifa é a remuneração pelo serviço delegado, de natureza contratual. Parceria público-privada (Lei 11.079/2004): concessão patrocinada (tarifa dos usuários e contraprestação do parceiro público) e administrativa (a Administração é usuária direta ou indireta); valor mínimo do contrato de R$ 10 milhões, prazo de 5 a 35 anos e vedada a PPP que tenha por objeto único o fornecimento de mão de obra, de equipamentos ou a execução de obra pública."
+   ],
+   "p": [
+    "Princípios do serviço adequado: regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia e modicidade das tarifas.",
+    "Concessão exige licitação (concorrência ou diálogo competitivo); permissão é contrato de adesão, precário e revogável unilateralmente.",
+    "Uti universi: indivisíveis e gerais; uti singuli: individuais e divisíveis."
+   ],
+   "q": [
+    {
+     "q": "Segundo a Constituição, a prestação de serviços públicos por concessão ou permissão deve ser feita sempre através de:",
+     "a": [
+      "convênio.",
+      "decreto.",
+      "dispensa de licitação.",
+      "licitação."
+     ],
+     "c": 3,
+     "e": "CF, art. 175."
+    },
+    {
+     "q": "A permissão de serviço público é formalizada mediante:",
+     "a": [
+      "decreto legislativo aprovado pelo Congresso, com prazo certo e indenização na rescisão.",
+      "contrato com prazo mínimo de 30 anos, vedada a revogação unilateral pelo poder concedente.",
+      "contrato de adesão, com precariedade e revogabilidade unilateral.",
+      "convênio gratuito entre entes públicos"
+     ],
+     "c": 2,
+     "e": "Lei 8.987/1995, art. 40."
+    },
+    {
+     "q": "Um dos requisitos do serviço adequado é a modicidade, que diz respeito:",
+     "a": [
+      "às tarifas.",
+      "ao porte da concessionária.",
+      "ao prazo da concessão.",
+      "à velocidade do serviço."
+     ],
+     "c": 0,
+     "e": "Lei 8.987/1995, art. 6º, §1º."
+    },
+    {
+     "q": "Os serviços uti singuli são aqueles:",
+     "a": [
+      "gerais e indivisíveis",
+      "individuais e divisíveis, em que é possível mensurar o uso por usuário.",
+      "exclusivos da União",
+      "prestados sem custo a todos, financiados exclusivamente por impostos e sem usuário determinado."
+     ],
+     "c": 1,
+     "e": "Doutrina."
+    },
+    {
+     "q": "Na parceria público-privada, o valor mínimo do contrato é de:",
+     "a": [
+      "R$ 5 milhões.",
+      "R$ 1 milhão.",
+      "R$ 10 milhões.",
+      "R$ 100 milhões."
+     ],
+     "c": 2,
+     "e": "Lei 11.079/2004, art. 2º, §4º, I."
+    }
+   ]
+  },
+  {
+   "t": "Servidores públicos: regimes estatutário, celetista e especial; deveres, penalidades e expediente funcional",
+   "r": [
+    "Regime estatutário: relação institucional e legal entre o servidor e o ente público, regida por estatuto próprio, cada ente com seu estatuto (a Lei 8.112/1990 é o estatuto dos servidores federais e serve de referência). O ocupante de cargo público efetivo ingressa por concurso e pode adquirir estabilidade (CF, art. 41). Regime trabalhista (celetista): empregados públicos, regidos pela CLT, com concurso público, mas sem a estabilidade do art. 41; é o regime das empresas públicas e sociedades de economia mista. Cargo público é o conjunto de atribuições e responsabilidades previstas na estrutura organizacional, com denominação própria; emprego público é regido pela CLT; função pública é a atribuição ou conjunto de atribuições, sem cargo ou emprego (funções de confiança, restritas a servidores de cargo efetivo, e contratações temporárias).",
+    "Regime especial: contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público (CF, art. 37, IX; Lei 8.745/1993 na União), mediante processo seletivo simplificado e sem concurso, vínculo jurídico-administrativo, sem estabilidade. Cargos em comissão: de livre nomeação e exoneração, destinados apenas às atribuições de direção, chefia e assessoramento (CF, art. 37, V). Exoneração ad nutum, sem estabilidade.",
+    "Deveres do servidor (modelo da Lei 8.112/1990, art. 116): exercer com zelo e dedicação as atribuições do cargo; ser leal às instituições a que servir; observar as normas legais e regulamentares; cumprir as ordens superiores, exceto quando manifestamente ilegais; atender com presteza o público; levar ao conhecimento da autoridade superior as irregularidades de que tiver ciência; zelar pela economia do material e conservação do patrimônio público; ser assíduo e pontual; tratar com urbanidade as pessoas; representar contra ilegalidade, omissão ou abuso de poder.",
+    "Penalidades (art. 127): advertência, suspensão (máximo de 90 dias), demissão, cassação de aposentadoria ou disponibilidade, destituição de cargo em comissão e destituição de função comissionada. As responsabilidades civil, penal e administrativa são cumuláveis e independentes entre si; a absolvição penal só afasta a responsabilidade administrativa se negar a existência do fato ou da autoria. Processo administrativo disciplinar: conduzido por comissão de 3 servidores estáveis, com ampla defesa e contraditório; prazo de conclusão de 60 dias, prorrogável por igual período.",
+    "Expediente funcional e organizacional: a comunicação oficial segue os princípios de impessoalidade, clareza, concisão, formalidade e uniformidade. O ofício é a comunicação oficial externa (entre órgãos ou para particulares), o memorando é a comunicação interna entre unidades do mesmo órgão, o requerimento é o instrumento pelo qual o interessado solicita algo à autoridade, e a portaria é ato administrativo interno que determina providências. A organização funcional observa a hierarquia (relação de subordinação) e a disciplina (observância das ordens e normas), que sustentam a organização das corporações."
+   ],
+   "p": [
+    "Estatutário: cargo e estabilidade; celetista: emprego público, sem a estabilidade do art. 41; especial: contratação temporária por excepcional interesse público, sem concurso.",
+    "Cargos em comissão: livre nomeação e exoneração, só para direção, chefia e assessoramento.",
+    "Responsabilidades civil, penal e administrativa: cumuláveis e independentes."
+   ],
+   "q": [
+    {
+     "q": "A contratação temporária por excepcional interesse público (CF, art. 37, IX) dispensa:",
+     "a": [
+      "autorização legal, pois a contratação decorre diretamente da vontade do administrador público.",
+      "concurso público, exigindo processo seletivo simplificado.",
+      "qualquer processo seletivo",
+      "prazo determinado, pois o vínculo temporário pode ser prorrogado indefinidamente pelo gestor."
+     ],
+     "c": 1,
+     "e": "CF, art. 37, IX."
+    },
+    {
+     "q": "Os cargos em comissão destinam-se apenas às atribuições de:",
+     "a": [
+      "qualquer natureza, inclusive atividade operacional.",
+      "carreira típica de Estado, ocupada por concursados.",
+      "execução técnica",
+      "direção, chefia e assessoramento."
+     ],
+     "c": 3,
+     "e": "CF, art. 37, V."
+    },
+    {
+     "q": "As responsabilidades civil, penal e administrativa do servidor são:",
+     "a": [
+      "cumuláveis e independentes entre si.",
+      "dependentes da penal, só podendo ser apuradas após a sentença criminal.",
+      "exclusivas da administrativa",
+      "excludentes, de modo que a condenação em uma afasta as demais."
+     ],
+     "c": 0,
+     "e": "Lei 8.112/1990, art. 125."
+    },
+    {
+     "q": "A penalidade de suspensão, no modelo da Lei 8.112/1990, não pode exceder:",
+     "a": [
+      "90 dias.",
+      "180 dias.",
+      "60 dias.",
+      "30 dias."
+     ],
+     "c": 0,
+     "e": "Art. 130."
+    },
+    {
+     "q": "A comunicação oficial externa entre órgãos ou para particulares é feita, em regra, por:",
+     "a": [
+      "portaria.",
+      "ofício.",
+      "ata.",
+      "memorando."
+     ],
+     "c": 1,
+     "e": "Manual de Redação Oficial."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,780 @@
+{
+ "id": "mat",
+ "nome": "Matemática e Raciocínio Lógico",
+ "curto": "Matemática",
+ "grupo": "Conhecimentos gerais",
+ "topicos": [
+  {
+   "t": "Raciocínio lógico e noções de lógica",
+   "r": [
+    "Proposição é uma sentença declarativa que pode ser verdadeira ou falsa. Perguntas, ordens e exclamações não são proposições.",
+    "Conectivos: ~ (não), ∧ (e), ∨ (ou), → (se…então), ↔ (se e somente se). A condicional p → q só é falsa quando p é verdadeira e q é falsa.",
+    "Negação: ~(p ∧ q) = ~p ∨ ~q; ~(p ∨ q) = ~p ∧ ~q. Negação de “Todo A é B”: “Algum A não é B”.",
+    "Equivalência da condicional: p → q ≡ ~q → ~p (contrapositiva) ≡ ~p ∨ q.",
+    "Sequências: descubra a regra (soma constante, multiplicação, alternância)."
+   ],
+   "p": [
+    "A negação de “todos” é “algum não”, e não “nenhum”.",
+    "A recíproca (q → p) não é equivalente à condicional.",
+    "“Ou” na lógica é inclusivo, salvo indicação (“ou … ou”)."
+   ],
+   "q": [
+    {
+     "q": "A negação de “Todos os guardas são pontuais” é:",
+     "a": [
+      "Nenhum guarda é pontual",
+      "Pelo menos um guarda não é pontual.",
+      "Todos os guardas são pontuais, sem exceção alguma.",
+      "Alguns guardas são pontuais, pelo menos um deles."
+     ],
+     "c": 1,
+     "e": "Para negar “todos”, basta um caso contrário: “algum não”."
+    },
+    {
+     "q": "A proposição “se p, então q” é falsa somente quando:",
+     "a": [
+      "p é verdadeira e q é falsa.",
+      "p é falsa e q é verdadeira.",
+      "p é falsa e q é falsa.",
+      "p e q são verdadeiras."
+     ],
+     "c": 0,
+     "e": "Só falha quando a hipótese ocorre e a conclusão, não."
+    },
+    {
+     "q": "A proposição “Se estudo, então passo” é equivalente a:",
+     "a": [
+      "Se não estudo, então não passo.",
+      "Estudo e não passo.",
+      "Se passo, então estudo.",
+      "Se não passo, então não estudo."
+     ],
+     "c": 3,
+     "e": "A contrapositiva (~q → ~p) é sempre equivalente à condicional original."
+    },
+    {
+     "q": "A negação de “Ana viaja ou Bia estuda” é:",
+     "a": [
+      "Ana viaja ou Bia não estuda.",
+      "Ana viaja e Bia não estuda.",
+      "Ana não viaja e Bia não estuda.",
+      "Ana não viaja ou Bia não estuda."
+     ],
+     "c": 2,
+     "e": "Pela lei de De Morgan, ~(p ∨ q) = ~p ∧ ~q."
+    },
+    {
+     "q": "Entre as sentenças, a única que é proposição é:",
+     "a": [
+      "Venha cá!",
+      "7 + 5 = 12.",
+      "Feche a porta.",
+      "Que horas são?"
+     ],
+     "c": 1,
+     "e": "Só a declaração “7 + 5 = 12” pode ser julgada verdadeira ou falsa. As outras são pergunta, ordem e exclamação."
+    }
+   ],
+   "q2": [
+    {
+     "q": "Qual das sentenças é uma proposição?",
+     "a": [
+      "“Que horas são?”",
+      "“Feche a porta.”",
+      "“Que dia lindo!”",
+      "“7 é um número primo.”"
+     ],
+     "c": 3,
+     "e": "Proposição é declarativa e pode ser V ou F."
+    },
+    {
+     "q": "A negação de “Todo policial é honesto” é:",
+     "a": [
+      "Algum policial não é honesto.",
+      "Algum policial é honesto.",
+      "Todo policial é desonesto.",
+      "Nenhum policial é honesto."
+     ],
+     "c": 0,
+     "e": "Negação de “todo A é B”: “algum A não é B”."
+    },
+    {
+     "q": "A condicional p → q só é falsa quando:",
+     "a": [
+      "p é verdadeira e q é falsa.",
+      "ambas são verdadeiras.",
+      "ambas são falsas.",
+      "p é falsa e q é verdadeira."
+     ],
+     "c": 0,
+     "e": "Única linha falsa da condicional."
+    },
+    {
+     "q": "A negação de “p e q” é:",
+     "a": [
+      "p ou q.",
+      "p e não q.",
+      "não p ou não q.",
+      "não p e não q."
+     ],
+     "c": 2,
+     "e": "Lei de De Morgan."
+    },
+    {
+     "q": "Qual é o próximo termo da sequência 2, 6, 18, 54, ...?",
+     "a": [
+      "72",
+      "162",
+      "148",
+      "108"
+     ],
+     "c": 1,
+     "e": "Multiplica-se por 3."
+    }
+   ]
+  },
+  {
+   "t": "Conjuntos numéricos e operações fundamentais",
+   "r": [
+    "Naturais (0, 1, 2…), inteiros (…, −1, 0, 1…) e racionais (que podem ser escritos como fração, inclusive decimais finitos e dízimas periódicas). Naturais ⊂ inteiros ⊂ racionais.",
+    "Ordem das operações: parênteses, potências e raízes, multiplicação e divisão, soma e subtração.",
+    "Regra dos sinais: sinais iguais na multiplicação ou divisão dão positivo; diferentes, negativo.",
+    "MMC: menor múltiplo comum (usado para somar frações); MDC: maior divisor comum (para simplificar).",
+    "Divisibilidade: por 2 (termina em par), por 3 (soma dos algarismos divisível por 3), por 5 (termina em 0 ou 5), por 10 (termina em 0)."
+   ],
+   "p": [
+    "Multiplicação e divisão são resolvidas antes de somas e subtrações, da esquerda para a direita.",
+    "Para somar frações de denominadores diferentes, use o MMC.",
+    "Todo inteiro é racional, mas nem todo racional é inteiro."
+   ],
+   "q": [
+    {
+     "q": "O valor de 12 + 3 × 4 − 2 é:",
+     "a": [
+      "10.",
+      "58.",
+      "28.",
+      "22."
+     ],
+     "c": 3,
+     "e": "Primeiro a multiplicação: 3 × 4 = 12. Depois 12 + 12 − 2 = 22."
+    },
+    {
+     "q": "O MMC de 6 e 8 é:",
+     "a": [
+      "48.",
+      "24.",
+      "14.",
+      "12."
+     ],
+     "c": 1,
+     "e": "Múltiplos de 6: 6, 12, 18, 24. Múltiplos de 8: 8, 16, 24. O primeiro comum é 24."
+    },
+    {
+     "q": "O resultado de 1/2 + 1/3 é:",
+     "a": [
+      "5/6.",
+      "1/5.",
+      "2/6.",
+      "2/5."
+     ],
+     "c": 0,
+     "e": "MMC = 6: 3/6 + 2/6 = 5/6."
+    },
+    {
+     "q": "Entre os números, o único racional que NÃO é inteiro é:",
+     "a": [
+      "0.",
+      "−5.",
+      "12.",
+      "3/4."
+     ],
+     "c": 3,
+     "e": "3/4 (0,75) é fração e não é inteiro. Os demais são inteiros."
+    },
+    {
+     "q": "O número divisível por 3 é:",
+     "a": [
+      "1.234.",
+      "1.240.",
+      "1.236.",
+      "1.238."
+     ],
+     "c": 2,
+     "e": "1 + 2 + 3 + 6 = 12, divisível por 3. As somas das outras (10, 14 e 7) não são."
+    }
+   ],
+   "q2": [
+    {
+     "q": "Qual é o MMC de 12 e 18?",
+     "a": [
+      "72",
+      "36",
+      "24",
+      "6"
+     ],
+     "c": 1,
+     "e": "12 = 2²·3 e 18 = 2·3²: MMC = 2²·3² = 36."
+    },
+    {
+     "q": "Qual é o MDC de 24 e 36?",
+     "a": [
+      "24",
+      "6",
+      "18",
+      "12"
+     ],
+     "c": 3,
+     "e": "24 = 2³·3 e 36 = 2²·3²: MDC = 2²·3 = 12."
+    },
+    {
+     "q": "Qual é o valor de 2 + 3 × 4?",
+     "a": [
+      "14",
+      "20",
+      "24",
+      "11"
+     ],
+     "c": 0,
+     "e": "Multiplica-se antes de somar: 2 + 12."
+    },
+    {
+     "q": "Um número é divisível por 3 quando:",
+     "a": [
+      "termina em 0 ou 5, regra de divisibilidade que se aplica ao número 5.",
+      "termina em 3, ou seja",
+      "a soma de seus algarismos é divisível por 3.",
+      "é par, isto é, termina em 0, 2, 4"
+     ],
+     "c": 2,
+     "e": "Critério de divisibilidade por 3."
+    },
+    {
+     "q": "Qual é o resultado de (−4) × (−5)?",
+     "a": [
+      "9",
+      "20",
+      "−9",
+      "−20"
+     ],
+     "c": 1,
+     "e": "Sinais iguais na multiplicação dão positivo."
+    }
+   ]
+  },
+  {
+   "t": "Regra de três simples e porcentagem",
+   "r": [
+    "Regra de três direta: as grandezas variam no mesmo sentido (mais máquinas, mais peças). Inversa: sentidos opostos (mais operários, menos dias).",
+    "Porcentagem: x% de y = (x/100) × y. Para aumentos e descontos, use o fator: +25% → ×1,25; −10% → ×0,90.",
+    "Aumentos ou descontos sucessivos não se somam: multiplicam-se os fatores.",
+    "Lucro e prejuízo: sobre o custo ou sobre a venda, conforme o enunciado."
+   ],
+   "p": [
+    "Dois descontos de 10% não dão 20%: dão 19% (0,9 × 0,9 = 0,81).",
+    "Identifique se a regra de três é direta ou inversa antes de montar a proporção.",
+    "Porcentagem sempre sobre o valor-base indicado no enunciado."
+   ],
+   "q": [
+    {
+     "q": "Cinco máquinas iguais produzem 100 peças no mesmo tempo. Oito dessas máquinas produzirão:",
+     "a": [
+      "160 peças.",
+      "140 peças.",
+      "200 peças.",
+      "120 peças."
+     ],
+     "c": 0,
+     "e": "Cada máquina faz 20 peças. Oito máquinas fazem 8 × 20 = 160."
+    },
+    {
+     "q": "Seis operários terminam uma obra em 10 dias. Quinze operários, no mesmo ritmo, terminam em:",
+     "a": [
+      "15 dias.",
+      "25 dias.",
+      "6 dias.",
+      "4 dias."
+     ],
+     "c": 3,
+     "e": "Regra inversa: 6 × 10 = 60 operário-dias; 60 ÷ 15 = 4 dias."
+    },
+    {
+     "q": "20% de 250 equivalem a:",
+     "a": [
+      "100.",
+      "25.",
+      "50.",
+      "20."
+     ],
+     "c": 2,
+     "e": "0,20 × 250 = 50."
+    },
+    {
+     "q": "Dois descontos sucessivos de 10% equivalem a um único desconto de:",
+     "a": [
+      "20%.",
+      "19%.",
+      "1%.",
+      "10%."
+     ],
+     "c": 1,
+     "e": "Fator: 0,9 × 0,9 = 0,81, ou seja, desconto total de 19%."
+    },
+    {
+     "q": "Um produto de R$ 80,00 sofre aumento de 25%. O novo preço é:",
+     "a": [
+      "R$ 120,00.",
+      "R$ 95,00.",
+      "R$ 85,00.",
+      "R$ 100,00."
+     ],
+     "c": 3,
+     "e": "25% de 80 = 20. Novo preço: 80 + 20 = R$ 100,00."
+    }
+   ],
+   "q2": [
+    {
+     "q": "20% de 350 é:",
+     "a": [
+      "17,5",
+      "35",
+      "70",
+      "700"
+     ],
+     "c": 2,
+     "e": "0,2 × 350 = 70."
+    },
+    {
+     "q": "Um produto de R$ 200,00 recebe desconto de 15%. O novo preço é:",
+     "a": [
+      "R$ 170,00",
+      "R$ 185,00",
+      "R$ 160,00",
+      "R$ 150,00"
+     ],
+     "c": 0,
+     "e": "200 × 0,85 = 170."
+    },
+    {
+     "q": "Se 4 operários fazem uma obra em 12 dias, 6 operários, no mesmo ritmo, farão em:",
+     "a": [
+      "8 dias.",
+      "9 dias.",
+      "18 dias.",
+      "6 dias."
+     ],
+     "c": 0,
+     "e": "Grandezas inversas: 4 × 12 ÷ 6 = 8."
+    },
+    {
+     "q": "Se 5 canetas custam R$ 15,00, 8 canetas custam:",
+     "a": [
+      "R$ 20,00",
+      "R$ 24,00",
+      "R$ 18,00",
+      "R$ 25,00"
+     ],
+     "c": 1,
+     "e": "Grandezas diretas: 15 ÷ 5 × 8 = 24."
+    },
+    {
+     "q": "Dois aumentos sucessivos de 10% equivalem a um aumento de:",
+     "a": [
+      "11%.",
+      "10%.",
+      "20%.",
+      "21%."
+     ],
+     "c": 3,
+     "e": "1,10 × 1,10 = 1,21."
+    }
+   ]
+  },
+  {
+   "t": "Resolução de problemas e geometria básica",
+   "r": [
+    "Traduza o enunciado em equação: “um número mais seu dobro” → x + 2x. Resolva isolando a incógnita.",
+    "Retângulo: área = base × altura; perímetro = 2 × (base + altura). Quadrado: área = lado². Triângulo: área = base × altura ÷ 2. Círculo: área = πr²; comprimento = 2πr.",
+    "Soma dos ângulos internos: triângulo 180°; quadrilátero 360°.",
+    "Teorema de Pitágoras (triângulo retângulo): hipotenusa² = cateto² + cateto².",
+    "Volume do paralelepípedo = comprimento × largura × altura."
+   ],
+   "p": [
+    "Perímetro é soma dos lados; área é medida de superfície, em unidade quadrada.",
+    "A hipotenusa é o maior lado e fica oposta ao ângulo reto.",
+    "Em sequências, teste primeiro soma constante e depois multiplicação."
+   ],
+   "q": [
+    {
+     "q": "Um retângulo mede 8 m por 5 m. O perímetro é:",
+     "a": [
+      "13 m.",
+      "30 m.",
+      "26 m.",
+      "40 m."
+     ],
+     "c": 2,
+     "e": "2 × (8 + 5) = 26 m. O valor 40 é a área (m²)."
+    },
+    {
+     "q": "Em um triângulo, dois ângulos medem 50° e 60°. O terceiro mede:",
+     "a": [
+      "110°.",
+      "80°.",
+      "70°.",
+      "60°."
+     ],
+     "c": 2,
+     "e": "A soma é 180°: 180 − 50 − 60 = 70°."
+    },
+    {
+     "q": "A soma de um número com o seu dobro é 36. Esse número é:",
+     "a": [
+      "24.",
+      "12.",
+      "18.",
+      "9."
+     ],
+     "c": 1,
+     "e": "x + 2x = 36 → 3x = 36 → x = 12."
+    },
+    {
+     "q": "Em um triângulo retângulo, os catetos medem 6 cm e 8 cm. A hipotenusa mede:",
+     "a": [
+      "10 cm.",
+      "14 cm.",
+      "12 cm.",
+      "9 cm."
+     ],
+     "c": 0,
+     "e": "6² + 8² = 36 + 64 = 100, e a raiz é 10."
+    },
+    {
+     "q": "Na sequência 3, 6, 12, 24, …, o próximo termo é:",
+     "a": [
+      "27.",
+      "30.",
+      "36.",
+      "48."
+     ],
+     "c": 3,
+     "e": "Cada termo é o dobro do anterior: 24 × 2 = 48."
+    }
+   ],
+   "q2": [
+    {
+     "q": "Um retângulo tem 8 m de base e 5 m de altura. Sua área é:",
+     "a": [
+      "80 m².",
+      "40 m².",
+      "26 m².",
+      "13 m²."
+     ],
+     "c": 1,
+     "e": "8 × 5 = 40."
+    },
+    {
+     "q": "O perímetro do retângulo de 8 m por 5 m é:",
+     "a": [
+      "40 m.",
+      "18 m.",
+      "13 m.",
+      "26 m."
+     ],
+     "c": 3,
+     "e": "2 × (8 + 5) = 26."
+    },
+    {
+     "q": "Em um triângulo retângulo, os catetos medem 6 e 8. A hipotenusa mede:",
+     "a": [
+      "14.",
+      "7.",
+      "10.",
+      "12."
+     ],
+     "c": 2,
+     "e": "6² + 8² = 100, logo 10."
+    },
+    {
+     "q": "Um triângulo de base 10 cm e altura 6 cm tem área de:",
+     "a": [
+      "30 cm².",
+      "15 cm².",
+      "60 cm².",
+      "16 cm²."
+     ],
+     "c": 0,
+     "e": "10 × 6 ÷ 2 = 30."
+    },
+    {
+     "q": "Um número somado ao seu dobro é 33. Esse número é:",
+     "a": [
+      "22.",
+      "10.",
+      "11.",
+      "16,5."
+     ],
+     "c": 2,
+     "e": "x + 2x = 33, então x = 11."
+    }
+   ]
+  },
+  {
+   "t": "Sistema de medidas e sistema monetário brasileiro",
+   "r": [
+    "Comprimento: 1 km = 1.000 m; 1 m = 100 cm. Massa: 1 kg = 1.000 g; 1 t = 1.000 kg. Tempo: 1 h = 60 min; 1 min = 60 s.",
+    "Capacidade: 1 L = 1.000 mL. Volume: 1 m³ = 1.000 L; 1 dm³ = 1 L.",
+    "Superfície: 1 m² = 10.000 cm²; 1 km² = 1.000.000 m².",
+    "Sistema monetário brasileiro: real (R$), dividido em 100 centavos. Problemas de compra e troco: troco = valor pago − valor da compra."
+   ],
+   "p": [
+    "Unidades de área e volume não variam de 10 em 10 como as de comprimento.",
+    "1 m³ equivale a 1.000 litros.",
+    "Em tempo, o sistema é sexagesimal: 1,5 h = 1 h 30 min."
+   ],
+   "q": [
+    {
+     "q": "2,5 km correspondem a:",
+     "a": [
+      "250 m.",
+      "2.500 m.",
+      "25 m.",
+      "25.000 m."
+     ],
+     "c": 1,
+     "e": "2,5 × 1.000 = 2.500 m."
+    },
+    {
+     "q": "3 horas e 45 minutos correspondem a:",
+     "a": [
+      "205 minutos.",
+      "345 minutos.",
+      "185 minutos.",
+      "225 minutos."
+     ],
+     "c": 3,
+     "e": "3 × 60 = 180; 180 + 45 = 225 minutos."
+    },
+    {
+     "q": "Um reservatório de 2 m³ comporta:",
+     "a": [
+      "2.000 litros.",
+      "20 litros.",
+      "200 litros.",
+      "20.000 litros."
+     ],
+     "c": 0,
+     "e": "1 m³ = 1.000 L, logo 2 m³ = 2.000 L."
+    },
+    {
+     "q": "Uma compra de R$ 37,50 é paga com uma nota de R$ 50,00. O troco é:",
+     "a": [
+      "R$ 12,50.",
+      "R$ 12,00.",
+      "R$ 17,50.",
+      "R$ 13,50."
+     ],
+     "c": 0,
+     "e": "50,00 − 37,50 = R$ 12,50."
+    },
+    {
+     "q": "0,75 kg equivalem a:",
+     "a": [
+      "7,5 g.",
+      "750 g.",
+      "7.500 g.",
+      "75 g."
+     ],
+     "c": 1,
+     "e": "0,75 × 1.000 = 750 g."
+    }
+   ],
+   "q2": [
+    {
+     "q": "3,5 km equivalem a:",
+     "a": [
+      "350 m.",
+      "35 m.",
+      "3.500 m.",
+      "35.000 m."
+     ],
+     "c": 2,
+     "e": "1 km = 1.000 m."
+    },
+    {
+     "q": "2 h e 30 min equivalem a:",
+     "a": [
+      "230 minutos.",
+      "180 minutos.",
+      "120 minutos.",
+      "150 minutos."
+     ],
+     "c": 3,
+     "e": "2 × 60 + 30 = 150."
+    },
+    {
+     "q": "1,5 L equivale a:",
+     "a": [
+      "15.000 mL.",
+      "1.500 mL.",
+      "15 mL.",
+      "150 mL."
+     ],
+     "c": 1,
+     "e": "1 L = 1.000 mL."
+    },
+    {
+     "q": "Uma compra de R$ 37,50 é paga com R$ 50,00. O troco é:",
+     "a": [
+      "R$ 17,50",
+      "R$ 12,00",
+      "R$ 13,50",
+      "R$ 12,50"
+     ],
+     "c": 3,
+     "e": "50 − 37,50 = 12,50."
+    },
+    {
+     "q": "Um real é dividido em:",
+     "a": [
+      "1.000 centavos.",
+      "10 centavos.",
+      "100 centavos.",
+      "50 centavos."
+     ],
+     "c": 2,
+     "e": "Sistema monetário brasileiro."
+    }
+   ]
+  },
+  {
+   "t": "Fundamentos de estatística",
+   "r": [
+    "Média aritmética: soma dos valores dividida pela quantidade. Média ponderada: cada valor multiplicado pelo seu peso, dividido pela soma dos pesos.",
+    "Mediana: valor central dos dados ordenados; se a quantidade é par, é a média dos dois centrais. Moda: valor mais frequente.",
+    "Amplitude: maior valor menos o menor valor.",
+    "Frequência absoluta (contagem) e relativa (proporção ou porcentagem do total).",
+    "Gráficos: barras (comparar categorias), setores (partes de um todo), linhas (evolução no tempo), histograma (distribuição)."
+   ],
+   "p": [
+    "Ordene os dados antes de procurar a mediana.",
+    "A moda pode não existir ou haver mais de uma.",
+    "Média ponderada não é a média simples dos valores."
+   ],
+   "q": [
+    {
+     "q": "Para o conjunto 2, 4, 4, 6, 9, a mediana é:",
+     "a": [
+      "4.",
+      "9.",
+      "6.",
+      "5."
+     ],
+     "c": 0,
+     "e": "Com cinco valores ordenados, a mediana é o terceiro: 4."
+    },
+    {
+     "q": "A mediana do conjunto 3, 5, 7, 9 é:",
+     "a": [
+      "6.",
+      "8.",
+      "7.",
+      "5."
+     ],
+     "c": 0,
+     "e": "Com quantidade par, tira-se a média dos dois centrais: (5 + 7) ÷ 2 = 6."
+    },
+    {
+     "q": "A moda do conjunto 1, 2, 2, 3, 3, 3, 4 é:",
+     "a": [
+      "4.",
+      "3.",
+      "2,5.",
+      "2."
+     ],
+     "c": 1,
+     "e": "O 3 aparece três vezes, mais que qualquer outro valor."
+    },
+    {
+     "q": "A amplitude do conjunto 12, 5, 20, 9 é:",
+     "a": [
+      "8.",
+      "11.",
+      "25.",
+      "15."
+     ],
+     "c": 3,
+     "e": "Maior valor menos menor valor: 20 − 5 = 15."
+    },
+    {
+     "q": "Em uma disciplina, a nota 6 tem peso 1 e a nota 9 tem peso 2. A média ponderada é:",
+     "a": [
+      "8,5.",
+      "9.",
+      "8.",
+      "7,5."
+     ],
+     "c": 2,
+     "e": "(6 × 1 + 9 × 2) ÷ 3 = 24 ÷ 3 = 8."
+    }
+   ],
+   "q2": [
+    {
+     "q": "A média aritmética de 4, 6, 8 e 10 é:",
+     "a": [
+      "7.",
+      "28.",
+      "8.",
+      "6."
+     ],
+     "c": 0,
+     "e": "(4+6+8+10) ÷ 4 = 7."
+    },
+    {
+     "q": "A mediana de 3, 7, 9, 12 e 15 é:",
+     "a": [
+      "7.",
+      "9.",
+      "9,2.",
+      "12."
+     ],
+     "c": 1,
+     "e": "Valor central dos dados ordenados."
+    },
+    {
+     "q": "A moda do conjunto 2, 3, 3, 5, 7, 3, 9 é:",
+     "a": [
+      "2.",
+      "4.",
+      "5.",
+      "3."
+     ],
+     "c": 3,
+     "e": "Valor mais frequente."
+    },
+    {
+     "q": "A amplitude do conjunto 4, 9, 15, 20 é:",
+     "a": [
+      "5.",
+      "20.",
+      "16.",
+      "11."
+     ],
+     "c": 2,
+     "e": "Maior menos menor: 20 − 4."
+    },
+    {
+     "q": "Para mostrar a evolução de uma grandeza ao longo do tempo, o gráfico mais adequado é o de:",
+     "a": [
+      "pizza.",
+      "dispersão.",
+      "linhas.",
+      "barras horizontais apenas."
+     ],
+     "c": 2,
+     "e": "Linhas mostram tendência temporal."
+    }
+   ]
+  }
+ ]
+}

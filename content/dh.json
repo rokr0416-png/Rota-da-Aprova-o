@@ -1,0 +1,926 @@
+{
+ "id": "dh",
+ "nome": "Direitos Humanos, anistia, refúgio e tratados",
+ "curto": "Direitos Humanos",
+ "grupo": "Conhecimentos específicos",
+ "topicos": [
+  {
+   "t": "Leis 6.683/1979, 9.474/1997, 12.986/2014 e 12.852/2013",
+   "r": [
+    "Lei 6.683/1979 (Lei de Anistia): concede anistia a quem, entre 2 de setembro de 1961 e 15 de agosto de 1979, cometeu crimes políticos ou conexos, crimes eleitorais, e aos punidos com base em Atos Institucionais e Complementares. São excetuados os condenados por terrorismo, assalto, sequestro e atentado pessoal. O STF considerou a lei compatível com a Constituição (ADPF 153).",
+    "Lei 9.474/1997 (Estatuto dos Refugiados): será reconhecido como refugiado quem, devido a fundados temores de perseguição por motivos de raça, religião, nacionalidade, grupo social ou opiniões políticas, encontre-se fora de seu país e não possa ou não queira acolher-se à proteção desse país; quem, sem nacionalidade, esteja fora do país de residência habitual pelos mesmos motivos; ou quem, devido a grave e generalizada violação de direitos humanos, seja obrigado a deixar seu país.",
+    "O CONARE (Comitê Nacional para os Refugiados), órgão de deliberação coletiva do Ministério da Justiça, analisa e decide os pedidos. Em nenhuma hipótese será efetuada a deportação para fronteira de território em que a vida ou liberdade esteja ameaçada (princípio da não devolução, ou non-refoulement).",
+    "Lei 12.986/2014: transforma o Conselho de Defesa dos Direitos da Pessoa Humana em Conselho Nacional dos Direitos Humanos (CNDH), órgão colegiado de composição paritária, com 22 membros (11 do poder público e 11 da sociedade civil), voltado à promoção e defesa dos direitos humanos, mediante ações preventivas, protetivas, reparadoras e sancionadoras.",
+    "Lei 12.852/2013 (Estatuto da Juventude): são jovens as pessoas com idade entre 15 e 29 anos. Aos adolescentes de 15 a 18 anos aplica-se o ECA e, excepcionalmente, o Estatuto da Juventude, quando não conflitar com a proteção integral. Estabelece princípios (autonomia e emancipação, participação social e política, reconhecimento do jovem como sujeito de direitos, respeito à identidade e à diversidade) e direitos como cidadania, educação, profissionalização, saúde, cultura, segurança pública e acesso à justiça."
+   ],
+   "p": [
+    "Jovem: de 15 a 29 anos. Criança: até 12 anos incompletos.",
+    "Refugiado: fundado temor de perseguição, fora do país de origem; a decisão é do CONARE.",
+    "A Lei de Anistia não beneficiou os condenados por terrorismo, assalto, sequestro e atentado pessoal."
+   ],
+   "q": [
+    {
+     "q": "O Estatuto da Juventude considera jovens as pessoas com idade entre:",
+     "a": [
+      "15 e 29 anos.",
+      "12 e 18 anos.",
+      "18 e 35 anos.",
+      "16 e 24 anos."
+     ],
+     "c": 0,
+     "e": "Art. 1º, §1º, da Lei 12.852/2013."
+    },
+    {
+     "q": "O órgão que decide os pedidos de refúgio é o:",
+     "a": [
+      "CONARE.",
+      "CNDH.",
+      "Conselho Tutelar.",
+      "CNJ."
+     ],
+     "c": 0,
+     "e": "Comitê Nacional para os Refugiados."
+    },
+    {
+     "q": "O princípio que veda a devolução do refugiado a território onde sua vida ou liberdade esteja ameaçada é o da:",
+     "a": [
+      "legalidade, quanto à reserva de lei penal.",
+      "proporcionalidade",
+      "anterioridade, quanto à vigência da lei tributária.",
+      "não devolução (non-refoulement)."
+     ],
+     "c": 3,
+     "e": "Art. 7º, §1º, da Lei 9.474/1997."
+    },
+    {
+     "q": "A Lei 6.683/1979 é conhecida como:",
+     "a": [
+      "Lei do Abate.",
+      "Lei Seca.",
+      "Lei de Anistia.",
+      "Lei do Inquilinato."
+     ],
+     "c": 2,
+     "e": "Concedeu anistia aos que cometeram crimes políticos ou conexos entre 1961 e 1979."
+    },
+    {
+     "q": "O CNDH é órgão de composição:",
+     "a": [
+      "exclusivamente governamental, formada apenas por representantes dos Ministérios.",
+      "paritária, com representantes do poder público e da sociedade civil.",
+      "exclusivamente militar",
+      "exclusivamente privada"
+     ],
+     "c": 1,
+     "e": "Lei 12.986/2014."
+    }
+   ],
+   "q2": [
+    {
+     "q": "A Lei de Anistia (Lei 6.683/1979) foi considerada compatível com a Constituição pelo STF na:",
+     "a": [
+      "ADI 4.277.",
+      "ADPF 496.",
+      "ADPF 153.",
+      "ADI 5.948."
+     ],
+     "c": 2,
+     "e": "STF, ADPF 153."
+    },
+    {
+     "q": "O princípio da não devolução (non-refoulement) impede:",
+     "a": [
+      "a naturalização de estrangeiros residentes, após cumprido o prazo legal de residência.",
+      "a deportação para território em que a vida ou a liberdade do refugiado estejam ameaçadas.",
+      "o reconhecimento de refugiados pelo Estado que os recebe, em qualquer hipótese de perseguição.",
+      "a entrada de qualquer estrangeiro no território nacional, mesmo com visto regular válido."
+     ],
+     "c": 1,
+     "e": "Lei 9.474/1997."
+    },
+    {
+     "q": "O órgão que decide os pedidos de refúgio no Brasil é o:",
+     "a": [
+      "CONANDA.",
+      "CNDH.",
+      "CNJ.",
+      "CONARE."
+     ],
+     "c": 3,
+     "e": "Lei 9.474/1997."
+    },
+    {
+     "q": "O Conselho Nacional dos Direitos Humanos (CNDH) tem composição:",
+     "a": [
+      "paritária, com 22 membros.",
+      "de 11 membros, todos do governo.",
+      "de 15 membros da sociedade civil.",
+      "de 30 membros."
+     ],
+     "c": 0,
+     "e": "Lei 12.986/2014."
+    },
+    {
+     "q": "Para o Estatuto da Juventude, jovens são as pessoas com idade entre:",
+     "a": [
+      "12 e 18 anos.",
+      "15 e 29 anos.",
+      "16 e 30 anos.",
+      "18 e 24 anos."
+     ],
+     "c": 1,
+     "e": "Lei 12.852/2013, art. 1º, §1º."
+    }
+   ],
+   "k": "dh-4"
+  },
+  {
+   "t": "Decretos 591/1992 e 592/1992 e as declarações e convenções internacionais",
+   "r": [
+    "O Decreto 591/1992 promulga o Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais (PIDESC). O Decreto 592/1992 promulga o Pacto Internacional sobre Direitos Civis e Políticos (PIDCP). Ambos são de 1966 e foram incorporados ao ordenamento brasileiro em 1992.",
+    "PIDCP: o direito à vida é inerente à pessoa humana (art. 6º); ninguém será submetido a tortura ou a penas ou tratamentos cruéis, desumanos ou degradantes (art. 7º); ninguém poderá ser preso ou encarcerado arbitrariamente; toda pessoa presa será informada das razões da prisão e conduzida prontamente à presença de um juiz (art. 9º); presunção de inocência (art. 14); liberdades de pensamento, consciência, religião e expressão (arts. 18 e 19); é proibida por lei qualquer propaganda em favor da guerra e qualquer apologia ao ódio nacional, racial ou religioso (art. 20).",
+    "PIDESC: os Estados se comprometem a assegurar progressivamente direitos como trabalho, seguridade social, nível de vida adequado, saúde, educação e participação na vida cultural.",
+    "Declaração Universal dos Direitos Humanos (ONU, 1948): todos os seres humanos nascem livres e iguais em dignidade e direitos (art. 1º); direito à vida, à liberdade e à segurança pessoal (art. 3º); ninguém será submetido a tortura (art. 5º); ninguém será arbitrariamente preso, detido ou exilado (art. 9º); presunção de inocência (art. 11). É uma declaração, e não um tratado, mas serve de base para os demais.",
+    "Outros instrumentos: Convenção Americana de Direitos Humanos (Pacto de San José da Costa Rica, Decreto 678/1992); Convenção da ONU contra a Tortura (Decreto 40/1991); Convenção sobre os Direitos da Criança (Decreto 99.710/1990); Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher (Decreto 4.377/2002); Convenção de Belém do Pará (Decreto 1.973/1996); Convenção sobre os Direitos das Pessoas com Deficiência (Decreto 6.949/2009, equivalente a emenda constitucional).",
+    "CF, art. 5º, §3º: os tratados e convenções internacionais sobre direitos humanos aprovados em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais. Os demais tratados de direitos humanos têm, segundo o STF, status supralegal.",
+    "Instrumentos citados no edital: a Declaração dos Direitos da Criança (ONU, 1959); a Declaração das Nações Unidas sobre os Direitos dos Povos Indígenas (ONU, 2007); a Convenção das Nações Unidas contra o Crime Organizado Transnacional (Convenção de Palermo, promulgada pelo Decreto 5.015/2004), que define grupo criminoso organizado como o de três ou mais pessoas, existente há algum tempo e atuando concertadamente para cometer infrações graves, isto é, com pena máxima privativa de liberdade de pelo menos quatro anos, a fim de obter benefício econômico ou material."
+   ],
+   "p": [
+    "A Declaração Universal é uma declaração, não um tratado.",
+    "Decreto 591 = PIDESC (direitos econômicos, sociais e culturais). Decreto 592 = PIDCP (direitos civis e políticos).",
+    "Equivalência a emenda constitucional exige 3/5, em dois turnos, em cada Casa.",
+    "Convenção de Palermo trata do crime organizado transnacional; Belém do Pará trata da violência contra a mulher; San José da Costa Rica é a Convenção Americana de Direitos Humanos."
+   ],
+   "q": [
+    {
+     "q": "O Decreto 592/1992 promulgou o Pacto Internacional sobre:",
+     "a": [
+      "Direitos Civis e Políticos.",
+      "Direitos da Criança.",
+      "Direitos Econômicos, Sociais e Culturais.",
+      "Eliminação da Discriminação Racial."
+     ],
+     "c": 0,
+     "e": "O 591 é o PIDESC; o 592, o PIDCP."
+    },
+    {
+     "q": "A Declaração Universal dos Direitos Humanos foi adotada em:",
+     "a": [
+      "1992.",
+      "1988.",
+      "1948.",
+      "1966."
+     ],
+     "c": 2,
+     "e": "Adotada pela ONU em 10 de dezembro de 1948."
+    },
+    {
+     "q": "Os tratados de direitos humanos aprovados com três quintos dos votos, em dois turnos, em cada Casa do Congresso, têm status de:",
+     "a": [
+      "decreto do Presidente da República.",
+      "lei ordinária federal",
+      "resolução do Senado Federal.",
+      "emenda constitucional."
+     ],
+     "c": 3,
+     "e": "CF, art. 5º, §3º."
+    },
+    {
+     "q": "A Convenção Americana de Direitos Humanos é também conhecida como:",
+     "a": [
+      "Pacto de Roma.",
+      "Pacto de San José da Costa Rica.",
+      "Convenção de Viena.",
+      "Convenção de Belém do Pará."
+     ],
+     "c": 1,
+     "e": "Promulgada no Brasil pelo Decreto 678/1992."
+    },
+    {
+     "q": "É vedada pelo PIDCP:",
+     "a": [
+      "qualquer apologia ao ódio nacional, racial ou religioso que constitua incitação à discriminação, hostilidade ou violência.",
+      "a liberdade de religião, que o Pacto restringe quando praticada em locais públicos.",
+      "a presunção de inocência, que o Pacto limita nos casos de crimes de maior gravidade.",
+      "a liberdade de expressão, que o Pacto proíbe em qualquer hipótese e sem exceção alguma."
+     ],
+     "c": 0,
+     "e": "Art. 20 do PIDCP."
+    }
+   ],
+   "q2": [
+    {
+     "q": "O Decreto 592/1992 promulgou o:",
+     "a": [
+      "Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais.",
+      "Pacto de San José da Costa Rica.",
+      "Convenção contra a Tortura.",
+      "Pacto Internacional sobre Direitos Civis e Políticos."
+     ],
+     "c": 3,
+     "e": "Decreto 592/1992."
+    },
+    {
+     "q": "Pela Convenção de Palermo, promulgada pelo Decreto 5.015/2004, grupo criminoso organizado é o de:",
+     "a": [
+      "cinco pessoas, apenas em crimes hediondos, com estrutura hierárquica definida e permanente.",
+      "dez pessoas, com estrutura militar, atuando de forma permanente contra o Estado e suas instituições.",
+      "três ou mais pessoas, existente há algum tempo, atuando para cometer infrações graves com o fim de obter benefício econômico ou material.",
+      "duas pessoas, em qualquer crime, desde que haja acordo prévio entre elas para a prática."
+     ],
+     "c": 2,
+     "e": "Decreto 5.015/2004 e art. 2º da Convenção."
+    },
+    {
+     "q": "A Declaração Universal dos Direitos Humanos foi proclamada pela ONU em:",
+     "a": [
+      "1992.",
+      "1948.",
+      "1969.",
+      "1966."
+     ],
+     "c": 1,
+     "e": "DUDH, 1948."
+    },
+    {
+     "q": "Tratados de direitos humanos aprovados com três quintos dos votos em cada Casa, em dois turnos, equivalem a:",
+     "a": [
+      "leis complementares.",
+      "leis ordinárias.",
+      "decretos legislativos comuns.",
+      "emendas constitucionais."
+     ],
+     "c": 3,
+     "e": "CF, art. 5º, §3º."
+    },
+    {
+     "q": "O Pacto de San José da Costa Rica foi promulgado no Brasil pelo Decreto:",
+     "a": [
+      "592/1992.",
+      "591/1992.",
+      "678/1992.",
+      "99.710/1990."
+     ],
+     "c": 2,
+     "e": "Decreto 678/1992."
+    }
+   ],
+   "k": "dh-5"
+  },
+  {
+   "t": "Declaração Universal dos Direitos Humanos (1948)",
+   "r": [
+    "A Declaração Universal dos Direitos Humanos foi proclamada pela Assembleia Geral da ONU em 10 de dezembro de 1948, em Paris, e tem 30 artigos. É uma declaração, ou seja, nasceu sem força vinculante de tratado, mas é a base do sistema internacional de proteção.",
+    "Art. 1º: todos os seres humanos nascem livres e iguais em dignidade e direitos; são dotados de razão e consciência e devem agir uns para com os outros em espírito de fraternidade. Art. 2º: toda pessoa tem capacidade para gozar os direitos e liberdades sem distinção de qualquer espécie, seja de raça, cor, sexo, língua, religião, opinião política, origem nacional ou social, riqueza, nascimento ou qualquer outra condição. Art. 3º: toda pessoa tem direito à vida, à liberdade e à segurança pessoal.",
+    "Art. 4º: ninguém será mantido em escravidão ou servidão; a escravidão e o tráfico de escravos serão proibidos em todas as suas formas. Art. 5º: ninguém será submetido à tortura, nem a tratamento ou castigo cruel, desumano ou degradante. Art. 9º: ninguém será arbitrariamente preso, detido ou exilado. Art. 11: toda pessoa acusada de um ato delituoso tem o direito de ser presumida inocente até que a sua culpabilidade tenha sido provada de acordo com a lei, em julgamento público. Ninguém poderá ser culpado por qualquer ação ou omissão que, no momento, não constituíam delito perante o direito nacional ou internacional.",
+    "Art. 13: toda pessoa tem direito à liberdade de locomoção e residência dentro das fronteiras de cada Estado, e de deixar qualquer país e a este regressar. Art. 14: toda pessoa, vítima de perseguição, tem o direito de procurar e de gozar asilo em outros países. Art. 18: liberdade de pensamento, consciência e religião. Art. 19: liberdade de opinião e expressão. Art. 25: toda pessoa tem direito a um padrão de vida capaz de assegurar a si e à sua família saúde e bem-estar, inclusive alimentação, vestuário, habitação, cuidados médicos e os serviços sociais indispensáveis. Art. 26: toda pessoa tem direito à instrução, que será gratuita, pelo menos nos graus elementares e fundamentais, sendo a instrução elementar obrigatória."
+   ],
+   "p": [
+    "Proclamada em 10/12/1948, pela Assembleia Geral da ONU, com 30 artigos.",
+    "Presunção de inocência: art. 11; proibição de tortura: art. 5º; proibição de prisão arbitrária: art. 9º.",
+    "Direito de asilo: art. 14; instrução elementar gratuita e obrigatória: art. 26."
+   ],
+   "q": [
+    {
+     "q": "A Declaração Universal dos Direitos Humanos foi proclamada pela Assembleia Geral da ONU em:",
+     "a": [
+      "10 de dezembro de 1948.",
+      "22 de novembro de 1969.",
+      "4 de novembro de 1950.",
+      "10 de dezembro de 1966."
+     ],
+     "c": 0,
+     "e": "Declaração Universal, preâmbulo."
+    },
+    {
+     "q": "O art. 1º da Declaração Universal afirma que todos os seres humanos nascem:",
+     "a": [
+      "iguais em riqueza.",
+      "livres e iguais em dignidade e direitos.",
+      "com os mesmos deveres, sem direitos.",
+      "com direitos conforme a nacionalidade."
+     ],
+     "c": 1,
+     "e": "Art. 1º."
+    },
+    {
+     "q": "Segundo o art. 11, toda pessoa acusada de ato delituoso tem direito de ser presumida inocente até que:",
+     "a": [
+      "sua culpabilidade tenha sido provada de acordo com a lei, em julgamento público.",
+      "a imprensa divulgue o fato e a opinião pública se manifeste sobre a conduta.",
+      "a polícia conclua o inquérito policial e indicie formalmente o investigado.",
+      "o Ministério Público apresente a denúncia perante o juízo competente."
+     ],
+     "c": 0,
+     "e": "Art. 11, 1."
+    },
+    {
+     "q": "Segundo a Declaração Universal, ninguém será submetido a:",
+     "a": [
+      "serviço militar obrigatório",
+      "trabalho voluntário, mesmo quando prestado em favor de entidades sem fins lucrativos.",
+      "exame médico",
+      "tortura nem a tratamento ou castigo cruel, desumano ou degradante."
+     ],
+     "c": 3,
+     "e": "Art. 5º."
+    },
+    {
+     "q": "O direito de procurar e gozar asilo em outros países, em caso de perseguição, está previsto no:",
+     "a": [
+      "art. 1º.",
+      "art. 26.",
+      "art. 14.",
+      "art. 3º."
+     ],
+     "c": 2,
+     "e": "Art. 14."
+    }
+   ],
+   "dhn": 1,
+   "k": "leg-43"
+  },
+  {
+   "t": "Pactos Internacionais: Decretos 592/1992 (PIDCP) e 591/1992 (PIDESC)",
+   "r": [
+    "O Decreto 592/1992 promulga o Pacto Internacional sobre Direitos Civis e Políticos (PIDCP); o Decreto 591/1992 promulga o Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais (PIDESC). Ambos foram adotados pela Assembleia Geral da ONU em 1966 e, com a Declaração Universal, formam a Carta Internacional dos Direitos Humanos. O Brasil aderiu aos dois em 1992.",
+    "PIDCP: direitos civis e políticos de aplicação imediata. Art. 6º: direito inerente à vida, que deve ser protegido pela lei, sendo vedada a privação arbitrária da vida. Art. 7º: ninguém será submetido a tortura nem a penas ou tratamentos cruéis, desumanos ou degradantes. Art. 8º: proibição da escravidão. Art. 9º: direito à liberdade e à segurança pessoais; ninguém será preso ou encarcerado arbitrariamente; toda pessoa presa em virtude de infração penal será conduzida, sem demora, à presença do juiz. Art. 11: ninguém poderá ser preso apenas por não poder cumprir com uma obrigação contratual. Art. 14: igualdade perante os tribunais e presunção de inocência.",
+    "PIDESC: direitos de realização progressiva (art. 2º), até o máximo dos recursos disponíveis. Art. 6º: direito ao trabalho. Art. 7º: condições de trabalho justas e favoráveis. Art. 8º: direito de formar sindicatos e de greve. Art. 9º: direito à previdência social. Art. 11: direito a nível de vida adequado (alimentação, vestimenta e moradia). Art. 12: direito de desfrutar o mais elevado nível possível de saúde física e mental. Art. 13: direito à educação, com ensino primário obrigatório e acessível gratuitamente a todos."
+   ],
+   "p": [
+    "Decreto 592/1992: direitos civis e políticos; Decreto 591/1992: direitos econômicos, sociais e culturais.",
+    "PIDCP: aplicação imediata; PIDESC: realização progressiva.",
+    "Prisão por dívida contratual é vedada (PIDCP, art. 11)."
+   ],
+   "q": [
+    {
+     "q": "O Decreto 592/1992 promulga o Pacto Internacional sobre:",
+     "a": [
+      "Crime Organizado Transnacional.",
+      "Direitos Econômicos, Sociais e Culturais.",
+      "Direitos Civis e Políticos.",
+      "Direitos da Criança."
+     ],
+     "c": 2,
+     "e": "Decreto 592/1992."
+    },
+    {
+     "q": "O Decreto 591/1992 promulga o Pacto Internacional sobre:",
+     "a": [
+      "Direitos Econômicos, Sociais e Culturais.",
+      "Direitos da Pessoa com Deficiência.",
+      "Direitos Civis e Políticos.",
+      "Eliminação da Discriminação Racial."
+     ],
+     "c": 0,
+     "e": "Decreto 591/1992."
+    },
+    {
+     "q": "Os direitos previstos no Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais são, em regra, de:",
+     "a": [
+      "aplicação restrita aos Estados ricos.",
+      "natureza meramente moral.",
+      "aplicação imediata e absoluta.",
+      "realização progressiva."
+     ],
+     "c": 3,
+     "e": "PIDESC, art. 2º."
+    },
+    {
+     "q": "Segundo o Pacto Internacional sobre Direitos Civis e Políticos, a pessoa presa por infração penal será conduzida:",
+     "a": [
+      "à Defensoria Pública apenas.",
+      "sem demora à presença do juiz.",
+      "ao Ministério Público em 60 dias.",
+      "ao delegado em até 30 dias."
+     ],
+     "c": 1,
+     "e": "PIDCP, art. 9º, 3."
+    },
+    {
+     "q": "O direito de formar sindicatos e de greve está previsto no:",
+     "a": [
+      "Pacto Internacional sobre Direitos Civis e Políticos apenas.",
+      "Código de Processo Penal.",
+      "Estatuto da Juventude.",
+      "Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais."
+     ],
+     "c": 3,
+     "e": "PIDESC, art. 8º."
+    }
+   ],
+   "dhn": 1,
+   "k": "leg-44"
+  },
+  {
+   "t": "Convenção Americana de Direitos Humanos (Pacto de San José da Costa Rica)",
+   "r": [
+    "A Convenção Americana de Direitos Humanos foi adotada em San José, Costa Rica, em 22 de novembro de 1969, no âmbito da Organização dos Estados Americanos (OEA), e entrou em vigor internacional em 18 de julho de 1978. No Brasil foi promulgada pelo Decreto 678/1992. Art. 1º: os Estados Partes se comprometem a respeitar os direitos e liberdades reconhecidos e a garantir seu livre e pleno exercício a toda pessoa sujeita à sua jurisdição, sem discriminação.",
+    "Art. 4º: toda pessoa tem o direito de que se respeite sua vida, que estará protegida pela lei e, em geral, desde o momento da concepção. Art. 5º: toda pessoa tem direito a que se respeite sua integridade física, psíquica e moral; ninguém deve ser submetido a torturas nem a penas ou tratamentos cruéis, desumanos ou degradantes; os condenados devem ficar separados dos processados. Art. 6º: proibição da escravidão e servidão.",
+    "Art. 7º: direito à liberdade pessoal. Toda pessoa detida ou retida deve ser conduzida, sem demora, à presença de um juiz (7.5), o que fundamenta a audiência de custódia. Ninguém deve ser detido por dívidas, e esse princípio não limita os mandados de autoridade judiciária competente expedidos em virtude de inadimplemento de obrigação alimentar (7.7). Art. 8º: garantias judiciais, incluindo a presunção de inocência, o direito de recorrer da sentença para juiz ou tribunal superior e o direito de ser ouvido por juiz competente, independente e imparcial.",
+    "Órgãos competentes (art. 33): a Comissão Interamericana de Direitos Humanos, com sede em Washington, e a Corte Interamericana de Direitos Humanos, com sede em San José, Costa Rica. O Brasil reconheceu a competência contenciosa da Corte em 1998 (Decreto 4.463/2002)."
+   ],
+   "p": [
+    "Pacto de San José: 1969; Decreto 678/1992.",
+    "Art. 7º: prisão por dívida vedada, exceto o devedor de pensão alimentícia; condução sem demora ao juiz (audiência de custódia).",
+    "Órgãos: Comissão IDH (Washington) e Corte IDH (San José)."
+   ],
+   "q": [
+    {
+     "q": "A Convenção Americana de Direitos Humanos foi promulgada no Brasil pelo:",
+     "a": [
+      "Decreto 678/1992.",
+      "Decreto 592/1992.",
+      "Decreto 5.015/2004.",
+      "Decreto 591/1992."
+     ],
+     "c": 0,
+     "e": "Decreto 678/1992."
+    },
+    {
+     "q": "A Convenção Americana de Direitos Humanos foi adotada no âmbito da:",
+     "a": [
+      "União Europeia.",
+      "Organização das Nações Unidas (ONU).",
+      "Organização dos Estados Americanos (OEA).",
+      "Organização Mundial da Saúde."
+     ],
+     "c": 2,
+     "e": "Convenção Americana, preâmbulo."
+    },
+    {
+     "q": "Segundo o art. 7º da Convenção Americana, ninguém deve ser detido por dívidas, ressalvado o caso de:",
+     "a": [
+      "dívida fiscal, inscrita em dívida ativa e já executada pelo Estado.",
+      "inadimplemento de obrigação alimentar.",
+      "dívida bancária contraída em instituição financeira regularmente autorizada.",
+      "aluguel atrasado"
+     ],
+     "c": 1,
+     "e": "Art. 7º, 7."
+    },
+    {
+     "q": "A Corte Interamericana de Direitos Humanos tem sede em:",
+     "a": [
+      "San José, na Costa Rica.",
+      "Washington, nos Estados Unidos.",
+      "Genebra, na Suíça.",
+      "Haia, nos Países Baixos."
+     ],
+     "c": 0,
+     "e": "Convenção Americana, art. 58, 1: a Corte tem sede em San José, na Costa Rica."
+    },
+    {
+     "q": "A obrigação de levar a pessoa detida, sem demora, à presença de um juiz fundamenta a:",
+     "a": [
+      "liberdade provisória.",
+      "prisão preventiva.",
+      "audiência de custódia.",
+      "fiança."
+     ],
+     "c": 2,
+     "e": "Art. 7º, 5."
+    }
+   ],
+   "dhn": 1,
+   "k": "leg-45"
+  },
+  {
+   "t": "CEDAW e Convenção de Belém do Pará",
+   "r": [
+    "A Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher (CEDAW), adotada pela ONU em 1979, foi promulgada no Brasil pelo Decreto 4.377/2002. Art. 1º: discriminação contra a mulher é toda distinção, exclusão ou restrição baseada no sexo e que tenha por objeto ou resultado prejudicar ou anular o reconhecimento, gozo ou exercício pela mulher, independentemente de seu estado civil, com base na igualdade do homem e da mulher, dos direitos humanos e liberdades fundamentais nos campos político, econômico, social, cultural e civil ou em qualquer outro campo.",
+    "CEDAW, art. 4º: a adoção pelos Estados de medidas especiais de caráter temporário destinadas a acelerar a igualdade de fato entre o homem e a mulher não se considerará discriminação, mas não implicará, de nenhuma maneira, a manutenção de normas desiguais ou separadas; essas medidas cessarão quando os objetivos de igualdade de oportunidade e tratamento houverem sido alcançados. O Protocolo Facultativo à CEDAW foi promulgado pelo Decreto 4.316/2002.",
+    "A Convenção Interamericana para Prevenir, Punir e Erradicar a Violência contra a Mulher (Convenção de Belém do Pará), adotada pela OEA em 1994, foi promulgada no Brasil pelo Decreto 1.973/1996. Art. 1º: violência contra a mulher é qualquer ação ou conduta, baseada no gênero, que cause morte, dano ou sofrimento físico, sexual ou psicológico à mulher, tanto na esfera pública como na esfera privada. Art. 3º: toda mulher tem direito a ser livre de violência, tanto na esfera pública como na esfera privada.",
+    "Belém do Pará, art. 2º: a violência contra a mulher abrange a violência física, sexual e psicológica que tenha ocorrido no âmbito da família ou unidade doméstica ou em qualquer relação interpessoal, quer o agressor compartilhe, tenha compartilhado ou não a sua residência; que tenha ocorrido na comunidade e seja perpetrada por qualquer pessoa, incluindo estupro, maus-tratos, tráfico de mulheres, prostituição forçada, sequestro e assédio sexual no local de trabalho, bem como em instituições educacionais, serviços de saúde ou qualquer outro local; e que seja perpetrada ou tolerada pelo Estado ou por seus agentes, onde quer que ocorra."
+   ],
+   "p": [
+    "CEDAW: Decreto 4.377/2002 (ONU, 1979); Belém do Pará: Decreto 1.973/1996 (OEA, 1994).",
+    "Medidas especiais temporárias de igualdade (art. 4º da CEDAW) não são discriminação.",
+    "Violência contra a mulher (Belém do Pará): baseada no gênero, na esfera pública ou privada, inclusive tolerada pelo Estado."
+   ],
+   "q": [
+    {
+     "q": "A CEDAW foi promulgada no Brasil pelo:",
+     "a": [
+      "Decreto 1.973/1996.",
+      "Decreto 678/1992.",
+      "Decreto 5.015/2004.",
+      "Decreto 4.377/2002."
+     ],
+     "c": 3,
+     "e": "Decreto 4.377/2002."
+    },
+    {
+     "q": "A Convenção de Belém do Pará foi promulgada no Brasil pelo:",
+     "a": [
+      "Decreto 6.949/2009.",
+      "Decreto 1.973/1996.",
+      "Decreto 4.377/2002.",
+      "Decreto 592/1992."
+     ],
+     "c": 1,
+     "e": "Decreto 1.973/1996."
+    },
+    {
+     "q": "Segundo o art. 4º da CEDAW, as medidas especiais de caráter temporário para acelerar a igualdade de fato entre homem e mulher:",
+     "a": [
+      "configuram discriminação reversa.",
+      "são permanentes por natureza.",
+      "são vedadas.",
+      "não se consideram discriminação."
+     ],
+     "c": 3,
+     "e": "CEDAW, art. 4º, 1."
+    },
+    {
+     "q": "A Convenção de Belém do Pará define violência contra a mulher como a ação ou conduta baseada:",
+     "a": [
+      "no gênero, que cause morte, dano ou sofrimento físico, sexual ou psicológico, na esfera pública ou privada.",
+      "apenas na raça ou na etnia da vítima, quando praticada por agentes do Estado.",
+      "apenas em dano patrimonial causado à mulher pelo companheiro ou ex-companheiro.",
+      "apenas em lesão corporal grave, ocorrida exclusivamente no âmbito doméstico e familiar."
+     ],
+     "c": 0,
+     "e": "Art. 1º."
+    },
+    {
+     "q": "A Convenção de Belém do Pará foi adotada no âmbito da:",
+     "a": [
+      "Organização Mundial da Saúde.",
+      "Organização dos Estados Americanos (OEA).",
+      "Organização Mundial do Trabalho.",
+      "União Europeia."
+     ],
+     "c": 1,
+     "e": "Convenção de Belém do Pará, preâmbulo."
+    }
+   ],
+   "dhn": 1,
+   "k": "leg-46"
+  },
+  {
+   "t": "Convenção de Palermo (Decreto 5.015/2004) e protocolos",
+   "r": [
+    "A Convenção das Nações Unidas contra o Crime Organizado Transnacional (Convenção de Palermo), adotada pela ONU em 2000, foi promulgada no Brasil pelo Decreto 5.015/2004. Art. 2º, a: grupo criminoso organizado é o grupo estruturado de 3 ou mais pessoas, existente há algum tempo e atuando concertadamente com o propósito de cometer 1 ou mais infrações graves ou enunciadas na Convenção, com a intenção de obter, direta ou indiretamente, um benefício econômico ou outro benefício material. Infração grave (art. 2º, b) é o ato que constitua infração punível com uma pena de privação de liberdade cujo máximo não seja inferior a 4 anos ou com pena superior.",
+    "A Convenção é complementada por 3 protocolos: Protocolo para Prevenir, Suprimir e Punir o Tráfico de Pessoas, em Especial Mulheres e Crianças (promulgado pelo Decreto 5.017/2004); Protocolo Relativo ao Combate ao Contrabando de Migrantes por Via Terrestre, Marítima e Aérea (Decreto 5.016/2004); Protocolo contra a Fabricação e o Tráfico Ilícitos de Armas de Fogo, suas Peças, Componentes e Munições (Decreto 5.941/2006).",
+    "Entre as obrigações dos Estados Partes estão criminalizar a participação em grupo criminoso organizado, a lavagem do produto do crime, a corrupção e a obstrução da justiça, além de prever o confisco de bens, a extradição, a assistência jurídica mútua, as equipes conjuntas de investigação e técnicas especiais de investigação, como a entrega vigiada e a vigilância eletrônica, bem como medidas de proteção de testemunhas e vítimas."
+   ],
+   "p": [
+    "Grupo criminoso organizado (Palermo): 3 ou mais pessoas, estruturado, existente há algum tempo, para cometer infração grave visando a benefício econômico ou material.",
+    "Infração grave: pena privativa de liberdade com máximo de pelo menos 4 anos.",
+    "Três protocolos: tráfico de pessoas, contrabando de migrantes e armas de fogo."
+   ],
+   "q": [
+    {
+     "q": "A Convenção de Palermo foi promulgada no Brasil pelo:",
+     "a": [
+      "Decreto 678/1992.",
+      "Decreto 4.377/2002.",
+      "Decreto 5.015/2004.",
+      "Decreto 99.710/1990."
+     ],
+     "c": 2,
+     "e": "Decreto 5.015/2004."
+    },
+    {
+     "q": "Segundo a Convenção de Palermo, grupo criminoso organizado é o estruturado de:",
+     "a": [
+      "3 ou mais pessoas, existente há algum tempo, atuando concertadamente para cometer infração grave visando a benefício econômico ou material.",
+      "2 pessoas, de forma eventual, para a prática de qualquer crime contra o patrimônio privado.",
+      "10 ou mais pessoas, necessariamente armadas, com estrutura militar e controle de território.",
+      "5 ou mais pessoas, com fins políticos, atuando para derrubar o governo legitimamente constituído."
+     ],
+     "c": 0,
+     "e": "Art. 2º, a."
+    },
+    {
+     "q": "Infração grave, para a Convenção de Palermo, é a punível com privação de liberdade cujo máximo não seja inferior a:",
+     "a": [
+      "1 ano.",
+      "4 anos.",
+      "8 anos.",
+      "2 anos."
+     ],
+     "c": 1,
+     "e": "Art. 2º, b."
+    },
+    {
+     "q": "Um dos protocolos que complementam a Convenção de Palermo trata do:",
+     "a": [
+      "direito do mar, regulando a exploração de recursos marinhos em águas internacionais.",
+      "comércio internacional de alimentos",
+      "meio ambiente marinho",
+      "tráfico de pessoas, em especial mulheres e crianças."
+     ],
+     "c": 3,
+     "e": "Decreto 5.017/2004."
+    },
+    {
+     "q": "Entre as técnicas especiais de investigação previstas na Convenção de Palermo está a:",
+     "a": [
+      "prisão perpétua.",
+      "revista pessoal indiscriminada.",
+      "entrega vigiada.",
+      "pena de morte."
+     ],
+     "c": 2,
+     "e": "Art. 20."
+    }
+   ],
+   "dhn": 1,
+   "k": "leg-47"
+  },
+  {
+   "t": "Declarações: direitos da criança (1959) e dos povos indígenas (2007)",
+   "r": [
+    "A Declaração dos Direitos da Criança, proclamada pela ONU em 20 de novembro de 1959, enuncia 10 princípios: igualdade e proteção contra discriminação; proteção especial para o desenvolvimento físico, mental e social em condições de liberdade e dignidade; direito a nome e nacionalidade; direito à previdência social, alimentação, habitação e assistência médica; cuidados especiais para a criança física ou mentalmente deficiente; amor e compreensão, preferencialmente sob a responsabilidade dos pais; direito à educação gratuita e compulsória, ao menos no grau primário, e a brincar; primazia de receber proteção e socorro; proteção contra negligência, crueldade e exploração, sendo vedado o trabalho antes de uma idade mínima adequada; proteção contra atos de discriminação racial, religiosa ou de qualquer outra natureza, e educação para a compreensão, tolerância, amizade entre os povos, paz e fraternidade universal.",
+    "A Convenção sobre os Direitos da Criança, de 1989, foi promulgada no Brasil pelo Decreto 99.710/1990. Considera criança todo ser humano com menos de 18 anos de idade, salvo se, em conformidade com a lei aplicável à criança, a maioridade for alcançada antes (art. 1º). Art. 3º: todas as ações relativas às crianças devem considerar, primordialmente, o interesse maior da criança.",
+    "A Declaração das Nações Unidas sobre os Direitos dos Povos Indígenas foi adotada pela Assembleia Geral da ONU em 13 de setembro de 2007, por ampla maioria (144 votos a favor, 4 contra e 11 abstenções), e o Brasil votou a favor. Reconhece o direito dos povos indígenas à autodeterminação (art. 3º), a manter e fortalecer suas instituições políticas, jurídicas, econômicas, sociais e culturais, o direito à nacionalidade, à não assimilação forçada nem à destruição de sua cultura (art. 8º) e aos territórios e recursos que tradicionalmente possuem (art. 26). É um instrumento de soft law, sem força vinculante de tratado.",
+    "Pelo princípio do consentimento livre, prévio e informado, os Estados devem consultar os povos indígenas antes de adotar medidas legislativas ou administrativas que os afetem (art. 19)."
+   ],
+   "p": [
+    "Declaração da Criança de 1959: 10 princípios; Convenção de 1989: criança é quem tem menos de 18 anos (Decreto 99.710/1990).",
+    "Declaração dos Povos Indígenas: adotada em 13/09/2007, com 144 votos a favor, 4 contra e 11 abstenções; Brasil a favor.",
+    "Consentimento livre, prévio e informado: consulta aos povos indígenas antes de medidas que os afetem."
+   ],
+   "q": [
+    {
+     "q": "A Declaração dos Direitos da Criança, de 1959, enuncia:",
+     "a": [
+      "30 artigos.",
+      "10 princípios.",
+      "5 princípios.",
+      "54 artigos."
+     ],
+     "c": 1,
+     "e": "Declaração dos Direitos da Criança, 1959."
+    },
+    {
+     "q": "Pela Convenção sobre os Direitos da Criança, criança é todo ser humano com menos de:",
+     "a": [
+      "12 anos, salvo se a lei nacional dispuser de forma diversa sobre a maioridade.",
+      "21 anos, salvo se a lei nacional dispuser de forma diversa sobre a maioridade.",
+      "18 anos, salvo se a maioridade for alcançada antes pela lei aplicável.",
+      "14 anos, salvo se a lei nacional dispuser de forma diversa sobre a maioridade."
+     ],
+     "c": 2,
+     "e": "Art. 1º; Decreto 99.710/1990."
+    },
+    {
+     "q": "A Declaração das Nações Unidas sobre os Direitos dos Povos Indígenas foi adotada em:",
+     "a": [
+      "13 de setembro de 2007.",
+      "20 de novembro de 1959.",
+      "10 de dezembro de 1948.",
+      "22 de novembro de 1969."
+     ],
+     "c": 0,
+     "e": "Resolução 61/295 da Assembleia Geral."
+    },
+    {
+     "q": "Entre os direitos reconhecidos aos povos indígenas na Declaração de 2007 está o direito:",
+     "a": [
+      "à secessão obrigatória.",
+      "ao monopólio dos recursos naturais do país.",
+      "à isenção penal.",
+      "à autodeterminação."
+     ],
+     "c": 3,
+     "e": "Art. 3º."
+    },
+    {
+     "q": "O princípio do consentimento livre, prévio e informado significa que os Estados devem:",
+     "a": [
+      "consultar apenas os governos estrangeiros interessados nas áreas afetadas pela medida.",
+      "dispensar a consulta em temas ambientais",
+      "obter autorização da ONU antes de adotar medidas de interesse dos povos indígenas.",
+      "consultar os povos indígenas antes de adotar medidas que os afetem."
+     ],
+     "c": 3,
+     "e": "Art. 19."
+    }
+   ],
+   "dhn": 1,
+   "k": "leg-48"
+  },
+  {
+   "t": "Lei 6.683/1979 (Lei da Anistia) e Lei 12.986/2014 (CNDH)",
+   "r": [
+    "Lei 6.683/1979, art. 1º: é concedida anistia a todos quantos, no período compreendido entre 2 de setembro de 1961 e 15 de agosto de 1979, cometeram crimes políticos ou conexos com estes, crimes eleitorais, aos que tiveram seus direitos políticos suspensos e aos servidores da Administração Direta e Indireta, de fundações vinculadas ao poder público, aos servidores dos Poderes Legislativo e Judiciário, aos militares e aos dirigentes e representantes sindicais, punidos com fundamento em Atos Institucionais e Complementares.",
+    "Art. 1º, §1º: consideram-se conexos, para efeito deste artigo, os crimes de qualquer natureza relacionados com crimes políticos ou praticados por motivação política. §2º: excetuam-se dos benefícios da anistia os que foram condenados pela prática de crimes de terrorismo, assalto, sequestro e atentado pessoal. O STF, na ADPF 153 (2010), considerou a Lei da Anistia recepcionada pela Constituição de 1988, enquanto a Corte Interamericana, no caso Gomes Lund (2010), a considerou incompatível com a Convenção Americana.",
+    "Lei 12.986/2014: transforma o Conselho de Defesa dos Direitos da Pessoa Humana (CDDPH) em Conselho Nacional dos Direitos Humanos (CNDH), órgão colegiado de composição paritária e caráter permanente, integrante da estrutura do órgão de direitos humanos da Presidência da República. Tem por finalidade a promoção e a defesa dos direitos humanos, mediante ações preventivas, protetivas, reparadoras e sancionadoras das condutas e situações de ameaça ou violação desses direitos.",
+    "Compete ao CNDH, entre outras atribuições, fiscalizar e monitorar as políticas públicas de direitos humanos, receber representações ou denúncias de condutas ou situações contrárias aos direitos humanos e apurá-las, expedir recomendações a entidades públicas e privadas, pedir a instauração de inquérito e articular-se com órgãos federais, estaduais e municipais. O CNDH é composto por 22 membros, sendo 11 representantes do poder público e 11 da sociedade civil."
+   ],
+   "p": [
+    "Anistia: crimes políticos e conexos entre 02/09/1961 e 15/08/1979; excluídos terrorismo, assalto, sequestro e atentado pessoal.",
+    "STF (ADPF 153): Lei da Anistia recepcionada; Corte IDH (Gomes Lund): incompatível com a Convenção Americana.",
+    "CNDH: composição paritária, 22 membros (11 poder público, 11 sociedade civil)."
+   ],
+   "q": [
+    {
+     "q": "A Lei da Anistia (Lei 6.683/1979) concedeu anistia a quem cometeu crimes políticos ou conexos no período entre:",
+     "a": [
+      "1930 e 1945.",
+      "1º de janeiro de 1964 e 31 de dezembro de 1985.",
+      "2 de setembro de 1961 e 15 de agosto de 1979.",
+      "15 de março de 1985 e 5 de outubro de 1988."
+     ],
+     "c": 2,
+     "e": "Art. 1º."
+    },
+    {
+     "q": "Foram excetuados da anistia os condenados por crimes de:",
+     "a": [
+      "terrorismo, assalto, sequestro e atentado pessoal.",
+      "crimes eleitorais, praticados entre 1961 e 1979 contra a ordem política vigente.",
+      "crimes contra a honra, praticados por meio da imprensa durante o regime militar.",
+      "estelionato e furto"
+     ],
+     "c": 0,
+     "e": "Art. 1º, §2º."
+    },
+    {
+     "q": "O STF, na ADPF 153, entendeu que a Lei da Anistia:",
+     "a": [
+      "é inconstitucional, por violar o princípio da dignidade da pessoa humana e a ordem jurídica.",
+      "foi recepcionada pela Constituição de 1988.",
+      "é aplicável só a militares",
+      "foi revogada tacitamente pela Constituição de 1988 e pelos tratados internacionais."
+     ],
+     "c": 1,
+     "e": "ADPF 153."
+    },
+    {
+     "q": "A Lei 12.986/2014 transformou o Conselho de Defesa dos Direitos da Pessoa Humana em:",
+     "a": [
+      "Comissão Nacional da Verdade, órgão de apuração de violações ocorridas entre 1946 e 1988.",
+      "Conselho Nacional dos Direitos Humanos (CNDH).",
+      "Defensoria Nacional dos Direitos Humanos",
+      "Conselho Tutelar Nacional"
+     ],
+     "c": 1,
+     "e": "Lei 12.986/2014, art. 1º."
+    },
+    {
+     "q": "O CNDH tem composição:",
+     "a": [
+      "exclusivamente militar",
+      "exclusivamente da sociedade civil",
+      "exclusivamente governamental, formado apenas por representantes dos Ministérios.",
+      "paritária entre representantes do poder público e da sociedade civil."
+     ],
+     "c": 3,
+     "e": "Lei 12.986/2014."
+    }
+   ],
+   "dhn": 1,
+   "k": "leg-49"
+  },
+  {
+   "t": "Lei 9.474/1997 (Estatuto dos Refugiados)",
+   "r": [
+    "Art. 1º: será reconhecido como refugiado todo indivíduo que, devido a fundados temores de perseguição por motivos de raça, religião, nacionalidade, grupo social ou opiniões políticas, encontre-se fora de seu país de nacionalidade e não possa ou não queira acolher-se à proteção de tal país; que, não tendo nacionalidade e estando fora do país onde antes teve sua residência habitual, não possa ou não queira regressar a ele; ou que, devido a grave e generalizada violação de direitos humanos, seja obrigado a deixar seu país de nacionalidade para buscar refúgio em outro país.",
+    "Art. 2º: os efeitos da condição de refugiado serão extensivos ao cônjuge, aos ascendentes e descendentes, assim como aos demais membros do grupo familiar que do refugiado dependam economicamente, desde que se encontrem em território nacional. Art. 3º: não se beneficiarão da condição de refugiado os indivíduos que já desfrutem de proteção ou assistência de organismos ou instituições da ONU que não o ACNUR; sejam residentes no território nacional e tenham direitos e obrigações relacionados com a condição de nacional brasileiro; tenham cometido crime contra a paz, crime de guerra, crime contra a humanidade, crime hediondo, participado de atos terroristas ou tráfico de drogas; ou sejam considerados culpados de atos contrários aos fins e princípios das Nações Unidas.",
+    "Art. 7º: o estrangeiro que chegar ao território nacional poderá expressar sua vontade de solicitar reconhecimento como refugiado a qualquer autoridade migratória que se encontre na fronteira. §1º: em hipótese alguma será efetuada sua deportação para fronteira de território em que sua vida ou liberdade esteja ameaçada em virtude de raça, religião, nacionalidade, grupo social ou opinião política (princípio do non-refoulement). Art. 11: fica criado o Comitê Nacional para os Refugiados (CONARE), órgão de deliberação coletiva, no âmbito do Ministério da Justiça.",
+    "Art. 21: recebida a solicitação de refúgio, a Polícia Federal emitirá protocolo em favor do solicitante e de seu grupo familiar que se encontre no território nacional, o qual autorizará a estada até a decisão final do processo; o protocolo permite a expedição de carteira de trabalho provisória. Art. 38: cessará a condição de refugiado em casos como voltar a valer-se da proteção do país de que é nacional, recuperar voluntariamente a nacionalidade, adquirir nova nacionalidade ou estabelecer-se novamente, de maneira voluntária, no país que abandonou. Art. 39: implicará a perda da condição de refugiado a renúncia, a prova da falsidade dos fundamentos invocados, o exercício de atividades contrárias à segurança nacional ou à ordem pública e a saída do território nacional sem prévia autorização do Governo brasileiro."
+   ],
+   "p": [
+    "Refugiado: perseguição por raça, religião, nacionalidade, grupo social ou opiniões políticas, ou grave e generalizada violação de direitos humanos.",
+    "Non-refoulement: vedada a deportação para local em que a vida ou a liberdade esteja ameaçada.",
+    "Quem decide: CONARE, no Ministério da Justiça; protocolo da Polícia Federal autoriza a estada."
+   ],
+   "q": [
+    {
+     "q": "O reconhecimento como refugiado, pela Lei 9.474/1997, decorre, entre outros motivos, de fundados temores de perseguição por:",
+     "a": [
+      "motivos climáticos apenas",
+      "desemprego prolongado e dificuldades econômicas generalizadas no país de origem.",
+      "raça, religião, nacionalidade, grupo social ou opiniões políticas.",
+      "dívidas contraídas com instituições financeiras no país de origem do solicitante."
+     ],
+     "c": 2,
+     "e": "Art. 1º, I."
+    },
+    {
+     "q": "O órgão de deliberação coletiva responsável pelo refúgio, no âmbito do Ministério da Justiça, é o:",
+     "a": [
+      "CONARE.",
+      "CNDH.",
+      "ACNUR no Brasil.",
+      "CONANDA."
+     ],
+     "c": 0,
+     "e": "Art. 11."
+    },
+    {
+     "q": "Em hipótese alguma será efetuada a deportação do solicitante de refúgio para território em que sua vida ou liberdade esteja ameaçada. Esse princípio é o:",
+     "a": [
+      "non-refoulement.",
+      "in dubio pro reo.",
+      "jus soli.",
+      "pacta sunt servanda."
+     ],
+     "c": 0,
+     "e": "Art. 7º, §1º."
+    },
+    {
+     "q": "Não se beneficiam da condição de refugiado, entre outros, quem tenha cometido:",
+     "a": [
+      "contravenção penal, quando praticada durante a permanência do estrangeiro no Brasil.",
+      "crime contra a humanidade, crime hediondo, atos terroristas ou tráfico de drogas.",
+      "infração de trânsito, ainda que sem vítimas e punida apenas com multa administrativa.",
+      "furto simples, quando praticado fora do território nacional, em país de origem."
+     ],
+     "c": 1,
+     "e": "Art. 3º, III."
+    },
+    {
+     "q": "Implica a perda da condição de refugiado, entre outras hipóteses:",
+     "a": [
+      "a mudança de emprego, quando o refugiado passa a trabalhar em outra empresa.",
+      "a mudança de cidade dentro do território nacional, sem comunicação à Polícia Federal.",
+      "o casamento com brasileiro, que torna automática a naturalização do refugiado.",
+      "a saída do território nacional sem prévia autorização do Governo brasileiro."
+     ],
+     "c": 3,
+     "e": "Art. 39, IV."
+    }
+   ],
+   "dhn": 1,
+   "k": "leg-50"
+  },
+  {
+   "t": "Lei 12.852/2013 (Estatuto da Juventude)",
+   "r": [
+    "Art. 1º: o Estatuto institui os direitos dos jovens, os princípios e diretrizes das políticas públicas de juventude e o Sistema Nacional de Juventude (Sinajuve). §1º: para os efeitos da Lei, são consideradas jovens as pessoas com idade entre 15 e 29 anos de idade. §2º: aos adolescentes com idade entre 15 e 18 anos aplica-se preferencialmente o Estatuto da Criança e do Adolescente e, excepcionalmente, o Estatuto da Juventude, quando não conflitar com as normas de proteção integral do adolescente.",
+    "Art. 2º, princípios: promoção da autonomia e emancipação dos jovens; valorização e promoção da participação social e política, de forma direta e por meio de suas representações; promoção da criatividade e da participação no desenvolvimento do País; reconhecimento do jovem como sujeito de direitos universais, geracionais e singulares; promoção do bem-estar, da experimentação e do desenvolvimento integral do jovem; respeito à identidade e à diversidade individual e coletiva da juventude; promoção da vida segura, da cultura da paz, da solidariedade e da não discriminação; valorização do diálogo e convívio do jovem com as demais gerações.",
+    "Direitos do jovem: à cidadania, à participação social e política e à representação juvenil; à educação; à profissionalização, ao trabalho e à renda; à diversidade e à igualdade; à saúde; à cultura; à comunicação e à liberdade de expressão; ao desporto e ao lazer; ao território e à mobilidade; à sustentabilidade e ao meio ambiente; e à segurança pública e ao acesso à justiça.",
+    "Direito à segurança pública e ao acesso à justiça: o jovem tem direito à vida, à integridade física e mental, à segurança, a viver em ambiente seguro e a ser protegido contra todas as formas de violência e discriminação; o poder público deve adotar ações de prevenção da violência contra jovens, com atenção aos que se encontram em situação de vulnerabilidade. O Sinajuve é composto pelos órgãos federais, estaduais, distritais e municipais de juventude e pelos conselhos de juventude."
+   ],
+   "p": [
+    "Jovem: 15 a 29 anos; entre 15 e 18, aplica-se preferencialmente o ECA.",
+    "Sinajuve: Sistema Nacional de Juventude.",
+    "O jovem é sujeito de direitos universais, geracionais e singulares."
+   ],
+   "q": [
+    {
+     "q": "Para o Estatuto da Juventude, são consideradas jovens as pessoas com idade entre:",
+     "a": [
+      "12 e 24 anos.",
+      "18 e 35 anos.",
+      "15 e 29 anos.",
+      "14 e 21 anos."
+     ],
+     "c": 2,
+     "e": "Art. 1º, §1º."
+    },
+    {
+     "q": "Aos adolescentes entre 15 e 18 anos aplica-se preferencialmente:",
+     "a": [
+      "o Código Civil, que disciplina a capacidade e os direitos da pessoa natural.",
+      "o Estatuto da Juventude, que regula os direitos dos jovens de 15 a 29 anos.",
+      "o Estatuto da Criança e do Adolescente.",
+      "a Lei de Execução Penal"
+     ],
+     "c": 2,
+     "e": "Art. 1º, §2º."
+    },
+    {
+     "q": "O Estatuto da Juventude institui, além dos direitos dos jovens, o:",
+     "a": [
+      "Sistema Nacional de Políticas sobre Drogas (Sisnad).",
+      "Sistema Nacional de Juventude (Sinajuve).",
+      "Sistema Nacional de Atendimento Socioeducativo (Sinase).",
+      "Sistema Nacional de Armas (Sinarm)."
+     ],
+     "c": 1,
+     "e": "Art. 1º."
+    },
+    {
+     "q": "O jovem é reconhecido como sujeito de direitos:",
+     "a": [
+      "universais, geracionais e singulares.",
+      "apenas patrimoniais",
+      "apenas políticos",
+      "apenas universais, comuns a toda pessoa, sem distinção de faixa etária ou geração."
+     ],
+     "c": 0,
+     "e": "Art. 2º, IV."
+    },
+    {
+     "q": "Entre os princípios do Estatuto da Juventude está a:",
+     "a": [
+      "prioridade da vida adulta sobre a juventude.",
+      "restrição à participação política dos jovens.",
+      "tutela estatal permanente sobre os jovens.",
+      "promoção da autonomia e emancipação dos jovens."
+     ],
+     "c": 3,
+     "e": "Art. 2º, I."
+    }
+   ],
+   "dhn": 1,
+   "k": "leg-51"
+  }
+ ]
+}

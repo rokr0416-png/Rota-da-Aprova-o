@@ -1,0 +1,9 @@
+{
+  "name": "matriz-mucambo",
+  "private": true,
+  "scripts": {
+    "build": "python3 tools/build.py",
+    "test": "python3 tools/build.py && node tests/e2e.js"
+  },
+  "devDependencies": { "playwright": "*" }
+}

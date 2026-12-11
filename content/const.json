@@ -1,0 +1,1483 @@
+{
+ "id": "const",
+ "nome": "Direito Constitucional",
+ "curto": "Constitucional",
+ "grupo": "Conhecimentos específicos",
+ "topicos": [
+  {
+   "t": "Direitos e garantias individuais (art. 5º)",
+   "r": [
+    "Todos são iguais perante a lei, sem distinção de qualquer natureza. É livre a manifestação do pensamento, vedado o anonimato.",
+    "A casa é asilo inviolável: nela só se entra com consentimento do morador, ou sem consentimento em caso de flagrante delito, desastre, para prestar socorro, ou, durante o dia, por determinação judicial.",
+    "É inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e telefônicas. A interceptação telefônica exige ordem judicial, para fins de investigação criminal ou instrução processual penal.",
+    "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal. A lei penal não retroage, salvo para beneficiar o réu.",
+    "Ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo transgressão militar ou crime propriamente militar.",
+    "Ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória. A prisão ilegal será imediatamente relaxada pela autoridade judiciária.",
+    "São inafiançáveis e insuscetíveis de graça ou anistia a tortura, o tráfico ilícito de entorpecentes, o terrorismo e os crimes hediondos. Racismo e ação de grupos armados contra a ordem constitucional são inafiançáveis e imprescritíveis.",
+    "É assegurado ao preso o respeito à integridade física e moral, a identificação dos responsáveis por sua prisão ou interrogatório, o direito de permanecer calado e a assistência da família e de advogado. Não há prisão civil por dívida, salvo a do responsável pelo inadimplemento voluntário de pensão alimentícia."
+   ],
+   "p": [
+    "Durante o dia, a entrada na casa sem consentimento exige ordem judicial. Em flagrante, desastre ou socorro, pode ocorrer a qualquer hora.",
+    "A CF veda pena de morte, salvo em caso de guerra declarada.",
+    "Reunião: é livre, pacífica, sem armas, em locais abertos ao público, independente de autorização, mas exige aviso prévio à autoridade."
+   ],
+   "q": [
+    {
+     "q": "Segundo a CF, a casa é asilo inviolável, podendo nela penetrar-se sem consentimento do morador, durante o dia, apenas por:",
+     "a": [
+      "ordem do delegado de polícia.",
+      "denúncia anônima.",
+      "requisição do prefeito.",
+      "determinação judicial."
+     ],
+     "c": 3,
+     "e": "Durante o dia, além do flagrante, desastre e socorro, é possível entrar por determinação judicial."
+    },
+    {
+     "q": "Os crimes de racismo e a ação de grupos armados contra a ordem constitucional são:",
+     "a": [
+      "afiançáveis e prescritíveis.",
+      "afiançáveis e imprescritíveis.",
+      "inafiançáveis e imprescritíveis.",
+      "inafiançáveis e prescritíveis."
+     ],
+     "c": 2,
+     "e": "Art. 5º, XLII e XLIV: inafiançáveis e imprescritíveis."
+    },
+    {
+     "q": "A prisão, salvo transgressão militar ou crime propriamente militar, só pode ocorrer:",
+     "a": [
+      "por ordem verbal de qualquer autoridade policial, desde que haja urgência devidamente registrada.",
+      "apenas em flagrante delito, sendo vedada a prisão por ordem escrita de juiz competente.",
+      "por requisição do Ministério Público, em qualquer caso, independentemente de ordem judicial escrita.",
+      "em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente."
+     ],
+     "c": 3,
+     "e": "É a redação do art. 5º, LXI."
+    },
+    {
+     "q": "A respeito da lei penal, é correto afirmar que:",
+     "a": [
+      "só retroage para beneficiar o réu.",
+      "retroage sempre.",
+      "retroage a critério da autoridade policial.",
+      "nunca retroage."
+     ],
+     "c": 0,
+     "e": "Art. 5º, XL: a lei penal não retroagirá, salvo para beneficiar o réu."
+    },
+    {
+     "q": "O direito de reunião, segundo o art. 5º, XVI:",
+     "a": [
+      "pode ser exercido com armas",
+      "exige aviso prévio à autoridade, mas independe de autorização.",
+      "depende de autorização prévia da autoridade competente, que pode negá-la por conveniência.",
+      "é vedado em locais abertos ao público"
+     ],
+     "c": 1,
+     "e": "A reunião deve ser pacífica, sem armas, em locais abertos ao público, e exige aviso prévio à autoridade."
+    }
+   ],
+   "q2": [
+    {
+     "q": "A casa é asilo inviolável do indivíduo. Sem consentimento do morador, nela se pode penetrar durante o dia:",
+     "a": [
+      "por decisão do delegado de polícia.",
+      "por ordem de qualquer autoridade policial.",
+      "por determinação judicial.",
+      "por requisição do Ministério Público."
+     ],
+     "c": 2,
+     "e": "CF, art. 5º, XI: à noite, só em flagrante delito, desastre ou para prestar socorro; de dia, também por determinação judicial."
+    },
+    {
+     "q": "Segundo a Constituição, ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de:",
+     "a": [
+      "membro do Ministério Público, que pode requisitar a prisão independentemente de decisão judicial.",
+      "autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar.",
+      "autoridade administrativa competente, em razão do poder de polícia e da supremacia do interesse público.",
+      "qualquer autoridade policial, desde que o delegado ou o agente fundamente a ordem por escrito."
+     ],
+     "c": 1,
+     "e": "CF, art. 5º, LXI."
+    },
+    {
+     "q": "São crimes inafiançáveis e insuscetíveis de graça ou anistia:",
+     "a": [
+      "o estelionato e a receptação, por serem crimes patrimoniais de grande impacto econômico.",
+      "o roubo e o furto qualificado, por serem crimes patrimoniais praticados com violência ou fraude.",
+      "a prática de tortura, o tráfico ilícito de entorpecentes, o terrorismo e os crimes hediondos.",
+      "a lesão corporal leve e a ameaça, por afetarem diretamente a integridade física da vítima."
+     ],
+     "c": 2,
+     "e": "CF, art. 5º, XLIII."
+    },
+    {
+     "q": "Quanto à presunção de inocência, a Constituição dispõe que ninguém será considerado culpado até:",
+     "a": [
+      "o recebimento da denúncia pelo juiz, momento em que a acusação passa a ser formalmente processada.",
+      "a sentença penal condenatória de primeiro grau",
+      "a prisão em flagrante do acusado",
+      "o trânsito em julgado de sentença penal condenatória."
+     ],
+     "c": 3,
+     "e": "CF, art. 5º, LVII."
+    },
+    {
+     "q": "Na Constituição, é vedada pena de caráter perpétuo e, em regra, a pena de morte, que só é admitida:",
+     "a": [
+      "em caso de guerra declarada.",
+      "em crimes hediondos.",
+      "em caso de homicídio qualificado.",
+      "em caso de tráfico de drogas."
+     ],
+     "c": 0,
+     "e": "CF, art. 5º, XLVII, a."
+    }
+   ]
+  },
+  {
+   "t": "Remédios constitucionais e garantias processuais",
+   "r": [
+    "Habeas corpus: protege a liberdade de locomoção contra ilegalidade ou abuso de poder. É gratuito, assim como o habeas data.",
+    "Habeas data: assegura o conhecimento de informações pessoais constantes de registros públicos e a retificação de dados.",
+    "Mandado de segurança: protege direito líquido e certo, não amparado por habeas corpus ou habeas data, quando o responsável pela ilegalidade for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público.",
+    "Mandado de segurança coletivo: partido político com representação no Congresso Nacional; organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos 1 ano.",
+    "Mandado de injunção: cabe quando a falta de norma regulamentadora torne inviável o exercício de direitos e liberdades constitucionais.",
+    "Ação popular: qualquer cidadão pode propor para anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural. Salvo má-fé, o autor é isento de custas e do ônus da sucumbência."
+   ],
+   "p": [
+    "Ação popular: só cidadão (quem tem título de eleitor) pode propor.",
+    "Habeas corpus protege a liberdade de locomoção; MS é residual.",
+    "Associação precisa de 1 ano de funcionamento para impetrar MS coletivo; partido não precisa."
+   ],
+   "q": [
+    {
+     "q": "O remédio constitucional que protege a liberdade de locomoção é o:",
+     "a": [
+      "habeas corpus.",
+      "mandado de segurança.",
+      "habeas data.",
+      "mandado de injunção."
+     ],
+     "c": 0,
+     "e": "O habeas corpus é cabível quando alguém sofra ou se ache ameaçado de sofrer violência ou coação em sua liberdade de locomoção."
+    },
+    {
+     "q": "O habeas data serve para:",
+     "a": [
+      "anular ato lesivo ao patrimônio público",
+      "assegurar o conhecimento e a retificação de informações pessoais.",
+      "proteger a liberdade de locomoção contra ilegalidade ou abuso de poder de qualquer autoridade.",
+      "suprir a falta de norma regulamentadora que torne inviável o exercício de direitos constitucionais."
+     ],
+     "c": 1,
+     "e": "É o remédio para conhecer ou retificar informações do impetrante constantes de registros públicos."
+    },
+    {
+     "q": "A ação popular pode ser proposta por:",
+     "a": [
+      "somente partido político.",
+      "qualquer pessoa jurídica.",
+      "qualquer cidadão.",
+      "somente o Ministério Público."
+     ],
+     "c": 2,
+     "e": "Legitimado é o cidadão, em pleno gozo dos direitos políticos."
+    },
+    {
+     "q": "O mandado de segurança coletivo pode ser impetrado por associação:",
+     "a": [
+      "a qualquer tempo",
+      "apenas se for sindicato, sendo vedada a legitimidade de qualquer outra associação civil.",
+      "apenas se tiver mais de mil sócios",
+      "legalmente constituída e em funcionamento há pelo menos um ano."
+     ],
+     "c": 3,
+     "e": "Art. 5º, LXX, b: associação legalmente constituída e em funcionamento há pelo menos 1 ano."
+    },
+    {
+     "q": "O mandado de injunção é cabível quando:",
+     "a": [
+      "houver ilegalidade ou abuso de poder contra direito líquido e certo, não amparado por habeas corpus.",
+      "faltar norma regulamentadora que inviabilize o exercício de direitos constitucionais.",
+      "a liberdade de locomoção estiver ameaçada por ilegalidade ou abuso de poder de autoridade.",
+      "houver lesão a patrimônio público, à moralidade administrativa ou ao meio ambiente."
+     ],
+     "c": 1,
+     "e": "Art. 5º, LXXI."
+    }
+   ],
+   "q2": [
+    {
+     "q": "O habeas corpus é concedido sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua:",
+     "a": [
+      "propriedade, sempre que o Poder Público praticar ato que a restrinja sem indenização.",
+      "liberdade de expressão",
+      "liberdade de locomoção, por ilegalidade ou abuso de poder.",
+      "liberdade de reunião, quando a autoridade a impedir sem fundamento legal ou constitucional."
+     ],
+     "c": 2,
+     "e": "CF, art. 5º, LXVIII."
+    },
+    {
+     "q": "O mandado de segurança protege direito líquido e certo:",
+     "a": [
+      "não amparado por habeas corpus ou habeas data.",
+      "apenas contra atos de particulares, nunca do Poder Público.",
+      "somente quando houver risco de prisão ilegal ao impetrante.",
+      "apenas de pessoas jurídicas"
+     ],
+     "c": 0,
+     "e": "CF, art. 5º, LXIX."
+    },
+    {
+     "q": "O habeas data é cabível para:",
+     "a": [
+      "anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico.",
+      "suprir a falta de norma regulamentadora que inviabilize o exercício de direitos e liberdades constitucionais.",
+      "proteger a liberdade de locomoção contra ilegalidade ou abuso de poder praticado por qualquer autoridade.",
+      "assegurar o conhecimento de informações relativas ao impetrante, constantes de registros públicos, e retificar dados."
+     ],
+     "c": 3,
+     "e": "CF, art. 5º, LXXII."
+    },
+    {
+     "q": "O mandado de injunção é concedido quando a falta de norma regulamentadora tornar inviável:",
+     "a": [
+      "a prisão em flagrante, quando a autoridade policial não cumprir os requisitos legais da lavratura do auto.",
+      "o exercício de direitos e liberdades constitucionais e de prerrogativas inerentes à nacionalidade, à soberania e à cidadania.",
+      "a execução de pena privativa de liberdade, quando o juiz da execução deixar de aplicar benefício legal.",
+      "qualquer ato administrativo, ilegal ou abusivo, praticado por autoridade pública no exercício de suas funções legais."
+     ],
+     "c": 1,
+     "e": "CF, art. 5º, LXXI."
+    },
+    {
+     "q": "Na ação popular, o autor, salvo comprovada má-fé, fica isento de:",
+     "a": [
+      "assistência de advogado",
+      "ser cidadão em pleno gozo dos direitos políticos, bastando a capacidade civil para propor.",
+      "custas judiciais e do ônus da sucumbência.",
+      "apresentar provas do alegado"
+     ],
+     "c": 2,
+     "e": "CF, art. 5º, LXXIII."
+    }
+   ]
+  },
+  {
+   "t": "Direitos sociais, nacionalidade e direitos políticos",
+   "r": [
+    "Art. 6º: são direitos sociais a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância e a assistência aos desamparados.",
+    "São brasileiros natos os nascidos no Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país. Naturalizados: os que adquirirem a nacionalidade na forma da lei.",
+    "Cargos privativos de brasileiro nato: Presidente e Vice-Presidente da República, Presidentes da Câmara e do Senado, Ministro do STF, carreira diplomática, oficial das Forças Armadas e Ministro de Estado da Defesa.",
+    "Perda da nacionalidade (art. 12, §4º, após a EC 131/2023): perde a nacionalidade o brasileiro que tiver cancelada sua naturalização, por sentença judicial, em virtude de fraude relacionada ao processo de naturalização ou de atentado contra a ordem constitucional e o Estado Democrático, e o que fizer pedido expresso de perda à autoridade brasileira competente, desde que não fique apátrida. A mera aquisição de outra nacionalidade deixou de ser causa de perda.",
+    "Direitos dos trabalhadores (art. 7º, após a EC 141/2026): a duração normal do trabalho é de no máximo 8 horas diárias e 40 horas semanais, com 2 dias de repouso semanal remunerado, um deles preferencialmente aos domingos. A emenda veda a redução salarial e prevê transição (até 42 horas em 2 meses e 40 horas em 1 ano).",
+    "Alistamento e voto: obrigatórios para maiores de 18 anos; facultativos para analfabetos, maiores de 70 anos e maiores de 16 e menores de 18.",
+    "Não podem alistar-se como eleitores os estrangeiros e, durante o serviço militar obrigatório, os conscritos.",
+    "Idades mínimas: 35 anos (Presidente, Vice e Senador); 30 (Governador e Vice); 21 (Deputado federal, estadual ou distrital, Prefeito, Vice-Prefeito e juiz de paz); 18 (Vereador).",
+    "É vedada a cassação de direitos políticos. Perda ou suspensão só nos casos: cancelamento de naturalização por sentença transitada em julgado; incapacidade civil absoluta; condenação criminal transitada em julgado, enquanto durarem seus efeitos; recusa de cumprir obrigação a todos imposta; improbidade administrativa."
+   ],
+   "p": [
+    "Prefeito: 21 anos. Governador: 30 anos. Vereador: 18 anos.",
+    "Voto facultativo: analfabetos, maiores de 70 e entre 16 e 17 anos.",
+    "Nacionalidade: a EC 131/2023 acabou com a perda automática ao adquirir outra nacionalidade.",
+    "Cassação de direitos políticos é vedada; só há perda ou suspensão."
+   ],
+   "q": [
+    {
+     "q": "A idade mínima para ser Prefeito é de:",
+     "a": [
+      "21 anos.",
+      "18 anos.",
+      "35 anos.",
+      "30 anos."
+     ],
+     "c": 0,
+     "e": "Prefeito, Vice-Prefeito, Deputado federal, estadual, distrital e juiz de paz: 21 anos."
+    },
+    {
+     "q": "É cargo privativo de brasileiro nato o de:",
+     "a": [
+      "Ministro de Estado em geral.",
+      "Prefeito.",
+      "Deputado estadual.",
+      "Presidente da Câmara dos Deputados."
+     ],
+     "c": 3,
+     "e": "Presidente da Câmara e do Senado estão na lista do art. 12, §3º."
+    },
+    {
+     "q": "O voto é facultativo para:",
+     "a": [
+      "militares da ativa.",
+      "maiores de 18 e menores de 70 anos.",
+      "servidores públicos.",
+      "maiores de 16 e menores de 18 anos."
+     ],
+     "c": 3,
+     "e": "Voto facultativo: analfabetos, maiores de 70, e maiores de 16 e menores de 18."
+    },
+    {
+     "q": "A CF veda a cassação de direitos políticos, mas admite sua perda ou suspensão em caso de:",
+     "a": [
+      "simples denúncia criminal recebida pelo juiz",
+      "condenação criminal transitada em julgado, enquanto durarem seus efeitos.",
+      "dívida civil não paga",
+      "mudança de partido político durante o mandato, por infidelidade partidária reconhecida."
+     ],
+     "c": 1,
+     "e": "Art. 15, III."
+    },
+    {
+     "q": "Não se inclui entre os direitos sociais do art. 6º da CF:",
+     "a": [
+      "previdência social.",
+      "transporte.",
+      "propriedade privada.",
+      "moradia."
+     ],
+     "c": 2,
+     "e": "A propriedade privada é direito individual (art. 5º, XXII), não social."
+    }
+   ],
+   "q2": [
+    {
+     "q": "O voto é facultativo para:",
+     "a": [
+      "analfabetos, maiores de 70 anos e maiores de 16 e menores de 18 anos.",
+      "maiores de 60 anos",
+      "estrangeiros residentes no país, após cinco anos de residência e requerimento à Justiça Eleitoral.",
+      "conscritos durante o serviço militar obrigatório, em razão da vedação do alistamento."
+     ],
+     "c": 0,
+     "e": "CF, art. 14, §1º."
+    },
+    {
+     "q": "A idade mínima para ser Governador de Estado é de:",
+     "a": [
+      "30 anos.",
+      "21 anos.",
+      "18 anos.",
+      "35 anos."
+     ],
+     "c": 0,
+     "e": "CF, art. 14, §3º, VI, b."
+    },
+    {
+     "q": "É cargo privativo de brasileiro nato:",
+     "a": [
+      "Senador da República.",
+      "Ministro do Supremo Tribunal Federal.",
+      "Ministro do Superior Tribunal de Justiça.",
+      "Governador de Estado."
+     ],
+     "c": 1,
+     "e": "CF, art. 12, §3º."
+    },
+    {
+     "q": "Após a EC 131/2023, a mera aquisição de outra nacionalidade pelo brasileiro:",
+     "a": [
+      "gera suspensão dos direitos políticos.",
+      "continua sendo causa automática de perda.",
+      "gera perda apenas para o naturalizado.",
+      "deixou de ser causa de perda da nacionalidade."
+     ],
+     "c": 3,
+     "e": "A perda ficou restrita ao cancelamento de naturalização por sentença e ao pedido expresso, sem gerar apatridia (art. 12, §4º)."
+    },
+    {
+     "q": "Com a EC 141/2026, a duração normal do trabalho previsto no art. 7º passou a ser de no máximo:",
+     "a": [
+      "6 horas diárias e 36 horas semanais.",
+      "8 horas diárias e 44 horas semanais.",
+      "8 horas diárias e 40 horas semanais.",
+      "7 horas diárias e 42 horas semanais."
+     ],
+     "c": 2,
+     "e": "Art. 7º, XIII, com a redação da EC 141/2026 (8 horas diárias e 40 semanais). Há regra de transição: 42 horas semanais nos primeiros 2 meses e 40 depois; o repouso semanal passou a ser de 2 dias (inciso XV)."
+    }
+   ]
+  },
+  {
+   "t": "Organização político-administrativa e repartição de competências",
+   "r": [
+    "A República Federativa do Brasil é formada pela união indissolúvel dos Estados, Municípios e Distrito Federal. Todos são autônomos. Brasília é a capital federal.",
+    "Art. 19: é vedado à União, aos Estados, ao DF e aos Municípios estabelecer cultos religiosos ou igrejas, recusar fé aos documentos públicos e criar distinções entre brasileiros.",
+    "Competência exclusiva da União (art. 21): administrativa, indelegável. Competência privativa da União (art. 22): legislar sobre direito civil, penal, processual, trânsito, entre outros; pode ser delegada aos Estados por lei complementar.",
+    "Competência comum (art. 23): da União, Estados, DF e Municípios, por exemplo zelar pela guarda da Constituição, cuidar da saúde, proteger o meio ambiente.",
+    "Competência concorrente (art. 24): União, Estados e DF legislam. A União edita normas gerais; os Estados, normas suplementares.",
+    "Municípios (art. 30): legislam sobre assuntos de interesse local e suplementam a legislação federal e estadual no que couber; instituem e arrecadam tributos; organizam serviços públicos locais.",
+    "Lei orgânica do Município: votada em dois turnos, com interstício mínimo de dez dias, e aprovada por dois terços dos membros da Câmara Municipal."
+   ],
+   "p": [
+    "Exclusiva (art. 21): não pode ser delegada. Privativa (art. 22): pode ser delegada por lei complementar.",
+    "Concorrente: a União só edita normas gerais.",
+    "Lei orgânica municipal: 2/3 e dois turnos, com interstício de 10 dias."
+   ],
+   "q": [
+    {
+     "q": "São entes autônomos da Federação brasileira:",
+     "a": [
+      "apenas União e Estados.",
+      "somente a União.",
+      "União, Estados, DF e Municípios.",
+      "União, Estados e territórios."
+     ],
+     "c": 2,
+     "e": "Art. 18: a organização político-administrativa compreende União, Estados, DF e Municípios, todos autônomos."
+    },
+    {
+     "q": "A competência legislativa privativa da União, segundo o art. 22, pode ser delegada aos Estados:",
+     "a": [
+      "por lei complementar, sobre questões específicas.",
+      "por resolução do Senado Federal, desde que aprovada por maioria absoluta dos Senadores.",
+      "por decreto do Presidente da República, a seu critério e sem necessidade de lei.",
+      "nunca, em nenhuma hipótese"
+     ],
+     "c": 0,
+     "e": "O parágrafo único do art. 22 autoriza a delegação por lei complementar."
+    },
+    {
+     "q": "Na competência legislativa concorrente, cabe à União:",
+     "a": [
+      "delegar aos Municípios.",
+      "nada, é dos Estados.",
+      "legislar sobre normas específicas apenas.",
+      "legislar sobre normas gerais."
+     ],
+     "c": 3,
+     "e": "Art. 24, §1º: a União limita-se a normas gerais."
+    },
+    {
+     "q": "A lei orgânica do Município é votada em:",
+     "a": [
+      "dois turnos, por maioria absoluta, com interstício mínimo de trinta dias entre as votações.",
+      "dois turnos, com interstício mínimo de dez dias, e aprovada por dois terços dos membros da Câmara.",
+      "três turnos, por unanimidade dos vereadores presentes na sessão de votação da Câmara.",
+      "um só turno, por maioria simples, após parecer da comissão de constituição e justiça."
+     ],
+     "c": 1,
+     "e": "Art. 29, caput."
+    },
+    {
+     "q": "Compete aos Municípios legislar sobre:",
+     "a": [
+      "trânsito e transporte, em caráter privativo.",
+      "assuntos de interesse local.",
+      "direito civil.",
+      "direito penal."
+     ],
+     "c": 1,
+     "e": "Art. 30, I. Direito penal, civil e trânsito são de competência privativa da União."
+    }
+   ],
+   "q2": [
+    {
+     "q": "A República Federativa do Brasil é formada pela união indissolúvel dos:",
+     "a": [
+      "Estados e Distrito Federal, somente.",
+      "Estados, Territórios e Municípios.",
+      "Estados, Municípios e Distrito Federal.",
+      "Estados e Municípios, somente."
+     ],
+     "c": 2,
+     "e": "CF, art. 1º. A União também é ente federativo autônomo (art. 18)."
+    },
+    {
+     "q": "A competência para legislar sobre direito penal é:",
+     "a": [
+      "comum a todos os entes.",
+      "dos Municípios.",
+      "concorrente entre União e Estados.",
+      "privativa da União."
+     ],
+     "c": 3,
+     "e": "CF, art. 22, I."
+    },
+    {
+     "q": "Compete aos Municípios:",
+     "a": [
+      "legislar sobre assuntos de interesse local.",
+      "legislar sobre direito penal e processual penal local.",
+      "legislar sobre trânsito e transporte em âmbito nacional.",
+      "declarar guerra e celebrar a paz com outros países."
+     ],
+     "c": 0,
+     "e": "CF, art. 30, I."
+    },
+    {
+     "q": "Na competência concorrente (art. 24), cabe à União:",
+     "a": [
+      "apenas executar as normas.",
+      "editar somente normas específicas dos Estados.",
+      "legislar de forma exclusiva e total.",
+      "estabelecer normas gerais."
+     ],
+     "c": 3,
+     "e": "CF, art. 24, §1º."
+    },
+    {
+     "q": "A Lei Orgânica do Município é votada em:",
+     "a": [
+      "dois turnos, por maioria absoluta, com interstício mínimo de trinta dias entre as votações.",
+      "três turnos, por três quintos dos membros, com interstício mínimo de quinze dias entre eles.",
+      "dois turnos, com interstício mínimo de dez dias, e aprovada por dois terços da Câmara Municipal.",
+      "turno único, por maioria simples, após parecer favorável da comissão competente da Câmara."
+     ],
+     "c": 2,
+     "e": "CF, art. 29, caput."
+    }
+   ]
+  },
+  {
+   "t": "Administração Pública e servidores (arts. 37 a 41)",
+   "r": [
+    "Art. 37: legalidade, impessoalidade, moralidade, publicidade e eficiência. Os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos legais e também aos estrangeiros, na forma da lei.",
+    "A investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, ressalvadas as nomeações para cargo em comissão, declarado em lei de livre nomeação e exoneração.",
+    "O prazo de validade do concurso é de até dois anos, prorrogável uma vez por igual período. Durante o prazo improrrogável, o aprovado tem prioridade sobre os novos concursados.",
+    "Cargos em comissão e funções de confiança: os cargos em comissão destinam-se apenas às atribuições de direção, chefia e assessoramento.",
+    "O direito de greve será exercido nos termos e limites definidos em lei específica. É garantido o direito à livre associação sindical.",
+    "Acumulação remunerada de cargos públicos: vedada, exceto, havendo compatibilidade de horários, dois cargos de professor; um cargo de professor com outro de qualquer natureza (redação da EC 138/2025, que substituiu a exigência de outro cargo técnico ou científico); dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas.",
+    "Estabilidade (art. 41): após três anos de efetivo exercício, para o servidor nomeado em virtude de concurso público, e mediante avaliação especial de desempenho. Perde o cargo por sentença judicial transitada em julgado, processo administrativo com ampla defesa ou avaliação periódica de desempenho.",
+    "Responsabilidade civil (art. 37, §6º): pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos respondem pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa."
+   ],
+   "p": [
+    "Estabilidade: 3 anos de efetivo exercício. Estágio probatório não é o mesmo que a estabilidade.",
+    "A responsabilidade do Estado é objetiva; a do agente, perante o Estado, é subjetiva (dolo ou culpa).",
+    "Concurso: 2 anos, prorrogável uma vez por igual período.",
+    "Professor: desde a EC 138/2025, pode acumular com outro cargo de qualquer natureza, havendo compatibilidade de horários."
+   ],
+   "q": [
+    {
+     "q": "O prazo de validade do concurso público é de até:",
+     "a": [
+      "6 meses, prorrogável sem limite, enquanto houver candidatos aprovados na lista de espera.",
+      "2 anos, prorrogável uma vez por igual período.",
+      "4 anos, improrrogável",
+      "1 ano, prorrogável por mais 2 anos, a critério exclusivo da autoridade que o realizou."
+     ],
+     "c": 1,
+     "e": "Art. 37, III."
+    },
+    {
+     "q": "A responsabilidade civil do Estado pelos danos que seus agentes, nessa qualidade, causarem a terceiros é:",
+     "a": [
+      "objetiva, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa.",
+      "subjetiva, dependendo da comprovação de culpa do agente, que deve ser demonstrada pela vítima.",
+      "sempre solidária com o particular, sem direito de regresso contra o agente causador do dano.",
+      "inexistente, pois o Estado não responde por atos praticados por seus agentes públicos."
+     ],
+     "c": 0,
+     "e": "Art. 37, §6º."
+    },
+    {
+     "q": "A estabilidade do servidor público é adquirida após:",
+     "a": [
+      "2 anos de efetivo exercício, sem avaliação de desempenho",
+      "5 anos de efetivo exercício, com aprovação em curso de formação promovido pela escola de governo.",
+      "3 anos de efetivo exercício, com avaliação especial de desempenho.",
+      "1 ano de efetivo exercício, sem necessidade de avaliação de desempenho ou de outro requisito."
+     ],
+     "c": 2,
+     "e": "Art. 41, caput e §4º."
+    },
+    {
+     "q": "É permitida a acumulação remunerada de cargos públicos, havendo compatibilidade de horários, no caso de:",
+     "a": [
+      "dois cargos de natureza administrativa.",
+      "dois cargos de guarda municipal.",
+      "um cargo de juiz com um de promotor.",
+      "dois cargos de professor."
+     ],
+     "c": 3,
+     "e": "Art. 37, XVI, a."
+    },
+    {
+     "q": "Os cargos em comissão destinam-se:",
+     "a": [
+      "apenas às atribuições de direção, chefia e assessoramento.",
+      "qualquer atividade técnica ou operacional",
+      "à substituição do concurso público nas contratações de interesse da Administração Pública.",
+      "funções de carreira típica de Estado"
+     ],
+     "c": 0,
+     "e": "Art. 37, V."
+    }
+   ],
+   "q2": [
+    {
+     "q": "O prazo de validade do concurso público é de até dois anos, prorrogável:",
+     "a": [
+      "uma vez, por um ano.",
+      "uma vez, por igual período.",
+      "duas vezes, por igual período.",
+      "indefinidamente."
+     ],
+     "c": 1,
+     "e": "CF, art. 37, III."
+    },
+    {
+     "q": "Segundo a Constituição, o servidor nomeado para cargo de provimento efetivo em virtude de concurso adquire estabilidade após:",
+     "a": [
+      "dois anos de efetivo exercício.",
+      "cinco anos de efetivo exercício.",
+      "três anos de efetivo exercício.",
+      "um ano de efetivo exercício."
+     ],
+     "c": 2,
+     "e": "CF, art. 41, caput, com a EC 19/98."
+    },
+    {
+     "q": "A remuneração dos agentes públicos tem como teto o subsídio mensal dos:",
+     "a": [
+      "Ministros do Supremo Tribunal Federal.",
+      "Governadores de Estado, no âmbito dos Poderes Executivos dos Estados e do Distrito Federal.",
+      "Deputados federais",
+      "Ministros de Estado, auxiliares diretos do Presidente da República no Poder Executivo."
+     ],
+     "c": 0,
+     "e": "CF, art. 37, XI."
+    },
+    {
+     "q": "A responsabilidade civil do Estado por danos que seus agentes causarem a terceiros é:",
+     "a": [
+      "sempre solidária com o agente",
+      "inexistente se o agente agiu sem dolo, pois a culpa não gera responsabilidade do Estado.",
+      "subjetiva, em todos os casos",
+      "objetiva, com direito de regresso contra o responsável em caso de dolo ou culpa."
+     ],
+     "c": 3,
+     "e": "CF, art. 37, §6º."
+    },
+    {
+     "q": "Após a EC 138/2025, a Constituição permite acumular o cargo de professor com:",
+     "a": [
+      "somente outro cargo de professor, desde que haja compatibilidade de horários entre ambos.",
+      "outro cargo de qualquer natureza, havendo compatibilidade de horários.",
+      "apenas cargo técnico ou científico",
+      "nenhum outro cargo, emprego ou função pública"
+     ],
+     "c": 1,
+     "e": "Art. 37, XVI, a e b, na redação dada pela EC 138/2025."
+    }
+   ]
+  },
+  {
+   "t": "Organização dos Poderes e funções essenciais à Justiça",
+   "r": [
+    "Poderes da União: Legislativo, Executivo e Judiciário, independentes e harmônicos entre si.",
+    "Congresso Nacional: Câmara dos Deputados (representantes do povo) e Senado Federal (representantes dos Estados e do DF). Mandato do Deputado: 4 anos. Do Senador: 8 anos. Cada Estado elege três Senadores.",
+    "O Presidente da República é eleito para mandato de quatro anos, com posse em 5 de janeiro do ano seguinte, e é permitida uma reeleição para o período subsequente.",
+    "Crimes de responsabilidade do Presidente são julgados pelo Senado Federal (infrações penais comuns, pelo STF).",
+    "STF: 11 Ministros, com idade entre 35 e 70 anos, notável saber jurídico e reputação ilibada, nomeados pelo Presidente após aprovação pela maioria absoluta do Senado.",
+    "Funções essenciais à Justiça: Ministério Público (unidade, indivisibilidade e independência funcional), Advocacia Pública, Advocacia e Defensoria Pública.",
+    "Mandado de segurança, ação popular, ação civil pública: o Ministério Público é legitimado para ação civil pública."
+   ],
+   "p": [
+    "Senador: 8 anos; Deputado: 4 anos. Senado se renova de 4 em 4 anos, por 1/3 e 2/3.",
+    "Presidente: crimes comuns são julgados pelo STF; crimes de responsabilidade, pelo Senado.",
+    "Princípios do MP: unidade, indivisibilidade e independência funcional."
+   ],
+   "q": [
+    {
+     "q": "O mandato de Senador é de:",
+     "a": [
+      "6 anos.",
+      "10 anos.",
+      "8 anos.",
+      "4 anos."
+     ],
+     "c": 2,
+     "e": "Art. 46, §1º."
+    },
+    {
+     "q": "Os crimes de responsabilidade do Presidente da República são julgados:",
+     "a": [
+      "pelo STJ.",
+      "pelo STF.",
+      "pela Câmara dos Deputados.",
+      "pelo Senado Federal."
+     ],
+     "c": 3,
+     "e": "Art. 52, I. A Câmara autoriza a instauração do processo."
+    },
+    {
+     "q": "Os Ministros do STF são nomeados pelo:",
+     "a": [
+      "Congresso Nacional",
+      "Presidente da República, após aprovação da maioria absoluta do Senado Federal.",
+      "Conselho Nacional de Justiça, dentre magistrados de carreira indicados pelos tribunais.",
+      "próprio Supremo Tribunal Federal, por votação da maioria dos Ministros em atividade."
+     ],
+     "c": 1,
+     "e": "Art. 101, parágrafo único."
+    },
+    {
+     "q": "São princípios institucionais do Ministério Público:",
+     "a": [
+      "unidade, indivisibilidade e independência funcional.",
+      "oralidade, informalidade, economia processual e celeridade.",
+      "hierarquia, disciplina e subordinação funcional estrita.",
+      "legalidade, moralidade, impessoalidade e eficiência."
+     ],
+     "c": 0,
+     "e": "Art. 127, §1º."
+    },
+    {
+     "q": "É permitida, para o Presidente da República, a reeleição:",
+     "a": [
+      "somente em caso de guerra ou de calamidade pública.",
+      "ilimitada, enquanto o Presidente tiver aprovação popular.",
+      "para um único período subsequente.",
+      "apenas após um intervalo de 8 anos fora do cargo."
+     ],
+     "c": 2,
+     "e": "Art. 14, §5º."
+    }
+   ],
+   "q2": [
+    {
+     "q": "Os Poderes da União, independentes e harmônicos entre si, são:",
+     "a": [
+      "o Legislativo, o Executivo e o Judiciário.",
+      "o Executivo, o Judiciário e o Ministério Público.",
+      "o Executivo, o Legislativo e o Moderador.",
+      "o Legislativo, o Judiciário e a Defensoria."
+     ],
+     "c": 0,
+     "e": "CF, art. 2º."
+    },
+    {
+     "q": "Cada Estado e o Distrito Federal elegem, para o Senado, quantos Senadores?",
+     "a": [
+      "Dois, com mandato de oito anos.",
+      "Três, com mandato de oito anos.",
+      "Quatro, com mandato de seis anos.",
+      "Três, com mandato de quatro anos."
+     ],
+     "c": 1,
+     "e": "CF, art. 46."
+    },
+    {
+     "q": "A medida provisória perde a eficácia se não for convertida em lei no prazo de:",
+     "a": [
+      "cento e vinte dias, contados da edição e sem possibilidade de prorrogação alguma.",
+      "noventa dias, prorrogável uma vez por igual período, conforme o regimento do Congresso.",
+      "trinta dias, improrrogável",
+      "sessenta dias, prorrogável uma vez por igual período."
+     ],
+     "c": 3,
+     "e": "CF, art. 62, §3º."
+    },
+    {
+     "q": "O Procurador-Geral da República é nomeado pelo Presidente, após aprovação do Senado por maioria absoluta, para mandato de:",
+     "a": [
+      "dois anos, vedada a recondução.",
+      "oito anos.",
+      "quatro anos, vedada a recondução.",
+      "dois anos, permitida a recondução."
+     ],
+     "c": 3,
+     "e": "CF, art. 128, §1º."
+    },
+    {
+     "q": "A Constituição define o Ministério Público como instituição permanente, essencial à função jurisdicional do Estado, com princípios institucionais de:",
+     "a": [
+      "unidade, indivisibilidade e independência funcional.",
+      "hierarquia, disciplina e subordinação",
+      "anualidade, universalidade, unidade e exclusividade orçamentárias.",
+      "legalidade, moralidade"
+     ],
+     "c": 0,
+     "e": "CF, arts. 127 e 128."
+    }
+   ]
+  },
+  {
+   "t": "Segurança pública (art. 144, com a EC 142/2026) e defesa do Estado",
+   "r": [
+    "Art. 144: a segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio, em regime de cooperação federativa, com atuação integrada e descentralizada dos órgãos (redação da EC 142/2026, de 3/12/2026).",
+    "Órgãos do art. 144, após a EC 142/2026: polícia federal, polícia rodoviária federal, polícias civis, polícias militares e corpos de bombeiros militares, polícias penais federal, estaduais e distrital e polícias municipais (inciso VII, incluído). O inciso III, da polícia ferroviária federal, foi revogado, e o art. 3º da emenda transfere para a PRF os profissionais da segurança pública ferroviária da Portaria 76/2012 do Ministério da Justiça, com direito de opção.",
+    "Polícia federal: apura infrações penais contra a ordem política e social ou em detrimento de bens, serviços e interesses da União, e agora também as de repercussão interestadual ou internacional que exijam repressão uniforme, como as de organizações criminosas e milícias privadas; reprime o tráfico de entorpecentes, o contrabando e o descaminho; exerce as funções de polícia marítima, aeroportuária e de fronteiras; exerce, com exclusividade, as funções de polícia judiciária da União.",
+    "Polícia rodoviária federal: policiamento ostensivo de rodovias, ferrovias e hidrovias federais (EC 142/2026). Seu emprego pode ser autorizado pela União para proteger bens federais, apoiar órgãos estaduais e distritais a pedido dos governadores e atuar em calamidade ou desastre (§2º-A).",
+    "Polícias civis: dirigidas por delegados de polícia de carreira, incumbem-lhes as funções de polícia judiciária e a apuração de infrações penais, exceto as militares. Polícias militares: polícia ostensiva e preservação da ordem pública. Corpos de bombeiros militares: defesa civil, além das atribuições definidas em lei. PMs, CBMs, polícias civis e polícias penais estaduais e distrital subordinam-se aos governadores (§6º).",
+    "Polícias penais (§5º-A): de natureza civil, cabem-lhes a custódia, a ordem, a disciplina e a segurança dos estabelecimentos penais. A EC 142 acrescentou o §5º-B, sobre a segurança e a gestão das unidades socioeducativas estaduais e distritais.",
+    "Guardas municipais (§8º): os Municípios poderão constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei. A Lei 13.022/2014 as define como instituições civis. O STF (Tema 656) admite que atuem em segurança urbana, inclusive policiamento ostensivo e comunitário, respeitadas as atribuições dos demais órgãos e excluída a polícia judiciária.",
+    "Polícias municipais (§8º-A, novo): os Municípios podem criar polícias municipais de natureza civil, organizadas em carreira, para policiamento ostensivo e comunitário, desde que haja acreditação periódica pelo conselho estadual de segurança, capacidade financeira com receita própria, cumprimento da legislação da guarda municipal, formação com parâmetros nacionais, pactuação prévia e não coexistência de órgão municipal com atribuições sobrepostas. O quadro será preenchido por concurso e pela transformação dos cargos das guardas que já atendam a esses requisitos (art. 2º da EC 142). Guardas e polícias municipais ficam sujeitas ao controle externo do Ministério Público (§8º-B).",
+    "Controle e cooperação: corregedorias com autonomia apuram a responsabilidade funcional (§13); União, Estados, DF e Municípios com guardas ou polícias municipais instituem ouvidorias autônomas (§14); são competências comuns de todos os órgãos o registro de infrações de menor potencial ofensivo ao Judiciário, a condução de presos em flagrante ou por mandado e a condução de quem descumprir medida cautelar (§15). O art. 144-A institui o Sistema Único de Segurança Pública (SUSP) e o art. 144-B, o Sistema de Políticas Penais.",
+    "Defesa do Estado: o estado de defesa (art. 136) é decretado pelo Presidente, para preservar ou restabelecer a ordem pública ou a paz social, por prazo máximo de 30 dias, prorrogável uma vez por igual período. O estado de sítio (art. 137) exige prévia autorização do Congresso Nacional, por maioria absoluta."
+   ],
+   "p": [
+    "Polícia municipal não nasce automaticamente: exige os requisitos do §8º-A. A guarda municipal continua existindo, e a simples troca de nome, sem esses requisitos, é questionável.",
+    "Polícia judiciária da União: exclusiva da Polícia Federal. Guarda municipal não faz polícia judiciária.",
+    "A polícia ferroviária federal saiu do art. 144; a PRF passou a policiar também ferrovias e hidrovias federais.",
+    "Estado de defesa: até 30 dias, prorrogável uma vez. Estado de sítio: prévia autorização do Congresso."
+   ],
+   "q": [
+    {
+     "q": "Segundo o art. 144, §8º, da CF, os Municípios poderão constituir guardas municipais destinadas à:",
+     "a": [
+      "investigação de crimes comuns e apuração de infrações penais",
+      "polícia judiciária municipal, com atribuição de apurar infrações penais de competência do Município.",
+      "proteção de seus bens, serviços e instalações, conforme dispuser a lei.",
+      "substituição da polícia militar no policiamento ostensivo e na preservação da ordem pública."
+     ],
+     "c": 2,
+     "e": "É a redação do §8º. A polícia municipal, com policiamento ostensivo e comunitário, é figura nova, do §8º-A."
+    },
+    {
+     "q": "Cabe à polícia militar:",
+     "a": [
+      "a polícia judiciária da União e a apuração de infrações penais de competência federal.",
+      "a polícia ostensiva e a preservação da ordem pública.",
+      "o policiamento de fronteiras e a repressão a crimes contra a União nas divisas nacionais.",
+      "apenas a defesa civil"
+     ],
+     "c": 1,
+     "e": "Art. 144, §5º."
+    },
+    {
+     "q": "As polícias civis são dirigidas por:",
+     "a": [
+      "oficiais da Polícia Militar",
+      "delegados de polícia de carreira.",
+      "promotores de justiça designados pelo Procurador-Geral de Justiça de cada Estado.",
+      "Prefeitos dos Municípios onde estiverem sediadas as respectivas unidades de polícia civil."
+     ],
+     "c": 1,
+     "e": "Art. 144, §4º."
+    },
+    {
+     "q": "A polícia judiciária da União é exercida, com exclusividade, pela:",
+     "a": [
+      "Polícia Civil.",
+      "Força Nacional.",
+      "Polícia Rodoviária Federal.",
+      "Polícia Federal."
+     ],
+     "c": 3,
+     "e": "Art. 144, §1º, IV."
+    },
+    {
+     "q": "Com a EC 142/2026, as guardas e as polícias municipais ficam sujeitas ao controle externo do:",
+     "a": [
+      "Ministério da Defesa.",
+      "Conselho Tutelar.",
+      "Ministério Público.",
+      "Tribunal de Contas do Município."
+     ],
+     "c": 2,
+     "e": "Art. 144, §8º-B."
+    }
+   ],
+   "q2": [
+    {
+     "q": "Segundo o art. 144, a segurança pública é dever do Estado, direito e responsabilidade de:",
+     "a": [
+      "todos.",
+      "apenas dos Municípios.",
+      "apenas da União.",
+      "apenas dos policiais."
+     ],
+     "c": 0,
+     "e": "CF, art. 144, caput."
+    },
+    {
+     "q": "Após a EC 142/2026, a Polícia Rodoviária Federal faz o policiamento ostensivo de:",
+     "a": [
+      "apenas rodovias federais, vedadas as demais vias.",
+      "rodovias estaduais e municipais, em todo o território.",
+      "rodovias, ferrovias e hidrovias federais.",
+      "somente fronteiras"
+     ],
+     "c": 2,
+     "e": "Art. 144, com a redação da EC 142/2026."
+    },
+    {
+     "q": "A EC 142/2026 revogou o inciso do art. 144 relativo à:",
+     "a": [
+      "polícia civil.",
+      "polícia rodoviária federal.",
+      "polícia penal.",
+      "polícia ferroviária federal."
+     ],
+     "c": 3,
+     "e": "O inciso III foi revogado."
+    },
+    {
+     "q": "Segundo a CF, as polícias civis são dirigidas por:",
+     "a": [
+      "delegados de polícia de carreira.",
+      "juízes de direito.",
+      "membros do Ministério Público.",
+      "oficiais da polícia militar."
+     ],
+     "c": 0,
+     "e": "CF, art. 144, §4º."
+    },
+    {
+     "q": "O estado de defesa pode ser decretado pelo Presidente da República por prazo máximo de:",
+     "a": [
+      "noventa dias",
+      "trinta dias, prorrogável uma vez por igual período.",
+      "sessenta dias, prorrogável indefinidamente pelo Presidente.",
+      "quinze dias, improrrogável"
+     ],
+     "c": 1,
+     "e": "CF, art. 136, §2º."
+    }
+   ]
+  },
+  {
+   "t": "Princípios fundamentais (arts. 1º a 4º)",
+   "r": [
+    "Art. 1º: a República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito. Fundamentos: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político. Todo o poder emana do povo, que o exerce por representantes eleitos ou diretamente.",
+    "Art. 2º: são Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo e o Judiciário.",
+    "Art. 3º, objetivos fundamentais: construir uma sociedade livre, justa e solidária; garantir o desenvolvimento nacional; erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais; promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação.",
+    "Art. 4º, relações internacionais: independência nacional; prevalência dos direitos humanos; autodeterminação dos povos; não intervenção; igualdade entre os Estados; defesa da paz; solução pacífica dos conflitos; repúdio ao terrorismo e ao racismo; cooperação entre os povos para o progresso da humanidade; concessão de asilo político. O parágrafo único busca a integração econômica, política, social e cultural dos povos da América Latina."
+   ],
+   "p": [
+    "Fundamento (art. 1º) não se confunde com objetivo (art. 3º): “construir uma sociedade livre, justa e solidária” é objetivo; “dignidade da pessoa humana” é fundamento.",
+    "O art. 4º manda repudiar o terrorismo e o racismo, e conceder asilo político.",
+    "A federação brasileira é formada por União, Estados, Distrito Federal e Municípios, e é indissolúvel."
+   ],
+   "q": [
+    {
+     "q": "São fundamentos da República Federativa do Brasil, segundo o art. 1º:",
+     "a": [
+      "legalidade, impessoalidade, moralidade, publicidade e eficiência, princípios que regem a Administração Pública direta e indireta.",
+      "independência nacional, prevalência dos direitos humanos, autodeterminação dos povos, não intervenção e igualdade entre os Estados.",
+      "erradicar a pobreza e a marginalização, garantir o desenvolvimento nacional e promover o bem de todos, sem preconceitos.",
+      "soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político."
+     ],
+     "c": 3,
+     "e": "CF, art. 1º, I a V."
+    },
+    {
+     "q": "“Construir uma sociedade livre, justa e solidária” é:",
+     "a": [
+      "objetivo fundamental da República (art. 3º).",
+      "princípio das relações internacionais (art. 4º).",
+      "fundamento da República (art. 1º).",
+      "direito individual (art. 5º)."
+     ],
+     "c": 0,
+     "e": "CF, art. 3º, I."
+    },
+    {
+     "q": "Entre os princípios das relações internacionais, o art. 4º inclui:",
+     "a": [
+      "a defesa do armamento nuclear.",
+      "a supremacia do Poder Executivo.",
+      "o repúdio ao terrorismo e ao racismo.",
+      "a intervenção em países vizinhos."
+     ],
+     "c": 2,
+     "e": "CF, art. 4º, VIII."
+    },
+    {
+     "q": "Segundo o parágrafo único do art. 1º, todo o poder emana:",
+     "a": [
+      "do Congresso Nacional",
+      "do povo, que o exerce por representantes eleitos ou diretamente.",
+      "do Presidente da República, que o exerce diretamente ou por meio de seus Ministros de Estado.",
+      "do Poder Judiciário"
+     ],
+     "c": 1,
+     "e": "CF, art. 1º, parágrafo único."
+    },
+    {
+     "q": "A concessão de asilo político é:",
+     "a": [
+      "competência exclusiva dos Estados, prevista no art. 25 da CF.",
+      "fundamento da República Federativa, previsto no art. 1º da CF.",
+      "princípio das relações internacionais do Brasil (art. 4º, X).",
+      "objetivo fundamental da República, previsto no art. 3º da CF."
+     ],
+     "c": 2,
+     "e": "CF, art. 4º, X."
+    }
+   ],
+   "q2": [
+    {
+     "q": "O pluralismo político é:",
+     "a": [
+      "fundamento da República Federativa do Brasil.",
+      "princípio das relações internacionais, previsto no art. 4º.",
+      "direito social",
+      "objetivo fundamental da República, previsto no art. 3º."
+     ],
+     "c": 0,
+     "e": "CF, art. 1º, V."
+    },
+    {
+     "q": "Entre os objetivos fundamentais da República está:",
+     "a": [
+      "o pluralismo político, assegurado a todos os partidos e correntes de pensamento do país.",
+      "a defesa da paz e a solução pacífica dos conflitos, nas relações com outros Estados.",
+      "a soberania nacional, exercida pelo Estado brasileiro sobre seu território e sua população.",
+      "erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais."
+     ],
+     "c": 3,
+     "e": "CF, art. 3º, III."
+    },
+    {
+     "q": "A defesa da paz e a solução pacífica dos conflitos são:",
+     "a": [
+      "direitos sociais, previstos no art. 6º da Constituição Federal em favor dos trabalhadores.",
+      "princípios das relações internacionais.",
+      "fundamentos da República",
+      "objetivos fundamentais da República, previstos no art. 3º da Constituição Federal de 1988."
+     ],
+     "c": 1,
+     "e": "CF, art. 4º, VI e VII."
+    },
+    {
+     "q": "São Poderes da União, independentes e harmônicos:",
+     "a": [
+      "Executivo, Judiciário e Tribunal de Contas.",
+      "Legislativo, Executivo e Judiciário.",
+      "Legislativo, Judiciário e Defensoria.",
+      "Legislativo, Executivo e Ministério Público."
+     ],
+     "c": 1,
+     "e": "CF, art. 2º."
+    },
+    {
+     "q": "Segundo o art. 4º, parágrafo único, o Brasil buscará a integração econômica, política, social e cultural dos povos:",
+     "a": [
+      "dos países lusófonos apenas.",
+      "do Mercosul apenas.",
+      "da Europa.",
+      "da América Latina."
+     ],
+     "c": 3,
+     "e": "CF, art. 4º, parágrafo único."
+    }
+   ]
+  },
+  {
+   "t": "Complementos do edital: direitos sociais coletivos (arts. 8º a 11), eleições (arts. 15 e 16) e Municípios (art. 31)",
+   "r": [
+    "Art. 8º (liberdade sindical): é livre a associação profissional ou sindical. A lei não pode exigir autorização do Estado para a fundação de sindicato, ressalvado o registro no órgão competente, vedadas ao poder público a interferência e a intervenção. É vedada a criação de mais de uma organização sindical, em qualquer grau, na mesma base territorial (unicidade sindical), que não pode ser inferior à área de um Município. Ninguém será obrigado a filiar-se ou a manter-se filiado a sindicato.",
+    "Art. 8º, VIII: é vedada a dispensa do empregado sindicalizado a partir do registro da candidatura a cargo de direção ou representação sindical e, se eleito, ainda que suplente, até um ano após o final do mandato, salvo falta grave.",
+    "Art. 9º: é assegurado o direito de greve, competindo aos trabalhadores decidir sobre a oportunidade de exercê-lo e sobre os interesses que devam por meio dele defender. A lei define os serviços ou atividades essenciais e dispõe sobre o atendimento das necessidades inadiáveis da comunidade. Os abusos cometidos sujeitam os responsáveis às penas da lei.",
+    "Art. 10: é assegurada a participação dos trabalhadores e empregadores nos colegiados dos órgãos públicos em que seus interesses profissionais ou previdenciários sejam objeto de discussão e deliberação. Art. 11: nas empresas de mais de duzentos empregados, é assegurada a eleição de um representante destes, com a finalidade exclusiva de promover-lhes o entendimento direto com os empregadores.",
+    "Art. 15: é vedada a cassação de direitos políticos; a perda ou suspensão só ocorre nos casos previstos. Art. 16: a lei que alterar o processo eleitoral entra em vigor na data de sua publicação, não se aplicando à eleição que ocorra até um ano da data de sua vigência (anualidade eleitoral).",
+    "Art. 31: a fiscalização do Município é exercida pelo Poder Legislativo municipal, mediante controle externo, e pelos sistemas de controle interno do Poder Executivo. O controle externo é exercido com o auxílio dos Tribunais de Contas. O parecer prévio sobre as contas do Prefeito só deixa de prevalecer por decisão de dois terços dos membros da Câmara. As contas ficam, durante sessenta dias, anualmente, à disposição de qualquer contribuinte, para exame e apreciação. É vedada a criação de Tribunais, Conselhos ou órgãos de Contas Municipais."
+   ],
+   "p": [
+    "Sindicato não precisa de autorização do Estado, mas precisa de registro; e só pode existir um por base territorial.",
+    "Quem decide a oportunidade da greve são os trabalhadores; a lei define os serviços essenciais.",
+    "O parecer do Tribunal de Contas sobre as contas do Prefeito só é afastado por dois terços da Câmara.",
+    "Anualidade eleitoral: a lei que altera o processo eleitoral vale desde a publicação, mas não para eleição que ocorra em até um ano."
+   ],
+   "q": [
+    {
+     "q": "Segundo o art. 8º, a criação de sindicato:",
+     "a": [
+      "não exige autorização do Estado, ressalvado o registro no órgão competente.",
+      "depende de lei municipal que autorize a base territorial e a categoria profissional a representar.",
+      "depende de autorização do Ministério do Trabalho, que verifica os requisitos de constituição.",
+      "é proibida para servidores públicos civis"
+     ],
+     "c": 0,
+     "e": "CF, art. 8º, I."
+    },
+    {
+     "q": "Na mesma base territorial, a Constituição veda a criação de:",
+     "a": [
+      "sindicato com menos de cem filiados, por não alcançar o quórum mínimo de representatividade.",
+      "sindicato de servidores públicos",
+      "mais de uma organização sindical, em qualquer grau.",
+      "qualquer sindicato, vedada a existência de entidades representativas de categorias profissionais."
+     ],
+     "c": 2,
+     "e": "CF, art. 8º, II (unicidade sindical)."
+    },
+    {
+     "q": "A quem compete decidir sobre a oportunidade de exercer o direito de greve?",
+     "a": [
+      "Ao Ministério Público.",
+      "Ao Poder Executivo.",
+      "Aos trabalhadores.",
+      "Ao juiz do trabalho."
+     ],
+     "c": 2,
+     "e": "CF, art. 9º."
+    },
+    {
+     "q": "Nas empresas com mais de duzentos empregados, é assegurada a eleição de um representante dos trabalhadores para:",
+     "a": [
+      "promover o entendimento direto com os empregadores.",
+      "fiscalizar o Ministério do Trabalho no cumprimento das normas de proteção ao trabalhador.",
+      "substituir o sindicato da categoria nas negociações e nos processos judiciais coletivos.",
+      "negociar convenção coletiva sozinho"
+     ],
+     "c": 0,
+     "e": "CF, art. 11."
+    },
+    {
+     "q": "Segundo o art. 16, a lei que altera o processo eleitoral:",
+     "a": [
+      "vale imediatamente para qualquer eleição, inclusive as que ocorram no mesmo ano de sua publicação.",
+      "só vale após dois anos de sua publicação, sendo aplicada às eleições posteriores a esse prazo.",
+      "depende de plebiscito nacional, convocado pelo Congresso para ratificar a alteração aprovada.",
+      "entra em vigor na publicação, mas não se aplica à eleição que ocorra até um ano da data de sua vigência."
+     ],
+     "c": 3,
+     "e": "CF, art. 16 (anualidade eleitoral)."
+    }
+   ],
+   "q2": [
+    {
+     "q": "Segundo o art. 8º, ninguém será obrigado a:",
+     "a": [
+      "pagar tributos instituídos por lei, quando incidirem sobre a renda ou o patrimônio pessoal.",
+      "filiar-se ou manter-se filiado a sindicato.",
+      "votar nas eleições",
+      "registrar sindicato em órgão competente, para fins de aquisição de personalidade jurídica."
+     ],
+     "c": 1,
+     "e": "CF, art. 8º, V."
+    },
+    {
+     "q": "O empregado sindicalizado eleito dirigente sindical, ainda que suplente, não pode ser dispensado até:",
+     "a": [
+      "o fim do contrato de trabalho",
+      "seis meses após o final do mandato, mesmo que tenha praticado falta grave durante a gestão.",
+      "três anos após o final do mandato, salvo quando houver extinção do estabelecimento.",
+      "um ano após o final do mandato, salvo falta grave."
+     ],
+     "c": 3,
+     "e": "CF, art. 8º, VIII."
+    },
+    {
+     "q": "A lei que define os serviços ou atividades essenciais, no direito de greve, é:",
+     "a": [
+      "o regimento do sindicato, que define as categorias profissionais autorizadas a paralisar.",
+      "a decisão do empregador, que designa as atividades essenciais para fins de continuidade.",
+      "a lei, que também dispõe sobre o atendimento das necessidades inadiáveis da comunidade.",
+      "o decreto do Prefeito, que fixa as atividades essenciais aplicáveis a cada Município."
+     ],
+     "c": 2,
+     "e": "CF, art. 9º, §1º."
+    },
+    {
+     "q": "O parecer prévio do Tribunal de Contas sobre as contas do Prefeito só deixa de prevalecer por decisão de:",
+     "a": [
+      "metade mais um dos vereadores",
+      "dois terços dos membros da Câmara Municipal.",
+      "maioria simples da Câmara Municipal",
+      "decisão do Prefeito, após o recebimento das razões apresentadas pela Mesa da Câmara."
+     ],
+     "c": 1,
+     "e": "CF, art. 31, §2º."
+    },
+    {
+     "q": "As contas do Município ficam anualmente à disposição de qualquer contribuinte, para exame e apreciação, durante:",
+     "a": [
+      "sessenta dias.",
+      "dez dias.",
+      "noventa dias.",
+      "trinta dias."
+     ],
+     "c": 0,
+     "e": "CF, art. 31, §3º."
+    }
+   ]
+  },
+  {
+   "t": "Nacionalidade e símbolos (arts. 12 e 13)",
+   "r": [
+    "Brasileiros natos (art. 12, I): os nascidos na República Federativa do Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país; os nascidos no estrangeiro, de pai brasileiro ou mãe brasileira, desde que qualquer deles esteja a serviço da República Federativa do Brasil; e os nascidos no estrangeiro de pai brasileiro ou de mãe brasileira, desde que sejam registrados em repartição brasileira competente ou venham a residir no Brasil e optem, em qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira.",
+    "Brasileiros naturalizados (art. 12, II): na forma da lei, os que adquiram a nacionalidade brasileira, exigidas aos originários de países de língua portuguesa apenas residência por 1 ano ininterrupto e idoneidade moral; e os estrangeiros de qualquer nacionalidade, residentes na República Federativa do Brasil há mais de 15 anos ininterruptos e sem condenação penal, desde que requeiram a nacionalidade brasileira.",
+    "Art. 12, §1º: aos portugueses com residência permanente no País, se houver reciprocidade em favor de brasileiros, serão atribuídos os direitos inerentes ao brasileiro, salvo os casos previstos na Constituição. §2º: a lei não poderá estabelecer distinção entre brasileiros natos e naturalizados, salvo nos casos previstos na Constituição.",
+    "Art. 12, §3º: são privativos de brasileiro nato os cargos de Presidente e Vice-Presidente da República; Presidente da Câmara dos Deputados; Presidente do Senado Federal; Ministro do Supremo Tribunal Federal; da carreira diplomática; de oficial das Forças Armadas; e de Ministro de Estado da Defesa.",
+    "Art. 12, §4º: será declarada a perda da nacionalidade do brasileiro que: I – tiver cancelada sua naturalização, por sentença judicial, em virtude de fraude relacionada ao processo de naturalização ou de atentado contra a ordem constitucional e o Estado Democrático; II – fizer pedido expresso de perda da nacionalidade brasileira perante autoridade brasileira competente, ressalvadas situações que acarretem apatridia (redação da EC 131/2023). Adquirir outra nacionalidade, por si só, não faz mais perder a nacionalidade brasileira. Art. 13: a língua portuguesa é o idioma oficial da República Federativa do Brasil. São símbolos da República a bandeira, o hino, as armas e o selo nacionais; Estados, DF e Municípios poderão ter símbolos próprios."
+   ],
+   "p": [
+    "Cargos privativos de brasileiro nato: Presidente e Vice, Presidentes da Câmara e do Senado, Ministro do STF, carreira diplomática, oficial das Forças Armadas e Ministro da Defesa.",
+    "Naturalização ordinária: 1 ano de residência para originários de língua portuguesa; mais de 15 anos para os demais, sem condenação penal.",
+    "Idioma oficial: português; símbolos nacionais: bandeira, hino, armas e selo.",
+    "Perda da nacionalidade (EC 131/2023): só por cancelamento da naturalização por sentença judicial (fraude ou atentado à ordem constitucional) ou por pedido expresso, sem causar apatridia."
+   ],
+   "q": [
+    {
+     "q": "São privativos de brasileiro nato, entre outros, os cargos de:",
+     "a": [
+      "Ministro do TCU e Prefeito de capital.",
+      "Governador de Estado e Vice-Governador, em geral.",
+      "Prefeito e Vereador, em qualquer Município do País.",
+      "Presidente da Câmara dos Deputados e Ministro do STF."
+     ],
+     "c": 3,
+     "e": "Art. 12, §3º."
+    },
+    {
+     "q": "Para os originários de países de língua portuguesa, a naturalização exige apenas:",
+     "a": [
+      "residência por 5 anos",
+      "residência por 15 anos ininterruptos e ausência de condenação penal em qualquer país.",
+      "residência por 1 ano ininterrupto e idoneidade moral.",
+      "aprovação em prova de língua portuguesa e comprovação de renda mínima para sua manutenção."
+     ],
+     "c": 2,
+     "e": "Art. 12, II, a."
+    },
+    {
+     "q": "Os estrangeiros de qualquer nacionalidade podem requerer a naturalização após residência ininterrupta no Brasil há mais de:",
+     "a": [
+      "5 anos de residência ininterrupta e comprovação de domínio da língua portuguesa.",
+      "15 anos e sem condenação penal.",
+      "10 anos de residência ininterrupta, sem necessidade de ausência de condenação criminal.",
+      "20 anos de residência ininterrupta, sem condenação penal e com renda própria comprovada."
+     ],
+     "c": 1,
+     "e": "Art. 12, II, b."
+    },
+    {
+     "q": "A língua portuguesa é, segundo o art. 13 da Constituição:",
+     "a": [
+      "o idioma oficial da República Federativa do Brasil.",
+      "facultativa nos atos oficiais, que podem usar qualquer língua.",
+      "apenas a língua nacional informal",
+      "uma das línguas oficiais"
+     ],
+     "c": 0,
+     "e": "Art. 13."
+    },
+    {
+     "q": "Perderá a nacionalidade o brasileiro que:",
+     "a": [
+      "casar com estrangeiro, quando houver mudança de domicílio para o país de origem do cônjuge e naturalização lá obtida.",
+      "residir fora do País por mais de 5 anos consecutivos, ainda que a ausência decorra de estudos ou trabalho no exterior.",
+      "adquirir outra nacionalidade, em qualquer hipótese, inclusive nos casos de reconhecimento de nacionalidade originária pela lei estrangeira.",
+      "tiver cancelada sua naturalização, por sentença judicial, em virtude de fraude relacionada ao processo de naturalização ou de atentado contra a ordem constitucional e o Estado Democrático."
+     ],
+     "c": 3,
+     "e": "Art. 12, §4º, I, com a redação da EC 131/2023. Adquirir outra nacionalidade deixou de ser causa automática de perda."
+    }
+   ]
+  },
+  {
+   "t": "Organização do Estado: Federação, vedações e bens da União (arts. 18 a 20)",
+   "r": [
+    "Art. 18: a organização político-administrativa da República Federativa do Brasil compreende a União, os Estados, o Distrito Federal e os Municípios, todos autônomos. Brasília é a Capital Federal (§1º). Os Territórios Federais integram a União, e sua criação, transformação em Estado ou reintegração ao Estado de origem serão reguladas em lei complementar (§2º). Estados podem incorporar-se, subdividir-se ou desmembrar-se, após plebiscito com a população diretamente interessada e aprovação do Congresso Nacional por lei complementar (§3º).",
+    "Art. 18, §4º: a criação, a incorporação, a fusão e o desmembramento de Municípios far-se-ão por lei estadual, dentro do período determinado por lei complementar federal, e dependerão de consulta prévia, mediante plebiscito, às populações dos Municípios envolvidos, após divulgação dos Estudos de Viabilidade Municipal, apresentados e publicados na forma da lei.",
+    "Art. 19: é vedado à União, aos Estados, ao Distrito Federal e aos Municípios estabelecer cultos religiosos ou igrejas, subvencioná-los, embaraçar-lhes o funcionamento ou manter com eles ou seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de interesse público; recusar fé aos documentos públicos; e criar distinções entre brasileiros ou preferências entre si.",
+    "Art. 20, bens da União: os que atualmente lhe pertencem e os que lhe vierem a ser atribuídos; as terras devolutas indispensáveis à defesa das fronteiras, das fortificações e construções militares, das vias federais de comunicação e à preservação ambiental; os lagos, rios e correntes de água em terrenos de seu domínio ou que banhem mais de um Estado, sirvam de limites com outros países ou se estendam a território estrangeiro; as ilhas fluviais e lacustres nas zonas limítrofes com outros países; as praias marítimas; as ilhas oceânicas e costeiras (excluídas as que contenham sede de Municípios); os recursos naturais da plataforma continental e da zona econômica exclusiva; o mar territorial; os terrenos de marinha e seus acrescidos; os potenciais de energia hidráulica; os recursos minerais, inclusive os do subsolo; as cavidades naturais subterrâneas e os sítios arqueológicos e pré-históricos; as terras tradicionalmente ocupadas pelos índios.",
+    "Art. 20, §1º: é assegurada, nos termos da lei, aos Estados, ao DF e aos Municípios, bem como a órgãos da administração direta da União, participação no resultado da exploração de petróleo ou gás natural, de recursos hídricos para fins de geração de energia elétrica e de outros recursos minerais no respectivo território, plataforma continental, mar territorial ou zona econômica exclusiva, ou compensação financeira por essa exploração."
+   ],
+   "p": [
+    "Autonomia: União, Estados, DF e Municípios; criação de Município por lei estadual, com plebiscito e Estudos de Viabilidade Municipal.",
+    "Estado laico: vedação de estabelecer cultos ou igrejas, ressalvada a colaboração de interesse público.",
+    "Bens da União incluem praias marítimas, mar territorial, terrenos de marinha e terras tradicionalmente ocupadas pelos índios."
+   ],
+   "q": [
+    {
+     "q": "Segundo o art. 18 da Constituição, os entes da organização político-administrativa brasileira são:",
+     "a": [
+      "apenas a União e os Estados.",
+      "a União, os Estados, o Distrito Federal, os Municípios e os Territórios.",
+      "a União, os Estados, o Distrito Federal e os Municípios, todos autônomos.",
+      "a União, os Estados e as Regiões."
+     ],
+     "c": 2,
+     "e": "Art. 18, caput."
+    },
+    {
+     "q": "A criação de Município far-se-á por:",
+     "a": [
+      "emenda constitucional estadual, após plebiscito realizado apenas no território do novo Município.",
+      "lei estadual, dentro do período fixado por lei complementar federal, após consulta prévia por plebiscito.",
+      "decreto do Governador, após estudo de viabilidade e aprovação pela Assembleia Legislativa do Estado.",
+      "lei federal, aprovada pelo Congresso Nacional após consulta às populações dos Municípios envolvidos."
+     ],
+     "c": 1,
+     "e": "Art. 18, §4º."
+    },
+    {
+     "q": "É vedado aos entes federativos estabelecer cultos religiosos ou igrejas, ressalvada, na forma da lei:",
+     "a": [
+      "a colaboração de interesse público.",
+      "a oficialização de uma religião.",
+      "a cobrança de tributos.",
+      "a doação de terrenos."
+     ],
+     "c": 0,
+     "e": "Art. 19, I."
+    },
+    {
+     "q": "São bens da União:",
+     "a": [
+      "as praças municipais, os jardins e demais logradouros de uso comum do povo nas cidades.",
+      "as ruas urbanas e as vias de circulação situadas no perímetro das cidades brasileiras.",
+      "as praias marítimas, o mar territorial e as terras tradicionalmente ocupadas pelos índios.",
+      "os lagos e rios inteiramente situados dentro do território de um único Município."
+     ],
+     "c": 2,
+     "e": "Art. 20, IV, VI e XI."
+    },
+    {
+     "q": "Os Territórios Federais:",
+     "a": [
+      "pertencem aos Municípios.",
+      "são entes autônomos.",
+      "pertencem aos Estados.",
+      "integram a União."
+     ],
+     "c": 3,
+     "e": "Art. 18, §2º."
+    }
+   ]
+  },
+  {
+   "t": "Estados e Municípios: autonomia, Lei Orgânica, Câmara e fiscalização (arts. 25 a 31)",
+   "r": [
+    "Art. 25: os Estados organizam-se e regem-se pelas Constituições e leis que adotarem, observados os princípios da Constituição Federal. São reservadas aos Estados as competências que não lhes sejam vedadas (§1º). Cabe aos Estados explorar diretamente, ou mediante concessão, os serviços locais de gás canalizado (§2º). Os Estados podem instituir regiões metropolitanas, aglomerações urbanas e microrregiões, mediante lei complementar (§3º). Art. 27: o número de Deputados à Assembleia Legislativa corresponderá ao triplo da representação do Estado na Câmara dos Deputados e, atingido o número de 36, será acrescido de tantos quantos forem os Deputados Federais acima de 12; o mandato é de 4 anos.",
+    "Art. 28: a eleição do Governador e do Vice-Governador realizar-se-á no primeiro domingo de outubro, em primeiro turno, e no último domingo de outubro, em segundo turno, do ano anterior ao do término do mandato de seus antecessores, e a posse ocorrerá em 6 de janeiro do ano subsequente (redação da EC 111/2021).",
+    "Art. 29: o Município reger-se-á por lei orgânica, votada em 2 turnos, com o interstício mínimo de 10 dias, e aprovada por 2/3 dos membros da Câmara Municipal, que a promulgará, atendidos os princípios da Constituição Federal, da Constituição do respectivo Estado e os preceitos do artigo: eleição do Prefeito, Vice-Prefeito e Vereadores para mandato de 4 anos, mediante pleito direto e simultâneo em todo o País; posse do Prefeito e do Vice-Prefeito em 1º de janeiro do ano subsequente ao da eleição; julgamento do Prefeito perante o Tribunal de Justiça; iniciativa popular de projetos de lei de interesse específico do Município, da cidade ou de bairros, através de manifestação de, pelo menos, 5% do eleitorado; inviolabilidade dos Vereadores por suas opiniões, palavras e votos no exercício do mandato e na circunscrição do Município.",
+    "Art. 29, IV: limite máximo de Vereadores: 9 nos Municípios de até 15.000 habitantes; 11 nos de mais de 15.000 e até 30.000; 13 nos de mais de 30.000 e até 50.000, e assim por diante. Art. 29, VI: o subsídio dos Vereadores é fixado pelas respectivas Câmaras em cada legislatura para a subsequente, no limite máximo, em relação ao subsídio dos Deputados Estaduais, de 20% nos Municípios de até 10.000 habitantes; 30% nos de 10.001 a 50.000; 40% nos de 50.001 a 100.000; 50% nos de 100.001 a 300.000; 60% nos de 300.001 a 500.000 e 75% nos de mais de 500.000. Art. 29, VII: o total da despesa com a remuneração dos Vereadores não poderá ultrapassar 5% da receita do Município.",
+    "Art. 29-A: o total da despesa do Poder Legislativo Municipal não pode ultrapassar 7% da receita (tributária e transferências do exercício anterior) para Municípios de até 100.000 habitantes. A Câmara Municipal não gastará mais de 70% de sua receita com folha de pagamento, incluído o subsídio dos Vereadores. Constitui crime de responsabilidade do Prefeito efetuar repasse que supere os limites, não enviar o repasse até o dia 20 de cada mês ou enviá-lo a menor que a proporção fixada na Lei Orçamentária.",
+    "Art. 30: compete aos Municípios legislar sobre assuntos de interesse local; suplementar a legislação federal e a estadual no que couber; instituir e arrecadar os tributos de sua competência; criar, organizar e suprimir distritos, observada a legislação estadual; organizar e prestar, diretamente ou sob regime de concessão ou permissão, os serviços públicos de interesse local, incluído o de transporte coletivo, que tem caráter essencial; manter, com cooperação técnica e financeira da União e do Estado, programas de educação infantil e de ensino fundamental; prestar, com a mesma cooperação, serviços de atendimento à saúde da população; promover o adequado ordenamento territorial, mediante planejamento e controle do uso, do parcelamento e da ocupação do solo urbano; promover a proteção do patrimônio histórico-cultural local.",
+    "Art. 31: a fiscalização do Município será exercida pelo Poder Legislativo Municipal, mediante controle externo, e pelos sistemas de controle interno do Poder Executivo Municipal. O controle externo da Câmara Municipal será exercido com o auxílio dos Tribunais de Contas dos Estados ou do Município ou dos Conselhos ou Tribunais de Contas dos Municípios, onde houver. O parecer prévio sobre as contas do Prefeito só deixará de prevalecer por decisão de 2/3 dos membros da Câmara Municipal. As contas dos Municípios ficarão, durante 60 dias, anualmente, à disposição de qualquer contribuinte, para exame e apreciação. É vedada a criação de Tribunais, Conselhos ou órgãos de Contas Municipais."
+   ],
+   "p": [
+    "Lei Orgânica: 2 turnos, interstício de 10 dias, 2/3 da Câmara. Mandato de Prefeito e Vereadores: 4 anos; posse do Prefeito em 1º de janeiro.",
+    "Prefeito é julgado pelo Tribunal de Justiça; iniciativa popular exige 5% do eleitorado.",
+    "Parecer prévio do Tribunal de Contas sobre as contas do Prefeito só deixa de prevalecer por 2/3 da Câmara; contas ficam 60 dias à disposição do contribuinte; vedada a criação de novos Tribunais de Contas municipais."
+   ],
+   "q": [
+    {
+     "q": "A Lei Orgânica do Município é votada em 2 turnos, com interstício mínimo de 10 dias, e aprovada por:",
+     "a": [
+      "2/3 dos membros da Câmara Municipal.",
+      "maioria simples dos vereadores presentes, desde que estejam presentes mais da metade dos membros.",
+      "maioria absoluta dos membros da Câmara Municipal, em votação aberta e nominal nos dois turnos.",
+      "3/5 dos membros da Câmara Municipal"
+     ],
+     "c": 0,
+     "e": "Art. 29, caput."
+    },
+    {
+     "q": "O Prefeito é julgado, nos crimes comuns, perante o:",
+     "a": [
+      "Superior Tribunal de Justiça.",
+      "Tribunal de Justiça.",
+      "Juiz de primeiro grau.",
+      "Supremo Tribunal Federal."
+     ],
+     "c": 1,
+     "e": "Art. 29, X."
+    },
+    {
+     "q": "A iniciativa popular de projetos de lei de interesse específico do Município exige manifestação de, pelo menos:",
+     "a": [
+      "1% do eleitorado.",
+      "20% do eleitorado.",
+      "5% do eleitorado.",
+      "10% do eleitorado."
+     ],
+     "c": 2,
+     "e": "Art. 29, XIII."
+    },
+    {
+     "q": "O parecer prévio do Tribunal de Contas sobre as contas do Prefeito só deixará de prevalecer por decisão de:",
+     "a": [
+      "2/3 dos membros da Câmara Municipal.",
+      "1/3 dos membros da Câmara Municipal",
+      "maioria absoluta dos membros da Câmara Municipal, em votação nominal e aberta ao público.",
+      "maioria simples dos vereadores presentes, desde que presente a maioria dos membros da Casa."
+     ],
+     "c": 0,
+     "e": "Art. 31, §2º."
+    },
+    {
+     "q": "As contas dos Municípios ficam, anualmente, à disposição de qualquer contribuinte para exame e apreciação durante:",
+     "a": [
+      "120 dias.",
+      "60 dias.",
+      "30 dias.",
+      "90 dias."
+     ],
+     "c": 1,
+     "e": "Art. 31, §3º."
+    }
+   ]
+  },
+  {
+   "t": "Administração Pública: mandato eletivo, previdência e estabilidade (arts. 38 a 41)",
+   "r": [
+    "Art. 38: ao servidor público da administração direta, autárquica e fundacional, no exercício de mandato eletivo, aplicam-se as seguintes disposições: tratando-se de mandato eletivo federal, estadual ou distrital, ficará afastado de seu cargo, emprego ou função; investido no mandato de Prefeito, será afastado do cargo, emprego ou função, sendo-lhe facultado optar pela sua remuneração; investido no mandato de Vereador, havendo compatibilidade de horários, perceberá as vantagens de seu cargo, emprego ou função, sem prejuízo da remuneração do cargo eletivo, e, não havendo compatibilidade, será aplicada a regra do Prefeito. O tempo de serviço é contado para todos os efeitos legais, exceto para promoção por merecimento.",
+    "Art. 40: aos servidores titulares de cargos efetivos é assegurado regime próprio de previdência social, de caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial. Aposentadoria compulsória: aos 75 anos de idade, na forma de lei complementar (LC 152/2015). Aposentadoria voluntária: no âmbito da União, aos 62 anos de idade, se mulher, e 65 anos, se homem; nos Estados, no DF e nos Municípios, na idade mínima estabelecida mediante emenda às respectivas Constituições e Leis Orgânicas.",
+    "Art. 41: são estáveis após 3 anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público. Como condição para a aquisição da estabilidade, é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade.",
+    "O servidor público estável só perderá o cargo: em virtude de sentença judicial transitada em julgado; mediante processo administrativo em que lhe seja assegurada ampla defesa; mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa. Invalidada por sentença judicial a demissão do servidor estável, será ele reintegrado, e o eventual ocupante da vaga, se estável, reconduzido ao cargo de origem, sem direito a indenização, aproveitado em outro cargo ou posto em disponibilidade. Extinto o cargo ou declarada sua desnecessidade, o servidor estável ficará em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo."
+   ],
+   "p": [
+    "Estabilidade: 3 anos de efetivo exercício, com avaliação especial de desempenho obrigatória.",
+    "O servidor estável perde o cargo por sentença transitada em julgado, processo administrativo com ampla defesa ou avaliação periódica de desempenho.",
+    "Servidor eleito Prefeito: afasta-se e pode optar pela remuneração; eleito Vereador: acumula se houver compatibilidade de horários."
+   ],
+   "q": [
+    {
+     "q": "Adquirem estabilidade, após efetivo exercício, os servidores nomeados para cargo efetivo em virtude de concurso público, depois de:",
+     "a": [
+      "5 anos.",
+      "2 anos.",
+      "1 ano.",
+      "3 anos."
+     ],
+     "c": 3,
+     "e": "Art. 41, caput."
+    },
+    {
+     "q": "A estabilidade exige, como condição para sua aquisição:",
+     "a": [
+      "curso superior completo em área compatível com as atribuições do cargo ocupado pelo servidor.",
+      "aprovação da Câmara Municipal, por maioria absoluta",
+      "avaliação especial de desempenho por comissão instituída para essa finalidade.",
+      "nova prova de concurso público, aplicada ao término do período de três anos de exercício."
+     ],
+     "c": 2,
+     "e": "Art. 41, §4º."
+    },
+    {
+     "q": "O servidor público estável que for eleito Prefeito:",
+     "a": [
+      "exerce os dois cargos simultaneamente, desde que haja compatibilidade de horários e de funções.",
+      "acumula as duas remunerações",
+      "perde o cargo efetivo de forma definitiva, em razão da incompatibilidade com o mandato eletivo.",
+      "será afastado do cargo, sendo-lhe facultado optar pela sua remuneração."
+     ],
+     "c": 3,
+     "e": "Art. 38, II."
+    },
+    {
+     "q": "O servidor público estável só perderá o cargo, entre outras hipóteses, em virtude de:",
+     "a": [
+      "decisão do chefe imediato",
+      "sentença judicial transitada em julgado.",
+      "mudança de governo",
+      "ordem do Prefeito, sem processo administrativo ou judicial."
+     ],
+     "c": 1,
+     "e": "Art. 41, §1º, I."
+    },
+    {
+     "q": "Extinto o cargo ou declarada sua desnecessidade, o servidor estável ficará em disponibilidade com remuneração:",
+     "a": [
+      "proporcional ao tempo de serviço, até seu adequado aproveitamento.",
+      "nenhuma, pois a disponibilidade não assegura remuneração durante o período de afastamento.",
+      "reduzida à metade, independentemente do tempo de serviço",
+      "integral por 5 anos"
+     ],
+     "c": 0,
+     "e": "Art. 41, §3º."
+    }
+   ]
+  }
+ ]
+}
