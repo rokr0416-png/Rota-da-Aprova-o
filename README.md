@@ -39,11 +39,20 @@ node tests/e2e.js             # roda os testes
 
 Quem já abriu o app recebe um aviso "Há uma versão nova do app" (compara `version.json`) e atualiza com um toque. A tela **Dados > Versão do app** tem o botão "Verificar atualização".
 
-## Progresso
+## Progresso e sincronização entre aparelhos
 
-Fora do Claude, o progresso fica salvo no navegador de cada aparelho (localStorage). Para levar de um aparelho a outro: **Dados > Baixar progresso** e, no outro, **Importar progresso**.
+Sem sincronização, o progresso fica salvo no navegador de cada aparelho (localStorage).
 
-O GitHub Pages gratuito exige repositório público. Isso torna público todo o conteúdo (as questões e os textos).
+Para estudar em vários aparelhos, use **Dados > Estudar em vários aparelhos**. O app guarda o progresso num **Gist secreto** da sua conta do GitHub (arquivo `progresso.json`, descrição "Rota da Aprovação — progresso"):
+
+1. Crie uma chave clássica do GitHub só com a permissão `gist` (o app traz o link já preenchido) e escolha "No expiration".
+2. Cole a chave em cada aparelho e toque em Conectar. A chave fica guardada só naquele aparelho e nunca entra no repositório nem no arquivo de progresso.
+3. O progresso sobe 2,5 s depois de cada alteração e desce quando o app é aberto ou volta ao primeiro plano. Vale o dado mais recente.
+4. Na primeira conexão, se o aparelho e a nuvem já tiverem progresso diferente, o app pergunta qual manter.
+
+Zerar o progresso em um aparelho zera nos outros. **Baixar progresso** continua disponível como cópia de segurança.
+
+O GitHub Pages gratuito exige repositório público. Isso torna público o conteúdo (questões e textos), mas não o progresso, que fica no Gist secreto.
 
 ## Publicação como artefato do Claude
 

@@ -35,6 +35,7 @@ var saveTimer=null;
 function save(){
   S.at=Date.now();
   try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+  if(syncOn())schedulePush();
   if(dbDoc){clearTimeout(saveTimer);saveTimer=setTimeout(function(){try{dbDoc.set(JSON.parse(JSON.stringify(S))).catch(function(){})}catch(e){}},900)}
 }
 function lim(p){return Promise.race([Promise.resolve(p),new Promise(function(r){setTimeout(function(){r(null)},10000)})])}
@@ -426,6 +427,117 @@ function applyUpdate(){
   var u=location.pathname+'?v='+encodeURIComponent((UPDNEW&&UPDNEW.id)||Date.now())+(location.hash||'');
   location.replace(u);
 }
+
+/* ---------- Sincronização entre aparelhos (Gist secreto do GitHub) ---------- */
+var SKEY='matriz-mucambo-sync',SYNC={token:'',gist:'',last:0},SYNCMSG='',SYNCASK=null,SYNCBUSY=false,SYNCDIRTY=false,SPT=null,SYNCPULL=0;
+var GDESC='Rota da Aprovação — progresso',GFILE='progresso.json';
+try{var sraw=localStorage.getItem(SKEY);if(sraw)SYNC=Object.assign(SYNC,JSON.parse(sraw))}catch(e){}
+var CANSYNC=CANUPD;
+function syncStore(){try{localStorage.setItem(SKEY,JSON.stringify(SYNC))}catch(e){}}
+function syncOn(){return !!(CANSYNC&&SYNC.token&&SYNC.gist&&!SYNCASK)}
+function hasData(o){return !!(o&&(Object.keys(o.top||{}).length||Object.keys(o.ans||{}).length))}
+function nRev(o){return Object.keys((o&&o.top)||{}).filter(function(k){return o.top[k]&&o.top[k].rev}).length}
+function gh(path,opt){
+  opt=opt||{};var h={'Accept':'application/vnd.github+json','Authorization':'Bearer '+(opt.token||SYNC.token)};
+  if(opt.body)h['Content-Type']='application/json';
+  return fetch('https://api.github.com'+path,{method:opt.method||'GET',headers:h,body:opt.body,cache:'no-store',keepalive:!!opt.keep}).then(function(r){
+    if(!r.ok){var e=new Error('http');e.status=r.status;throw e}return r.json()});
+}
+function parseRemote(g){
+  var f=g&&g.files&&g.files[GFILE];if(!f||!f.content)return null;
+  try{var o=JSON.parse(f.content);return(o&&typeof o==='object'&&o.top&&typeof o.top==='object')?o:null}catch(e){return null}
+}
+function syncMsg(m){SYNCMSG=m;if(route().v==='dados')render()}
+function syncErr(e){
+  if(e&&(e.status===401||e.status===403)){return 'A chave não funcionou. Confira se ela tem a permissão "gist" e não expirou.'}
+  if(e&&e.status===404)return 'O arquivo de sincronização não foi encontrado. Desconecte e conecte de novo.';
+  return 'Sem conexão com o GitHub agora. O progresso continua salvo neste aparelho e sincroniza depois.';
+}
+function adopt(rem){
+  var th=S.theme;S=Object.assign(blank(),rem);if(th)S.theme=th;else delete S.theme;
+  try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+  SYNC.last=Date.now();syncStore();render();
+}
+function findGist(tok,page){
+  return gh('/gists?per_page=100&page='+page,{token:tok}).then(function(list){
+    for(var i=0;i<list.length;i++){if(list[i].description===GDESC&&list[i].files&&list[i].files[GFILE])return list[i]}
+    if(list.length===100&&page<5)return findGist(tok,page+1);
+    return null;
+  });
+}
+function syncConnect(tok){
+  tok=(tok||'').trim();
+  if(!tok){syncMsg('Cole a chave primeiro.');return}
+  if(SYNCBUSY)return;SYNCBUSY=true;syncMsg('Conectando…');
+  findGist(tok,1).then(function(g){
+    if(!g){
+      return gh('/gists',{token:tok,method:'POST',body:JSON.stringify({description:GDESC,public:false,files:{'progresso.json':{content:JSON.stringify(S)}}})}).then(function(c){
+        SYNC={token:tok,gist:c.id,last:Date.now()};syncStore();SYNCMSG='Conectado. Este aparelho enviou o progresso para a nuvem.';
+      });
+    }
+    return gh('/gists/'+g.id,{token:tok}).then(function(full){
+      var rem=parseRemote(full);
+      if(rem&&hasData(rem)&&hasData(S)&&rem.at!==S.at){SYNCASK={rem:rem,gid:g.id,tok:tok};SYNCMSG='';return}
+      SYNC={token:tok,gist:g.id,last:Date.now()};syncStore();
+      if(rem&&rem.at>(S.at||0)){adopt(rem);SYNCMSG='Conectado. O progresso da nuvem foi carregado.'}
+      else{SYNCMSG='Conectado.';SYNCBUSY=false;return syncPush(true)}
+    });
+  }).catch(function(e){SYNC.token='';SYNC.gist='';SYNCMSG=syncErr(e)}).then(function(){SYNCBUSY=false;if(route().v==='dados')render()});
+}
+function syncAsk(use){
+  var a=SYNCASK;if(!a)return;SYNCASK=null;
+  SYNC={token:a.tok,gist:a.gid,last:Date.now()};syncStore();
+  if(use==='cloud'){adopt(a.rem);SYNCMSG='Pronto. Este aparelho agora usa o progresso da nuvem.'}
+  else{S.at=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}SYNCMSG='Pronto. A nuvem agora usa o progresso deste aparelho.';syncPush(true)}
+  if(route().v==='dados')render();
+}
+function schedulePush(){clearTimeout(SPT);SPT=setTimeout(function(){syncPush(false)},2500)}
+function syncPush(manual){
+  clearTimeout(SPT);SPT=null;
+  if(!syncOn())return Promise.resolve();
+  if(SYNCBUSY){SYNCDIRTY=true;return Promise.resolve()}
+  SYNCBUSY=true;
+  return gh('/gists/'+SYNC.gist).then(function(full){
+    var rem=parseRemote(full);
+    if(rem&&rem.at>(S.at||0)){adopt(rem);return}
+    return gh('/gists/'+SYNC.gist,{method:'PATCH',keep:true,body:JSON.stringify({files:{'progresso.json':{content:JSON.stringify(S)}}})}).then(function(){SYNC.last=Date.now();syncStore();if(manual)SYNCMSG='Sincronizado.'});
+  }).catch(function(e){SYNCMSG=syncErr(e);if(e&&e.status===404){SYNC.gist='';syncStore()}}).then(function(){
+    SYNCBUSY=false;
+    if(SYNCDIRTY){SYNCDIRTY=false;schedulePush()}
+    if(route().v==='dados')render();
+  });
+}
+function syncPull(manual){
+  if(!syncOn())return;
+  var now=Date.now();if(!manual&&now-SYNCPULL<30000)return;SYNCPULL=now;
+  if(SPT){return syncPush(manual)}
+  if(SYNCBUSY)return;SYNCBUSY=true;if(manual)syncMsg('Sincronizando…');
+  gh('/gists/'+SYNC.gist).then(function(full){
+    var rem=parseRemote(full);
+    if(rem&&rem.at>(S.at||0)){adopt(rem);if(manual)SYNCMSG='Sincronizado. Carreguei o progresso mais novo da nuvem.'}
+    else if(!rem||(S.at||0)>rem.at){SYNCBUSY=false;return syncPush(manual)}
+    else{SYNC.last=Date.now();syncStore();if(manual)SYNCMSG='Sincronizado. Tudo igual na nuvem.'}
+  }).catch(function(e){SYNCMSG=syncErr(e);if(e&&e.status===404){SYNC.gist='';syncStore()}}).then(function(){SYNCBUSY=false;if(route().v==='dados')render()});
+}
+function syncOff(){clearTimeout(SPT);SPT=null;SYNC={token:'',gist:'',last:0};SYNCASK=null;syncStore();SYNCMSG='Desconectado. O progresso continua salvo neste aparelho.';render()}
+function syncPanel(){
+  if(!CANSYNC)return '';
+  var h='<section class="panel"><h2>Estudar em vários aparelhos</h2>';
+  if(SYNCASK){
+    h+='<p class="muted" role="status">Este aparelho e a nuvem têm progresso diferente. Qual deles você quer manter?</p><div class="row"><button class="btn pri" data-act="sync-cloud">Usar o da nuvem ('+nRev(SYNCASK.rem)+' tópicos revisados)</button><button class="btn" data-act="sync-local">Usar o deste aparelho ('+nRev(S)+')</button></div>';
+  }else if(SYNC.token&&SYNC.gist){
+    h+='<p class="muted">Conectado. O progresso sobe sozinho depois de cada resposta e desce quando você abre o app em outro aparelho.'+(SYNC.last?' Última sincronização: '+new Date(SYNC.last).toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})+'.':'')+'</p>';
+    h+='<div class="row"><button class="btn" data-act="sync-now">Sincronizar agora</button><button class="btn flat" data-act="sync-off">Desconectar</button></div>';
+    h+='<p class="muted" style="margin:10px 0 0">Zerar o progresso em um aparelho zera nos outros.</p>';
+  }else{
+    h+='<p class="muted">Para o progresso acompanhar você no celular e no computador, conecte este aparelho ao seu GitHub. É uma vez em cada aparelho.</p>';
+    h+='<ol class="muted" style="margin:0 0 12px;padding-left:20px"><li><a class="lnk" href="https://github.com/settings/tokens/new?scopes=gist&description=Rota%20da%20Aprova%C3%A7%C3%A3o" target="_blank" rel="noopener">Criar a chave no GitHub</a> (só a permissão <b>gist</b> fica marcada; em validade, escolha <b>No expiration</b>).</li><li>Toque em <b>Generate token</b> e copie a chave (começa com <b>ghp_</b>).</li><li>Cole abaixo e toque em Conectar. Nos outros aparelhos, use a mesma chave.</li></ol>';
+    h+='<label class="f" for="syncTok">Chave do GitHub<input type="password" id="syncTok" class="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="ghp_…"></label>';
+    h+='<div class="row"><button class="btn pri" data-act="sync-connect">Conectar</button></div>';
+  }
+  if(SYNCMSG)h+='<p class="muted" id="syncmsg" role="status" style="margin:10px 0 0">'+esc(SYNCMSG)+'</p>';
+  return h+'</section>';
+}
 function vDados(){
   var tt=totals();
   var h='<h1 class="ttl">Dados</h1><section class="panel"><h2>Por disciplina</h2><div class="tw"><table class="dt"><thead><tr><th>Disciplina</th><th>Tópicos revisados</th><th>Acerto</th></tr></thead><tbody>';
@@ -445,6 +557,7 @@ function vDados(){
   if(!CONFIRM)h+='<button class="btn flat" data-act="reset">Zerar progresso</button>';
   else h+='<button class="btn" style="border-color:var(--bad);color:var(--bad)" data-act="reset2">Confirmar: apagar tudo</button><button class="btn flat" data-act="resetno">Cancelar</button>';
   h+='</div></section>';
+  h+=syncPanel();
   h+='<section class="panel"><h2>Versão do app</h2><p class="muted">Versão '+esc(BUILD.id)+' de '+esc(BUILD.at)+'.'+(CANUPD?'':' A atualização automática vale quando o app é aberto pelo link do repositório.')+'</p>';
   if(CANUPD)h+='<div class="row"><button class="btn" data-act="upd-check">Verificar atualização</button></div><p class="muted" id="updmsg" role="status" style="margin:8px 0 0">'+esc(UPDMSG)+'</p>';
   h+='</section>';
@@ -582,6 +695,11 @@ document.addEventListener('click',function(e){
   else if(a==='import'){var fi=document.getElementById('impFile');if(fi){fi.value='';fi.click()}}
   else if(a==='import2'&&IMP){S=Object.assign(blank(),IMP);IMP=null;IMPMSG='Progresso importado.';save();render()}
   else if(a==='importno'){IMP=null;IMPMSG='';render()}
+  else if(a==='sync-connect'){var te=document.getElementById('syncTok');syncConnect(te?te.value:'')}
+  else if(a==='sync-now'){syncPull(true)}
+  else if(a==='sync-off'){syncOff()}
+  else if(a==='sync-cloud'){syncAsk('cloud')}
+  else if(a==='sync-local'){syncAsk('local')}
   else if(a==='upd-go'){applyUpdate()}
   else if(a==='upd-check'){checkUpdate(true)}else if(a==='reset'){CONFIRM=true;render()}
   else if(a==='resetno'){CONFIRM=false;render()}
@@ -589,7 +707,8 @@ document.addEventListener('click',function(e){
 });
 onRoute();
 initStore();
-checkUpdate(false);
-document.addEventListener('visibilitychange',function(){if(!document.hidden)checkUpdate(false)});
-window.addEventListener('focus',function(){checkUpdate(false)});
+checkUpdate(false);syncPull(false);
+document.addEventListener('visibilitychange',function(){if(!document.hidden){checkUpdate(false);syncPull(false)}else if(SPT){syncPush(false)}});
+window.addEventListener('focus',function(){checkUpdate(false);syncPull(false)});
+window.addEventListener('pagehide',function(){if(SPT)syncPush(false)});
 })();

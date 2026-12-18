@@ -66,6 +66,51 @@ const srv=http.createServer((q,r)=>{
   ok(p.url().includes('?v=novaversao')&&p.url().endsWith('#dados'),'atualiza pulando o cache e mantém a tela ('+p.url().replace(base,'/')+')');
   versionOverride=null;
   await c.close();
+
+  console.log('Sincronização entre aparelhos (GitHub Gist simulado)');
+  const gists={};let nextId=1;const TOKEN='ghp_teste123';
+  const mockGh=async(route)=>{
+    const rq=route.request();const u=new URL(rq.url());const cors={'access-control-allow-origin':'*','access-control-allow-headers':'authorization,content-type,accept','access-control-allow-methods':'GET,POST,PATCH,OPTIONS'};
+    const send=(st,body)=>route.fulfill({status:st,headers:Object.assign({'content-type':'application/json'},cors),body:JSON.stringify(body)});
+    if(rq.method()==='OPTIONS')return route.fulfill({status:204,headers:cors});
+    if(rq.headers()['authorization']!=='Bearer '+TOKEN)return send(401,{message:'Bad credentials'});
+    const m=u.pathname.match(/^\/gists\/(\w+)$/);
+    if(u.pathname==='/gists'&&rq.method()==='GET')return send(200,Object.values(gists).map(g=>({id:g.id,description:g.description,files:{'progresso.json':{filename:'progresso.json'}}})));
+    if(u.pathname==='/gists'&&rq.method()==='POST'){const d=JSON.parse(rq.postData());const id='g'+(nextId++);gists[id]={id,description:d.description,files:{'progresso.json':{content:d.files['progresso.json'].content}}};return send(201,gists[id])}
+    if(m&&gists[m[1]]){if(rq.method()==='PATCH'){gists[m[1]].files['progresso.json'].content=JSON.parse(rq.postData()).files['progresso.json'].content;return send(200,gists[m[1]])}return send(200,gists[m[1]])}
+    return send(404,{message:'Not Found'});
+  };
+  const dev=async()=>{const [cx,pg]=await mk({viewport:{width:900,height:800}});await cx.route('https://api.github.com/**',mockGh);await pg.goto(base+'#dados');await pg.waitForTimeout(300);return [cx,pg]};
+  const prog=(rev,at)=>JSON.stringify({v:1,top:Object.fromEntries(rev.map(k=>[k,{rev:1,open:true}])),ans:{},err:{},fix:{},flag:{},sims:[],run:null,at});
+  const importar=async(pg,rev,at)=>{const f='/tmp/prog-sync-'+rev.join('_')+'.json';fs.writeFileSync(f,prog(rev,at));await pg.setInputFiles('#impFile',f);await pg.waitForTimeout(200);await pg.click('[data-act="import2"]');await pg.waitForTimeout(200)};
+  const lsTop=(pg)=>pg.evaluate(()=>Object.keys(JSON.parse(localStorage.getItem('matriz-mucambo-v1')).top));
+  let cA,pA,cB,pB;
+  [cA,pA]=await dev();
+  ok((await pA.textContent('#main')).includes('Estudar em vários aparelhos'),'painel de sincronização aparece');
+  await pA.fill('#syncTok','ghp_errada');await pA.click('[data-act="sync-connect"]');await pA.waitForTimeout(500);
+  ok((await pA.textContent('#main')).includes('A chave não funcionou'),'chave errada mostra erro');
+  await pA.fill('#syncTok',TOKEN);await pA.click('[data-act="sync-connect"]');await pA.waitForTimeout(600);
+  ok((await pA.textContent('#main')).includes('Conectado')&&Object.keys(gists).length===1,'aparelho A conecta e cria o gist secreto');
+  await importar(pA,['port-0','port-1'],Date.now());await pA.waitForTimeout(3500);
+  ok(JSON.parse(Object.values(gists)[0].files['progresso.json'].content).top['port-1']!==undefined,'progresso do A sobe sozinho');
+  [cB,pB]=await dev();
+  await pB.fill('#syncTok',TOKEN);await pB.click('[data-act="sync-connect"]');await pB.waitForTimeout(800);
+  ok(Object.keys(gists).length===1,'aparelho B reaproveita o mesmo gist');
+  ok((await lsTop(pB)).includes('port-1'),'aparelho B recebe o progresso do A');
+  await importar(pB,['port-0','port-1','port-2'],Date.now()+5000);await pB.waitForTimeout(3500);
+  await pA.click('[data-act="sync-now"]');await pA.waitForTimeout(800);
+  ok((await lsTop(pA)).includes('port-2'),'A recebe o que o B estudou');
+  console.log('  (conflito na primeira conexão)');
+  const [cC,pC]=await dev();
+  await importar(pC,['mat-0'],Date.now()-100000);
+  await pC.fill('#syncTok',TOKEN);await pC.click('[data-act="sync-connect"]');await pC.waitForTimeout(800);
+  ok((await pC.textContent('#main')).includes('Qual deles você quer manter'),'pergunta qual progresso manter');
+  await pC.click('[data-act="sync-cloud"]');await pC.waitForTimeout(500);
+  ok((await lsTop(pC)).includes('port-2')&&!(await lsTop(pC)).includes('mat-0'),'usa o da nuvem quando escolhido');
+  await pC.click('[data-act="sync-off"]');await pC.waitForTimeout(300);
+  ok((await pC.textContent('#main')).includes('Chave do GitHub'),'desconectar volta ao formulário');
+  ok(pA.errs.length+pB.errs.length+pC.errs.length===0,'sem erros de JS ('+[...pA.errs,...pB.errs,...pC.errs].join(';')+')');
+  await cA.close();await cB.close();await cC.close();
   await b.close();srv.close();
   console.log(fail?'\n'+fail+' falha(s)':'\nTudo certo');process.exit(fail?1:0);
 })();
