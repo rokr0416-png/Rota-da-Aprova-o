@@ -1,12 +1,12 @@
 // Testes de ponta a ponta (Playwright). Uso: node tests/e2e.js  (antes: python3 tools/build.py)
 const {chromium}=require('playwright');const http=require('http');const fs=require('fs');const path=require('path');
-const DIST=path.join(__dirname,'..','dist');
+const DIST=path.join(__dirname,'..','dist','site');
 let fail=0;const ok=(c,m)=>{console.log((c?'  ok  ':' FALHA ')+m);if(!c)fail++};
 let versionOverride=null;
 const srv=http.createServer((q,r)=>{
-  const u=q.url.split('?')[0];const f=u==='/'?'index.html':u.slice(1);
+  const u=q.url.split('?')[0];const f=u==='/'?'index.html':u.slice(1);const ct={'.json':'application/json','.webmanifest':'application/manifest+json','.js':'text/javascript','.png':'image/png'}[path.extname(f)]||'text/html; charset=utf-8';
   if(f==='version.json'&&versionOverride){r.writeHead(200,{'content-type':'application/json'});return r.end(versionOverride)}
-  try{const b=fs.readFileSync(path.join(DIST,f));r.writeHead(200,{'content-type':f.endsWith('.json')?'application/json':'text/html; charset=utf-8'});r.end(b)}catch(e){r.writeHead(404);r.end()}
+  try{const b=fs.readFileSync(path.join(DIST,f));r.writeHead(200,{'content-type':ct});r.end(b)}catch(e){r.writeHead(404);r.end()}
 });
 (async()=>{
   await new Promise(r=>srv.listen(0,r));const base='http://localhost:'+srv.address().port+'/';
@@ -67,6 +67,27 @@ const srv=http.createServer((q,r)=>{
   versionOverride=null;
   await c.close();
 
+  console.log('Instalação como app (PWA)');
+  {
+    const [cx,pg]=await mk({viewport:{width:390,height:800}});
+    await pg.goto(base);await pg.waitForTimeout(800);
+    const mf=await pg.evaluate(async()=>{const l=document.querySelector('link[rel=manifest]');if(!l)return null;const r=await fetch(l.href);return r.ok?await r.json():null});
+    ok(mf&&mf.display==='standalone'&&mf.name==='Rota da Aprovação','manifesto com nome e modo app');
+    ok(mf&&mf.icons.some(i=>i.sizes==='192x192')&&mf.icons.some(i=>i.sizes==='512x512')&&mf.icons.some(i=>i.purpose==='maskable'),'ícones 192, 512 e maskable declarados');
+    const okIcons=await pg.evaluate(async()=>{const l=document.querySelector('link[rel=manifest]');const m=await (await fetch(l.href)).json();const rs=await Promise.all(m.icons.map(i=>fetch(new URL(i.src,l.href))));return rs.every(r=>r.ok&&r.headers.get('content-type')==='image/png')});
+    ok(okIcons,'ícones existem e são PNG');
+    ok(await pg.evaluate(()=>!!document.querySelector('link[rel=apple-touch-icon]')),'ícone da tela inicial do iPhone');
+    ok(await pg.title()==='Rota da Aprovação','título da página: Rota da Aprovação');
+    await pg.evaluate(()=>navigator.serviceWorker.ready);
+    ok(await pg.evaluate(async()=>{const r=await navigator.serviceWorker.getRegistration();return !!(r&&r.active)}),'service worker registrado e ativo');
+    await pg.reload();await pg.waitForTimeout(500);
+    await cx.setOffline(true);
+    await pg.reload();await pg.waitForTimeout(600);
+    ok((await pg.textContent('#main')).length>200,'abre sem internet depois do primeiro acesso');
+    await cx.setOffline(false);
+    ok(pg.errs.length===0,'sem erros de JS ('+pg.errs.join(';')+')');
+    await cx.close();
+  }
   console.log('Sincronização entre aparelhos (GitHub Gist simulado)');
   const gists={};let nextId=1;const TOKEN='ghp_teste123';
   const mockGh=async(route)=>{

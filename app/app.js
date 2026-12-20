@@ -708,6 +708,7 @@ document.addEventListener('click',function(e){
 onRoute();
 initStore();
 checkUpdate(false);syncPull(false);
+if(CANUPD&&'serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(function(){})}catch(e){}}
 document.addEventListener('visibilitychange',function(){if(!document.hidden){checkUpdate(false);syncPull(false)}else if(SPT){syncPush(false)}});
 window.addEventListener('focus',function(){checkUpdate(false);syncPull(false)});
 window.addEventListener('pagehide',function(){if(SPT)syncPush(false)});

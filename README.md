@@ -9,8 +9,8 @@ Plataforma de estudo para o concurso da GCM de Mucambo/CE (edital 002/2026): 123
 ```
 content/    um JSON por disciplina (adm, const, info, mat, gcm, extra, dh, penal, port)
             _ordem.json define a ordem em que são carregadas
-app/        index.html (esqueleto), styles.css, app.js
-tools/      build.py  (valida o conteúdo e monta dist/)
+app/        index.html (esqueleto), styles.css, app.js, sw.js (funcionar sem internet), icons/
+tools/      build.py  (valida o conteúdo e monta dist/), make_icons.py (gera os ícones)
 tests/      e2e.js    (testes de ponta a ponta com Playwright)
 .github/    pages.yml (publica no GitHub Pages a cada push na main)
 dist/       resultado do build (não vai para o git)
@@ -19,7 +19,7 @@ dist/       resultado do build (não vai para o git)
 ## Comandos
 
 ```
-python3 tools/build.py        # valida e gera dist/index.html, dist/version.json, dist/artifact.html
+python3 tools/build.py        # valida e gera dist/site/ (vai para o Pages) e dist/artifact.html
 npm install && npx playwright install chromium   # só na primeira vez
 node tests/e2e.js             # roda os testes
 ```
@@ -53,6 +53,10 @@ Para estudar em vários aparelhos, use **Dados > Estudar em vários aparelhos**.
 Zerar o progresso em um aparelho zera nos outros. **Baixar progresso** continua disponível como cópia de segurança.
 
 O GitHub Pages gratuito exige repositório público. Isso torna público o conteúdo (questões e textos), mas não o progresso, que fica no Gist secreto.
+
+## Instalar como app
+
+Em `dist/site` vão também `manifest.webmanifest`, `sw.js` e `icons/`. No Chrome do Android aparece **Instalar app**; no iPhone, Compartilhar > **Adicionar à Tela de Início**. Depois do primeiro acesso o app abre sem internet. Para trocar o ícone, substitua os PNGs de `app/icons/` (ou ajuste `tools/make_icons.py`) e rode o build.
 
 ## Publicação como artefato do Claude
 
