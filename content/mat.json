@@ -7,16 +7,26 @@
   {
    "t": "Raciocínio lógico e noções de lógica",
    "r": [
-    "Proposição é uma sentença declarativa que pode ser verdadeira ou falsa. Perguntas, ordens e exclamações não são proposições.",
-    "Conectivos: ~ (não), ∧ (e), ∨ (ou), → (se…então), ↔ (se e somente se). A condicional p → q só é falsa quando p é verdadeira e q é falsa.",
-    "Negação: ~(p ∧ q) = ~p ∨ ~q; ~(p ∨ q) = ~p ∧ ~q. Negação de “Todo A é B”: “Algum A não é B”.",
-    "Equivalência da condicional: p → q ≡ ~q → ~p (contrapositiva) ≡ ~p ∨ q.",
-    "Sequências: descubra a regra (soma constante, multiplicação, alternância)."
+    "Proposição é uma frase declarativa que pode ser julgada verdadeira (V) ou falsa (F), nunca as duas. Perguntas, ordens, exclamações e frases com incógnita (“x + 2 = 5”, “ele é alto”) não são proposições. Teste prático: dá para perguntar “isso é V ou F?”. Exemplo: “7 é primo” é proposição verdadeira; “8 é primo” é proposição falsa; “Que horas são?” não é proposição.",
+    "Conectivos: ~p (não p), p ∧ q (p e q), p ∨ q (p ou q, inclusivo), p → q (se p, então q), p ↔ q (p se e somente se q) e p ⊻ q (ou p ou q, exclusivo). Para saber o valor de uma proposição composta, troque as letras por V ou F e resolva de dentro para fora, um conectivo de cada vez.",
+    "Tabela-verdade (p, q → e | ou | se…então | se e somente se): VV → V, V, V, V. VF → F, V, F, F. FV → F, V, V, F. FF → F, F, V, V. Em palavras: o “e” só é V se as duas forem V; o “ou” só é F se as duas forem F; o “ou … ou” é V quando os valores são diferentes; o “se e somente se” é V quando os valores são iguais.",
+    "Condicional (p → q) é uma promessa: só é falsa quando a condição acontece (p verdadeira) e a consequência não (q falsa). Exemplo: “Se estudo, passo” só é mentira se estudei e não passei. Se não estudei (p falsa), a promessa nem foi testada e a frase é verdadeira, seja qual for q.",
+    "Negações (decore): ~(p ∧ q) = ~p ∨ ~q e ~(p ∨ q) = ~p ∧ ~q (De Morgan: nega cada parte e troca “e” por “ou”). ~(p → q) = p ∧ ~q (“Se estudo, passo” é negada por “Estudo e não passo”). ~(~p) = p.",
+    "Equivalências da condicional: p → q ≡ ~q → ~p (contrapositiva: inverte e nega) ≡ ~p ∨ q (nega a primeira, troca por “ou”, mantém a segunda). A recíproca (q → p) e a inversa (~p → ~q) NÃO são equivalentes à original; elas só são equivalentes entre si.",
+    "Quantificadores e suas negações: a negação de “Todo A é B” é “Algum A não é B”; a negação de “Nenhum A é B” é “Algum A é B”; e o caminho inverso vale igual (negação de “Algum A é B” é “Nenhum A é B”; negação de “Algum A não é B” é “Todo A é B”). “Algum” quer dizer “pelo menos um” (pode ser todos).",
+    "Tautologia é a proposição sempre verdadeira (p ∨ ~p); contradição é a sempre falsa (p ∧ ~p); contingência é a que ora é V, ora é F, conforme os valores das letras.",
+    "Argumento é um conjunto de premissas e uma conclusão. É válido quando, supondo as premissas verdadeiras, a conclusão é obrigatoriamente verdadeira (validade fala da forma, não de a conclusão ser “verdade no mundo real”). Formas válidas: p → q e p, logo q (modus ponens); p → q e ~q, logo ~p (modus tollens); p → q e q → r, logo p → r (silogismo hipotético).",
+    "Diagramas de conjuntos: “Todo A é B” = círculo de A dentro do de B; “Nenhum A é B” = círculos separados; “Algum A é B” = círculos que se cruzam. Premissas “Todo A é B” e “Todo B é C” levam a “Todo A é C”. A conclusão só vale se aparecer em TODOS os desenhos possíveis das premissas.",
+    "Sequências: compare termos vizinhos. Diferença constante = soma fixa; razão constante = multiplicação (ou divisão) fixa; diferenças que crescem de forma regular (+2, +4, +6…) pedem olhar a diferença das diferenças; termos que alternam = duas sequências misturadas; cada termo igual à soma dos dois anteriores = Fibonacci (1, 1, 2, 3, 5, 8…)."
    ],
    "p": [
-    "A negação de “todos” é “algum não”, e não “nenhum”.",
-    "A recíproca (q → p) não é equivalente à condicional.",
-    "“Ou” na lógica é inclusivo, salvo indicação (“ou … ou”)."
+    "A negação de “todos” é “algum não”, e não “nenhum”. “Nenhum” é o extremo oposto: a original e “nenhum” podem ser falsas ao mesmo tempo. A negação de verdade nunca pode ser verdadeira junto com a original nem falsa junto com ela.",
+    "Só duas frases são equivalentes à condicional p → q: a contrapositiva (~q → ~p) e “~p ∨ q”. A recíproca (q → p) e a inversa (~p → ~q) são armadilhas clássicas.",
+    "Negar uma condicional não gera outra condicional: ~(p → q) = p ∧ ~q. Se a opção da prova começa com “se…”, desconfie.",
+    "“Ou” na lógica é inclusivo (V se uma das partes ou as duas forem V), salvo “ou … ou” (exclusivo). Na negação de “ou”, o erro mais comum é manter o “ou”: o correto é negar as duas partes e trocar por “e”.",
+    "Condicional com a primeira parte falsa é sempre verdadeira (“Se 2 + 2 = 5, então a Terra é plana” é V). Não confunda “não ter relação entre as frases” com “ser falsa”.",
+    "Argumento válido não quer dizer conclusão verdadeira no mundo real, e premissa absurda não invalida a forma. Afirmar o consequente (p → q, q, logo p) e negar o antecedente (p → q, ~p, logo ~q) são falácias: parecem certos, mas são inválidos.",
+    "“Algum” inclui “todos”: “Algum aluno foi aprovado” continua verdadeira se todos foram. Por isso “algum não” não nega “nenhum”."
    ],
    "q": [
     {
@@ -28,7 +38,7 @@
       "Alguns guardas são pontuais, pelo menos um deles."
      ],
      "c": 1,
-     "e": "Para negar “todos”, basta um caso contrário: “algum não”."
+     "e": "Ideia: negar uma frase é dizer que ela não vale. Para derrubar um “todos”, basta UM caso contrário.\nPasso a passo: “todos os guardas são pontuais” fica falsa se existir pelo menos um guarda que não é pontual. Então a negação é “pelo menos um guarda não é pontual” (o mesmo que “algum guarda não é pontual”).\nPor que as outras erram:\n• “Nenhum guarda é pontual” é forte demais. É o contrário da frase, não a negação: se só um guarda se atrasa, “todos” já é falsa, mas “nenhum” também é falsa.\n• “Todos os guardas são pontuais, sem exceção alguma” só repete a frase original.\n• “Alguns guardas são pontuais” não nega nada, porque pode ser verdadeira junto com a original (se todos são pontuais, alguns também são).\nMacete: negação de TODO = ALGUM NÃO."
     },
     {
      "q": "A proposição “se p, então q” é falsa somente quando:",
@@ -39,7 +49,7 @@
       "p e q são verdadeiras."
      ],
      "c": 0,
-     "e": "Só falha quando a hipótese ocorre e a conclusão, não."
+     "e": "A condicional funciona como uma promessa: “se p, então q”. Ela só é descumprida (falsa) quando a condição acontece (p verdadeira) e a consequência não (q falsa).\nExemplo: “Se chover, levo guarda-chuva.” Só é mentira se choveu e eu não levei.\nPor que as outras erram: quando p é falsa (não choveu), a promessa nem foi testada, então a frase é verdadeira, com q verdadeira ou falsa. E com p e q verdadeiras a promessa foi cumprida.\nMacete: V → F é a única linha falsa; todo o resto é verdadeiro."
     },
     {
      "q": "A proposição “Se estudo, então passo” é equivalente a:",
@@ -50,7 +60,7 @@
       "Se não passo, então não estudo."
      ],
      "c": 3,
-     "e": "A contrapositiva (~q → ~p) é sempre equivalente à condicional original."
+     "e": "“Equivalente” quer dizer que tem o mesmo valor lógico em todos os casos. A equivalente da condicional p → q é a contrapositiva: ~q → ~p (inverte a ordem E nega as duas partes).\nAqui: p = “estudo”, q = “passo”. Invertendo e negando: “Se não passo, então não estudo.”\nOs outros três são armadilhas clássicas:\n• “Se passo, então estudo” é a recíproca (só inverte). Não é equivalente: dá para passar sem ter estudado.\n• “Se não estudo, então não passo” é a inversa (só nega). Também não é equivalente.\n• “Estudo e não passo” é a negação da frase original (o caso V → F), não uma equivalente.\nMacete: para ser equivalente, inverta E negue."
     },
     {
      "q": "A negação de “Ana viaja ou Bia estuda” é:",
@@ -61,7 +71,7 @@
       "Ana não viaja ou Bia não estuda."
      ],
      "c": 2,
-     "e": "Pela lei de De Morgan, ~(p ∨ q) = ~p ∧ ~q."
+     "e": "Use De Morgan: ~(p ∨ q) = ~p ∧ ~q. São duas ações: (1) negar cada parte; (2) trocar “ou” por “e”.\nAqui: p = “Ana viaja”, q = “Bia estuda”. Resultado: “Ana não viaja E Bia não estuda.”\nPor que precisa do “e”: o “ou” só é falso quando as DUAS partes são falsas. Então, para a frase original ser falsa, é preciso que Ana não viaje e Bia não estude, as duas coisas.\nPor que as outras erram:\n• “Ana viaja ou Bia não estuda” nega só uma parte e mantém o “ou”.\n• “Ana viaja e Bia não estuda” troca para “e”, mas esquece de negar a primeira parte.\n• “Ana não viaja ou Bia não estuda” nega as duas partes, mas mantém o “ou”. Ela seria a negação de “Ana viaja e Bia estuda”."
     },
     {
      "q": "Entre as sentenças, a única que é proposição é:",
@@ -72,7 +82,7 @@
       "Que horas são?"
      ],
      "c": 1,
-     "e": "Só a declaração “7 + 5 = 12” pode ser julgada verdadeira ou falsa. As outras são pergunta, ordem e exclamação."
+     "e": "Proposição é uma frase declarativa (afirma algo) que podemos julgar verdadeira ou falsa. O teste é perguntar: “isso é verdadeiro ou falso?”\n• “7 + 5 = 12” afirma um fato (e é verdadeiro): é proposição.\n• “Venha cá!” e “Feche a porta.” são ordens: não são nem V nem F.\n• “Que horas são?” é pergunta: também não é nem V nem F.\nMacete: pergunta, ordem e exclamação nunca são proposições."
     }
    ],
    "q2": [
@@ -85,7 +95,7 @@
       "“7 é um número primo.”"
      ],
      "c": 3,
-     "e": "Proposição é declarativa e pode ser V ou F."
+     "e": "Faça o teste do V ou F: só se pode julgar uma frase que afirma algo.\n• “7 é um número primo” afirma um fato (e é verdadeiro, pois 7 só é divisível por 1 e por ele mesmo): é proposição.\n• “Que horas são?” é pergunta, “Feche a porta.” é ordem e “Que dia lindo!” é exclamação. Nenhuma pode ser julgada V ou F.\nAtenção: uma proposição pode ser falsa (“8 é primo” é uma proposição falsa). O que importa é poder ser julgada, não ser verdadeira."
     },
     {
      "q": "A negação de “Todo policial é honesto” é:",
@@ -96,7 +106,7 @@
       "Nenhum policial é honesto."
      ],
      "c": 0,
-     "e": "Negação de “todo A é B”: “algum A não é B”."
+     "e": "Mesma ideia da negação de “todos”: para derrubar “todo policial é honesto”, basta um policial que não seja. A negação é “algum policial não é honesto” (pelo menos um é desonesto).\nPor que as outras erram:\n• “Todo policial é desonesto” e “Nenhum policial é honesto” vão ao extremo oposto. As duas podem ser falsas ao mesmo tempo que a original (basta haver policiais honestos e desonestos).\n• “Algum policial é honesto” não contradiz a original: as duas podem ser verdadeiras juntas.\nTeste final: uma negação e a frase original nunca podem ser as duas verdadeiras nem as duas falsas."
     },
     {
      "q": "A condicional p → q só é falsa quando:",
@@ -107,7 +117,7 @@
       "p é falsa e q é verdadeira."
      ],
      "c": 0,
-     "e": "Única linha falsa da condicional."
+     "e": "Pense em uma promessa: “se p, então q” só é quebrada quando p acontece e q não acontece (V → F).\nTabela da condicional: V → V = V; V → F = F; F → V = V; F → F = V. Só uma linha é falsa.\nPor que as outras erram: as duas verdadeiras (V → V) é promessa cumprida. As duas falsas (F → F) e p falsa com q verdadeira (F → V) são casos em que a promessa nem chegou a ser testada, então a frase não pode ser chamada de falsa."
     },
     {
      "q": "A negação de “p e q” é:",
@@ -118,7 +128,7 @@
       "não p e não q."
      ],
      "c": 2,
-     "e": "Lei de De Morgan."
+     "e": "Pela lei de De Morgan: ~(p ∧ q) = ~p ∨ ~q. Nega cada parte e troca “e” por “ou”.\nPor que faz sentido: “p e q” só é verdadeira se as duas forem verdadeiras. Para ela ser falsa, basta UMA falhar: ou p é falsa, ou q é falsa (ou as duas). Isso é exatamente “não p ou não q”.\nPor que as outras erram:\n• “p ou q” não nega nada, nem as partes.\n• “p e não q” nega só q e mantém o “e”.\n• “não p e não q” nega as duas partes, mas mantém o “e”: ela exigiria as duas falsas, o que é demais (é a negação de “p ou q”)."
     },
     {
      "q": "Qual é o próximo termo da sequência 2, 6, 18, 54, ...?",
@@ -129,7 +139,64 @@
       "108"
      ],
      "c": 1,
-     "e": "Multiplica-se por 3."
+     "e": "Passo 1: compare os termos vizinhos pela soma. 6 − 2 = 4, 18 − 6 = 12, 54 − 18 = 36. As diferenças não são iguais, então não é soma fixa.\nPasso 2: teste a divisão. 6 ÷ 2 = 3, 18 ÷ 6 = 3, 54 ÷ 18 = 3. A razão é constante (3): cada termo é o anterior multiplicado por 3.\nPasso 3: próximo termo = 54 × 3 = 162.\nPor que as outras erram: 72 viria de somar 18 e 108 de multiplicar por 2, regras que não valem entre os termos anteriores; 148 não segue regra nenhuma."
+    }
+   ],
+   "q3": [
+    {
+     "q": "Sabendo que p é verdadeira (V) e q é falsa (F), a proposição verdadeira é:",
+     "a": [
+      "p ∧ q",
+      "p → q",
+      "~p ∨ q",
+      "q → p"
+     ],
+     "c": 3,
+     "e": "Substitua os valores e resolva um conectivo de cada vez (p = V, q = F):\n• p ∧ q = V ∧ F = F (o “e” exige as duas verdadeiras).\n• p → q = V → F = F (é a única linha falsa da condicional).\n• ~p ∨ q: primeiro ~p = F; depois F ∨ F = F (o “ou” só é falso quando as duas são falsas, e aqui são).\n• q → p = F → V = V (condicional com a primeira parte falsa é sempre verdadeira).\nLogo, a verdadeira é “q → p”.\nMacete: se o antecedente é falso, a condicional é verdadeira."
+    },
+    {
+     "q": "A negação de “Se o guarda chega cedo, então abre o portão” é:",
+     "a": [
+      "O guarda chega cedo e não abre o portão.",
+      "Se o guarda não chega cedo, então não abre o portão.",
+      "O guarda não chega cedo ou não abre o portão.",
+      "Se o guarda não abre o portão, então não chega cedo."
+     ],
+     "c": 0,
+     "e": "Negar uma condicional não gera outra condicional. “Se p, então q” só é falsa quando p é verdadeira e q é falsa; então a negação afirma exatamente isso: p ∧ ~q.\nAqui: p = “o guarda chega cedo”, q = “abre o portão”. Negação: “O guarda chega cedo e não abre o portão.”\nPor que as outras erram:\n• “Se o guarda não chega cedo, então não abre o portão” é a inversa: nem nega, nem é equivalente.\n• “Se o guarda não abre o portão, então não chega cedo” é a contrapositiva, que é EQUIVALENTE à original; diz o mesmo, então não pode ser a negação.\n• “O guarda não chega cedo ou não abre o portão” é ~p ∨ ~q, a negação de “chega cedo E abre o portão” (uma conjunção, não uma condicional).\nMacete: ~(p → q) = p ∧ ~q (mantém a primeira, troca por “e”, nega a segunda)."
+    },
+    {
+     "q": "Premissas: “Todo guarda é servidor público” e “Todo servidor público tem dever de probidade”. Uma conclusão válida é:",
+     "a": [
+      "Todo servidor público é guarda.",
+      "Algum guarda não tem dever de probidade.",
+      "Todo guarda tem dever de probidade.",
+      "Nenhum guarda é servidor público."
+     ],
+     "c": 2,
+     "e": "Desenhe em conjuntos. “Todo guarda é servidor público”: o círculo dos guardas fica dentro do círculo dos servidores. “Todo servidor tem dever de probidade”: o círculo dos servidores fica dentro do círculo de quem tem esse dever. Então o círculo dos guardas está dentro dos dois: todo guarda tem dever de probidade (silogismo).\nPor que as outras erram:\n• “Todo servidor público é guarda” inverte a primeira premissa (há servidores que não são guardas).\n• “Algum guarda não tem dever de probidade” contradiz o que acabamos de provar.\n• “Nenhum guarda é servidor público” contradiz a primeira premissa.\nRegra: a conclusão só é válida se for obrigatória a partir das premissas, e não apenas possível."
+    },
+    {
+     "q": "A negação de “Nenhum aluno foi aprovado” é:",
+     "a": [
+      "Todos os alunos foram aprovados.",
+      "Algum aluno foi aprovado.",
+      "Todos os alunos foram reprovados.",
+      "Algum aluno não foi aprovado."
+     ],
+     "c": 1,
+     "e": "“Nenhum aluno foi aprovado” diz que não existe sequer um aprovado. Para derrubar essa frase, basta aparecer um aprovado: “algum aluno foi aprovado” (pelo menos um).\nPor que as outras erram:\n• “Todos os alunos foram aprovados” é exagero: a negação de “nenhum” não exige que todos sejam aprovados, só um.\n• “Todos os alunos foram reprovados” diz o mesmo que a frase original.\n• “Algum aluno não foi aprovado” pode ser verdadeira junto com a original (se ninguém foi aprovado, há alunos não aprovados), então não a nega.\nPares para decorar: Todo A é B ↔ Algum A não é B; Nenhum A é B ↔ Algum A é B."
+    },
+    {
+     "q": "Qual é o próximo termo da sequência 3, 5, 9, 15, 23, ...?",
+     "a": [
+      "31",
+      "33",
+      "34",
+      "35"
+     ],
+     "c": 1,
+     "e": "Passo 1: veja as diferenças entre termos vizinhos: 5 − 3 = 2; 9 − 5 = 4; 15 − 9 = 6; 23 − 15 = 8.\nPasso 2: as diferenças (2, 4, 6, 8) não são constantes, mas crescem de 2 em 2. A próxima diferença é 10.\nPasso 3: 23 + 10 = 33.\nPor que as outras erram: 31 repetiria a diferença 8; 34 e 35 pulariam de 8 para 11 ou 12, sem regra.\nQuando a soma fixa não funciona e a razão também não, olhe a diferença das diferenças."
     }
    ]
   },

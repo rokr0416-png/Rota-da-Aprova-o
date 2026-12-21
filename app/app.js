@@ -6,7 +6,7 @@ var T=[],QMAP={},TOTALQ=0,N=0;
 DISC.forEach(function(d){d.topicos.forEach(function(t,i){
   var key=t.k||d.id+'-'+i;t.key=key;
   var o={d:d,i:i,t:t,key:key,n:++N};T.push(o);
-  o.sets=[t.q];if(t.q2)o.sets.push(t.q2);
+  o.sets=[t.q];if(t.q2)o.sets.push(t.q2);if(t.q3)o.sets.push(t.q3);
   o.sets.forEach(function(s,si){s.forEach(function(q,j){q.id=key+'-'+(si*5+j);QMAP[q.id]={q:q,o:o};TOTALQ++})});
 })});
 function curQ(o){var s=(S.top[o.key]||{}).set||0;return o.sets[s]||o.sets[0]}
@@ -96,6 +96,17 @@ function nextTopic(){
   return null;
 }
 
+/* Caderno de erros: alternativas embaralhadas a cada visita (a posição do gabarito muda) */
+var SHUF={};
+function canShuf(q){return !q.a.some(function(a){return /(todas|nenhuma|ambas)\s+(as\s+)?(anteriores|acima|abaixo|alternativas)|alternativas?\s+[A-D]\b|\b[A-D]\s+e\s+[A-D]\b/i.test(a)})&&!/(alternativa|letra)\s+[A-D]\b/i.test(q.e)}
+function shufView(id){
+  var q=QMAP[id].q;
+  if(!SHUF[id]){var pm=[0,1,2,3];if(canShuf(q)){pm=shuffle(pm);if(pm.every(function(v,i){return v===i}))pm=[1,2,3,0]}SHUF[id]=pm}
+  var pm2=SHUF[id];
+  return {id:id,q:q.q,a:pm2.map(function(k){return q.a[k]}),c:pm2.indexOf(q.c),e:q.e};
+}
+function origI(id,i){return SHUF[id]?SHUF[id][i]:i}
+
 /* sessão (não persistida) */
 var OPEN={},TMP={},ELIM={},ERRLIST=[],FLAGLIST=[],SIM=null,CFG={scope:'all',n:20},CONFIRM=false,FILT={q:'',s:'all'},IDX=null;
 function isMob(){return !!(window.matchMedia&&window.matchMedia('(max-width:520px)').matches)}
@@ -117,6 +128,7 @@ function applyFilter(){
   var c=document.getElementById('fcount');if(c)c.textContent=act?(shown?shown+' de '+T.length+' tópicos':'Nenhum tópico encontrado. Tente outra palavra ou limpe o filtro.'):'';
 }
 
+function fmtE(t){var ls=String(t).split('\n');return esc(ls[0])+ls.slice(1).map(function(l){return '<span class="el'+(l.charAt(0)==='•'?' bl':'')+'">'+esc(l)+'</span>'}).join('')}
 function qHTML(q,qid,chosen,ctx){
   var done=chosen!==undefined&&chosen!==null;
   var h='<article class="q" id="q-'+qid+'"><p class="qt">'+esc(q.q)+'</p><div class="opts" role="group" aria-label="Alternativas">';
@@ -130,7 +142,7 @@ function qHTML(q,qid,chosen,ctx){
   });
   h+='</div>';
   if(ctx!=='noop'&&QMAP[qid]){var fl=!!S.flag[qid];h+='<button type="button" class="flagbtn" data-act="flag" data-qid="'+qid+'" aria-pressed="'+fl+'">'+(fl?'★ Marcada para rever':'☆ Marcar para rever')+'</button>'}
-  if(done)h+='<div class="exp '+(chosen===q.c?'ok':'bad')+'" role="status" tabindex="-1"><b>'+(chosen===q.c?'Correto.':'Errado. Gabarito: '+L[q.c]+'.')+'</b> '+esc(q.e)+'</div>';
+  if(done)h+='<div class="exp '+(chosen===q.c?'ok':'bad')+'" role="status" tabindex="-1"><b>'+(chosen===q.c?'Correto.':'Errado. Gabarito: '+L[q.c]+'.')+'</b> '+fmtE(q.e)+'</div>';
   return h+'</article>';
 }
 
@@ -425,19 +437,19 @@ function vSimResult(){
   return h;
 }
 function vErros(){
-  var h='<h1 class="ttl">Caderno de erros</h1><p class="muted">Aqui ficam as questões que você errou e as que marcou para rever. Para sair da lista de erros, acerte a questão em dois dias diferentes.</p>';
+  var h='<h1 class="ttl">Caderno de erros</h1><p class="muted">Aqui ficam as questões que você errou e as que marcou para rever. Para sair da lista de erros, acerte a questão em dois dias diferentes. As alternativas são embaralhadas a cada vez que você abre esta tela, para você não decorar a posição do gabarito.</p>';
   if(!ERRLIST.length&&!FLAGLIST.length)return h+'<div class="empty">Nada guardado ainda. Erre uma questão, ou toque em “Marcar para rever” numa questão, e ela aparece aqui.</div>';
   if(ERRLIST.length)h+='<h2 class="grp" style="margin-top:22px">Erros ('+ERRLIST.length+')</h2>';
   var lastD='';
   ERRLIST.forEach(function(id){
     var m=QMAP[id];if(!m)return;
     if(m.o.d.nome!==lastD){lastD=m.o.d.nome;h+='<h2 class="grp">'+esc(lastD)+'</h2>'}
-    h+='<div class="kick" style="margin-bottom:6px"><a href="#t-'+m.o.key+'">Tópico '+pad(m.o.n)+': '+esc(m.o.t.t)+'</a>'+(S.fix[id]&&S.err[id]?' · acerto confirmado em '+br(S.fix[id])+'; acerte de novo em outro dia para sair do caderno':'')+'</div>'+qHTML(m.q,id,TMP[id],'eans');
+    h+='<div class="kick" style="margin-bottom:6px"><a href="#t-'+m.o.key+'">Tópico '+pad(m.o.n)+': '+esc(m.o.t.t)+'</a>'+(S.fix[id]&&S.err[id]?' · acerto confirmado em '+br(S.fix[id])+'; acerte de novo em outro dia para sair do caderno':'')+'</div>'+qHTML(shufView(id),id,TMP[id],'eans');
   });
   if(FLAGLIST.length){
     h+='<h2 class="grp" style="margin-top:34px">Marcadas para rever ('+FLAGLIST.length+')</h2>';
     FLAGLIST.forEach(function(id){var m=QMAP[id];if(!m)return;
-      h+='<div class="kick" style="margin-bottom:6px"><a href="#t-'+m.o.key+'">Tópico '+pad(m.o.n)+': '+esc(m.o.t.t)+'</a></div>'+qHTML(m.q,id,TMP[id],'fans')});
+      h+='<div class="kick" style="margin-bottom:6px"><a href="#t-'+m.o.key+'">Tópico '+pad(m.o.n)+': '+esc(m.o.t.t)+'</a></div>'+qHTML(shufView(id),id,TMP[id],'fans')});
   }
   return h;
 }
@@ -626,7 +638,7 @@ function render(){
 }
 function onRoute(){
   var r=route();
-  TMP={};CONFIRM=false;PLANMSG='';if(r.v!=='plano')ADJ=false;
+  TMP={};CONFIRM=false;PLANMSG='';if(r.v==='erros')SHUF={};if(r.v!=='plano')ADJ=false;
   if(r.v==='erros'){ERRLIST=Object.keys(S.err).filter(function(k){return QMAP[k]}).sort(function(a,b){return QMAP[a].o.n-QMAP[b].o.n});
     FLAGLIST=Object.keys(S.flag||{}).filter(function(k){return QMAP[k]&&S.flag[k]&&!S.err[k]}).sort(function(a,b){return QMAP[a].o.n-QMAP[b].o.n})}
   if(r.v!=='simulado'&&SIM&&SIM.done)SIM=null;
@@ -692,7 +704,7 @@ document.addEventListener('click',function(e){
   if(a==='flag'){S.flag=S.flag||{};if(S.flag[id])delete S.flag[id];else S.flag[id]=1;save();var y0=window.scrollY;render();window.scrollTo(0,y0);var nb2=document.querySelector('.flagbtn[data-qid="'+id+'"]');if(nb2)nb2.focus({preventScroll:true});return}
   if(a==='cut'){
     var insim=route().v==='simulado'&&SIM&&!SIM.done&&SIM.qs[SIM.i]&&SIM.qs[SIM.i].q.id===id,mq=insim?SIM.qs[SIM.i].q:(QMAP[id]?QMAP[id].q:null);if(!mq)return;
-    var tx=mq.a[i],eo=ELIM[id]||(ELIM[id]={}),row=b.closest('.orow');
+    var tx=(route().v==='erros'&&SHUF[id])?mq.a[SHUF[id][i]]:mq.a[i],eo=ELIM[id]||(ELIM[id]={}),row=b.closest('.orow');
     if(eo[tx])delete eo[tx];else eo[tx]=1;
     var on=!!eo[tx],lt=L[i];
     if(row){row.classList.toggle('cut',on);var ot=row.querySelector('.opt > span:last-child'),sr=ot&&ot.querySelector('.sr');if(sr)sr.remove();if(ot&&on){var sp=document.createElement('span');sp.className='sr';sp.textContent=' (cortada)';ot.appendChild(sp)}}
@@ -703,12 +715,12 @@ document.addEventListener('click',function(e){
     var ok=i===m.q.c;S.ans[id]={ok:ok,ch:i,t:Date.now()};if(!ok)recordWrong(id);save();render();focusExp(id);
   }else if(a==='eans'){
     var m2=QMAP[id];if(!m2||TMP[id]!==undefined)return;
-    TMP[id]=i;var ok2=i===m2.q.c;S.ans[id]={ok:ok2,ch:i,t:Date.now()};
+    var oi2=origI(id,i);TMP[id]=i;var ok2=oi2===m2.q.c;S.ans[id]={ok:ok2,ch:oi2,t:Date.now()};
     if(ok2){var f=S.fix[id];if(f&&f<today()){delete S.err[id];delete S.fix[id]}else S.fix[id]=f||today()}else{recordWrong(id);delete S.fix[id]}
     save();render();focusExp(id);
   }else if(a==='fans'){
     var m3=QMAP[id];if(!m3||TMP[id]!==undefined)return;
-    TMP[id]=i;var ok4=i===m3.q.c;S.ans[id]={ok:ok4,ch:i,t:Date.now()};if(!ok4)recordWrong(id);
+    var oi4=origI(id,i);TMP[id]=i;var ok4=oi4===m3.q.c;S.ans[id]={ok:ok4,ch:oi4,t:Date.now()};if(!ok4)recordWrong(id);
     save();render();focusExp(id);
   }else if(a==='redo'){
     var ob=TBY[key],tt=S.top[key]||(S.top[key]={});

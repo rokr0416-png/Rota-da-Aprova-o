@@ -1,6 +1,6 @@
 # Matriz Mucambo
 
-Plataforma de estudo para o concurso da GCM de Mucambo/CE (edital 002/2026): 123 tópicos do conteúdo programático, 925 questões comentadas, simulado, caderno de erros, revisão espaçada, plano de estudos e tema escuro.
+Plataforma de estudo para o concurso da GCM de Mucambo/CE (edital 002/2026): 123 tópicos do conteúdo programático, 930 questões comentadas, simulado, caderno de erros, revisão espaçada, plano de estudos e tema escuro.
 
 É um app de página única, sem servidor: um só `index.html` gerado a partir dos arquivos abaixo.
 

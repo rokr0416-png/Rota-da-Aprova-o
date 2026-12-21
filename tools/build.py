@@ -40,8 +40,9 @@ def validate(D):
             if len(t.get('r', [])) < 3: errs.append(w + ' regras<3')
             if len(t.get('p', [])) < 2: errs.append(w + ' pegadinhas<2')
             if len(t.get('q', [])) != 5: errs.append(w + ' questoes!=5')
-            if 'q2' in t and len(t['q2']) != 5: errs.append(w + ' q2!=5')
-            for j, q in enumerate(t.get('q', []) + t.get('q2', [])):
+            for extra in ('q2', 'q3'):
+                if extra in t and len(t[extra]) != 5: errs.append(w + ' ' + extra + '!=5')
+            for j, q in enumerate(t.get('q', []) + t.get('q2', []) + t.get('q3', [])):
                 nq += 1
                 x = '%s q%d' % (w, j)
                 if not q.get('q') or not q.get('e'): errs.append(x + ' vazio')

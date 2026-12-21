@@ -238,3 +238,5 @@ details.dd[open]>summary h3::before{content:"▾"}
 li.pday.late{border-left:4px solid var(--bad);padding-left:8px}
 .ptag.late{border-color:var(--bad)}
 .pnote.lt{color:var(--bad);font-weight:700}
+
+.exp .el{display:block;margin-top:8px}.exp .el.bl{padding-left:16px;text-indent:-16px;margin-top:5px}

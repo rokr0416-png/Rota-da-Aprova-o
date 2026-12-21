@@ -120,6 +120,41 @@ const srv=http.createServer((q,r)=>{
     ok(pg.errs.length===0,'sem erros de JS ('+pg.errs.join(';')+')');
     await cx.close();
   }
+  console.log('Caderno de erros: alternativas embaralhadas');
+  {
+    const [cx,pg]=await mk({viewport:{width:900,height:900}});
+    await pg.goto(base);await pg.waitForTimeout(400);
+    await pg.evaluate(()=>{const s=JSON.parse(localStorage.getItem('matriz-mucambo-v1'));s.err={'mat-0-2':1};localStorage.setItem('matriz-mucambo-v1',JSON.stringify(s))});
+    await pg.reload();await pg.waitForTimeout(400);
+    const ordens=new Set();
+    for(let k=0;k<6;k++){
+      await pg.goto(base+'#plano');await pg.waitForTimeout(100);
+      await pg.goto(base+'#erros');await pg.waitForTimeout(250);
+      ordens.add((await pg.$$eval('#q-mat-0-2 .opt',els=>els.map(e=>e.textContent.replace(/^[A-D]/,'').trim()))).join('|'));
+    }
+    ok(ordens.size>=2,'a ordem das alternativas muda a cada visita ('+ordens.size+' ordens em 6 visitas)');
+    await pg.goto(base+'#plano');await pg.waitForTimeout(100);await pg.goto(base+'#erros');await pg.waitForTimeout(250);
+    const textos=await pg.$$eval('#q-mat-0-2 .opt',els=>els.map(e=>e.textContent.replace(/^[A-D]/,'').trim()));
+    const ix=textos.findIndex(t=>t.startsWith('Se não passo, então não estudo.'));
+    await pg.click('#q-mat-0-2 .opt[data-i="'+ix+'"]');await pg.waitForTimeout(300);
+    ok(await pg.evaluate(()=>!!document.querySelector('#q-mat-0-2 .exp.ok')),'acertar a alternativa certa na nova posição conta como correto');
+    ok(await pg.evaluate(()=>JSON.parse(localStorage.getItem('matriz-mucambo-v1')).ans['mat-0-2'].ch)===3,'guarda a posição original da resposta (compatível com as outras telas)');
+    ok(await pg.evaluate(()=>document.querySelectorAll('#q-mat-0-2 .exp .el').length>=3),'explicação mostra os passos em linhas separadas');
+    ok(pg.errs.length===0,'sem erros de JS ('+pg.errs.join(';')+')');
+    await cx.close();
+  }
+  console.log('Raciocínio lógico');
+  {
+    const [cx,pg]=await mk({viewport:{width:900,height:900}});
+    await pg.goto(base+'#t-mat-0');await pg.waitForTimeout(400);
+    const txt=await pg.textContent('#main');
+    ok(txt.includes('Tabela-verdade')&&txt.includes('Argumento é um conjunto de premissas'),'tópico traz as regras ampliadas');
+    const d=JSON.parse(fs.readFileSync(path.join(__dirname,'..','dist','data.json'),'utf8')).find(x=>x.id==='mat').topicos[0];
+    ok(d.q.length===5&&d.q2.length===5&&d.q3.length===5,'três conjuntos de 5 questões (15)');
+    ok([...d.q,...d.q2,...d.q3].every(q=>q.e.length>200),'todas as explicações são detalhadas');
+    ok(pg.errs.length===0,'sem erros de JS');
+    await cx.close();
+  }
   console.log('Instalação como app (PWA)');
   {
     const [cx,pg]=await mk({viewport:{width:390,height:800}});
