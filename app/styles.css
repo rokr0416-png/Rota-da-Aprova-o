@@ -226,3 +226,15 @@ details.dd[open]>summary h3::before{content:"▾"}
 .upd{position:fixed;left:max(12px,env(safe-area-inset-left,0px));right:max(12px,env(safe-area-inset-right,0px));bottom:max(12px,env(safe-area-inset-bottom,0px));z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:560px;margin:0 auto;padding:10px 12px 10px 16px;background:var(--surface);color:var(--fg);border:2px solid var(--fg);border-radius:12px;box-shadow:4px 4px 0 var(--shadow);font:700 15px/1.25 "Atkinson Hyperlegible",sans-serif}
 .upd[hidden]{display:none}
 .upd .btn{min-height:40px;padding:6px 14px;white-space:nowrap}
+
+.plrow{align-items:center;gap:14px;margin-top:12px}.plrow .plink{margin:0}
+.plan-ok{margin:0 0 12px;padding:10px 14px;border:2px solid var(--fg);border-left-width:8px;border-radius:10px;background:var(--surface);font-weight:700}
+.adj{border-color:var(--sign)}
+.latebox{margin:0 0 14px;padding:12px 14px;border:2px solid var(--bad);border-radius:10px;background:var(--surface)}
+.latebox h3{margin:0 0 4px;font-size:18px;color:var(--bad)}
+.latebox .muted{margin:0 0 10px}
+.ptask.late{border-color:var(--bad);margin:0;padding:10px 12px;background:var(--bg)}
+.todayh{margin:4px 0 6px;font-size:18px}
+li.pday.late{border-left:4px solid var(--bad);padding-left:8px}
+.ptag.late{border-color:var(--bad)}
+.pnote.lt{color:var(--bad);font-weight:700}

@@ -54,6 +54,10 @@ Zerar o progresso em um aparelho zera nos outros. **Baixar progresso** continua 
 
 O GitHub Pages gratuito exige repositório público. Isso torna público o conteúdo (questões e textos), mas não o progresso, que fica no Gist secreto.
 
+## Plano de estudos fixo
+
+Ao abrir o app pela primeira vez (ou ao reajustar), cada tópico que falta recebe um dia (`plan.asg` no estado). O plano **não muda sozinho**: o tópico fica no dia marcado até ser revisado. Se o dia passa, ele vira **atrasado**: aparece em vermelho em "Plano de hoje", no cronograma (⚠ dia não cumprido), com um número na aba Plano, no título da página e no ícone do app instalado. "Reajustar plano" redistribui o que falta a partir de hoje. Depois da data da prova o plano para.
+
 ## Instalar como app
 
 Em `dist/site` vão também `manifest.webmanifest`, `sw.js` e `icons/`. No Chrome do Android aparece **Instalar app**; no iPhone, Compartilhar > **Adicionar à Tela de Início**. Depois do primeiro acesso o app abre sem internet. Para trocar o ícone, substitua os PNGs de `app/icons/` (ou ajuste `tools/make_icons.py`) e rode o build.

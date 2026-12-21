@@ -67,6 +67,59 @@ const srv=http.createServer((q,r)=>{
   versionOverride=null;
   await c.close();
 
+  console.log('Plano fixo e atrasados');
+  {
+    const [cx,pg]=await mk({viewport:{width:390,height:800},isMobile:true,hasTouch:true});
+    await pg.goto(base);await pg.waitForTimeout(500);
+    const getS=()=>pg.evaluate(()=>JSON.parse(localStorage.getItem('matriz-mucambo-v1')));
+    let st=await getS();
+    ok(st.plan&&st.plan.asg&&Object.keys(st.plan.asg).length>100&&st.plan.start,'o plano fixo é criado e salvo (cada tópico ganha um dia)');
+    const asg0=JSON.stringify(st.plan.asg);
+    await pg.reload();await pg.waitForTimeout(400);
+    ok(JSON.stringify((await getS()).plan.asg)===asg0,'o plano não muda ao reabrir o app');
+    // simula 3 dias sem estudar: empurra todas as datas 3 dias para trás
+    await pg.evaluate(()=>{const s=JSON.parse(localStorage.getItem('matriz-mucambo-v1'));const sh=v=>{const a=v.split('-').map(Number);const d=new Date(a[0],a[1]-1,a[2]-3);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};for(const k in s.plan.asg)s.plan.asg[k]=sh(s.plan.asg[k]);s.plan.start=sh(s.plan.start);localStorage.setItem('matriz-mucambo-v1',JSON.stringify(s))});
+    await pg.reload();await pg.waitForTimeout(500);
+    let txt=await pg.textContent('#main');
+    ok(/Atrasados · \d+/.test(txt),'tópicos de dias anteriores aparecem como Atrasados');
+    const n1=+(txt.match(/Atrasados · (\d+)/)[1]);
+    ok(await pg.evaluate(()=>!!document.querySelector('#nav a[href="#plano"] .pill')),'aviso numérico na aba Plano');
+    ok((await pg.textContent('.next')).includes('atrasado no plano'),'"Próximo passo" aponta para o atrasado');
+    ok((await pg.title()).startsWith('('+n1+')'),'título da página mostra a contagem ('+await pg.title()+')');
+    // concluir um atrasado
+    const key=await pg.evaluate(()=>document.querySelector('.latebox .ptask').getAttribute('href').slice(3));
+    await pg.evaluate((k)=>{const s=JSON.parse(localStorage.getItem('matriz-mucambo-v1'));s.top[k]={rev:1,open:true,first:'2026-01-01',last:'2026-01-01',due:'2099-01-01'};localStorage.setItem('matriz-mucambo-v1',JSON.stringify(s))},key);
+    await pg.reload();await pg.waitForTimeout(400);
+    const n2=+((await pg.textContent('#main')).match(/Atrasados · (\d+)/)||[0,0])[1];
+    ok(n2===n1-1,'ao revisar um atrasado, ele sai da lista ('+n1+' → '+n2+')');
+    // cronograma mostra dia não cumprido
+    await pg.click('#nav a[href="#plano"]');await pg.waitForTimeout(300);
+    ok((await pg.textContent('#main')).includes('Dia não cumprido'),'cronograma marca o dia não cumprido');
+    // reajustar
+    await pg.click('[data-act="plan-adjust"]');await pg.waitForTimeout(300);
+    ok((await pg.textContent('#main')).includes('Refazer o plano a partir de hoje'),'painel Reajustar plano');
+    await pg.click('[data-act="adj-redo"]');await pg.waitForTimeout(400);
+    txt=await pg.textContent('#main');
+    ok(!/Atrasados · \d+/.test(txt)&&txt.includes('Plano refeito'),'reajustar zera os atrasados e confirma');
+    ok(await pg.evaluate(()=>!document.querySelector('#nav a[href="#plano"] .pill')),'aviso some da aba Plano');
+    // nova data e ritmo fixo
+    await pg.click('[data-act="plan-adjust"]');await pg.waitForTimeout(200);
+    const y=await pg.evaluate(()=>new Date().getFullYear());
+    await pg.fill('#adjDate',(y-1)+'-01-01');await pg.click('[data-act="adj-date"]');await pg.waitForTimeout(200);
+    ok((await pg.textContent('#main')).includes('depois de hoje'),'recusa data passada');
+    await pg.fill('#adjDate',(y+1)+'-06-15');await pg.click('[data-act="adj-date"]');await pg.waitForTimeout(300);
+    ok((await getS()).plan.date===(y+1)+'-06-15','aplica nova data da prova');
+    await pg.click('[data-act="plan-adjust"]');await pg.waitForTimeout(200);
+    await pg.selectOption('#adjGoal','5');await pg.click('[data-act="adj-nodate"]');await pg.waitForTimeout(300);
+    st=await getS();ok(st.plan.date===''&&st.plan.gu===5,'aplica ritmo fixo de 5 por dia');
+    // prova já passou: plano não continua
+    await pg.evaluate((y)=>{const s=JSON.parse(localStorage.getItem('matriz-mucambo-v1'));s.plan.date=(y-1)+'-02-21';localStorage.setItem('matriz-mucambo-v1',JSON.stringify(s))},y);
+    await pg.reload();await pg.waitForTimeout(400);
+    txt=await pg.textContent('#main');
+    ok(txt.includes('já passou, então o plano não continua')&&!/Atrasados · \d+/.test(txt),'depois da prova o plano não continua');
+    ok(pg.errs.length===0,'sem erros de JS ('+pg.errs.join(';')+')');
+    await cx.close();
+  }
   console.log('Instalação como app (PWA)');
   {
     const [cx,pg]=await mk({viewport:{width:390,height:800}});
