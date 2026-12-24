@@ -13,7 +13,7 @@
     "Não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal. A lei penal não retroage, salvo para beneficiar o réu.",
     "Ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo transgressão militar ou crime propriamente militar.",
     "Ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória. A prisão ilegal será imediatamente relaxada pela autoridade judiciária.",
-    "São inafiançáveis e insuscetíveis de graça ou anistia a tortura, o tráfico ilícito de entorpecentes, o terrorismo e os crimes hediondos. Racismo e ação de grupos armados contra a ordem constitucional são inafiançáveis e imprescritíveis.",
+    "São inafiançáveis e insuscetíveis de graça ou anistia a tortura, o tráfico ilícito de entorpecentes, o terrorismo e os crimes hediondos. Racismo e ação de grupos armados contra a ordem constitucional são inafiançáveis e imprescritíveis. A EC 142/2026 acrescentou o inciso XLVI-A (a lei definirá as organizações criminosas de alta periculosidade e um regime mais rigoroso) e os incisos LXXX e LXXXI (direitos das vítimas e finalidade da pena).",
     "É assegurado ao preso o respeito à integridade física e moral, a identificação dos responsáveis por sua prisão ou interrogatório, o direito de permanecer calado e a assistência da família e de advogado. Não há prisão civil por dívida, salvo a do responsável pelo inadimplemento voluntário de pensão alimentícia."
    ],
    "p": [
@@ -31,7 +31,7 @@
       "determinação judicial."
      ],
      "c": 3,
-     "e": "Durante o dia, além do flagrante, desastre e socorro, é possível entrar por determinação judicial."
+     "e": "Art. 5º, XI: sem consentimento e fora de flagrante, desastre ou socorro, só se entra de dia por determinação judicial.\nPor que as outras erram:\n• “ordem do delegado de polícia”: delegado não substitui o juiz.\n• “denúncia anônima”: denúncia anônima não autoriza a entrada.\n• “requisição do prefeito”: o prefeito não tem esse poder."
     },
     {
      "q": "Os crimes de racismo e a ação de grupos armados contra a ordem constitucional são:",
@@ -42,7 +42,7 @@
       "inafiançáveis e prescritíveis."
      ],
      "c": 2,
-     "e": "Art. 5º, XLII e XLIV: inafiançáveis e imprescritíveis."
+     "e": "Art. 5º, XLII e XLIV: racismo e ação de grupos armados são inafiançáveis e imprescritíveis.\nPor que as outras erram:\n• “afiançáveis e prescritíveis”: não admitem fiança.\n• “afiançáveis e imprescritíveis”: são imprescritíveis, mas sem fiança.\n• “inafiançáveis e prescritíveis”: não prescrevem.\nMacete: imprescritíveis são só esses dois: racismo e grupos armados."
     },
     {
      "q": "A prisão, salvo transgressão militar ou crime propriamente militar, só pode ocorrer:",
@@ -53,7 +53,7 @@
       "em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente."
      ],
      "c": 3,
-     "e": "É a redação do art. 5º, LXI."
+     "e": "Art. 5º, LXI: flagrante ou ordem escrita e fundamentada do juiz competente.\nPor que as outras erram:\n• “por ordem verbal de qualquer autoridade policial, desde que haja urgência devidamente registrada”: ordem verbal de policial não basta.\n• “apenas em flagrante delito, sendo vedada a prisão por ordem escrita de juiz competente”: a ordem escrita do juiz também permite prender.\n• “por requisição do Ministério Público, em qualquer caso, independentemente de ordem judicial escrita”: o Ministério Público requer, mas quem ordena é o juiz."
     },
     {
      "q": "A respeito da lei penal, é correto afirmar que:",
@@ -64,7 +64,7 @@
       "nunca retroage."
      ],
      "c": 0,
-     "e": "Art. 5º, XL: a lei penal não retroagirá, salvo para beneficiar o réu."
+     "e": "Art. 5º, XL: a lei penal não retroage, salvo para beneficiar o réu.\nPor que as outras erram:\n• “retroage sempre”: a lei mais grave nunca volta no tempo.\n• “retroage a critério da autoridade policial”: não depende de vontade de autoridade.\n• “nunca retroage”: a lei benéfica retroage."
     },
     {
      "q": "O direito de reunião, segundo o art. 5º, XVI:",
@@ -75,7 +75,7 @@
       "é vedado em locais abertos ao público"
      ],
      "c": 1,
-     "e": "A reunião deve ser pacífica, sem armas, em locais abertos ao público, e exige aviso prévio à autoridade."
+     "e": "Art. 5º, XVI: reunião pacífica, sem armas, independe de autorização e exige aviso prévio.\nPor que as outras erram:\n• “pode ser exercido com armas”: a reunião precisa ser sem armas.\n• “depende de autorização prévia da autoridade competente, que pode negá-la por conveniência”: não há autorização a conceder ou negar.\n• “é vedado em locais abertos ao público”: é permitida justamente em locais abertos ao público.\nMacete: aviso, sim; autorização, não."
     }
    ],
    "q2": [
@@ -88,7 +88,7 @@
       "por requisição do Ministério Público."
      ],
      "c": 2,
-     "e": "CF, art. 5º, XI: à noite, só em flagrante delito, desastre ou para prestar socorro; de dia, também por determinação judicial."
+     "e": "Art. 5º, XI: durante o dia, a entrada também pode ocorrer por determinação judicial.\nPor que as outras erram:\n• “por decisão do delegado de polícia”: delegado não emite essa ordem.\n• “por ordem de qualquer autoridade policial”: ordem policial não basta.\n• “por requisição do Ministério Público”: requisição do Ministério Público não substitui o juiz."
     },
     {
      "q": "Segundo a Constituição, ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de:",
@@ -99,7 +99,7 @@
       "qualquer autoridade policial, desde que o delegado ou o agente fundamente a ordem por escrito."
      ],
      "c": 1,
-     "e": "CF, art. 5º, LXI."
+     "e": "Art. 5º, LXI: a ordem deve ser de autoridade judiciária competente, salvo transgressão ou crime militar.\nPor que as outras erram:\n• “membro do Ministério Público, que pode requisitar a prisão independentemente de decisão judicial”: o Ministério Público não decreta prisão.\n• “autoridade administrativa competente, em razão do poder de polícia e da supremacia do interesse público”: autoridade administrativa não ordena essa prisão.\n• “qualquer autoridade policial, desde que o delegado ou o agente fundamente a ordem por escrito”: o delegado não é autoridade judiciária."
     },
     {
      "q": "São crimes inafiançáveis e insuscetíveis de graça ou anistia:",
@@ -110,7 +110,7 @@
       "a lesão corporal leve e a ameaça, por afetarem diretamente a integridade física da vítima."
      ],
      "c": 2,
-     "e": "CF, art. 5º, XLIII."
+     "e": "Art. 5º, XLIII: tortura, tráfico, terrorismo e hediondos são inafiançáveis e insuscetíveis de graça ou anistia.\nPor que as outras erram:\n• “o estelionato e a receptação, por serem crimes patrimoniais de grande impacto econômico”: não estão no inciso.\n• “o roubo e o furto qualificado, por serem crimes patrimoniais praticados com violência ou fraude”: só entram quando a lei os classifica como hediondos, não por serem patrimoniais.\n• “a lesão corporal leve e a ameaça, por afetarem diretamente a integridade física da vítima”: são infrações leves, fora do inciso.\nMacete: 3T + hediondos: tortura, tráfico, terrorismo."
     },
     {
      "q": "Quanto à presunção de inocência, a Constituição dispõe que ninguém será considerado culpado até:",
@@ -121,7 +121,7 @@
       "o trânsito em julgado de sentença penal condenatória."
      ],
      "c": 3,
-     "e": "CF, art. 5º, LVII."
+     "e": "Art. 5º, LVII: ninguém é culpado até o trânsito em julgado da sentença penal condenatória.\nPor que as outras erram:\n• “o recebimento da denúncia pelo juiz, momento em que a acusação passa a ser formalmente processada”: receber a denúncia só inicia o processo.\n• “a sentença penal condenatória de primeiro grau”: cabe recurso da sentença de primeiro grau.\n• “a prisão em flagrante do acusado”: flagrante é prisão cautelar, não condenação."
     },
     {
      "q": "Na Constituição, é vedada pena de caráter perpétuo e, em regra, a pena de morte, que só é admitida:",
@@ -132,7 +132,7 @@
       "em caso de tráfico de drogas."
      ],
      "c": 0,
-     "e": "CF, art. 5º, XLVII, a."
+     "e": "Art. 5º, XLVII, a: pena de morte só em caso de guerra declarada.\nPor que as outras erram:\n• “em crimes hediondos”: não vale para crimes hediondos.\n• “em caso de homicídio qualificado”: não vale para homicídio.\n• “em caso de tráfico de drogas”: não vale para tráfico."
     }
    ]
   },
@@ -161,7 +161,7 @@
       "mandado de injunção."
      ],
      "c": 0,
-     "e": "O habeas corpus é cabível quando alguém sofra ou se ache ameaçado de sofrer violência ou coação em sua liberdade de locomoção."
+     "e": "Art. 5º, LXVIII: habeas corpus protege a liberdade de locomoção.\nPor que as outras erram:\n• “mandado de segurança”: é residual, para direito líquido e certo não coberto por habeas corpus ou habeas data.\n• “habeas data”: cuida de informações pessoais.\n• “mandado de injunção”: supre falta de norma regulamentadora.\nMacete: corpus = ir e vir; data = dados."
     },
     {
      "q": "O habeas data serve para:",
@@ -172,7 +172,7 @@
       "suprir a falta de norma regulamentadora que torne inviável o exercício de direitos constitucionais."
      ],
      "c": 1,
-     "e": "É o remédio para conhecer ou retificar informações do impetrante constantes de registros públicos."
+     "e": "Art. 5º, LXXII: conhecer e retificar informações pessoais em registros públicos.\nPor que as outras erram:\n• “anular ato lesivo ao patrimônio público”: é a ação popular.\n• “proteger a liberdade de locomoção contra ilegalidade ou abuso de poder de qualquer autoridade”: é o habeas corpus.\n• “suprir a falta de norma regulamentadora que torne inviável o exercício de direitos constitucionais”: é o mandado de injunção."
     },
     {
      "q": "A ação popular pode ser proposta por:",
@@ -183,7 +183,7 @@
       "somente o Ministério Público."
      ],
      "c": 2,
-     "e": "Legitimado é o cidadão, em pleno gozo dos direitos políticos."
+     "e": "Art. 5º, LXXIII: qualquer cidadão pode propor ação popular.\nPor que as outras erram:\n• “somente partido político”: o partido, como pessoa jurídica, não propõe.\n• “qualquer pessoa jurídica”: pessoa jurídica não é cidadã (Súmula 365 do STF).\n• “somente o Ministério Público”: o Ministério Público usa a ação civil pública."
     },
     {
      "q": "O mandado de segurança coletivo pode ser impetrado por associação:",
@@ -194,7 +194,7 @@
       "legalmente constituída e em funcionamento há pelo menos um ano."
      ],
      "c": 3,
-     "e": "Art. 5º, LXX, b: associação legalmente constituída e em funcionamento há pelo menos 1 ano."
+     "e": "Art. 5º, LXX, b: associação legalmente constituída e em funcionamento há pelo menos 1 ano.\nPor que as outras erram:\n• “a qualquer tempo”: há o requisito de 1 ano.\n• “apenas se for sindicato, sendo vedada a legitimidade de qualquer outra associação civil”: entidades de classe e associações também podem.\n• “apenas se tiver mais de mil sócios”: não há número mínimo de sócios."
     },
     {
      "q": "O mandado de injunção é cabível quando:",
@@ -205,7 +205,7 @@
       "houver lesão a patrimônio público, à moralidade administrativa ou ao meio ambiente."
      ],
      "c": 1,
-     "e": "Art. 5º, LXXI."
+     "e": "Art. 5º, LXXI: falta de norma regulamentadora que inviabilize direitos constitucionais.\nPor que as outras erram:\n• “houver ilegalidade ou abuso de poder contra direito líquido e certo, não amparado por habeas corpus”: é o mandado de segurança.\n• “a liberdade de locomoção estiver ameaçada por ilegalidade ou abuso de poder de autoridade”: é o habeas corpus.\n• “houver lesão a patrimônio público, à moralidade administrativa ou ao meio ambiente”: é a ação popular."
     }
    ],
    "q2": [
@@ -218,7 +218,7 @@
       "liberdade de reunião, quando a autoridade a impedir sem fundamento legal ou constitucional."
      ],
      "c": 2,
-     "e": "CF, art. 5º, LXVIII."
+     "e": "Art. 5º, LXVIII: habeas corpus contra violência ou coação na liberdade de locomoção.\nPor que as outras erram:\n• “propriedade, sempre que o Poder Público praticar ato que a restrinja sem indenização”: propriedade não é protegida por habeas corpus.\n• “liberdade de expressão”: liberdade de expressão se defende por outros meios, como o mandado de segurança.\n• “liberdade de reunião, quando a autoridade a impedir sem fundamento legal ou constitucional”: o direito de reunião é protegido por mandado de segurança."
     },
     {
      "q": "O mandado de segurança protege direito líquido e certo:",
@@ -229,7 +229,7 @@
       "apenas de pessoas jurídicas"
      ],
      "c": 0,
-     "e": "CF, art. 5º, LXIX."
+     "e": "Art. 5º, LXIX: mandado de segurança é para direito líquido e certo não amparado por habeas corpus ou habeas data.\nPor que as outras erram:\n• “apenas contra atos de particulares, nunca do Poder Público”: ele se dirige contra o Poder Público ou quem exerce suas atribuições.\n• “somente quando houver risco de prisão ilegal ao impetrante”: risco de prisão é caso de habeas corpus.\n• “apenas de pessoas jurídicas”: pessoas físicas também podem impetrar."
     },
     {
      "q": "O habeas data é cabível para:",
@@ -240,7 +240,7 @@
       "assegurar o conhecimento de informações relativas ao impetrante, constantes de registros públicos, e retificar dados."
      ],
      "c": 3,
-     "e": "CF, art. 5º, LXXII."
+     "e": "Art. 5º, LXXII: conhecer dados do próprio impetrante em registros públicos e retificá-los.\nPor que as outras erram:\n• “anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico”: é a ação popular.\n• “suprir a falta de norma regulamentadora que inviabilize o exercício de direitos e liberdades constitucionais”: é o mandado de injunção.\n• “proteger a liberdade de locomoção contra ilegalidade ou abuso de poder praticado por qualquer autoridade”: é o habeas corpus.\nMacete: habeas data é sobre a própria pessoa."
     },
     {
      "q": "O mandado de injunção é concedido quando a falta de norma regulamentadora tornar inviável:",
@@ -251,7 +251,7 @@
       "qualquer ato administrativo, ilegal ou abusivo, praticado por autoridade pública no exercício de suas funções legais."
      ],
      "c": 1,
-     "e": "CF, art. 5º, LXXI."
+     "e": "Art. 5º, LXXI: injunção quando falta norma para exercer direitos, liberdades e prerrogativas de nacionalidade, soberania e cidadania.\nPor que as outras erram:\n• “a prisão em flagrante, quando a autoridade policial não cumprir os requisitos legais da lavratura do auto”: prisão irregular se resolve por relaxamento ou habeas corpus.\n• “a execução de pena privativa de liberdade, quando o juiz da execução deixar de aplicar benefício legal”: na execução penal há recursos próprios e habeas corpus.\n• “qualquer ato administrativo, ilegal ou abusivo, praticado por autoridade pública no exercício de suas funções legais”: ato ilegal é caso de mandado de segurança."
     },
     {
      "q": "Na ação popular, o autor, salvo comprovada má-fé, fica isento de:",
@@ -262,7 +262,7 @@
       "apresentar provas do alegado"
      ],
      "c": 2,
-     "e": "CF, art. 5º, LXXIII."
+     "e": "Art. 5º, LXXIII: salvo má-fé, o autor fica isento de custas e do ônus da sucumbência.\nPor que as outras erram:\n• “assistência de advogado”: a ação popular exige advogado.\n• “ser cidadão em pleno gozo dos direitos políticos, bastando a capacidade civil para propor”: ser cidadão é requisito, não isenção.\n• “apresentar provas do alegado”: o autor precisa provar o que alega."
     }
    ]
   },
@@ -277,13 +277,13 @@
     "Alistamento e voto: obrigatórios para maiores de 18 anos; facultativos para analfabetos, maiores de 70 anos e maiores de 16 e menores de 18.",
     "Não podem alistar-se como eleitores os estrangeiros e, durante o serviço militar obrigatório, os conscritos.",
     "Idades mínimas: 35 anos (Presidente, Vice e Senador); 30 (Governador e Vice); 21 (Deputado federal, estadual ou distrital, Prefeito, Vice-Prefeito e juiz de paz); 18 (Vereador).",
-    "É vedada a cassação de direitos políticos. Perda ou suspensão só nos casos: cancelamento de naturalização por sentença transitada em julgado; incapacidade civil absoluta; condenação criminal transitada em julgado, enquanto durarem seus efeitos; recusa de cumprir obrigação a todos imposta; improbidade administrativa."
+    "É vedada a cassação de direitos políticos. Perda ou suspensão só nos casos: cancelamento de naturalização por sentença transitada em julgado; incapacidade civil absoluta; condenação criminal transitada em julgado, enquanto durarem seus efeitos; recusa de cumprir obrigação a todos imposta; improbidade administrativa. A EC 142/2026 acrescentou o inciso III-A: prisão provisória, durante o período de recolhimento."
    ],
    "p": [
     "Prefeito: 21 anos. Governador: 30 anos. Vereador: 18 anos.",
     "Voto facultativo: analfabetos, maiores de 70 e entre 16 e 17 anos.",
     "Nacionalidade: a EC 131/2023 acabou com a perda automática ao adquirir outra nacionalidade.",
-    "Cassação de direitos políticos é vedada; só há perda ou suspensão."
+    "Cassação de direitos políticos é vedada; só há perda ou suspensão. Desde a EC 142/2026, a prisão provisória também entra no rol do art. 15."
    ],
    "q": [
     {
@@ -295,7 +295,7 @@
       "30 anos."
      ],
      "c": 0,
-     "e": "Prefeito, Vice-Prefeito, Deputado federal, estadual, distrital e juiz de paz: 21 anos."
+     "e": "Art. 14, §3º, VI, c: 21 anos para Prefeito.\nPor que as outras erram:\n• “18 anos”: 18 é a idade do Vereador.\n• “35 anos”: 35 é para Presidente, Vice e Senador.\n• “30 anos”: 30 é para Governador e Vice.\nMacete: 35 – 30 – 21 – 18."
     },
     {
      "q": "É cargo privativo de brasileiro nato o de:",
@@ -306,7 +306,7 @@
       "Presidente da Câmara dos Deputados."
      ],
      "c": 3,
-     "e": "Presidente da Câmara e do Senado estão na lista do art. 12, §3º."
+     "e": "Art. 12, §3º, II: Presidente da Câmara é cargo de brasileiro nato.\nPor que as outras erram:\n• “Ministro de Estado em geral”: só o Ministro da Defesa é privativo.\n• “Prefeito”: naturalizado pode ser Prefeito.\n• “Deputado estadual”: naturalizado pode ser Deputado estadual."
     },
     {
      "q": "O voto é facultativo para:",
@@ -317,7 +317,7 @@
       "maiores de 16 e menores de 18 anos."
      ],
      "c": 3,
-     "e": "Voto facultativo: analfabetos, maiores de 70, e maiores de 16 e menores de 18."
+     "e": "Art. 14, §1º, II: facultativo para maiores de 16 e menores de 18.\nPor que as outras erram:\n• “militares da ativa”: o militar de carreira alista-se e vota; o conscrito não se alista.\n• “maiores de 18 e menores de 70 anos”: para essa faixa o voto é obrigatório.\n• “servidores públicos”: servidor não tem regra especial."
     },
     {
      "q": "A CF veda a cassação de direitos políticos, mas admite sua perda ou suspensão em caso de:",
@@ -328,7 +328,7 @@
       "mudança de partido político durante o mandato, por infidelidade partidária reconhecida."
      ],
      "c": 1,
-     "e": "Art. 15, III."
+     "e": "Art. 15, III: condenação criminal transitada em julgado suspende os direitos enquanto durarem os efeitos. A EC 142/2026 incluiu também a prisão provisória (III-A).\nPor que as outras erram:\n• “simples denúncia criminal recebida pelo juiz”: denúncia recebida não suspende direitos.\n• “dívida civil não paga”: dívida civil não está no rol.\n• “mudança de partido político durante o mandato, por infidelidade partidária reconhecida”: infidelidade pode afetar o mandato, não os direitos políticos."
     },
     {
      "q": "Não se inclui entre os direitos sociais do art. 6º da CF:",
@@ -339,7 +339,7 @@
       "moradia."
      ],
      "c": 2,
-     "e": "A propriedade privada é direito individual (art. 5º, XXII), não social."
+     "e": "Propriedade privada está no art. 5º, XXII, e não no art. 6º.\nPor que as outras erram:\n• “previdência social”: é direito social.\n• “transporte”: é direito social (EC 90/2015).\n• “moradia”: é direito social (EC 26/2000)."
     }
    ],
    "q2": [
@@ -352,7 +352,7 @@
       "conscritos durante o serviço militar obrigatório, em razão da vedação do alistamento."
      ],
      "c": 0,
-     "e": "CF, art. 14, §1º."
+     "e": "Art. 14, §1º, II: facultativo para analfabetos, maiores de 70 e entre 16 e 18 anos.\nPor que as outras erram:\n• “maiores de 60 anos”: o limite é 70, não 60.\n• “estrangeiros residentes no país, após cinco anos de residência e requerimento à Justiça Eleitoral”: estrangeiro não se alista.\n• “conscritos durante o serviço militar obrigatório, em razão da vedação do alistamento”: conscrito é proibido de alistar-se, o que é diferente de facultativo."
     },
     {
      "q": "A idade mínima para ser Governador de Estado é de:",
@@ -363,7 +363,7 @@
       "35 anos."
      ],
      "c": 0,
-     "e": "CF, art. 14, §3º, VI, b."
+     "e": "Art. 14, §3º, VI, b: 30 anos para Governador.\nPor que as outras erram:\n• “21 anos”: 21 é para Prefeito e Deputados.\n• “18 anos”: 18 é para Vereador.\n• “35 anos”: 35 é para Presidente e Senador."
     },
     {
      "q": "É cargo privativo de brasileiro nato:",
@@ -374,7 +374,7 @@
       "Governador de Estado."
      ],
      "c": 1,
-     "e": "CF, art. 12, §3º."
+     "e": "Art. 12, §3º, IV: Ministro do STF é privativo de brasileiro nato.\nPor que as outras erram:\n• “Senador da República”: só o Presidente do Senado é privativo.\n• “Ministro do Superior Tribunal de Justiça”: o STJ admite naturalizado.\n• “Governador de Estado”: Governador pode ser naturalizado."
     },
     {
      "q": "Após a EC 131/2023, a mera aquisição de outra nacionalidade pelo brasileiro:",
@@ -385,7 +385,7 @@
       "deixou de ser causa de perda da nacionalidade."
      ],
      "c": 3,
-     "e": "A perda ficou restrita ao cancelamento de naturalização por sentença e ao pedido expresso, sem gerar apatridia (art. 12, §4º)."
+     "e": "A EC 131/2023 acabou com a perda por simples aquisição de outra nacionalidade.\nPor que as outras erram:\n• “gera suspensão dos direitos políticos”: não há suspensão de direitos políticos por isso.\n• “continua sendo causa automática de perda”: a regra mudou e a perda não é automática.\n• “gera perda apenas para o naturalizado”: a regra não cria essa perda para o naturalizado."
     },
     {
      "q": "Com a EC 141/2026, a duração normal do trabalho previsto no art. 7º passou a ser de no máximo:",
@@ -396,7 +396,7 @@
       "7 horas diárias e 42 horas semanais."
      ],
      "c": 2,
-     "e": "Art. 7º, XIII, com a redação da EC 141/2026 (8 horas diárias e 40 semanais). Há regra de transição: 42 horas semanais nos primeiros 2 meses e 40 depois; o repouso semanal passou a ser de 2 dias (inciso XV)."
+     "e": "Art. 7º, XIII, com a EC 141/2026: até 8 horas diárias e 40 semanais, com 2 repousos semanais.\nPor que as outras erram:\n• “6 horas diárias e 36 horas semanais”: não é o limite geral do inciso.\n• “8 horas diárias e 44 horas semanais”: 44 horas era a regra antiga.\n• “7 horas diárias e 42 horas semanais”: o limite semanal é 40; 42 é só etapa de transição."
     }
    ]
   },
@@ -407,7 +407,7 @@
     "Art. 19: é vedado à União, aos Estados, ao DF e aos Municípios estabelecer cultos religiosos ou igrejas, recusar fé aos documentos públicos e criar distinções entre brasileiros.",
     "Competência exclusiva da União (art. 21): administrativa, indelegável. Competência privativa da União (art. 22): legislar sobre direito civil, penal, processual, trânsito, entre outros; pode ser delegada aos Estados por lei complementar.",
     "Competência comum (art. 23): da União, Estados, DF e Municípios, por exemplo zelar pela guarda da Constituição, cuidar da saúde, proteger o meio ambiente.",
-    "Competência concorrente (art. 24): União, Estados e DF legislam. A União edita normas gerais; os Estados, normas suplementares.",
+    "Competência concorrente (art. 24): União, Estados e DF legislam. A União edita normas gerais; os Estados, normas suplementares. A EC 142/2026 incluiu na competência concorrente temas de segurança pública e defesa social, inclusive a organização das polícias e guardas municipais (art. 24, XVII a XX).",
     "Municípios (art. 30): legislam sobre assuntos de interesse local e suplementam a legislação federal e estadual no que couber; instituem e arrecadam tributos; organizam serviços públicos locais.",
     "Lei orgânica do Município: votada em dois turnos, com interstício mínimo de dez dias, e aprovada por dois terços dos membros da Câmara Municipal."
    ],
@@ -426,7 +426,7 @@
       "União, Estados e territórios."
      ],
      "c": 2,
-     "e": "Art. 18: a organização político-administrativa compreende União, Estados, DF e Municípios, todos autônomos."
+     "e": "Art. 18: a organização compreende União, Estados, DF e Municípios, todos autônomos.\nPor que as outras erram:\n• “apenas União e Estados”: faltam o DF e os Municípios.\n• “somente a União”: há outros entes além da União.\n• “União, Estados e territórios”: Territórios integram a União e não são autônomos."
     },
     {
      "q": "A competência legislativa privativa da União, segundo o art. 22, pode ser delegada aos Estados:",
@@ -437,7 +437,7 @@
       "nunca, em nenhuma hipótese"
      ],
      "c": 0,
-     "e": "O parágrafo único do art. 22 autoriza a delegação por lei complementar."
+     "e": "Art. 22, parágrafo único: lei complementar pode autorizar os Estados a legislar sobre questões específicas.\nPor que as outras erram:\n• “por resolução do Senado Federal, desde que aprovada por maioria absoluta dos Senadores”: resolução do Senado não delega essa competência.\n• “por decreto do Presidente da República, a seu critério e sem necessidade de lei”: decreto não serve para delegar.\n• “nunca, em nenhuma hipótese”: a delegação é possível."
     },
     {
      "q": "Na competência legislativa concorrente, cabe à União:",
@@ -448,7 +448,7 @@
       "legislar sobre normas gerais."
      ],
      "c": 3,
-     "e": "Art. 24, §1º: a União limita-se a normas gerais."
+     "e": "Art. 24, §1º: na competência concorrente, a União se limita a normas gerais.\nPor que as outras erram:\n• “delegar aos Municípios”: o art. 24 não trata de delegação a Municípios.\n• “nada, é dos Estados”: a União participa, com as normas gerais.\n• “legislar sobre normas específicas apenas”: normas específicas ficam com a suplementação estadual."
     },
     {
      "q": "A lei orgânica do Município é votada em:",
@@ -459,7 +459,7 @@
       "um só turno, por maioria simples, após parecer da comissão de constituição e justiça."
      ],
      "c": 1,
-     "e": "Art. 29, caput."
+     "e": "Art. 29: dois turnos, interstício mínimo de 10 dias e 2/3 da Câmara.\nPor que as outras erram:\n• “dois turnos, por maioria absoluta, com interstício mínimo de trinta dias entre as votações”: o quórum e o intervalo estão errados.\n• “três turnos, por unanimidade dos vereadores presentes na sessão de votação da Câmara”: não são três turnos nem unanimidade.\n• “um só turno, por maioria simples, após parecer da comissão de constituição e justiça”: a lei orgânica exige rito qualificado."
     },
     {
      "q": "Compete aos Municípios legislar sobre:",
@@ -470,7 +470,7 @@
       "direito penal."
      ],
      "c": 1,
-     "e": "Art. 30, I. Direito penal, civil e trânsito são de competência privativa da União."
+     "e": "Art. 30, I: os Municípios legislam sobre assuntos de interesse local.\nPor que as outras erram:\n• “trânsito e transporte, em caráter privativo”: trânsito é privativo da União (art. 22, XI).\n• “direito civil”: direito civil é privativo da União.\n• “direito penal”: direito penal é privativo da União."
     }
    ],
    "q2": [
@@ -483,7 +483,7 @@
       "Estados e Municípios, somente."
      ],
      "c": 2,
-     "e": "CF, art. 1º. A União também é ente federativo autônomo (art. 18)."
+     "e": "Art. 1º: união indissolúvel dos Estados, Municípios e Distrito Federal.\nPor que as outras erram:\n• “Estados e Distrito Federal, somente”: faltam os Municípios.\n• “Estados, Territórios e Municípios”: Territórios não formam a República como entes.\n• “Estados e Municípios, somente”: falta o Distrito Federal."
     },
     {
      "q": "A competência para legislar sobre direito penal é:",
@@ -494,7 +494,7 @@
       "privativa da União."
      ],
      "c": 3,
-     "e": "CF, art. 22, I."
+     "e": "Art. 22, I: direito penal é competência privativa da União.\nPor que as outras erram:\n• “comum a todos os entes”: comum (art. 23) é competência administrativa.\n• “dos Municípios”: Municípios não legislam sobre direito penal.\n• “concorrente entre União e Estados”: não está na lista concorrente do art. 24."
     },
     {
      "q": "Compete aos Municípios:",
@@ -505,7 +505,7 @@
       "declarar guerra e celebrar a paz com outros países."
      ],
      "c": 0,
-     "e": "CF, art. 30, I."
+     "e": "Art. 30, I: cabe ao Município legislar sobre interesse local.\nPor que as outras erram:\n• “legislar sobre direito penal e processual penal local”: direito penal e processual são da União.\n• “legislar sobre trânsito e transporte em âmbito nacional”: trânsito em âmbito nacional é da União.\n• “declarar guerra e celebrar a paz com outros países”: declarar guerra é da União (art. 21, II)."
     },
     {
      "q": "Na competência concorrente (art. 24), cabe à União:",
@@ -516,7 +516,7 @@
       "estabelecer normas gerais."
      ],
      "c": 3,
-     "e": "CF, art. 24, §1º."
+     "e": "Art. 24, §1º: a União estabelece normas gerais.\nPor que as outras erram:\n• “apenas executar as normas”: a concorrente é competência de legislar.\n• “editar somente normas específicas dos Estados”: as normas específicas cabem aos Estados.\n• “legislar de forma exclusiva e total”: concorrente significa que a União não legisla sozinha."
     },
     {
      "q": "A Lei Orgânica do Município é votada em:",
@@ -527,7 +527,7 @@
       "turno único, por maioria simples, após parecer favorável da comissão competente da Câmara."
      ],
      "c": 2,
-     "e": "CF, art. 29, caput."
+     "e": "Art. 29: dois turnos, 10 dias de intervalo, 2/3 da Câmara.\nPor que as outras erram:\n• “dois turnos, por maioria absoluta, com interstício mínimo de trinta dias entre as votações”: quórum e prazo errados.\n• “três turnos, por três quintos dos membros, com interstício mínimo de quinze dias entre eles”: não são três turnos nem 3/5.\n• “turno único, por maioria simples, após parecer favorável da comissão competente da Câmara”: turno único não atende a Constituição.\nMacete: 2 turnos, 10 dias, 2/3."
     }
    ]
   },
@@ -535,7 +535,7 @@
    "t": "Administração Pública e servidores (arts. 37 a 41)",
    "r": [
     "Art. 37: legalidade, impessoalidade, moralidade, publicidade e eficiência. Os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos legais e também aos estrangeiros, na forma da lei.",
-    "A investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, ressalvadas as nomeações para cargo em comissão, declarado em lei de livre nomeação e exoneração.",
+    "A investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, ressalvadas as nomeações para cargo em comissão, declarado em lei de livre nomeação e exoneração. A EC 143/2026 passou a exigir a divulgação individualizada de todo valor pago a agente público (art. 37, X-A).",
     "O prazo de validade do concurso é de até dois anos, prorrogável uma vez por igual período. Durante o prazo improrrogável, o aprovado tem prioridade sobre os novos concursados.",
     "Cargos em comissão e funções de confiança: os cargos em comissão destinam-se apenas às atribuições de direção, chefia e assessoramento.",
     "O direito de greve será exercido nos termos e limites definidos em lei específica. É garantido o direito à livre associação sindical.",
@@ -559,7 +559,7 @@
       "1 ano, prorrogável por mais 2 anos, a critério exclusivo da autoridade que o realizou."
      ],
      "c": 1,
-     "e": "Art. 37, III."
+     "e": "Art. 37, III: validade de até 2 anos, prorrogável uma vez por igual período.\nPor que as outras erram:\n• “6 meses, prorrogável sem limite, enquanto houver candidatos aprovados na lista de espera”: a prorrogação é única.\n• “4 anos, improrrogável”: não chega a 4 anos.\n• “1 ano, prorrogável por mais 2 anos, a critério exclusivo da autoridade que o realizou”: o prazo é de até 2 e a prorrogação é igual."
     },
     {
      "q": "A responsabilidade civil do Estado pelos danos que seus agentes, nessa qualidade, causarem a terceiros é:",
@@ -570,7 +570,7 @@
       "inexistente, pois o Estado não responde por atos praticados por seus agentes públicos."
      ],
      "c": 0,
-     "e": "Art. 37, §6º."
+     "e": "Art. 37, §6º: responsabilidade objetiva, com regresso contra o agente em caso de dolo ou culpa.\nPor que as outras erram:\n• “subjetiva, dependendo da comprovação de culpa do agente, que deve ser demonstrada pela vítima”: a vítima não precisa provar culpa.\n• “sempre solidária com o particular, sem direito de regresso contra o agente causador do dano”: há direito de regresso.\n• “inexistente, pois o Estado não responde por atos praticados por seus agentes públicos”: o Estado responde pelos seus agentes.\nMacete: Estado: objetiva; agente no regresso: subjetiva."
     },
     {
      "q": "A estabilidade do servidor público é adquirida após:",
@@ -581,7 +581,7 @@
       "1 ano de efetivo exercício, sem necessidade de avaliação de desempenho ou de outro requisito."
      ],
      "c": 2,
-     "e": "Art. 41, caput e §4º."
+     "e": "Art. 41: 3 anos de efetivo exercício e avaliação especial de desempenho.\nPor que as outras erram:\n• “2 anos de efetivo exercício, sem avaliação de desempenho”: são 3 anos, com avaliação.\n• “5 anos de efetivo exercício, com aprovação em curso de formação promovido pela escola de governo”: o prazo não é de 5 anos.\n• “1 ano de efetivo exercício, sem necessidade de avaliação de desempenho ou de outro requisito”: 1 ano não basta."
     },
     {
      "q": "É permitida a acumulação remunerada de cargos públicos, havendo compatibilidade de horários, no caso de:",
@@ -592,7 +592,7 @@
       "dois cargos de professor."
      ],
      "c": 3,
-     "e": "Art. 37, XVI, a."
+     "e": "Art. 37, XVI, a: dois cargos de professor, com horários compatíveis.\nPor que as outras erram:\n• “dois cargos de natureza administrativa”: cargos administrativos não se acumulam.\n• “dois cargos de guarda municipal”: guarda municipal não está nas exceções.\n• “um cargo de juiz com um de promotor”: juiz não pode exercer o cargo de promotor."
     },
     {
      "q": "Os cargos em comissão destinam-se:",
@@ -603,7 +603,7 @@
       "funções de carreira típica de Estado"
      ],
      "c": 0,
-     "e": "Art. 37, V."
+     "e": "Art. 37, V: cargos em comissão servem só para direção, chefia e assessoramento.\nPor que as outras erram:\n• “qualquer atividade técnica ou operacional”: atividade técnica ou operacional é de cargo efetivo.\n• “à substituição do concurso público nas contratações de interesse da Administração Pública”: não substituem o concurso.\n• “funções de carreira típica de Estado”: carreira típica de Estado exige concurso."
     }
    ],
    "q2": [
@@ -616,7 +616,7 @@
       "indefinidamente."
      ],
      "c": 1,
-     "e": "CF, art. 37, III."
+     "e": "Art. 37, III: até 2 anos, prorrogável uma vez por igual período.\nPor que as outras erram:\n• “uma vez, por um ano”: a prorrogação tem o mesmo prazo, não um ano fixo.\n• “duas vezes, por igual período”: só há uma prorrogação.\n• “indefinidamente”: há limite."
     },
     {
      "q": "Segundo a Constituição, o servidor nomeado para cargo de provimento efetivo em virtude de concurso adquire estabilidade após:",
@@ -627,7 +627,7 @@
       "um ano de efetivo exercício."
      ],
      "c": 2,
-     "e": "CF, art. 41, caput, com a EC 19/98."
+     "e": "Art. 41: estabilidade após 3 anos de efetivo exercício.\nPor que as outras erram:\n• “dois anos de efetivo exercício”: era o prazo antes da EC 19/1998.\n• “cinco anos de efetivo exercício”: não são 5 anos.\n• “um ano de efetivo exercício”: 1 ano não basta."
     },
     {
      "q": "A remuneração dos agentes públicos tem como teto o subsídio mensal dos:",
@@ -638,7 +638,7 @@
       "Ministros de Estado, auxiliares diretos do Presidente da República no Poder Executivo."
      ],
      "c": 0,
-     "e": "CF, art. 37, XI."
+     "e": "Art. 37, XI: o teto geral é o subsídio dos Ministros do STF.\nPor que as outras erram:\n• “Governadores de Estado, no âmbito dos Poderes Executivos dos Estados e do Distrito Federal”: Governador é subteto do Executivo estadual.\n• “Deputados federais”: Deputado não é o teto geral.\n• “Ministros de Estado, auxiliares diretos do Presidente da República no Poder Executivo”: Ministro de Estado não fixa o teto."
     },
     {
      "q": "A responsabilidade civil do Estado por danos que seus agentes causarem a terceiros é:",
@@ -649,7 +649,7 @@
       "objetiva, com direito de regresso contra o responsável em caso de dolo ou culpa."
      ],
      "c": 3,
-     "e": "CF, art. 37, §6º."
+     "e": "Art. 37, §6º: objetiva, com regresso em caso de dolo ou culpa.\nPor que as outras erram:\n• “sempre solidária com o agente”: a solidariedade não é a regra.\n• “inexistente se o agente agiu sem dolo, pois a culpa não gera responsabilidade do Estado”: a culpa também gera responsabilidade.\n• “subjetiva, em todos os casos”: a responsabilidade do Estado é objetiva."
     },
     {
      "q": "Após a EC 138/2025, a Constituição permite acumular o cargo de professor com:",
@@ -660,7 +660,7 @@
       "nenhum outro cargo, emprego ou função pública"
      ],
      "c": 1,
-     "e": "Art. 37, XVI, a e b, na redação dada pela EC 138/2025."
+     "e": "Art. 37, XVI, b, com a EC 138/2025: professor pode acumular com outro cargo de qualquer natureza.\nPor que as outras erram:\n• “somente outro cargo de professor, desde que haja compatibilidade de horários entre ambos”: outras acumulações passaram a caber.\n• “apenas cargo técnico ou científico”: a exigência de cargo técnico ou científico foi retirada.\n• “nenhum outro cargo, emprego ou função pública”: há exceções permitidas."
     }
    ]
   },
@@ -690,7 +690,7 @@
       "4 anos."
      ],
      "c": 2,
-     "e": "Art. 46, §1º."
+     "e": "Art. 46, §1º: mandato de Senador é de 8 anos.\nPor que as outras erram:\n• “6 anos”: não é de 6.\n• “10 anos”: não é de 10.\n• “4 anos”: 4 anos é o mandato de Deputado."
     },
     {
      "q": "Os crimes de responsabilidade do Presidente da República são julgados:",
@@ -701,7 +701,7 @@
       "pelo Senado Federal."
      ],
      "c": 3,
-     "e": "Art. 52, I. A Câmara autoriza a instauração do processo."
+     "e": "Art. 52, I, e art. 86: crimes de responsabilidade do Presidente vão ao Senado.\nPor que as outras erram:\n• “pelo STJ”: o STJ julga Governadores em crimes comuns.\n• “pelo STF”: o STF julga o Presidente nas infrações comuns.\n• “pela Câmara dos Deputados”: a Câmara só autoriza o processo, por 2/3.\nMacete: comum: STF; responsabilidade: Senado."
     },
     {
      "q": "Os Ministros do STF são nomeados pelo:",
@@ -712,7 +712,7 @@
       "próprio Supremo Tribunal Federal, por votação da maioria dos Ministros em atividade."
      ],
      "c": 1,
-     "e": "Art. 101, parágrafo único."
+     "e": "Art. 101, parágrafo único: nomeados pelo Presidente após aprovação da maioria absoluta do Senado.\nPor que as outras erram:\n• “Congresso Nacional”: o Congresso não nomeia.\n• “Conselho Nacional de Justiça, dentre magistrados de carreira indicados pelos tribunais”: o CNJ não escolhe Ministros.\n• “próprio Supremo Tribunal Federal, por votação da maioria dos Ministros em atividade”: o STF não elege seus membros."
     },
     {
      "q": "São princípios institucionais do Ministério Público:",
@@ -723,7 +723,7 @@
       "legalidade, moralidade, impessoalidade e eficiência."
      ],
      "c": 0,
-     "e": "Art. 127, §1º."
+     "e": "Art. 127, §1º: unidade, indivisibilidade e independência funcional.\nPor que as outras erram:\n• “oralidade, informalidade, economia processual e celeridade”: são critérios dos Juizados Especiais.\n• “hierarquia, disciplina e subordinação funcional estrita”: lembram instituições militares.\n• “legalidade, moralidade, impessoalidade e eficiência”: são princípios da Administração (art. 37)."
     },
     {
      "q": "É permitida, para o Presidente da República, a reeleição:",
@@ -734,7 +734,7 @@
       "apenas após um intervalo de 8 anos fora do cargo."
      ],
      "c": 2,
-     "e": "Art. 14, §5º."
+     "e": "Art. 14, §5º: uma única reeleição para o período subsequente.\nPor que as outras erram:\n• “somente em caso de guerra ou de calamidade pública”: não depende de guerra ou calamidade.\n• “ilimitada, enquanto o Presidente tiver aprovação popular”: não é ilimitada.\n• “apenas após um intervalo de 8 anos fora do cargo”: a reeleição imediata é permitida."
     }
    ],
    "q2": [
@@ -747,7 +747,7 @@
       "o Legislativo, o Judiciário e a Defensoria."
      ],
      "c": 0,
-     "e": "CF, art. 2º."
+     "e": "Art. 2º: Legislativo, Executivo e Judiciário.\nPor que as outras erram:\n• “o Executivo, o Judiciário e o Ministério Público”: o Ministério Público não é Poder.\n• “o Executivo, o Legislativo e o Moderador”: o Poder Moderador era da Constituição de 1824.\n• “o Legislativo, o Judiciário e a Defensoria”: a Defensoria não é Poder."
     },
     {
      "q": "Cada Estado e o Distrito Federal elegem, para o Senado, quantos Senadores?",
@@ -758,7 +758,7 @@
       "Três, com mandato de quatro anos."
      ],
      "c": 1,
-     "e": "CF, art. 46."
+     "e": "Art. 46: cada Estado e o DF elegem 3 Senadores, com mandato de 8 anos.\nPor que as outras erram:\n• “Dois, com mandato de oito anos”: são três.\n• “Quatro, com mandato de seis anos”: não são quatro nem 6 anos.\n• “Três, com mandato de quatro anos”: o mandato é de 8 anos."
     },
     {
      "q": "A medida provisória perde a eficácia se não for convertida em lei no prazo de:",
@@ -769,7 +769,7 @@
       "sessenta dias, prorrogável uma vez por igual período."
      ],
      "c": 3,
-     "e": "CF, art. 62, §3º."
+     "e": "Art. 62, §§3º e 7º: 60 dias, prorrogáveis uma vez por igual período.\nPor que as outras erram:\n• “cento e vinte dias, contados da edição e sem possibilidade de prorrogação alguma”: há prorrogação, e o prazo inicial é 60.\n• “noventa dias, prorrogável uma vez por igual período, conforme o regimento do Congresso”: não são 90 dias.\n• “trinta dias, improrrogável”: o prazo não é de 30 dias."
     },
     {
      "q": "O Procurador-Geral da República é nomeado pelo Presidente, após aprovação do Senado por maioria absoluta, para mandato de:",
@@ -780,7 +780,7 @@
       "dois anos, permitida a recondução."
      ],
      "c": 3,
-     "e": "CF, art. 128, §1º."
+     "e": "Art. 128, §1º: mandato de 2 anos, permitida a recondução.\nPor que as outras erram:\n• “dois anos, vedada a recondução”: a recondução é permitida.\n• “oito anos”: o mandato não é de 8 anos.\n• “quatro anos, vedada a recondução”: o mandato é de 2 anos."
     },
     {
      "q": "A Constituição define o Ministério Público como instituição permanente, essencial à função jurisdicional do Estado, com princípios institucionais de:",
@@ -791,7 +791,7 @@
       "legalidade, moralidade"
      ],
      "c": 0,
-     "e": "CF, arts. 127 e 128."
+     "e": "Art. 127, §1º: unidade, indivisibilidade e independência funcional.\nPor que as outras erram:\n• “hierarquia, disciplina e subordinação”: o MP não é regido por hierarquia funcional.\n• “anualidade, universalidade, unidade e exclusividade orçamentárias”: são princípios orçamentários.\n• “legalidade, moralidade”: são princípios da Administração em geral."
     }
    ]
   },
@@ -825,7 +825,7 @@
       "substituição da polícia militar no policiamento ostensivo e na preservação da ordem pública."
      ],
      "c": 2,
-     "e": "É a redação do §8º. A polícia municipal, com policiamento ostensivo e comunitário, é figura nova, do §8º-A."
+     "e": "Art. 144, §8º: guardas municipais protegem bens, serviços e instalações do Município.\nPor que as outras erram:\n• “investigação de crimes comuns e apuração de infrações penais”: a apuração de infrações cabe às polícias civil e federal.\n• “polícia judiciária municipal, com atribuição de apurar infrações penais de competência do Município”: guarda não exerce polícia judiciária.\n• “substituição da polícia militar no policiamento ostensivo e na preservação da ordem pública”: a guarda não substitui a polícia militar."
     },
     {
      "q": "Cabe à polícia militar:",
@@ -836,7 +836,7 @@
       "apenas a defesa civil"
      ],
      "c": 1,
-     "e": "Art. 144, §5º."
+     "e": "Art. 144, §5º: polícia ostensiva e preservação da ordem pública.\nPor que as outras erram:\n• “a polícia judiciária da União e a apuração de infrações penais de competência federal”: é a Polícia Federal.\n• “o policiamento de fronteiras e a repressão a crimes contra a União nas divisas nacionais”: fronteiras são da Polícia Federal.\n• “apenas a defesa civil”: defesa civil é dos bombeiros."
     },
     {
      "q": "As polícias civis são dirigidas por:",
@@ -847,7 +847,7 @@
       "Prefeitos dos Municípios onde estiverem sediadas as respectivas unidades de polícia civil."
      ],
      "c": 1,
-     "e": "Art. 144, §4º."
+     "e": "Art. 144, §4º: polícias civis são dirigidas por delegados de carreira.\nPor que as outras erram:\n• “oficiais da Polícia Militar”: a PM não dirige a polícia civil.\n• “promotores de justiça designados pelo Procurador-Geral de Justiça de cada Estado”: promotores não dirigem a polícia.\n• “Prefeitos dos Municípios onde estiverem sediadas as respectivas unidades de polícia civil”: Prefeito não a comanda."
     },
     {
      "q": "A polícia judiciária da União é exercida, com exclusividade, pela:",
@@ -858,7 +858,7 @@
       "Polícia Federal."
      ],
      "c": 3,
-     "e": "Art. 144, §1º, IV."
+     "e": "Art. 144, §1º, IV: polícia judiciária da União é exclusiva da Polícia Federal.\nPor que as outras erram:\n• “Polícia Civil”: a Civil é a judiciária dos Estados.\n• “Força Nacional”: a Força Nacional é programa de cooperação.\n• “Polícia Rodoviária Federal”: a PRF faz policiamento ostensivo."
     },
     {
      "q": "Com a EC 142/2026, as guardas e as polícias municipais ficam sujeitas ao controle externo do:",
@@ -869,7 +869,7 @@
       "Tribunal de Contas do Município."
      ],
      "c": 2,
-     "e": "Art. 144, §8º-B."
+     "e": "EC 142/2026, §8º-B: controle externo pelo Ministério Público.\nPor que as outras erram:\n• “Ministério da Defesa”: não é atribuição do Ministério da Defesa.\n• “Conselho Tutelar”: o Conselho Tutelar protege crianças e adolescentes.\n• “Tribunal de Contas do Município”: o Tribunal de Contas fiscaliza as contas, não a atividade policial."
     }
    ],
    "q2": [
@@ -882,7 +882,7 @@
       "apenas dos policiais."
      ],
      "c": 0,
-     "e": "CF, art. 144, caput."
+     "e": "Art. 144: dever do Estado, direito e responsabilidade de todos.\nPor que as outras erram:\n• “apenas dos Municípios”: não é só dos Municípios.\n• “apenas da União”: não é só da União.\n• “apenas dos policiais”: a responsabilidade é de toda a sociedade."
     },
     {
      "q": "Após a EC 142/2026, a Polícia Rodoviária Federal faz o policiamento ostensivo de:",
@@ -893,7 +893,7 @@
       "somente fronteiras"
      ],
      "c": 2,
-     "e": "Art. 144, com a redação da EC 142/2026."
+     "e": "Com a EC 142/2026, a PRF faz o policiamento ostensivo de rodovias, ferrovias e hidrovias federais.\nPor que as outras erram:\n• “apenas rodovias federais, vedadas as demais vias”: ganhou ferrovias e hidrovias.\n• “rodovias estaduais e municipais, em todo o território”: vias estaduais e municipais não são dela.\n• “somente fronteiras”: a PRF atua nas vias federais."
     },
     {
      "q": "A EC 142/2026 revogou o inciso do art. 144 relativo à:",
@@ -904,7 +904,7 @@
       "polícia ferroviária federal."
      ],
      "c": 3,
-     "e": "O inciso III foi revogado."
+     "e": "A EC 142/2026 revogou o inciso III, da polícia ferroviária federal.\nPor que as outras erram:\n• “polícia civil”: a polícia civil continua.\n• “polícia rodoviária federal”: a PRF continua e foi ampliada.\n• “polícia penal”: a polícia penal continua."
     },
     {
      "q": "Segundo a CF, as polícias civis são dirigidas por:",
@@ -915,7 +915,7 @@
       "oficiais da polícia militar."
      ],
      "c": 0,
-     "e": "CF, art. 144, §4º."
+     "e": "Art. 144, §4º: delegados de polícia de carreira.\nPor que as outras erram:\n• “juízes de direito”: juízes não dirigem polícia.\n• “membros do Ministério Público”: o MP faz o controle externo, não a direção.\n• “oficiais da polícia militar”: oficiais comandam a PM."
     },
     {
      "q": "O estado de defesa pode ser decretado pelo Presidente da República por prazo máximo de:",
@@ -926,7 +926,7 @@
       "quinze dias, improrrogável"
      ],
      "c": 1,
-     "e": "CF, art. 136, §2º."
+     "e": "Art. 136, §2º: até 30 dias, prorrogável uma vez por igual período.\nPor que as outras erram:\n• “noventa dias”: não são 90 dias.\n• “sessenta dias, prorrogável indefinidamente pelo Presidente”: não há prorrogação indefinida.\n• “quinze dias, improrrogável”: o prazo máximo é de 30 dias."
     }
    ]
   },
@@ -953,7 +953,7 @@
       "soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político."
      ],
      "c": 3,
-     "e": "CF, art. 1º, I a V."
+     "e": "Art. 1º, I a V: soberania, cidadania, dignidade, valores do trabalho e da livre iniciativa e pluralismo.\nPor que as outras erram:\n• “legalidade, impessoalidade, moralidade, publicidade e eficiência, princípios que regem a Administração Pública direta e indireta”: são princípios da Administração (art. 37).\n• “independência nacional, prevalência dos direitos humanos, autodeterminação dos povos, não intervenção e igualdade entre os Estados”: são princípios internacionais (art. 4º).\n• “erradicar a pobreza e a marginalização, garantir o desenvolvimento nacional e promover o bem de todos, sem preconceitos”: são objetivos (art. 3º).\nMacete: fundamentos: SO-CI-DI-VA-PLU."
     },
     {
      "q": "“Construir uma sociedade livre, justa e solidária” é:",
@@ -964,7 +964,7 @@
       "direito individual (art. 5º)."
      ],
      "c": 0,
-     "e": "CF, art. 3º, I."
+     "e": "Art. 3º, I: é o primeiro objetivo fundamental.\nPor que as outras erram:\n• “princípio das relações internacionais (art. 4º)”: o art. 4º rege as relações internacionais.\n• “fundamento da República (art. 1º)”: fundamentos são substantivos, como cidadania.\n• “direito individual (art. 5º)”: o art. 5º trata de direitos e deveres individuais.\nMacete: objetivo começa com verbo."
     },
     {
      "q": "Entre os princípios das relações internacionais, o art. 4º inclui:",
@@ -975,7 +975,7 @@
       "a intervenção em países vizinhos."
      ],
      "c": 2,
-     "e": "CF, art. 4º, VIII."
+     "e": "Art. 4º, VIII: repúdio ao terrorismo e ao racismo.\nPor que as outras erram:\n• “a defesa do armamento nuclear”: não há defesa de armamento nuclear.\n• “a supremacia do Poder Executivo”: os Poderes são harmônicos, sem supremacia.\n• “a intervenção em países vizinhos”: o princípio é a não intervenção."
     },
     {
      "q": "Segundo o parágrafo único do art. 1º, todo o poder emana:",
@@ -986,7 +986,7 @@
       "do Poder Judiciário"
      ],
      "c": 1,
-     "e": "CF, art. 1º, parágrafo único."
+     "e": "Art. 1º, parágrafo único: do povo, direta ou indiretamente.\nPor que as outras erram:\n• “do Congresso Nacional”: o Congresso representa, mas não é a fonte.\n• “do Presidente da República, que o exerce diretamente ou por meio de seus Ministros de Estado”: o Presidente também é representante.\n• “do Poder Judiciário”: o Judiciário não é a origem do poder."
     },
     {
      "q": "A concessão de asilo político é:",
@@ -997,7 +997,7 @@
       "objetivo fundamental da República, previsto no art. 3º da CF."
      ],
      "c": 2,
-     "e": "CF, art. 4º, X."
+     "e": "Art. 4º, X: a concessão de asilo político rege as relações internacionais.\nPor que as outras erram:\n• “competência exclusiva dos Estados, prevista no art. 25 da CF”: não é competência exclusiva dos Estados.\n• “fundamento da República Federativa, previsto no art. 1º da CF”: não está entre os fundamentos.\n• “objetivo fundamental da República, previsto no art. 3º da CF”: não está no art. 3º."
     }
    ],
    "q2": [
@@ -1010,7 +1010,7 @@
       "objetivo fundamental da República, previsto no art. 3º."
      ],
      "c": 0,
-     "e": "CF, art. 1º, V."
+     "e": "Art. 1º, V: pluralismo político é fundamento.\nPor que as outras erram:\n• “princípio das relações internacionais, previsto no art. 4º”: não está no art. 4º.\n• “direito social”: direitos sociais estão no art. 6º.\n• “objetivo fundamental da República, previsto no art. 3º”: não está entre os objetivos."
     },
     {
      "q": "Entre os objetivos fundamentais da República está:",
@@ -1021,7 +1021,7 @@
       "erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais."
      ],
      "c": 3,
-     "e": "CF, art. 3º, III."
+     "e": "Art. 3º, III: erradicar a pobreza e a marginalização e reduzir desigualdades.\nPor que as outras erram:\n• “o pluralismo político, assegurado a todos os partidos e correntes de pensamento do país”: pluralismo político é fundamento.\n• “a defesa da paz e a solução pacífica dos conflitos, nas relações com outros Estados”: são princípios do art. 4º.\n• “a soberania nacional, exercida pelo Estado brasileiro sobre seu território e sua população”: soberania é fundamento."
     },
     {
      "q": "A defesa da paz e a solução pacífica dos conflitos são:",
@@ -1032,7 +1032,7 @@
       "objetivos fundamentais da República, previstos no art. 3º da Constituição Federal de 1988."
      ],
      "c": 1,
-     "e": "CF, art. 4º, VI e VII."
+     "e": "Art. 4º, VI e VII: princípios das relações internacionais.\nPor que as outras erram:\n• “direitos sociais, previstos no art. 6º da Constituição Federal em favor dos trabalhadores”: não são direitos sociais.\n• “fundamentos da República”: não estão no art. 1º.\n• “objetivos fundamentais da República, previstos no art. 3º da Constituição Federal de 1988”: não estão no art. 3º."
     },
     {
      "q": "São Poderes da União, independentes e harmônicos:",
@@ -1043,7 +1043,7 @@
       "Legislativo, Executivo e Ministério Público."
      ],
      "c": 1,
-     "e": "CF, art. 2º."
+     "e": "Art. 2º: Legislativo, Executivo e Judiciário.\nPor que as outras erram:\n• “Executivo, Judiciário e Tribunal de Contas”: Tribunal de Contas não é Poder.\n• “Legislativo, Judiciário e Defensoria”: Defensoria não é Poder.\n• “Legislativo, Executivo e Ministério Público”: Ministério Público não é Poder."
     },
     {
      "q": "Segundo o art. 4º, parágrafo único, o Brasil buscará a integração econômica, política, social e cultural dos povos:",
@@ -1054,7 +1054,7 @@
       "da América Latina."
      ],
      "c": 3,
-     "e": "CF, art. 4º, parágrafo único."
+     "e": "Art. 4º, parágrafo único: integração dos povos da América Latina.\nPor que as outras erram:\n• “dos países lusófonos apenas”: a Constituição não limita aos lusófonos.\n• “do Mercosul apenas”: o texto é mais amplo que o Mercosul.\n• “da Europa”: a Europa não é mencionada."
     }
    ]
   },
@@ -1065,8 +1065,8 @@
     "Art. 8º, VIII: é vedada a dispensa do empregado sindicalizado a partir do registro da candidatura a cargo de direção ou representação sindical e, se eleito, ainda que suplente, até um ano após o final do mandato, salvo falta grave.",
     "Art. 9º: é assegurado o direito de greve, competindo aos trabalhadores decidir sobre a oportunidade de exercê-lo e sobre os interesses que devam por meio dele defender. A lei define os serviços ou atividades essenciais e dispõe sobre o atendimento das necessidades inadiáveis da comunidade. Os abusos cometidos sujeitam os responsáveis às penas da lei.",
     "Art. 10: é assegurada a participação dos trabalhadores e empregadores nos colegiados dos órgãos públicos em que seus interesses profissionais ou previdenciários sejam objeto de discussão e deliberação. Art. 11: nas empresas de mais de duzentos empregados, é assegurada a eleição de um representante destes, com a finalidade exclusiva de promover-lhes o entendimento direto com os empregadores.",
-    "Art. 15: é vedada a cassação de direitos políticos; a perda ou suspensão só ocorre nos casos previstos. Art. 16: a lei que alterar o processo eleitoral entra em vigor na data de sua publicação, não se aplicando à eleição que ocorra até um ano da data de sua vigência (anualidade eleitoral).",
-    "Art. 31: a fiscalização do Município é exercida pelo Poder Legislativo municipal, mediante controle externo, e pelos sistemas de controle interno do Poder Executivo. O controle externo é exercido com o auxílio dos Tribunais de Contas. O parecer prévio sobre as contas do Prefeito só deixa de prevalecer por decisão de dois terços dos membros da Câmara. As contas ficam, durante sessenta dias, anualmente, à disposição de qualquer contribuinte, para exame e apreciação. É vedada a criação de Tribunais, Conselhos ou órgãos de Contas Municipais."
+    "Art. 15: é vedada a cassação de direitos políticos; a perda ou suspensão só ocorre nos casos previstos. Art. 16: a lei que alterar o processo eleitoral entra em vigor na data de sua publicação, não se aplicando à eleição que ocorra até um ano da data de sua vigência (anualidade eleitoral). A EC 142/2026 acrescentou como hipótese a prisão provisória, durante o período de recolhimento (art. 15, III-A).",
+    "Art. 31: a fiscalização do Município é exercida pelo Poder Legislativo municipal, mediante controle externo, e pelos sistemas de controle interno do Poder Executivo. O controle externo é exercido com o auxílio dos Tribunais de Contas. O parecer prévio sobre as contas do Prefeito só deixa de prevalecer por decisão de dois terços dos membros da Câmara. As contas ficam, durante sessenta dias, anualmente, à disposição de qualquer contribuinte, para exame e apreciação. É vedada a criação de Tribunais, Conselhos ou órgãos de Contas Municipais. A EC 139/2026 passou a vedar também a extinção e a instalação desses órgãos (art. 31, §1º)."
    ],
    "p": [
     "Sindicato não precisa de autorização do Estado, mas precisa de registro; e só pode existir um por base territorial.",
@@ -1084,7 +1084,7 @@
       "é proibida para servidores públicos civis"
      ],
      "c": 0,
-     "e": "CF, art. 8º, I."
+     "e": "Art. 8º, I: não se exige autorização do Estado, ressalvado o registro.\nPor que as outras erram:\n• “depende de lei municipal que autorize a base territorial e a categoria profissional a representar”: não há lei municipal autorizando.\n• “depende de autorização do Ministério do Trabalho, que verifica os requisitos de constituição”: o registro não é autorização para criar.\n• “é proibida para servidores públicos civis”: o servidor civil pode sindicalizar-se (art. 37, VI)."
     },
     {
      "q": "Na mesma base territorial, a Constituição veda a criação de:",
@@ -1095,7 +1095,7 @@
       "qualquer sindicato, vedada a existência de entidades representativas de categorias profissionais."
      ],
      "c": 2,
-     "e": "CF, art. 8º, II (unicidade sindical)."
+     "e": "Art. 8º, II: unicidade, ou seja, uma só organização por categoria na mesma base territorial.\nPor que as outras erram:\n• “sindicato com menos de cem filiados, por não alcançar o quórum mínimo de representatividade”: a Constituição não fixa número de filiados.\n• “sindicato de servidores públicos”: sindicato de servidor é permitido.\n• “qualquer sindicato, vedada a existência de entidades representativas de categorias profissionais”: sindicatos são permitidos.\nMacete: base mínima: a área de um Município."
     },
     {
      "q": "A quem compete decidir sobre a oportunidade de exercer o direito de greve?",
@@ -1106,7 +1106,7 @@
       "Ao juiz do trabalho."
      ],
      "c": 2,
-     "e": "CF, art. 9º."
+     "e": "Art. 9º: cabe aos trabalhadores decidir quando e por quais interesses fazer greve.\nPor que as outras erram:\n• “Ao Ministério Público”: o MP não decide isso.\n• “Ao Poder Executivo”: o Executivo não decide.\n• “Ao juiz do trabalho”: o juiz pode julgar abusos, não escolher o momento."
     },
     {
      "q": "Nas empresas com mais de duzentos empregados, é assegurada a eleição de um representante dos trabalhadores para:",
@@ -1117,7 +1117,7 @@
       "negociar convenção coletiva sozinho"
      ],
      "c": 0,
-     "e": "CF, art. 11."
+     "e": "Art. 11: representante eleito para o entendimento direto com os empregadores.\nPor que as outras erram:\n• “fiscalizar o Ministério do Trabalho no cumprimento das normas de proteção ao trabalhador”: não é função de fiscalizar o Ministério.\n• “substituir o sindicato da categoria nas negociações e nos processos judiciais coletivos”: não substitui o sindicato.\n• “negociar convenção coletiva sozinho”: a negociação coletiva exige o sindicato (art. 8º, VI)."
     },
     {
      "q": "Segundo o art. 16, a lei que altera o processo eleitoral:",
@@ -1128,7 +1128,7 @@
       "entra em vigor na publicação, mas não se aplica à eleição que ocorra até um ano da data de sua vigência."
      ],
      "c": 3,
-     "e": "CF, art. 16 (anualidade eleitoral)."
+     "e": "Art. 16: vigora na publicação, mas não alcança eleição a menos de um ano.\nPor que as outras erram:\n• “vale imediatamente para qualquer eleição, inclusive as que ocorram no mesmo ano de sua publicação”: não vale de imediato para qualquer eleição.\n• “só vale após dois anos de sua publicação, sendo aplicada às eleições posteriores a esse prazo”: o prazo é de um ano.\n• “depende de plebiscito nacional, convocado pelo Congresso para ratificar a alteração aprovada”: não há plebiscito.\nMacete: anualidade eleitoral."
     }
    ],
    "q2": [
@@ -1141,7 +1141,7 @@
       "registrar sindicato em órgão competente, para fins de aquisição de personalidade jurídica."
      ],
      "c": 1,
-     "e": "CF, art. 8º, V."
+     "e": "Art. 8º, V: ninguém é obrigado a filiar-se ou a manter-se filiado.\nPor que as outras erram:\n• “pagar tributos instituídos por lei, quando incidirem sobre a renda ou o patrimônio pessoal”: tributo instituído por lei é obrigatório.\n• “votar nas eleições”: o voto é obrigatório para os adultos.\n• “registrar sindicato em órgão competente, para fins de aquisição de personalidade jurídica”: o registro do sindicato é exigido."
     },
     {
      "q": "O empregado sindicalizado eleito dirigente sindical, ainda que suplente, não pode ser dispensado até:",
@@ -1152,7 +1152,7 @@
       "um ano após o final do mandato, salvo falta grave."
      ],
      "c": 3,
-     "e": "CF, art. 8º, VIII."
+     "e": "Art. 8º, VIII: estabilidade até um ano após o mandato, salvo falta grave.\nPor que as outras erram:\n• “o fim do contrato de trabalho”: a proteção vai além do contrato comum, até um ano depois do mandato.\n• “seis meses após o final do mandato, mesmo que tenha praticado falta grave durante a gestão”: não são seis meses, e a falta grave permite dispensa.\n• “três anos após o final do mandato, salvo quando houver extinção do estabelecimento”: não são três anos."
     },
     {
      "q": "A lei que define os serviços ou atividades essenciais, no direito de greve, é:",
@@ -1163,7 +1163,7 @@
       "o decreto do Prefeito, que fixa as atividades essenciais aplicáveis a cada Município."
      ],
      "c": 2,
-     "e": "CF, art. 9º, §1º."
+     "e": "Art. 9º, §1º: a lei define os serviços essenciais.\nPor que as outras erram:\n• “o regimento do sindicato, que define as categorias profissionais autorizadas a paralisar”: o sindicato não define por regimento.\n• “a decisão do empregador, que designa as atividades essenciais para fins de continuidade”: o empregador não define.\n• “o decreto do Prefeito, que fixa as atividades essenciais aplicáveis a cada Município”: decreto municipal não cumpre essa função."
     },
     {
      "q": "O parecer prévio do Tribunal de Contas sobre as contas do Prefeito só deixa de prevalecer por decisão de:",
@@ -1174,7 +1174,7 @@
       "decisão do Prefeito, após o recebimento das razões apresentadas pela Mesa da Câmara."
      ],
      "c": 1,
-     "e": "CF, art. 31, §2º."
+     "e": "Art. 31, §2º: o parecer só cai por 2/3 da Câmara.\nPor que as outras erram:\n• “metade mais um dos vereadores”: metade mais um não basta.\n• “maioria simples da Câmara Municipal”: maioria simples não basta.\n• “decisão do Prefeito, após o recebimento das razões apresentadas pela Mesa da Câmara”: o Prefeito não julga as próprias contas."
     },
     {
      "q": "As contas do Município ficam anualmente à disposição de qualquer contribuinte, para exame e apreciação, durante:",
@@ -1185,7 +1185,7 @@
       "trinta dias."
      ],
      "c": 0,
-     "e": "CF, art. 31, §3º."
+     "e": "Art. 31, §3º: sessenta dias por ano.\nPor que as outras erram:\n• “dez dias”: o prazo é maior que 10 dias.\n• “noventa dias”: não são 90.\n• “trinta dias”: não são 30."
     }
    ]
   },
@@ -1214,7 +1214,7 @@
       "Presidente da Câmara dos Deputados e Ministro do STF."
      ],
      "c": 3,
-     "e": "Art. 12, §3º."
+     "e": "Art. 12, §3º: Presidente da Câmara e Ministro do STF são privativos de nato.\nPor que as outras erram:\n• “Ministro do TCU e Prefeito de capital”: não estão no rol.\n• “Governador de Estado e Vice-Governador, em geral”: não estão no rol.\n• “Prefeito e Vereador, em qualquer Município do País”: não estão no rol."
     },
     {
      "q": "Para os originários de países de língua portuguesa, a naturalização exige apenas:",
@@ -1225,7 +1225,7 @@
       "aprovação em prova de língua portuguesa e comprovação de renda mínima para sua manutenção."
      ],
      "c": 2,
-     "e": "Art. 12, II, a."
+     "e": "Art. 12, II, a: 1 ano ininterrupto de residência e idoneidade moral.\nPor que as outras erram:\n• “residência por 5 anos”: 5 anos não é a regra para esse grupo.\n• “residência por 15 anos ininterruptos e ausência de condenação penal em qualquer país”: 15 anos é a naturalização extraordinária.\n• “aprovação em prova de língua portuguesa e comprovação de renda mínima para sua manutenção”: prova e renda não estão no texto constitucional."
     },
     {
      "q": "Os estrangeiros de qualquer nacionalidade podem requerer a naturalização após residência ininterrupta no Brasil há mais de:",
@@ -1236,7 +1236,7 @@
       "20 anos de residência ininterrupta, sem condenação penal e com renda própria comprovada."
      ],
      "c": 1,
-     "e": "Art. 12, II, b."
+     "e": "Art. 12, II, b: mais de 15 anos ininterruptos e sem condenação penal.\nPor que as outras erram:\n• “5 anos de residência ininterrupta e comprovação de domínio da língua portuguesa”: o prazo é bem maior.\n• “10 anos de residência ininterrupta, sem necessidade de ausência de condenação criminal”: não são 10 anos, e a condenação impede.\n• “20 anos de residência ininterrupta, sem condenação penal e com renda própria comprovada”: não são 20 anos nem há exigência de renda."
     },
     {
      "q": "A língua portuguesa é, segundo o art. 13 da Constituição:",
@@ -1247,7 +1247,7 @@
       "uma das línguas oficiais"
      ],
      "c": 0,
-     "e": "Art. 13."
+     "e": "Art. 13: a língua portuguesa é o idioma oficial.\nPor que as outras erram:\n• “facultativa nos atos oficiais, que podem usar qualquer língua”: não é facultativa.\n• “apenas a língua nacional informal”: é oficial, não informal.\n• “uma das línguas oficiais”: a Constituição indica um só idioma oficial."
     },
     {
      "q": "Perderá a nacionalidade o brasileiro que:",
@@ -1258,7 +1258,7 @@
       "tiver cancelada sua naturalização, por sentença judicial, em virtude de fraude relacionada ao processo de naturalização ou de atentado contra a ordem constitucional e o Estado Democrático."
      ],
      "c": 3,
-     "e": "Art. 12, §4º, I, com a redação da EC 131/2023. Adquirir outra nacionalidade deixou de ser causa automática de perda."
+     "e": "Art. 12, §4º, I (EC 131/2023): cancelamento da naturalização por sentença, por fraude ou atentado à ordem constitucional.\nPor que as outras erram:\n• “casar com estrangeiro, quando houver mudança de domicílio para o país de origem do cônjuge e naturalização lá obtida”: casamento não faz perder.\n• “residir fora do País por mais de 5 anos consecutivos, ainda que a ausência decorra de estudos ou trabalho no exterior”: residir fora não faz perder.\n• “adquirir outra nacionalidade, em qualquer hipótese, inclusive nos casos de reconhecimento de nacionalidade originária pela lei estrangeira”: adquirir outra nacionalidade já não faz perder."
     }
    ]
   },
@@ -1269,7 +1269,7 @@
     "Art. 18, §4º: a criação, a incorporação, a fusão e o desmembramento de Municípios far-se-ão por lei estadual, dentro do período determinado por lei complementar federal, e dependerão de consulta prévia, mediante plebiscito, às populações dos Municípios envolvidos, após divulgação dos Estudos de Viabilidade Municipal, apresentados e publicados na forma da lei.",
     "Art. 19: é vedado à União, aos Estados, ao Distrito Federal e aos Municípios estabelecer cultos religiosos ou igrejas, subvencioná-los, embaraçar-lhes o funcionamento ou manter com eles ou seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de interesse público; recusar fé aos documentos públicos; e criar distinções entre brasileiros ou preferências entre si.",
     "Art. 20, bens da União: os que atualmente lhe pertencem e os que lhe vierem a ser atribuídos; as terras devolutas indispensáveis à defesa das fronteiras, das fortificações e construções militares, das vias federais de comunicação e à preservação ambiental; os lagos, rios e correntes de água em terrenos de seu domínio ou que banhem mais de um Estado, sirvam de limites com outros países ou se estendam a território estrangeiro; as ilhas fluviais e lacustres nas zonas limítrofes com outros países; as praias marítimas; as ilhas oceânicas e costeiras (excluídas as que contenham sede de Municípios); os recursos naturais da plataforma continental e da zona econômica exclusiva; o mar territorial; os terrenos de marinha e seus acrescidos; os potenciais de energia hidráulica; os recursos minerais, inclusive os do subsolo; as cavidades naturais subterrâneas e os sítios arqueológicos e pré-históricos; as terras tradicionalmente ocupadas pelos índios.",
-    "Art. 20, §1º: é assegurada, nos termos da lei, aos Estados, ao DF e aos Municípios, bem como a órgãos da administração direta da União, participação no resultado da exploração de petróleo ou gás natural, de recursos hídricos para fins de geração de energia elétrica e de outros recursos minerais no respectivo território, plataforma continental, mar territorial ou zona econômica exclusiva, ou compensação financeira por essa exploração."
+    "Art. 20, §1º: é assegurada, nos termos da lei, à União, aos Estados, ao DF e aos Municípios, a participação no resultado da exploração de petróleo ou gás natural, de recursos hídricos para fins de geração de energia elétrica e de outros recursos minerais no respectivo território, plataforma continental, mar territorial ou zona econômica exclusiva, ou compensação financeira por essa exploração."
    ],
    "p": [
     "Autonomia: União, Estados, DF e Municípios; criação de Município por lei estadual, com plebiscito e Estudos de Viabilidade Municipal.",
@@ -1286,7 +1286,7 @@
       "a União, os Estados e as Regiões."
      ],
      "c": 2,
-     "e": "Art. 18, caput."
+     "e": "Art. 18: União, Estados, DF e Municípios, todos autônomos.\nPor que as outras erram:\n• “apenas a União e os Estados”: faltam o DF e os Municípios.\n• “a União, os Estados, o Distrito Federal, os Municípios e os Territórios”: Territórios integram a União.\n• “a União, os Estados e as Regiões”: regiões não são entes."
     },
     {
      "q": "A criação de Município far-se-á por:",
@@ -1297,7 +1297,7 @@
       "lei federal, aprovada pelo Congresso Nacional após consulta às populações dos Municípios envolvidos."
      ],
      "c": 1,
-     "e": "Art. 18, §4º."
+     "e": "Art. 18, §4º: lei estadual, no período da lei complementar federal, com plebiscito.\nPor que as outras erram:\n• “emenda constitucional estadual, após plebiscito realizado apenas no território do novo Município”: não é emenda, e a consulta alcança os Municípios envolvidos.\n• “decreto do Governador, após estudo de viabilidade e aprovação pela Assembleia Legislativa do Estado”: decreto não cria Município.\n• “lei federal, aprovada pelo Congresso Nacional após consulta às populações dos Municípios envolvidos”: a lei é estadual."
     },
     {
      "q": "É vedado aos entes federativos estabelecer cultos religiosos ou igrejas, ressalvada, na forma da lei:",
@@ -1308,7 +1308,7 @@
       "a doação de terrenos."
      ],
      "c": 0,
-     "e": "Art. 19, I."
+     "e": "Art. 19, I: ressalva-se a colaboração de interesse público.\nPor que as outras erram:\n• “a oficialização de uma religião”: oficializar religião é o que se veda.\n• “a cobrança de tributos”: a ressalva não trata de tributos, e templos têm imunidade.\n• “a doação de terrenos”: doação de terrenos não é a ressalva."
     },
     {
      "q": "São bens da União:",
@@ -1319,7 +1319,7 @@
       "os lagos e rios inteiramente situados dentro do território de um único Município."
      ],
      "c": 2,
-     "e": "Art. 20, IV, VI e XI."
+     "e": "Art. 20: praias marítimas, mar territorial e terras indígenas são da União.\nPor que as outras erram:\n• “as praças municipais, os jardins e demais logradouros de uso comum do povo nas cidades”: são bens municipais.\n• “as ruas urbanas e as vias de circulação situadas no perímetro das cidades brasileiras”: são bens municipais.\n• “os lagos e rios inteiramente situados dentro do território de um único Município”: lagos e rios da União são, por exemplo, os que banham mais de um Estado."
     },
     {
      "q": "Os Territórios Federais:",
@@ -1330,7 +1330,7 @@
       "integram a União."
      ],
      "c": 3,
-     "e": "Art. 18, §2º."
+     "e": "Art. 18, §2º: os Territórios integram a União.\nPor que as outras erram:\n• “pertencem aos Municípios”: não pertencem a Municípios.\n• “são entes autônomos”: não têm autonomia de ente.\n• “pertencem aos Estados”: não pertencem a Estados."
     }
    ]
   },
@@ -1343,7 +1343,7 @@
     "Art. 29, IV: limite máximo de Vereadores: 9 nos Municípios de até 15.000 habitantes; 11 nos de mais de 15.000 e até 30.000; 13 nos de mais de 30.000 e até 50.000, e assim por diante. Art. 29, VI: o subsídio dos Vereadores é fixado pelas respectivas Câmaras em cada legislatura para a subsequente, no limite máximo, em relação ao subsídio dos Deputados Estaduais, de 20% nos Municípios de até 10.000 habitantes; 30% nos de 10.001 a 50.000; 40% nos de 50.001 a 100.000; 50% nos de 100.001 a 300.000; 60% nos de 300.001 a 500.000 e 75% nos de mais de 500.000. Art. 29, VII: o total da despesa com a remuneração dos Vereadores não poderá ultrapassar 5% da receita do Município.",
     "Art. 29-A: o total da despesa do Poder Legislativo Municipal não pode ultrapassar 7% da receita (tributária e transferências do exercício anterior) para Municípios de até 100.000 habitantes. A Câmara Municipal não gastará mais de 70% de sua receita com folha de pagamento, incluído o subsídio dos Vereadores. Constitui crime de responsabilidade do Prefeito efetuar repasse que supere os limites, não enviar o repasse até o dia 20 de cada mês ou enviá-lo a menor que a proporção fixada na Lei Orçamentária.",
     "Art. 30: compete aos Municípios legislar sobre assuntos de interesse local; suplementar a legislação federal e a estadual no que couber; instituir e arrecadar os tributos de sua competência; criar, organizar e suprimir distritos, observada a legislação estadual; organizar e prestar, diretamente ou sob regime de concessão ou permissão, os serviços públicos de interesse local, incluído o de transporte coletivo, que tem caráter essencial; manter, com cooperação técnica e financeira da União e do Estado, programas de educação infantil e de ensino fundamental; prestar, com a mesma cooperação, serviços de atendimento à saúde da população; promover o adequado ordenamento territorial, mediante planejamento e controle do uso, do parcelamento e da ocupação do solo urbano; promover a proteção do patrimônio histórico-cultural local.",
-    "Art. 31: a fiscalização do Município será exercida pelo Poder Legislativo Municipal, mediante controle externo, e pelos sistemas de controle interno do Poder Executivo Municipal. O controle externo da Câmara Municipal será exercido com o auxílio dos Tribunais de Contas dos Estados ou do Município ou dos Conselhos ou Tribunais de Contas dos Municípios, onde houver. O parecer prévio sobre as contas do Prefeito só deixará de prevalecer por decisão de 2/3 dos membros da Câmara Municipal. As contas dos Municípios ficarão, durante 60 dias, anualmente, à disposição de qualquer contribuinte, para exame e apreciação. É vedada a criação de Tribunais, Conselhos ou órgãos de Contas Municipais."
+    "Art. 31: a fiscalização do Município será exercida pelo Poder Legislativo Municipal, mediante controle externo, e pelos sistemas de controle interno do Poder Executivo Municipal. O controle externo da Câmara Municipal será exercido com o auxílio dos Tribunais de Contas dos Estados ou do Município ou dos Conselhos ou Tribunais de Contas dos Municípios, onde houver. O parecer prévio sobre as contas do Prefeito só deixará de prevalecer por decisão de 2/3 dos membros da Câmara Municipal. As contas dos Municípios ficarão, durante 60 dias, anualmente, à disposição de qualquer contribuinte, para exame e apreciação. É vedada a criação de Tribunais, Conselhos ou órgãos de Contas Municipais. A EC 139/2026 passou a vedar a extinção, a criação ou a instalação desses órgãos (art. 31, §1º)."
    ],
    "p": [
     "Lei Orgânica: 2 turnos, interstício de 10 dias, 2/3 da Câmara. Mandato de Prefeito e Vereadores: 4 anos; posse do Prefeito em 1º de janeiro.",
@@ -1360,7 +1360,7 @@
       "3/5 dos membros da Câmara Municipal"
      ],
      "c": 0,
-     "e": "Art. 29, caput."
+     "e": "Art. 29: aprovação por 2/3 dos membros da Câmara.\nPor que as outras erram:\n• “maioria simples dos vereadores presentes, desde que estejam presentes mais da metade dos membros”: maioria simples não basta.\n• “maioria absoluta dos membros da Câmara Municipal, em votação aberta e nominal nos dois turnos”: maioria absoluta não basta.\n• “3/5 dos membros da Câmara Municipal”: o quórum é 2/3."
     },
     {
      "q": "O Prefeito é julgado, nos crimes comuns, perante o:",
@@ -1371,7 +1371,7 @@
       "Supremo Tribunal Federal."
      ],
      "c": 1,
-     "e": "Art. 29, X."
+     "e": "Art. 29, X: o Prefeito é julgado pelo Tribunal de Justiça.\nPor que as outras erram:\n• “Superior Tribunal de Justiça”: o STJ julga Governadores.\n• “Juiz de primeiro grau”: o Prefeito tem foro no tribunal.\n• “Supremo Tribunal Federal”: o STF julga autoridades federais."
     },
     {
      "q": "A iniciativa popular de projetos de lei de interesse específico do Município exige manifestação de, pelo menos:",
@@ -1382,7 +1382,7 @@
       "10% do eleitorado."
      ],
      "c": 2,
-     "e": "Art. 29, XIII."
+     "e": "Art. 29, XIII: ao menos 5% do eleitorado.\nPor que as outras erram:\n• “1% do eleitorado”: não é 1%.\n• “20% do eleitorado”: não é 20%.\n• “10% do eleitorado”: não é 10%."
     },
     {
      "q": "O parecer prévio do Tribunal de Contas sobre as contas do Prefeito só deixará de prevalecer por decisão de:",
@@ -1393,7 +1393,7 @@
       "maioria simples dos vereadores presentes, desde que presente a maioria dos membros da Casa."
      ],
      "c": 0,
-     "e": "Art. 31, §2º."
+     "e": "Art. 31, §2º: só por 2/3 da Câmara.\nPor que as outras erram:\n• “1/3 dos membros da Câmara Municipal”: 1/3 não afasta o parecer.\n• “maioria absoluta dos membros da Câmara Municipal, em votação nominal e aberta ao público”: maioria absoluta não basta.\n• “maioria simples dos vereadores presentes, desde que presente a maioria dos membros da Casa”: maioria simples não basta."
     },
     {
      "q": "As contas dos Municípios ficam, anualmente, à disposição de qualquer contribuinte para exame e apreciação durante:",
@@ -1404,7 +1404,7 @@
       "90 dias."
      ],
      "c": 1,
-     "e": "Art. 31, §3º."
+     "e": "Art. 31, §3º: 60 dias por ano.\nPor que as outras erram:\n• “120 dias”: não são 120.\n• “30 dias”: não são 30.\n• “90 dias”: não são 90."
     }
    ]
   },
@@ -1431,7 +1431,7 @@
       "3 anos."
      ],
      "c": 3,
-     "e": "Art. 41, caput."
+     "e": "Art. 41: estabilidade após 3 anos de efetivo exercício.\nPor que as outras erram:\n• “5 anos”: não são 5.\n• “2 anos”: 2 anos era a regra antiga.\n• “1 ano”: 1 ano não basta."
     },
     {
      "q": "A estabilidade exige, como condição para sua aquisição:",
@@ -1442,7 +1442,7 @@
       "nova prova de concurso público, aplicada ao término do período de três anos de exercício."
      ],
      "c": 2,
-     "e": "Art. 41, §4º."
+     "e": "Art. 41, §4º: avaliação especial de desempenho por comissão.\nPor que as outras erram:\n• “curso superior completo em área compatível com as atribuições do cargo ocupado pelo servidor”: diploma superior não é condição geral.\n• “aprovação da Câmara Municipal, por maioria absoluta”: a Câmara não aprova a estabilidade.\n• “nova prova de concurso público, aplicada ao término do período de três anos de exercício”: não há novo concurso."
     },
     {
      "q": "O servidor público estável que for eleito Prefeito:",
@@ -1453,7 +1453,7 @@
       "será afastado do cargo, sendo-lhe facultado optar pela sua remuneração."
      ],
      "c": 3,
-     "e": "Art. 38, II."
+     "e": "Art. 38, II: o Prefeito é afastado do cargo e pode optar pela remuneração.\nPor que as outras erram:\n• “exerce os dois cargos simultaneamente, desde que haja compatibilidade de horários e de funções”: a acumulação por horários vale para Vereador.\n• “acumula as duas remunerações”: não recebe as duas.\n• “perde o cargo efetivo de forma definitiva, em razão da incompatibilidade com o mandato eletivo”: o afastamento não faz perder o cargo.\nMacete: Prefeito escolhe; Vereador pode acumular."
     },
     {
      "q": "O servidor público estável só perderá o cargo, entre outras hipóteses, em virtude de:",
@@ -1464,7 +1464,7 @@
       "ordem do Prefeito, sem processo administrativo ou judicial."
      ],
      "c": 1,
-     "e": "Art. 41, §1º, I."
+     "e": "Art. 41, §1º, I: sentença judicial transitada em julgado.\nPor que as outras erram:\n• “decisão do chefe imediato”: o chefe imediato não decide a perda.\n• “mudança de governo”: mudança de governo não tira o cargo.\n• “ordem do Prefeito, sem processo administrativo ou judicial”: é preciso processo com ampla defesa."
     },
     {
      "q": "Extinto o cargo ou declarada sua desnecessidade, o servidor estável ficará em disponibilidade com remuneração:",
@@ -1475,7 +1475,7 @@
       "integral por 5 anos"
      ],
      "c": 0,
-     "e": "Art. 41, §3º."
+     "e": "Art. 41, §3º: disponibilidade com remuneração proporcional ao tempo de serviço.\nPor que as outras erram:\n• “nenhuma, pois a disponibilidade não assegura remuneração durante o período de afastamento”: há remuneração.\n• “reduzida à metade, independentemente do tempo de serviço”: não é metade fixa.\n• “integral por 5 anos”: não é integral nem por prazo de 5 anos."
     }
    ]
   }
