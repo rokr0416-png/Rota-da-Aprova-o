@@ -29,7 +29,7 @@
       "governo, partidos e Constituição."
      ],
      "c": 0,
-     "e": "Os elementos clássicos são povo, território e governo soberano."
+     "e": "Elementos clássicos do Estado: povo, território e governo soberano.\nPor que as outras erram:\n• “povo, Poderes e tributos”: Poderes e tributos são organização e meios, não elementos.\n• “território, moeda e exército”: moeda e exército são instrumentos do Estado.\n• “governo, partidos e Constituição”: partidos e Constituição não são elementos clássicos."
     },
     {
      "q": "As autarquias integram a Administração:",
@@ -40,7 +40,7 @@
       "direta e não têm personalidade jurídica."
      ],
      "c": 2,
-     "e": "Autarquias são entes da Administração indireta, com personalidade jurídica de direito público."
+     "e": "Autarquia: Administração indireta, pessoa jurídica de direito público (DL 200/1967; CC, art. 41).\nPor que as outras erram:\n• “indireta e têm personalidade de direito privado”: a personalidade é de direito público.\n• “direta e têm personalidade de direito privado”: não integra a direta e não é de direito privado.\n• “direta e não têm personalidade jurídica”: integra a indireta e tem personalidade."
     },
     {
      "q": "A distribuição interna de competências entre órgãos de uma mesma pessoa jurídica chama-se:",
@@ -51,7 +51,7 @@
       "delegação de serviço."
      ],
      "c": 1,
-     "e": "Na desconcentração a pessoa jurídica é a mesma. Na descentralização, a atividade passa a outra pessoa."
+     "e": "Desconcentração: divisão de competências entre órgãos da mesma pessoa jurídica.\nPor que as outras erram:\n• “descentralização”: na descentralização a atividade passa a outra pessoa.\n• “outorga”: outorga é descentralização por lei a entidade.\n• “delegação de serviço”: delegação de serviço passa a execução a terceiro.\nMacete: desCOncentração = órgãos; desCEntralização = outra pessoa."
     },
     {
      "q": "A principal fonte formal do Direito Administrativo é a:",
@@ -62,7 +62,7 @@
       "lei."
      ],
      "c": 3,
-     "e": "A lei, em sentido amplo, é a principal fonte. Doutrina e jurisprudência auxiliam a interpretar."
+     "e": "A lei, em sentido amplo, é a principal fonte do Direito Administrativo.\nPor que as outras erram:\n• “opinião pública”: opinião pública não é fonte formal.\n• “jurisprudência”: a jurisprudência é fonte secundária, salvo súmula vinculante.\n• “doutrina”: a doutrina orienta a interpretação."
     },
     {
      "q": "A sociedade de economia mista é:",
@@ -73,7 +73,7 @@
       "pessoa jurídica de direito privado, constituída sob a forma de sociedade anônima."
      ],
      "c": 3,
-     "e": "Tem personalidade de direito privado, forma de S.A. e maioria do capital votante com o poder público."
+     "e": "Sociedade de economia mista: direito privado, sempre S.A., com maioria do capital votante pública.\nPor que as outras erram:\n• “órgão da Administração direta”: é entidade da indireta, não órgão.\n• “fundação pública de direito público, instituída por lei, sem fins lucrativos e sem fins econômicos”: fundação é outra entidade, sem finalidade lucrativa.\n• “autarquia com regime de direito público, criada por lei para exercer atividades típicas de Estado”: autarquia é de direito público."
     }
    ],
    "q2": [
@@ -86,7 +86,7 @@
       "governo."
      ],
      "c": 1,
-     "e": "Povo é o componente humano vinculado juridicamente ao Estado; população é conceito demográfico mais amplo."
+     "e": "Povo: elemento humano ligado ao Estado pela nacionalidade.\nPor que as outras erram:\n• “território”: território é o elemento físico.\n• “mercado”: mercado não é elemento do Estado.\n• “governo”: governo é o elemento de comando."
     },
     {
      "q": "A distribuição de competências dentro da mesma pessoa jurídica, entre seus órgãos, é:",
@@ -97,7 +97,7 @@
       "terceirização."
      ],
      "c": 0,
-     "e": "Na descentralização há outra pessoa jurídica."
+     "e": "Desconcentração ocorre dentro da mesma pessoa jurídica.\nPor que as outras erram:\n• “descentralização”: descentralização exige outra pessoa.\n• “delegação”: delegação transfere a execução ou parte da competência.\n• “terceirização”: terceirização contrata particulares."
     },
     {
      "q": "A sociedade de economia mista é:",
@@ -108,7 +108,7 @@
       "órgão da administração direta, sem personalidade jurídica própria, integrante da estrutura da União."
      ],
      "c": 2,
-     "e": "Tem maioria do capital votante com o poder público."
+     "e": "Sociedade de economia mista: pessoa de direito privado, sempre S.A.\nPor que as outras erram:\n• “fundação pública”: fundação pública é outra espécie de entidade.\n• “pessoa jurídica de direito público, criada por lei específica e com patrimônio inteiramente estatal”: é de direito privado e tem capital também particular.\n• “órgão da administração direta, sem personalidade jurídica própria, integrante da estrutura da União”: tem personalidade própria e é da indireta.\nMacete: empresa pública: qualquer forma; mista: só S.A."
     },
     {
      "q": "Fazem parte da Administração Pública indireta:",
@@ -119,7 +119,7 @@
       "apenas as autarquias, únicas entidades com personalidade jurídica própria na Administração."
      ],
      "c": 1,
-     "e": "Estes últimos compõem a administração direta, com seus órgãos."
+     "e": "Indireta: autarquias, fundações públicas, empresas públicas e sociedades de economia mista.\nPor que as outras erram:\n• “somente ministérios e secretarias”: ministérios e secretarias são órgãos da direta.\n• “União, Estados, Distrito Federal e Municípios”: são os entes políticos, base da direta.\n• “apenas as autarquias, únicas entidades com personalidade jurídica própria na Administração”: há outras entidades além das autarquias."
     },
     {
      "q": "A principal fonte do Direito Administrativo é:",
@@ -130,7 +130,7 @@
       "o costume."
      ],
      "c": 0,
-     "e": "A lei é a fonte primária."
+     "e": "A lei é a fonte primária.\nPor que as outras erram:\n• “a jurisprudência”: é secundária.\n• “a doutrina”: é secundária.\n• “o costume”: o costume tem papel limitado e não pode contrariar a lei."
     }
    ]
   },
@@ -159,7 +159,7 @@
       "eficiência."
      ],
      "c": 2,
-     "e": "Para o agente público, legalidade significa agir nos limites e conforme a lei."
+     "e": "Legalidade (art. 37, caput): a Administração só faz o que a lei autoriza.\nPor que as outras erram:\n• “moralidade”: moralidade trata de ética e boa-fé.\n• “publicidade”: publicidade trata de transparência.\n• “eficiência”: eficiência trata de resultado."
     },
     {
      "q": "A vedação de nomes, símbolos ou imagens que caracterizem promoção pessoal na publicidade oficial decorre principalmente do princípio da:",
@@ -170,7 +170,7 @@
       "impessoalidade."
      ],
      "c": 3,
-     "e": "O art. 37, §1º, da CF concretiza a impessoalidade: a publicidade é do órgão, não da autoridade."
+     "e": "Art. 37, §1º: a publicidade não promove pessoas, o que concretiza a impessoalidade.\nPor que as outras erram:\n• “eficiência”: eficiência trata de resultado.\n• “continuidade”: continuidade é não interromper o serviço.\n• “razoabilidade”: razoabilidade é adequação das medidas."
     },
     {
      "q": "O princípio acrescentado ao caput do art. 37 pela Emenda Constitucional 19/1998 foi o da:",
@@ -181,7 +181,7 @@
       "impessoalidade."
      ],
      "c": 0,
-     "e": "Legalidade, impessoalidade, moralidade e publicidade já constavam do texto original de 1988. A eficiência foi incluída em 1998."
+     "e": "A EC 19/1998 incluiu a eficiência no art. 37.\nPor que as outras erram:\n• “publicidade”: constava do texto de 1988.\n• “legalidade”: constava do texto de 1988.\n• “impessoalidade”: constava do texto de 1988.\nMacete: LIMPE: o E chegou em 1998."
     },
     {
      "q": "A possibilidade de a Administração anular os próprios atos ilegais, sem precisar recorrer ao Judiciário, decorre do princípio da:",
@@ -192,7 +192,7 @@
       "reserva legal."
      ],
      "c": 1,
-     "e": "É o poder de controlar os próprios atos, conforme a Súmula 473 do STF."
+     "e": "Autotutela (Súmula 473): a própria Administração anula seus atos ilegais.\nPor que as outras erram:\n• “moralidade”: moralidade é padrão ético, não poder de revisão.\n• “especialidade”: especialidade vincula a entidade à sua finalidade.\n• “reserva legal”: reserva legal exige lei para certas matérias."
     },
     {
      "q": "A nomeação de cônjuge ou parente até o terceiro grau da autoridade para cargo em comissão da mesma pessoa jurídica, segundo a Súmula Vinculante 13, é:",
@@ -203,7 +203,7 @@
       "vedada, por violar a Constituição, em especial a moralidade e a impessoalidade."
      ],
      "c": 3,
-     "e": "A súmula veda o nepotismo nas Administrações direta e indireta de qualquer Poder."
+     "e": "Súmula Vinculante 13: nepotismo até o 3º grau viola a Constituição.\nPor que as outras erram:\n• “permitida em qualquer hipótese”: não é permitida.\n• “vedada apenas na Administração direta, sem alcançar autarquias”: alcança a direta e a indireta.\n• “permitida se o parente tiver curso superior e comprovada qualificação técnica para o cargo”: qualificação não afasta a vedação."
     }
    ],
    "q2": [
@@ -216,7 +216,7 @@
       "legalidade, finalidade, continuidade, publicidade e probidade."
      ],
      "c": 2,
-     "e": "CF, art. 37, caput."
+     "e": "Art. 37, caput: legalidade, impessoalidade, moralidade, publicidade e eficiência.\nPor que as outras erram:\n• “legalidade, autotutela, hierarquia, publicidade e economicidade”: autotutela, hierarquia e economicidade não estão no caput.\n• “supremacia, razoabilidade, eficiência, motivação e moralidade”: supremacia, razoabilidade e motivação não são expressos ali.\n• “legalidade, finalidade, continuidade, publicidade e probidade”: finalidade, continuidade e probidade não estão no caput.\nMacete: LIMPE."
     },
     {
      "q": "O princípio da legalidade determina que a Administração:",
@@ -227,7 +227,7 @@
       "pode descumprir lei inconstitucional por conta própria."
      ],
      "c": 1,
-     "e": "Para o particular vale o que a lei não proíbe."
+     "e": "Para a Administração, só o que a lei autoriza.\nPor que as outras erram:\n• “age livremente em atos discricionários”: a discricionariedade existe dentro dos limites da lei.\n• “pode fazer tudo que a lei não proíbe”: é a regra do particular.\n• “pode descumprir lei inconstitucional por conta própria”: a lei presume-se constitucional; a Administração não a ignora livremente."
     },
     {
      "q": "A Súmula 473 do STF trata da:",
@@ -238,7 +238,7 @@
       "autotutela da Administração."
      ],
      "c": 3,
-     "e": "Anular atos ilegais e revogar os inoportunos."
+     "e": "Súmula 473: anular atos ilegais e revogar os inconvenientes (autotutela).\nPor que as outras erram:\n• “responsabilidade civil do Estado”: responsabilidade civil está no art. 37, §6º.\n• “estabilidade do servidor”: estabilidade está no art. 41.\n• “prescrição de ações contra a Fazenda”: prescrição está no Decreto 20.910/1932."
     },
     {
      "q": "A publicidade de obras e serviços públicos não pode conter nomes, símbolos ou imagens que caracterizem:",
@@ -249,7 +249,7 @@
       "as cores do ente federativo"
      ],
      "c": 0,
-     "e": "CF, art. 37, §1º."
+     "e": "Art. 37, §1º: veda o que caracterize promoção pessoal de autoridades ou servidores.\nPor que as outras erram:\n• “o brasão oficial do ente”: o brasão é símbolo oficial do ente.\n• “a data de início e de conclusão da obra ou do serviço divulgado”: datas são informação de interesse público.\n• “as cores do ente federativo”: cores do ente não estão no texto."
     },
     {
      "q": "A eficiência foi incluída entre os princípios expressos do art. 37 pela:",
@@ -260,7 +260,7 @@
       "Constituição de 1988, no texto original."
      ],
      "c": 2,
-     "e": "Reforma administrativa de 1998."
+     "e": "A eficiência entrou pela EC 19/1998 (reforma administrativa).\nPor que as outras erram:\n• “EC 45/2004”: é a reforma do Judiciário.\n• “EC 32/2001”: tratou de medidas provisórias.\n• “Constituição de 1988, no texto original”: o texto original não trazia a eficiência."
     }
    ]
   },
@@ -288,7 +288,7 @@
       "disciplinar."
      ],
      "c": 1,
-     "e": "A hierarquia organiza a relação entre superiores e subordinados, com controle e correção."
+     "e": "Poder hierárquico: rever, delegar e avocar atos de subordinados.\nPor que as outras erram:\n• “regulamentar”: regulamentar edita decretos.\n• “de polícia”: de polícia limita direitos de particulares.\n• “disciplinar”: disciplinar pune infrações."
     },
     {
      "q": "São atributos do poder de polícia:",
@@ -299,7 +299,7 @@
       "tipicidade, presunção de legitimidade e vinculação"
      ],
      "c": 0,
-     "e": "A doutrina aponta discricionariedade, autoexecutoriedade e coercibilidade."
+     "e": "Atributos do poder de polícia: discricionariedade, autoexecutoriedade e coercibilidade.\nPor que as outras erram:\n• “hierarquia, subordinação, disciplina e controle, típicos da organização interna dos órgãos”: são traços da hierarquia interna.\n• “gratuidade, sigilo, uniformidade e irrevogabilidade, aplicáveis a todos os atos da Administração”: não são atributos do poder de polícia.\n• “tipicidade, presunção de legitimidade e vinculação”: são atributos e requisitos do ato administrativo.\nMacete: DAC."
     },
     {
      "q": "O abuso de poder compreende:",
@@ -310,7 +310,7 @@
       "apenas o desvio de finalidade, não o excesso."
      ],
      "c": 2,
-     "e": "Há excesso de poder quando o agente extrapola a competência e desvio de finalidade quando persegue fim diverso do legal."
+     "e": "Abuso de poder: excesso (fora da competência) e desvio de finalidade.\nPor que as outras erram:\n• “apenas o excesso de poder, não o desvio”: o desvio também é abuso.\n• “apenas a omissão da Administração”: a omissão pode ser abusiva, mas não resume o conceito.\n• “apenas o desvio de finalidade, não o excesso”: o excesso também é abuso."
     },
     {
      "q": "O poder regulamentar autoriza a Administração a:",
@@ -321,7 +321,7 @@
       "editar decretos para a fiel execução das leis, sem inovar."
      ],
      "c": 3,
-     "e": "O regulamento detalha a lei; não pode criar direitos ou obrigações originárias."
+     "e": "Art. 84, IV: decretos para a fiel execução das leis, sem inovar.\nPor que as outras erram:\n• “revogar leis consideradas inconvenientes pelo chefe do Executivo, por decreto autônomo ordinário”: decreto não revoga lei.\n• “tipificar crimes e cominar penas por decreto”: crime e pena dependem de lei.\n• “criar tributos por meio de decreto”: tributo depende de lei."
     },
     {
      "q": "A punição de um servidor por infração funcional, após processo administrativo, é manifestação do poder:",
@@ -332,7 +332,7 @@
       "disciplinar."
      ],
      "c": 3,
-     "e": "O poder disciplinar apura e pune infrações internas de servidores e de quem tem vínculo especial."
+     "e": "Poder disciplinar: apurar e punir infrações funcionais.\nPor que as outras erram:\n• “de polícia”: polícia atinge particulares em geral.\n• “regulamentar”: regulamentar detalha leis.\n• “normativo”: normativo edita normas, não pune."
     }
    ],
    "q2": [
@@ -345,7 +345,7 @@
       "regulamentar."
      ],
      "c": 0,
-     "e": "Poder hierárquico."
+     "e": "Delegar e avocar decorrem da hierarquia.\nPor que as outras erram:\n• “disciplinar”: disciplinar apura e pune.\n• “de polícia”: polícia limita direitos.\n• “regulamentar”: regulamentar expede decretos."
     },
     {
      "q": "O poder regulamentar:",
@@ -356,7 +356,7 @@
       "permite revogar leis por decreto do Chefe do Executivo, quando considerá-las inconvenientes ao governo."
      ],
      "c": 2,
-     "e": "CF, art. 84, IV."
+     "e": "Art. 84, IV: o regulamento executa a lei, sem inovar nem contrariar.\nPor que as outras erram:\n• “autoriza criar crimes e penas por decreto, preenchendo lacunas deixadas pela legislação penal vigente”: não cria crime nem pena.\n• “é exclusivo do Poder Legislativo”: é típico do chefe do Executivo.\n• “permite revogar leis por decreto do Chefe do Executivo, quando considerá-las inconvenientes ao governo”: decreto não revoga lei."
     },
     {
      "q": "O atributo do poder de polícia que permite à Administração executar suas decisões diretamente, sem prévia autorização judicial, é a:",
@@ -367,7 +367,7 @@
       "gratuidade."
      ],
      "c": 1,
-     "e": "Autoexecutoriedade: executar a medida de polícia sem precisar antes recorrer ao Judiciário."
+     "e": "Autoexecutoriedade: executar a medida sem prévia ordem judicial.\nPor que as outras erram:\n• “discricionariedade”: é a margem de escolha.\n• “hierarquia”: é a relação de subordinação.\n• “gratuidade”: não é atributo."
     },
     {
      "q": "Quando o agente atua fora de sua competência, há:",
@@ -378,7 +378,7 @@
       "avocação."
      ],
      "c": 2,
-     "e": "Excesso de poder e desvio de finalidade são espécies de abuso de poder."
+     "e": "Excesso de poder: atuação além da competência.\nPor que as outras erram:\n• “delegação”: delegação é transferência regular.\n• “desvio de finalidade”: desvio é agir com fim diverso, mesmo sendo competente.\n• “avocação”: avocação é chamar competência de forma regular.\nMacete: EXCEsso = competência; DEsvio = finalidade."
     },
     {
      "q": "Atuar com finalidade diversa da prevista em lei caracteriza:",
@@ -389,7 +389,7 @@
       "desvio de finalidade."
      ],
      "c": 3,
-     "e": "Espécie de abuso de poder."
+     "e": "Fim diverso do previsto em lei: desvio de finalidade.\nPor que as outras erram:\n• “poder hierárquico”: hierarquia não é vício.\n• “excesso de poder”: excesso é ultrapassar a competência.\n• “convalidação”: convalidação corrige vício sanável."
     }
    ]
   },
@@ -418,7 +418,7 @@
       "publicidade, eficiência, moralidade, legalidade e finalidade."
      ],
      "c": 1,
-     "e": "Os cinco elementos clássicos são competência, finalidade, forma, motivo e objeto."
+     "e": "Requisitos: competência, finalidade, forma, motivo e objeto.\nPor que as outras erram:\n• “motivo, hierarquia, objeto e delegação”: hierarquia e delegação não são requisitos.\n• “oportunidade, conveniência, forma, hierarquia e sigilo”: oportunidade e conveniência compõem o mérito.\n• “publicidade, eficiência, moralidade, legalidade e finalidade”: são princípios misturados com um requisito.\nMacete: COM-FI-FOR-M-OB."
     },
     {
      "q": "A licença administrativa é ato:",
@@ -429,7 +429,7 @@
       "normativo e geral."
      ],
      "c": 0,
-     "e": "Cumpridos os requisitos legais, a Administração deve conceder a licença. Ela não é revogável por conveniência."
+     "e": "Licença: vinculada e definitiva; cumpridos os requisitos, há direito.\nPor que as outras erram:\n• “discricionário e definitivo”: não há margem de escolha.\n• “discricionário e precário”: é a marca da autorização.\n• “normativo e geral”: é ato individual e negocial."
     },
     {
      "q": "A autorização, em regra, é ato:",
@@ -440,7 +440,7 @@
       "enunciativo."
      ],
      "c": 1,
-     "e": "Depende de juízo de conveniência e pode ser revogada, sem direito adquirido."
+     "e": "Autorização: discricionária e precária.\nPor que as outras erram:\n• “vinculado e definitivo”: é a marca da licença.\n• “normativo e geral”: normativo é decreto, regulamento, resolução.\n• “enunciativo”: enunciativo é certidão, atestado, parecer."
     },
     {
      "q": "A presunção de legitimidade dos atos administrativos significa que eles:",
@@ -451,7 +451,7 @@
       "não podem ser anulados nem revistos"
      ],
      "c": 2,
-     "e": "A presunção é relativa (juris tantum): inverte o ônus da prova para quem contesta."
+     "e": "Presunção de legitimidade: o ato vale até prova em contrário (relativa).\nPor que as outras erram:\n• “são sempre vinculados, sem qualquer margem de escolha do agente quanto a conveniência e oportunidade”: há atos discricionários.\n• “dispensam motivação”: a motivação continua exigível.\n• “não podem ser anulados nem revistos”: podem ser anulados e revistos."
     },
     {
      "q": "O ato que exige a manifestação de vontade de órgãos ou autoridades diferentes para formar um único ato é chamado de:",
@@ -462,7 +462,7 @@
       "complexo."
      ],
      "c": 3,
-     "e": "No ato complexo, várias vontades se fundem em um só ato. No composto, há dois atos no mesmo órgão: um principal e outro de verificação."
+     "e": "Ato complexo: vontades de órgãos diferentes formam um só ato.\nPor que as outras erram:\n• “simples”: simples vem de um só órgão.\n• “normativo”: normativo é espécie quanto ao conteúdo geral.\n• “composto”: composto tem um ato principal e outro de verificação.\nMacete: complexo: 1 ato, vários órgãos; composto: 2 atos."
     }
    ],
    "q2": [
@@ -475,7 +475,7 @@
       "pratica o ato sem competência legal, invadindo atribuições de outro agente ou de outro órgão da estrutura."
      ],
      "c": 0,
-     "e": "Desvio de finalidade: o agente é competente, mas busca fim alheio ao interesse público ou ao previsto na norma."
+     "e": "Desvio de finalidade: agente competente persegue fim diverso do legal.\nPor que as outras erram:\n• “pratica ato com objeto juridicamente impossível”: é vício de objeto.\n• “deixa de observar a forma prescrita em lei ou a formalidade essencial para a validade do ato praticado”: é vício de forma.\n• “pratica o ato sem competência legal, invadindo atribuições de outro agente ou de outro órgão da estrutura”: é vício de competência."
     },
     {
      "q": "São sempre vinculados os requisitos:",
@@ -486,7 +486,7 @@
       "competência, finalidade e forma."
      ],
      "c": 3,
-     "e": "Motivo e objeto podem ser discricionários."
+     "e": "Competência, finalidade e forma são sempre vinculados.\nPor que as outras erram:\n• “somente o motivo, que nunca admite apreciação pelo administrador na prática do ato”: o motivo pode ser discricionário.\n• “motivo e objeto, que admitem juízo de conveniência e oportunidade do administrador”: são justamente os que podem ser discricionários.\n• “apenas o objeto”: o objeto pode ser discricionário."
     },
     {
      "q": "A licença é ato:",
@@ -497,7 +497,7 @@
       "normativo."
      ],
      "c": 2,
-     "e": "A autorização é discricionária e precária."
+     "e": "Licença é vinculada e definitiva.\nPor que as outras erram:\n• “enunciativo”: enunciativo apenas atesta ou opina.\n• “discricionário e precário”: é a autorização.\n• “normativo”: normativo tem efeito geral."
     },
     {
      "q": "O ato que depende da manifestação de vontade de órgãos diferentes, formando um só ato, é:",
@@ -508,7 +508,7 @@
       "normativo."
      ],
      "c": 1,
-     "e": "No composto há duas manifestações no mesmo órgão."
+     "e": "Vontades de órgãos diferentes em um só ato: complexo.\nPor que as outras erram:\n• “composto”: no composto há dois atos.\n• “simples”: simples vem de um órgão.\n• “normativo”: normativo trata do conteúdo geral."
     },
     {
      "q": "Certidão, atestado e parecer são atos:",
@@ -519,7 +519,7 @@
       "punitivos."
      ],
      "c": 0,
-     "e": "Declaram situações ou opiniões."
+     "e": "Certidão, atestado e parecer são enunciativos: declaram ou opinam.\nPor que as outras erram:\n• “normativos”: normativos fixam regras gerais.\n• “negociais”: negociais atendem pedido do particular, como a licença.\n• “punitivos”: punitivos aplicam sanção."
     }
    ]
   },
@@ -548,7 +548,7 @@
       "revogação."
      ],
      "c": 1,
-     "e": "Ilegalidade leva à anulação. Revogação decorre de conveniência e oportunidade."
+     "e": "Ato ilegal se anula.\nPor que as outras erram:\n• “cassação por conveniência”: conveniência leva à revogação, não à retirada por ilegalidade.\n• “convalidação”: convalidação corrige e mantém o ato.\n• “revogação”: revogação atinge ato legal, por mérito."
     },
     {
      "q": "A revogação de ato administrativo produz efeitos, em regra:",
@@ -559,7 +559,7 @@
       "para o futuro (ex nunc)."
      ],
      "c": 3,
-     "e": "Como o ato era legal, seus efeitos passados são preservados."
+     "e": "Revogação tem efeito ex nunc: dali em diante.\nPor que as outras erram:\n• “apenas após decisão judicial”: não depende de decisão judicial.\n• “retroativos (ex tunc)”: ex tunc é a anulação.\n• “sobre direitos adquiridos”: direitos adquiridos são preservados."
     },
     {
      "q": "Podem anular o ato administrativo ilegal:",
@@ -570,7 +570,7 @@
       "apenas o Ministério Público"
      ],
      "c": 0,
-     "e": "A Administração anula pela autotutela (Súmula 473 do STF) e o Judiciário exerce o controle de legalidade."
+     "e": "A Administração anula por autotutela e o Judiciário controla a legalidade.\nPor que as outras erram:\n• “apenas o Poder Legislativo, por meio de decreto legislativo no exercício do controle externo”: o Legislativo não é a via de anulação.\n• “apenas o Judiciário, mediante provocação, pois a Administração não pode rever os próprios atos”: a Administração pode rever os próprios atos.\n• “apenas o Ministério Público”: o MP provoca, mas não anula."
     },
     {
      "q": "Entre os atos abaixo, não pode ser revogado por conveniência e oportunidade o:",
@@ -581,7 +581,7 @@
       "ato ainda não exaurido."
      ],
      "c": 2,
-     "e": "Atos vinculados não admitem juízo de conveniência; só podem ser anulados, se ilegais."
+     "e": "Ato vinculado não tem mérito, logo não se revoga.\nPor que as outras erram:\n• “ato discricionário precário”: precários são os mais revogáveis.\n• “ato de autorização”: autorização pode ser revogada.\n• “ato ainda não exaurido”: ato não exaurido pode, em regra, ser revogado."
     },
     {
      "q": "Como regra, as ações pessoais contra a Fazenda Pública prescrevem em:",
@@ -592,7 +592,7 @@
       "10 anos."
      ],
      "c": 1,
-     "e": "O prazo geral é de 5 anos (Decreto 20.910/1932)."
+     "e": "Decreto 20.910/1932: 5 anos.\nPor que as outras erram:\n• “2 anos”: não são 2.\n• “20 anos”: 20 anos era prazo do Código Civil antigo.\n• “10 anos”: não são 10."
     }
    ],
    "q2": [
@@ -605,7 +605,7 @@
       "retroativos (ex tunc)."
      ],
      "c": 3,
-     "e": "Ato ilegal é anulado desde a origem."
+     "e": "Anulação: efeitos ex tunc, desde a origem.\nPor que as outras erram:\n• “nenhum efeito”: há efeitos sobre o passado.\n• “apenas para o futuro (ex nunc)”: ex nunc é a revogação.\n• “somente após o trânsito em julgado”: não exige trânsito em julgado.\nMacete: anula: tunc; revoga: nunc."
     },
     {
      "q": "A revogação recai sobre ato:",
@@ -616,7 +616,7 @@
       "nulo, por vício insanável desde a origem do ato."
      ],
      "c": 0,
-     "e": "Análise de mérito."
+     "e": "Revogação: ato legal que deixou de ser conveniente ou oportuno.\nPor que as outras erram:\n• “viciado quanto à competência, passível de convalidação”: vício de competência pode ser convalidado.\n• “ilegal, que deve ser anulado”: ilegal se anula.\n• “nulo, por vício insanável desde a origem do ato”: ato nulo se anula."
     },
     {
      "q": "Quem pode revogar um ato administrativo?",
@@ -627,7 +627,7 @@
       "O Ministério Público."
      ],
      "c": 2,
-     "e": "O Judiciário só controla legalidade."
+     "e": "Só a Administração avalia o mérito dos seus atos.\nPor que as outras erram:\n• “Apenas o Judiciário”: o Judiciário anula, mas não revoga ato de outro Poder.\n• “A Administração e o Judiciário”: o Judiciário só controla legalidade.\n• “O Ministério Público”: o MP não revoga atos."
     },
     {
      "q": "Não podem ser revogados:",
@@ -638,7 +638,7 @@
       "os atos precários"
      ],
      "c": 0,
-     "e": "Atos vinculados, exauridos, consumados e que geraram direitos adquiridos."
+     "e": "Não se revogam atos vinculados nem os que geraram direito adquirido.\nPor que as outras erram:\n• “os atos discricionários”: discricionários podem ser revogados.\n• “as autorizações administrativas, atos discricionários e precários, revogáveis por conveniência”: a autorização é revogável.\n• “os atos precários”: precários são revogáveis."
     },
     {
      "q": "No âmbito federal, a Administração decai do direito de anular atos favoráveis aos destinatários em:",
@@ -649,7 +649,7 @@
       "2 anos, contados da publicação do ato, sem ressalva de qualquer hipótese de má-fé."
      ],
      "c": 2,
-     "e": "Lei 9.784/1999, art. 54."
+     "e": "Lei 9.784/1999, art. 54: 5 anos, salvo má-fé.\nPor que as outras erram:\n• “3 anos, contados da ciência do ato pela autoridade competente, ainda que exista má-fé”: o prazo é de 5 e a má-fé afasta a decadência.\n• “10 anos, contados da data em que o ato foi praticado, mesmo havendo má-fé do beneficiário”: não são 10, e a má-fé faz diferença.\n• “2 anos, contados da publicação do ato, sem ressalva de qualquer hipótese de má-fé”: não são 2, e há ressalva de má-fé."
     }
    ]
   },
@@ -677,7 +677,7 @@
       "são sempre pessoas de direito privado, instituídas pelo Estado."
      ],
      "c": 1,
-     "e": "Órgão é centro de competência. A personalidade pertence à pessoa jurídica de que ele faz parte."
+     "e": "Órgão integra a pessoa jurídica e não tem personalidade própria.\nPor que as outras erram:\n• “têm personalidade jurídica própria, como as autarquias”: autarquia tem personalidade; órgão não.\n• “só existem na Administração indireta, nunca na direta, em qualquer esfera”: há órgãos também na direta.\n• “são sempre pessoas de direito privado, instituídas pelo Estado”: órgão não é pessoa."
     },
     {
      "q": "O cargo público é:",
@@ -688,7 +688,7 @@
       "unidade de atribuições criada por lei, com denominação própria e remuneração."
      ],
      "c": 3,
-     "e": "É o conceito clássico. Cargo exige lei para sua criação; emprego é regido pela CLT."
+     "e": "Cargo: unidade de atribuições criada por lei, com nome próprio e remuneração.\nPor que as outras erram:\n• “atividade exercida por particular em colaboração, sem vínculo funcional e sem remuneração própria”: é o particular em colaboração.\n• “vínculo regido pela CLT, com contrato de trabalho e FGTS”: é o emprego público.\n• “contratação temporária sem concurso público, para atender a necessidade excepcional da Administração”: é a contratação temporária."
     },
     {
      "q": "O empregado público é regido, em regra, pela:",
@@ -699,7 +699,7 @@
       "Constituição, sem concurso."
      ],
      "c": 2,
-     "e": "Empregado público tem regime celetista, mas ingressa por concurso."
+     "e": "Empregado público segue a CLT, com concurso.\nPor que as outras erram:\n• “Lei 8.112/1990”: é o estatuto dos servidores federais.\n• “Lei Orgânica, sem vínculo”: há vínculo e ele é celetista.\n• “Constituição, sem concurso”: exige concurso."
     },
     {
      "q": "Os jurados e os mesários eleitorais são classificados como:",
@@ -710,7 +710,7 @@
       "agentes políticos, ocupantes de cargos de direção do Estado, eleitos ou nomeados para o mandato."
      ],
      "c": 0,
-     "e": "Exercem função pública temporária, sem integrar a carreira do Estado."
+     "e": "Jurados e mesários colaboram com o Poder Público sem cargo nem emprego.\nPor que as outras erram:\n• “servidores estatutários”: não ocupam cargo efetivo.\n• “empregados públicos”: não têm vínculo celetista.\n• “agentes políticos, ocupantes de cargos de direção do Estado, eleitos ou nomeados para o mandato”: não exercem direção política."
     },
     {
      "q": "A contratação temporária de servidores, prevista no art. 37, IX, da CF, destina-se a:",
@@ -721,7 +721,7 @@
       "necessidade temporária de excepcional interesse público."
      ],
      "c": 3,
-     "e": "É exceção à regra do concurso e exige lei, prazo e excepcional interesse público."
+     "e": "Art. 37, IX: necessidade temporária de excepcional interesse público.\nPor que as outras erram:\n• “qualquer atividade permanente da Administração Pública”: atividade permanente pede concurso.\n• “cargos em comissão, de livre nomeação e exoneração pelo gestor”: comissão é outra figura (art. 37, V).\n• “substituir o concurso para cargos efetivos e permanentes”: não substitui o concurso."
     }
    ],
    "q2": [
@@ -734,7 +734,7 @@
       "cargo público."
      ],
      "c": 1,
-     "e": "Regime da CLT."
+     "e": "Vínculo celetista com a Administração é emprego público.\nPor que as outras erram:\n• “mandato”: mandato é eletivo.\n• “função de confiança”: função de confiança é de servidor efetivo.\n• “cargo público”: cargo é estatutário."
     },
     {
      "q": "Cargo público é:",
@@ -745,7 +745,7 @@
       "conjunto de atribuições sem lei"
      ],
      "c": 0,
-     "e": "Regime estatutário."
+     "e": "Cargo: atribuições criadas por lei, com denominação e remuneração.\nPor que as outras erram:\n• “vínculo contratual sempre precário, regido pela CLT e sem exigência de criação em lei específica”: cargo não é contrato precário pela CLT.\n• “vínculo celetista, próprio de empregados públicos contratados por concurso, sem estabilidade”: é o emprego público.\n• “conjunto de atribuições sem lei”: o cargo exige lei."
     },
     {
      "q": "Mesários e jurados são exemplos de:",
@@ -756,7 +756,7 @@
       "agentes políticos, ocupantes de cargos de direção do Estado, eleitos ou nomeados para o mandato."
      ],
      "c": 1,
-     "e": "Exercem função pública sem vínculo."
+     "e": "São particulares em colaboração.\nPor que as outras erram:\n• “servidores estatutários, titulares de cargos efetivos providos por concurso público de provas”: não têm cargo efetivo.\n• “empregados públicos”: não têm contrato CLT.\n• “agentes políticos, ocupantes de cargos de direção do Estado, eleitos ou nomeados para o mandato”: não são dirigentes políticos."
     },
     {
      "q": "O órgão público:",
@@ -767,7 +767,7 @@
       "não possui personalidade jurídica própria."
      ],
      "c": 3,
-     "e": "Teoria do órgão."
+     "e": "Teoria do órgão: não há personalidade própria.\nPor que as outras erram:\n• “é sempre autarquia”: autarquia é entidade, não órgão.\n• “é pessoa jurídica de direito privado”: órgão não é pessoa.\n• “possui personalidade jurídica própria”: a personalidade é da pessoa que ele integra."
     },
     {
      "q": "Servidores temporários são contratados para:",
@@ -778,7 +778,7 @@
       "cargos em comissão, de livre nomeação e exoneração, destinados a direção, chefia e assessoramento."
      ],
      "c": 2,
-     "e": "CF, art. 37, IX."
+     "e": "Art. 37, IX: necessidade temporária de excepcional interesse público.\nPor que as outras erram:\n• “funções de confiança”: confiança é para servidor efetivo.\n• “qualquer vaga existente no quadro permanente”: vaga permanente pede concurso.\n• “cargos em comissão, de livre nomeação e exoneração, destinados a direção, chefia e assessoramento”: é o cargo em comissão."
     }
    ]
   },
@@ -787,7 +787,7 @@
    "r": [
     "A Lei 14.133/2021 é a atual Lei de Licitações e Contratos. Ela substituiu a Lei 8.666/1993, a Lei do Pregão (10.520/2002) e o RDC.",
     "Modalidades (art. 28): pregão, concorrência, concurso, leilão e diálogo competitivo. O pregão é usado para bens e serviços comuns.",
-    "Princípios: legalidade, impessoalidade, moralidade, publicidade, eficiência, interesse público, probidade, igualdade, planejamento, transparência, vinculação ao edital, julgamento objetivo, segurança jurídica, razoabilidade, competitividade, proporcionalidade, economicidade e desenvolvimento nacional sustentável.",
+    "Princípios: legalidade, impessoalidade, moralidade, publicidade, eficiência, interesse público, probidade, eficácia, segregação de funções, motivação, celeridade, igualdade, planejamento, transparência, vinculação ao edital, julgamento objetivo, segurança jurídica, razoabilidade, competitividade, proporcionalidade, economicidade e desenvolvimento nacional sustentável.",
     "Contratação direta: dispensa (a competição é possível, mas a lei autoriza dispensar) e inexigibilidade (competição inviável).",
     "Contratos administrativos: cláusulas exorbitantes (alteração e rescisão unilaterais, fiscalização, aplicação de sanções), com equilíbrio econômico-financeiro.",
     "Serviço público adequado: regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia e modicidade das tarifas (Lei 8.987/1995)."
@@ -807,7 +807,7 @@
       "Lei 8.112/1990."
      ],
      "c": 2,
-     "e": "A Nova Lei de Licitações e Contratos é a Lei 14.133/2021."
+     "e": "Lei 14.133/2021: atual Lei de Licitações e Contratos.\nPor que as outras erram:\n• “Lei 9.784/1999”: é a do processo administrativo federal.\n• “Lei 8.429/1992”: é a de improbidade.\n• “Lei 8.112/1990”: é o estatuto dos servidores federais."
     },
     {
      "q": "O pregão é a modalidade de licitação adequada para a contratação de:",
@@ -818,7 +818,7 @@
       "serviços técnicos de natureza predominantemente intelectual."
      ],
      "c": 0,
-     "e": "O pregão é para bens e serviços comuns, definidos por padrões usuais de mercado."
+     "e": "Art. 6º, XLI: pregão é para bens e serviços comuns.\nPor que as outras erram:\n• “alienação de bens imóveis”: alienação de imóveis é leilão.\n• “obras de grande vulto”: obra de grande vulto não é objeto de pregão.\n• “serviços técnicos de natureza predominantemente intelectual”: serviço intelectual não é comum."
     },
     {
      "q": "A inexigibilidade de licitação ocorre quando:",
@@ -829,7 +829,7 @@
       "o valor da contratação é baixo."
      ],
      "c": 1,
-     "e": "Se não há como competir (por exemplo, fornecedor exclusivo), a licitação é inexigível."
+     "e": "Art. 74: inexigível quando a competição é inviável.\nPor que as outras erram:\n• “o prazo de proposta é curto”: prazo curto não torna inexigível.\n• “o objeto é ilegal”: objeto ilegal não se contrata.\n• “o valor da contratação é baixo”: valor baixo é caso de dispensa (art. 75).\nMacete: inexigível = impossível competir."
     },
     {
      "q": "O princípio que obriga a Administração e os licitantes a seguirem as regras do edital é o da:",
@@ -840,7 +840,7 @@
       "vinculação ao edital."
      ],
      "c": 3,
-     "e": "O edital é a norma do certame e vincula as partes."
+     "e": "Vinculação ao edital: Administração e licitantes seguem suas regras.\nPor que as outras erram:\n• “preclusão administrativa”: preclusão é perda de oportunidade no processo.\n• “oralidade”: oralidade não é esse princípio.\n• “autotutela”: autotutela é rever os próprios atos."
     },
     {
      "q": "A exigência de que o serviço público não seja interrompido, salvo nos casos legais, traduz o princípio da:",
@@ -851,7 +851,7 @@
       "atualidade."
      ],
      "c": 1,
-     "e": "A continuidade garante que serviços essenciais sejam prestados de forma regular e ininterrupta."
+     "e": "Continuidade: o serviço não se interrompe, salvo nos casos legais.\nPor que as outras erram:\n• “impessoalidade”: impessoalidade é não favorecer.\n• “modicidade”: modicidade trata da tarifa.\n• “atualidade”: atualidade trata de técnicas modernas."
     }
    ],
    "q2": [
@@ -864,7 +864,7 @@
       "a Lei 8.666/1993 e a Lei do Pregão (10.520/2002)."
      ],
      "c": 3,
-     "e": "Nova Lei de Licitações e Contratos."
+     "e": "A Lei 14.133 substituiu a 8.666/1993, a 10.520/2002 e o RDC.\nPor que as outras erram:\n• “a Lei 8.429/1992”: improbidade continua na 8.429.\n• “a Lei 9.784/1999, que regula o processo administrativo no âmbito da Administração federal”: processo administrativo continua na 9.784.\n• “a Lei 8.987/1995, que trata das concessões e permissões de serviços públicos em geral”: concessões continuam na 8.987."
     },
     {
      "q": "O pregão é a modalidade usada para:",
@@ -875,7 +875,7 @@
       "obras de grande vulto."
      ],
      "c": 2,
-     "e": "Lei 14.133/2021."
+     "e": "Pregão: bens e serviços comuns.\nPor que as outras erram:\n• “venda de bens públicos”: venda é leilão.\n• “escolha de trabalho técnico ou artístico”: trabalho técnico ou artístico é concurso.\n• “obras de grande vulto”: obra de grande vulto não cabe no pregão."
     },
     {
      "q": "A licitação é inexigível quando:",
@@ -886,7 +886,7 @@
       "o objeto é qualquer."
      ],
      "c": 0,
-     "e": "Na dispensa a competição é possível."
+     "e": "Inexigibilidade: competição inviável (art. 74).\nPor que as outras erram:\n• “o valor é baixo”: valor baixo é dispensa.\n• “há urgência de qualquer natureza”: emergência é dispensa, em hipóteses definidas.\n• “o objeto é qualquer”: não vale para qualquer objeto."
     },
     {
      "q": "As cláusulas exorbitantes permitem à Administração:",
@@ -897,7 +897,7 @@
       "contratar sem licitação, em qualquer hipótese"
      ],
      "c": 1,
-     "e": "São prerrogativas do poder público."
+     "e": "Cláusulas exorbitantes: alterar, rescindir, fiscalizar e sancionar.\nPor que as outras erram:\n• “anular a lei que embasou o contrato”: contrato não anula lei.\n• “descumprir o equilíbrio econômico-financeiro, quando houver interesse público superveniente”: o equilíbrio econômico-financeiro é protegido.\n• “contratar sem licitação, em qualquer hipótese”: não dispensam a licitação."
     },
     {
      "q": "O leilão é a modalidade usada para:",
@@ -908,7 +908,7 @@
       "contratar obras e serviços de engenharia de grande porte."
      ],
      "c": 0,
-     "e": "Art. 6º, XL, da Lei 14.133/2021."
+     "e": "Art. 6º, XL: leilão aliena bens imóveis ou móveis inservíveis ou apreendidos.\nPor que as outras erram:\n• “escolher trabalho técnico”: é o concurso.\n• “comprar bens comuns”: é o pregão.\n• “contratar obras e serviços de engenharia de grande porte”: obra de grande porte vai à concorrência."
     }
    ]
   },
@@ -917,8 +917,8 @@
    "r": [
     "Lei 8.429/1992, alterada pela Lei 14.230/2021. Atos de improbidade: enriquecimento ilícito (art. 9º), prejuízo ao erário (art. 10) e violação de princípios (art. 11).",
     "Após a Lei 14.230/2021, só há improbidade com dolo; não existe mais a modalidade culposa.",
-    "Sanções (art. 12): enriquecimento ilícito (art. 9º): perda dos bens acrescidos e da função, suspensão dos direitos políticos até 14 anos, multa igual ao acréscimo e proibição de contratar até 14 anos. Prejuízo ao erário (art. 10): suspensão dos direitos políticos até 12 anos, multa igual ao dano e proibição de contratar até 12 anos. Violação de princípios (art. 11): apenas multa civil de até 24 vezes a remuneração e proibição de contratar até 4 anos, sem perda da função e sem suspensão dos direitos políticos. As sanções só são executadas após o trânsito em julgado. Os rols dos arts. 9º e 10 são exemplificativos; o do art. 11 é fechado.",
-    "Prescrição da pretensão de aplicar as sanções: 8 anos, contados do fato ou, nas infrações permanentes, do dia em que cessou a permanência.",
+    "Sanções (art. 12): enriquecimento ilícito (art. 9º): perda dos bens acrescidos e da função, suspensão dos direitos políticos até 14 anos, multa igual ao acréscimo e proibição de contratar até 14 anos. Prejuízo ao erário (art. 10): suspensão dos direitos políticos até 12 anos, multa igual ao dano e proibição de contratar até 12 anos. Violação de princípios (art. 11): apenas multa civil de até 24 vezes a remuneração e proibição de contratar até 4 anos, sem perda da função e sem suspensão dos direitos políticos. As sanções só são executadas após o trânsito em julgado. Os rols dos arts. 9º e 10 são exemplificativos; o do art. 11 é fechado. Em julho de 2026 (ADI 7.236), o STF decidiu que a perda da função pública não fica restrita ao cargo ocupado na época do ato.",
+    "Prescrição da pretensão de aplicar as sanções: 8 anos, contados do fato ou, nas infrações permanentes, do dia em que cessou a permanência. O STF (ADIs 7.156 e 7.236, julho de 2026) derrubou a redução para 4 anos após a interrupção da prescrição e fixou o limite máximo de 20 anos.",
     "Processo administrativo (Lei 9.784/1999, esfera federal): legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência.",
     "Prazo do recurso administrativo: 10 dias da ciência ou divulgação oficial da decisão. Prazo para decidir: até 30 dias após a instrução, prorrogável por motivo expresso."
    ],
@@ -937,7 +937,7 @@
       "9º da Lei 8.429/1992."
      ],
      "c": 3,
-     "e": "O art. 9º trata do enriquecimento ilícito; o art. 10, do prejuízo ao erário; o art. 11, da violação de princípios."
+     "e": "Art. 9º: enriquecimento ilícito.\nPor que as outras erram:\n• “11 da Lei 8.429/1992”: art. 11 é violação de princípios.\n• “10 da Lei 8.429/1992”: art. 10 é prejuízo ao erário.\n• “12 da Lei 8.429/1992”: art. 12 traz as sanções.\nMacete: 9 enriquece, 10 lesa o erário, 11 fere princípios."
     },
     {
      "q": "Após a Lei 14.230/2021, a configuração de ato de improbidade exige:",
@@ -948,7 +948,7 @@
       "qualquer ato ilegal."
      ],
      "c": 2,
-     "e": "A reforma eliminou a modalidade culposa. O elemento subjetivo exigido é o dolo."
+     "e": "Lei 14.230/2021: só há improbidade com dolo.\nPor que as outras erram:\n• “apenas culpa”: a modalidade culposa acabou.\n• “apenas prejuízo ao erário”: dano sozinho não basta.\n• “qualquer ato ilegal”: ilegalidade sem dolo não é improbidade."
     },
     {
      "q": "Em relação ao art. 11 da Lei 8.429/1992, a sanção de suspensão dos direitos políticos:",
@@ -959,7 +959,7 @@
       "é aplicável por até 12 anos."
      ],
      "c": 0,
-     "e": "Nos casos de violação de princípios, as sanções são multa civil e proibição de contratar, sem suspensão de direitos políticos."
+     "e": "Art. 12, III: no art. 11 há multa e proibição de contratar, sem suspensão de direitos políticos.\nPor que as outras erram:\n• “é aplicável por até 14 anos”: 14 anos é o teto do art. 9º.\n• “é sempre perpétua”: não há sanção perpétua.\n• “é aplicável por até 12 anos”: 12 anos é o teto do art. 10."
     },
     {
      "q": "O prazo para interposição de recurso administrativo, segundo a Lei 9.784/1999, é de:",
@@ -970,7 +970,7 @@
       "10 dias."
      ],
      "c": 3,
-     "e": "Salvo disposição legal específica, o prazo é de 10 dias contados da ciência da decisão."
+     "e": "Lei 9.784/1999, art. 59: 10 dias para recorrer.\nPor que as outras erram:\n• “30 dias”: 30 dias é prazo para decidir.\n• “60 dias”: não são 60.\n• “3 dias”: não são 3."
     },
     {
      "q": "No processo administrativo, são garantias essenciais do administrado:",
@@ -981,7 +981,7 @@
       "dispensa de motivação."
      ],
      "c": 2,
-     "e": "O art. 5º, LV, da CF assegura contraditório e ampla defesa em processos administrativos."
+     "e": "CF, art. 5º, LV: contraditório e ampla defesa.\nPor que as outras erram:\n• “sigilo absoluto e rito sumário”: não há sigilo absoluto como garantia.\n• “decisão sem provas”: a decisão exige provas.\n• “dispensa de motivação”: a motivação é obrigatória."
     }
    ],
    "q2": [
@@ -994,7 +994,7 @@
       "responsabilidade objetiva."
      ],
      "c": 1,
-     "e": "Foi extinta a modalidade culposa."
+     "e": "A Lei 14.230/2021 exige dolo.\nPor que as outras erram:\n• “apenas culpa”: a culpa deixou de bastar.\n• “culpa grave”: nem a culpa grave basta.\n• “responsabilidade objetiva”: não há responsabilidade objetiva."
     },
     {
      "q": "O prazo de prescrição para a aplicação das sanções por improbidade é de:",
@@ -1005,7 +1005,7 @@
       "3 anos."
      ],
      "c": 2,
-     "e": "Lei 8.429/1992, art. 23."
+     "e": "Art. 23: 8 anos. Em 2026 o STF afastou a redução pela metade após interrupção.\nPor que as outras erram:\n• “5 anos”: era o prazo comum da regra antiga.\n• “10 anos”: não são 10.\n• “3 anos”: não são 3."
     },
     {
      "q": "Os atos que importam enriquecimento ilícito estão no:",
@@ -1016,7 +1016,7 @@
       "art. 12."
      ],
      "c": 1,
-     "e": "Art. 9º: enriquecimento ilícito; art. 10: prejuízo ao erário; art. 11: princípios."
+     "e": "Art. 9º: enriquecimento ilícito.\nPor que as outras erram:\n• “art. 11”: art. 11: princípios.\n• “art. 10”: art. 10: prejuízo ao erário.\n• “art. 12”: art. 12: sanções."
     },
     {
      "q": "Na Lei 9.784/1999, o prazo para interposição de recurso administrativo é de:",
@@ -1027,7 +1027,7 @@
       "10 dias."
      ],
      "c": 3,
-     "e": "Art. 59."
+     "e": "Art. 59: 10 dias da ciência ou divulgação oficial.\nPor que as outras erram:\n• “15 dias”: não são 15.\n• “5 dias”: 5 dias é o prazo de reconsideração pela autoridade.\n• “30 dias”: 30 dias é para decidir."
     },
     {
      "q": "Concluída a instrução, a Administração tem o prazo de até:",
@@ -1038,7 +1038,7 @@
       "60 dias improrrogáveis, contados do protocolo do requerimento do administrado interessado."
      ],
      "c": 0,
-     "e": "Art. 49."
+     "e": "Art. 49: até 30 dias, prorrogável por igual período com motivação.\nPor que as outras erram:\n• “10 dias improrrogáveis”: 10 dias é o prazo do recurso.\n• “90 dias, contados da apresentação do recurso”: não são 90.\n• “60 dias improrrogáveis, contados do protocolo do requerimento do administrado interessado”: não são 60 improrrogáveis."
     }
    ]
   },
@@ -1065,7 +1065,7 @@
       "licitação."
      ],
      "c": 3,
-     "e": "CF, art. 175."
+     "e": "Art. 175: sempre através de licitação.\nPor que as outras erram:\n• “convênio”: convênio não é a forma de concessão.\n• “decreto”: decreto não delega serviço.\n• “dispensa de licitação”: a CF exige licitação, não dispensa."
     },
     {
      "q": "A permissão de serviço público é formalizada mediante:",
@@ -1076,7 +1076,7 @@
       "convênio gratuito entre entes públicos"
      ],
      "c": 2,
-     "e": "Lei 8.987/1995, art. 40."
+     "e": "Lei 8.987/1995, art. 40: contrato de adesão, precário e revogável.\nPor que as outras erram:\n• “decreto legislativo aprovado pelo Congresso, com prazo certo e indenização na rescisão”: não há decreto legislativo.\n• “contrato com prazo mínimo de 30 anos, vedada a revogação unilateral pelo poder concedente”: não há prazo mínimo de 30 anos e há precariedade.\n• “convênio gratuito entre entes públicos”: convênio é entre quem tem interesses comuns."
     },
     {
      "q": "Um dos requisitos do serviço adequado é a modicidade, que diz respeito:",
@@ -1087,7 +1087,7 @@
       "à velocidade do serviço."
      ],
      "c": 0,
-     "e": "Lei 8.987/1995, art. 6º, §1º."
+     "e": "Art. 6º, §1º: modicidade das tarifas.\nPor que as outras erram:\n• “ao porte da concessionária”: não se refere ao porte.\n• “ao prazo da concessão”: não se refere ao prazo.\n• “à velocidade do serviço”: velocidade não é modicidade."
     },
     {
      "q": "Os serviços uti singuli são aqueles:",
@@ -1098,7 +1098,7 @@
       "prestados sem custo a todos, financiados exclusivamente por impostos e sem usuário determinado."
      ],
      "c": 1,
-     "e": "Doutrina."
+     "e": "Uti singuli: individuais, divisíveis e mensuráveis.\nPor que as outras erram:\n• “gerais e indivisíveis”: é o uti universi.\n• “exclusivos da União”: a classificação não depende do ente.\n• “prestados sem custo a todos, financiados exclusivamente por impostos e sem usuário determinado”: é o uti universi, custeado por impostos."
     },
     {
      "q": "Na parceria público-privada, o valor mínimo do contrato é de:",
@@ -1109,18 +1109,18 @@
       "R$ 100 milhões."
      ],
      "c": 2,
-     "e": "Lei 11.079/2004, art. 2º, §4º, I."
+     "e": "Lei 11.079/2004, art. 2º, §4º, I: mínimo de R$ 10 milhões.\nPor que as outras erram:\n• “R$ 5 milhões”: está abaixo do mínimo.\n• “R$ 1 milhão”: está abaixo do mínimo.\n• “R$ 100 milhões”: não é o piso legal."
     }
    ]
   },
   {
    "t": "Servidores públicos: regimes estatutário, celetista e especial; deveres, penalidades e expediente funcional",
    "r": [
-    "Regime estatutário: relação institucional e legal entre o servidor e o ente público, regida por estatuto próprio, cada ente com seu estatuto (a Lei 8.112/1990 é o estatuto dos servidores federais e serve de referência). O ocupante de cargo público efetivo ingressa por concurso e pode adquirir estabilidade (CF, art. 41). Regime trabalhista (celetista): empregados públicos, regidos pela CLT, com concurso público, mas sem a estabilidade do art. 41; é o regime das empresas públicas e sociedades de economia mista. Cargo público é o conjunto de atribuições e responsabilidades previstas na estrutura organizacional, com denominação própria; emprego público é regido pela CLT; função pública é a atribuição ou conjunto de atribuições, sem cargo ou emprego (funções de confiança, restritas a servidores de cargo efetivo, e contratações temporárias).",
+    "Regime estatutário: relação institucional e legal entre o servidor e o ente público, regida por estatuto próprio, cada ente com seu estatuto (a Lei 8.112/1990 é o estatuto dos servidores federais e serve de referência). O ocupante de cargo público efetivo ingressa por concurso e pode adquirir estabilidade (CF, art. 41). Regime trabalhista (celetista): empregados públicos, regidos pela CLT, com concurso público, mas sem a estabilidade do art. 41; é o regime das empresas públicas e sociedades de economia mista. Cargo público é o conjunto de atribuições e responsabilidades previstas na estrutura organizacional, com denominação própria; emprego público é regido pela CLT; função pública é a atribuição ou conjunto de atribuições, sem cargo ou emprego (funções de confiança, restritas a servidores de cargo efetivo, e contratações temporárias). Desde o julgamento da ADI 2.135 (2024), o STF admite que o regime jurídico único deixou de ser obrigatório.",
     "Regime especial: contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público (CF, art. 37, IX; Lei 8.745/1993 na União), mediante processo seletivo simplificado e sem concurso, vínculo jurídico-administrativo, sem estabilidade. Cargos em comissão: de livre nomeação e exoneração, destinados apenas às atribuições de direção, chefia e assessoramento (CF, art. 37, V). Exoneração ad nutum, sem estabilidade.",
     "Deveres do servidor (modelo da Lei 8.112/1990, art. 116): exercer com zelo e dedicação as atribuições do cargo; ser leal às instituições a que servir; observar as normas legais e regulamentares; cumprir as ordens superiores, exceto quando manifestamente ilegais; atender com presteza o público; levar ao conhecimento da autoridade superior as irregularidades de que tiver ciência; zelar pela economia do material e conservação do patrimônio público; ser assíduo e pontual; tratar com urbanidade as pessoas; representar contra ilegalidade, omissão ou abuso de poder.",
     "Penalidades (art. 127): advertência, suspensão (máximo de 90 dias), demissão, cassação de aposentadoria ou disponibilidade, destituição de cargo em comissão e destituição de função comissionada. As responsabilidades civil, penal e administrativa são cumuláveis e independentes entre si; a absolvição penal só afasta a responsabilidade administrativa se negar a existência do fato ou da autoria. Processo administrativo disciplinar: conduzido por comissão de 3 servidores estáveis, com ampla defesa e contraditório; prazo de conclusão de 60 dias, prorrogável por igual período.",
-    "Expediente funcional e organizacional: a comunicação oficial segue os princípios de impessoalidade, clareza, concisão, formalidade e uniformidade. O ofício é a comunicação oficial externa (entre órgãos ou para particulares), o memorando é a comunicação interna entre unidades do mesmo órgão, o requerimento é o instrumento pelo qual o interessado solicita algo à autoridade, e a portaria é ato administrativo interno que determina providências. A organização funcional observa a hierarquia (relação de subordinação) e a disciplina (observância das ordens e normas), que sustentam a organização das corporações."
+    "Expediente funcional e organizacional: a comunicação oficial segue os princípios de impessoalidade, clareza, concisão, formalidade e uniformidade. O ofício é a comunicação oficial externa (entre órgãos ou para particulares), o memorando é a comunicação interna entre unidades do mesmo órgão, o requerimento é o instrumento pelo qual o interessado solicita algo à autoridade, e a portaria é ato administrativo interno que determina providências. A organização funcional observa a hierarquia (relação de subordinação) e a disciplina (observância das ordens e normas), que sustentam a organização das corporações. Atenção: a 3ª edição do Manual de Redação da Presidência unificou aviso, ofício e memorando no chamado padrão ofício."
    ],
    "p": [
     "Estatutário: cargo e estabilidade; celetista: emprego público, sem a estabilidade do art. 41; especial: contratação temporária por excepcional interesse público, sem concurso.",
@@ -1137,7 +1137,7 @@
       "prazo determinado, pois o vínculo temporário pode ser prorrogado indefinidamente pelo gestor."
      ],
      "c": 1,
-     "e": "CF, art. 37, IX."
+     "e": "Art. 37, IX: dispensa concurso, mas usa processo seletivo simplificado.\nPor que as outras erram:\n• “autorização legal, pois a contratação decorre diretamente da vontade do administrador público”: exige lei.\n• “qualquer processo seletivo”: há seleção simplificada.\n• “prazo determinado, pois o vínculo temporário pode ser prorrogado indefinidamente pelo gestor”: o prazo é determinado."
     },
     {
      "q": "Os cargos em comissão destinam-se apenas às atribuições de:",
@@ -1148,7 +1148,7 @@
       "direção, chefia e assessoramento."
      ],
      "c": 3,
-     "e": "CF, art. 37, V."
+     "e": "Art. 37, V: direção, chefia e assessoramento.\nPor que as outras erram:\n• “qualquer natureza, inclusive atividade operacional”: atividade operacional é de cargo efetivo.\n• “carreira típica de Estado, ocupada por concursados”: carreira de Estado exige concurso.\n• “execução técnica”: execução técnica não é comissão."
     },
     {
      "q": "As responsabilidades civil, penal e administrativa do servidor são:",
@@ -1159,7 +1159,7 @@
       "excludentes, de modo que a condenação em uma afasta as demais."
      ],
      "c": 0,
-     "e": "Lei 8.112/1990, art. 125."
+     "e": "Lei 8.112, art. 125: cumuláveis e independentes. A absolvição penal pode afastar a sanção se negar o fato ou a autoria (art. 126).\nPor que as outras erram:\n• “dependentes da penal, só podendo ser apuradas após a sentença criminal”: não dependem da sentença penal.\n• “exclusivas da administrativa”: há também a civil e a penal.\n• “excludentes, de modo que a condenação em uma afasta as demais”: uma não exclui as outras."
     },
     {
      "q": "A penalidade de suspensão, no modelo da Lei 8.112/1990, não pode exceder:",
@@ -1170,7 +1170,7 @@
       "30 dias."
      ],
      "c": 0,
-     "e": "Art. 130."
+     "e": "Art. 130: suspensão de até 90 dias.\nPor que as outras erram:\n• “180 dias”: excede o limite.\n• “60 dias”: não é o teto.\n• “30 dias”: 30 dias fica abaixo do teto de 90."
     },
     {
      "q": "A comunicação oficial externa entre órgãos ou para particulares é feita, em regra, por:",
@@ -1181,7 +1181,7 @@
       "memorando."
      ],
      "c": 1,
-     "e": "Manual de Redação Oficial."
+     "e": "Ofício: comunicação oficial externa. O Manual da Presidência (3ª ed.) unificou ofício e memorando no padrão ofício.\nPor que as outras erram:\n• “portaria”: portaria determina providências internas.\n• “ata”: ata registra reuniões.\n• “memorando”: memorando era a comunicação interna."
     }
    ]
   }
