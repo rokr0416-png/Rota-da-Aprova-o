@@ -27,7 +27,7 @@
       "civil, uniformizadas e armadas conforme previsto em lei."
      ],
      "c": 3,
-     "e": "Art. 2º."
+     "e": "Art. 2º: a guarda é instituição civil, uniformizada e armada conforme previsto em lei.\nPor que as outras erram:\n• “paramilitar, subordinadas à polícia militar do Estado”: não é paramilitar nem subordinada à PM; responde ao chefe do Executivo municipal.\n• “judiciário, com poder de polícia judiciária e investigativa”: não é órgão do Judiciário nem faz polícia judiciária.\n• “militar, uniformizadas e armadas, subordinadas ao Exército”: não é militar nem se subordina ao Exército."
     },
     {
      "q": "A função das guardas municipais, segundo o art. 2º, é a de:",
@@ -38,7 +38,7 @@
       "polícia judiciária municipal, apurando infrações penais de menor potencial ofensivo no Município."
      ],
      "c": 1,
-     "e": "Art. 2º."
+     "e": "Art. 2º: proteção municipal preventiva, ressalvadas as competências da União, dos Estados e do DF.\nPor que as outras erram:\n• “policiamento ostensivo, com exclusividade, em todas as vias e logradouros do território municipal”: o STF (Tema 656) admite policiamento ostensivo, mas não com exclusividade.\n• “investigação de crimes comuns, mediante instauração de inquérito policial pela própria guarda”: inquérito policial é da polícia civil ou federal.\n• “polícia judiciária municipal, apurando infrações penais de menor potencial ofensivo no Município”: a guarda não exerce polícia judiciária."
     },
     {
      "q": "É princípio mínimo de atuação das guardas municipais:",
@@ -49,7 +49,7 @@
       "a hierarquia militar."
      ],
      "c": 0,
-     "e": "Art. 3º, V."
+     "e": "Art. 3º, V: o uso progressivo da força é princípio mínimo de atuação.\nPor que as outras erram:\n• “a investigação criminal”: investigar crimes é papel da polícia judiciária.\n• “o uso imediato da arma de fogo”: a força é gradual; arma não é a primeira resposta.\n• “a hierarquia militar”: a guarda é civil, sem hierarquia militar."
     },
     {
      "q": "A Lei 13.022/2014 institui normas gerais para as guardas municipais, regulamentando o:",
@@ -60,7 +60,7 @@
       "art. 37 da Constituição Federal."
      ],
      "c": 1,
-     "e": "Art. 1º."
+     "e": "Art. 1º: a lei dá normas gerais e disciplina o §8º do art. 144 da CF.\nPor que as outras erram:\n• “art. 142 da Constituição Federal”: o art. 142 trata das Forças Armadas.\n• “§5º do art. 144 da Constituição Federal”: o §5º trata da polícia militar e dos bombeiros.\n• “art. 37 da Constituição Federal”: o art. 37 trata da Administração Pública."
     },
     {
      "q": "Os bens cuja proteção compete às guardas municipais compreendem os de uso:",
@@ -71,7 +71,7 @@
       "comum e os bens da União situados no território do respectivo Município."
      ],
      "c": 2,
-     "e": "Art. 4º, parágrafo único."
+     "e": "Art. 4º, parágrafo único: bens de uso comum, de uso especial e dominiais.\nPor que as outras erram:\n• “apenas especial”: faltam os de uso comum e os dominiais.\n• “apenas comum”: faltam os de uso especial e os dominiais.\n• “comum e os bens da União situados no território do respectivo Município”: bens da União não são bens municipais."
     }
    ],
    "q2": [
@@ -84,7 +84,7 @@
       "Preservação da vida, redução do sofrimento e diminuição das perdas."
      ],
      "c": 0,
-     "e": "Art. 3º, I a V."
+     "e": "Polícia judiciária não está no art. 3º; a questão pede o que NÃO é princípio.\nPor que as outras erram:\n• “Compromisso com a evolução social da comunidade”: é princípio (art. 3º, IV).\n• “Patrulhamento preventivo”: é princípio (art. 3º, III).\n• “Preservação da vida, redução do sofrimento e diminuição das perdas”: é princípio (art. 3º, II).\nMacete: DH, vida, patrulha preventiva, comunidade, força progressiva."
     },
     {
      "q": "A competência geral das guardas municipais é a proteção de:",
@@ -95,7 +95,7 @@
       "bens, serviços, logradouros públicos municipais e instalações do Município."
      ],
      "c": 3,
-     "e": "Art. 4º."
+     "e": "Art. 4º: competência geral é proteger bens, serviços, logradouros públicos municipais e instalações.\nPor que as outras erram:\n• “somente prédios escolares municipais, em razão da proteção prioritária da educação infantil”: não se limita a escolas.\n• “toda a população do Município”: a população entra na competência específica do art. 5º, III, ligada ao uso dos bens e serviços municipais.\n• “bens da União apenas, situados no território do Município e utilizados pelo governo federal”: bens da União não são o objeto da guarda."
     },
     {
      "q": "Segundo o art. 2º, a guarda municipal é uniformizada e armada:",
@@ -106,7 +106,7 @@
       "conforme previsto em lei."
      ],
      "c": 3,
-     "e": "Art. 2º."
+     "e": "Art. 2º: uniformizada e armada conforme previsto em lei.\nPor que as outras erram:\n• “sempre, com arma de fogo”: o armamento depende da lei, não é automático.\n• “por decisão do Prefeito”: não é escolha livre do Prefeito.\n• “somente em horário noturno”: a lei não limita ao horário noturno."
     },
     {
      "q": "A proteção dos direitos humanos fundamentais, do exercício da cidadania e das liberdades públicas está entre:",
@@ -117,7 +117,7 @@
       "os requisitos de ingresso."
      ],
      "c": 0,
-     "e": "Art. 3º, I."
+     "e": "Art. 3º, I: é o primeiro princípio mínimo de atuação.\nPor que as outras erram:\n• “as competências privativas da Polícia Federal”: não são competências da Polícia Federal.\n• “as vedações da lei”: proteger direitos não é vedação.\n• “os requisitos de ingresso”: requisitos de ingresso estão no art. 10."
     },
     {
      "q": "A Lei 13.022/2014:",
@@ -128,7 +128,7 @@
       "extingue as guardas existentes antes de sua vigência."
      ],
      "c": 1,
-     "e": "Art. 1º."
+     "e": "Art. 1º: a lei institui normas gerais para as guardas municipais.\nPor que as outras erram:\n• “subordina as guardas às polícias militares estaduais”: a guarda é civil e não se subordina à PM.\n• “cria a polícia municipal”: a lei não cria polícia municipal.\n• “extingue as guardas existentes antes de sua vigência”: as guardas existentes foram mantidas, com 2 anos para se adaptar (art. 22)."
     }
    ],
    "k": "leg-0"
@@ -140,7 +140,7 @@
     "IV, colaborar, de forma integrada com os órgãos de segurança pública, em ações conjuntas que contribuam com a paz social; V, colaborar com a pacificação de conflitos que seus integrantes presenciarem, atentando para o respeito aos direitos fundamentais das pessoas; VI, exercer as competências de trânsito que lhes forem conferidas, nos termos do Código de Trânsito Brasileiro, ou de forma concorrente, mediante convênio.",
     "VII, proteger o patrimônio ecológico, histórico, cultural, arquitetônico e ambiental do Município, inclusive adotando medidas educativas e preventivas; VIII, cooperar com os demais órgãos de defesa civil em suas atividades; IX, interagir com a sociedade civil para discussão de soluções de problemas e projetos locais voltados à melhoria das condições de segurança das comunidades.",
     "X, estabelecer parcerias com os órgãos estaduais e da União, ou de Municípios vizinhos, por meio de convênios ou consórcios, com vistas ao desenvolvimento de ações preventivas integradas; XI, articular-se com os órgãos municipais de políticas sociais; XII, integrar-se com os demais órgãos de poder de polícia administrativa, para contribuir com a normatização e a fiscalização das posturas e do ordenamento urbano municipais.",
-    "XIII, garantir o atendimento de ocorrências emergenciais, ou prestá-lo direta e imediatamente quando deparar-se com elas; XIV, encaminhar ao delegado de polícia, diante de flagrante delito, o autor da infração, preservando o local do crime, quando possível e sempre que necessário; XV, contribuir no estudo de impacto na segurança local, conforme o plano diretor municipal, na construção de empreendimentos de grande porte; XVI, desenvolver ações de prevenção primária à violência; XVII, auxiliar na segurança de grandes eventos e na proteção de autoridades e dignitários. O artigo segue com outros incisos, até o XVIII.",
+    "XIII, garantir o atendimento de ocorrências emergenciais, ou prestá-lo direta e imediatamente quando deparar-se com elas; XIV, encaminhar ao delegado de polícia, diante de flagrante delito, o autor da infração, preservando o local do crime, quando possível e sempre que necessário; XV, contribuir no estudo de impacto na segurança local, conforme o plano diretor municipal, na construção de empreendimentos de grande porte; XVI, desenvolver ações de prevenção primária à violência; XVII, auxiliar na segurança de grandes eventos e na proteção de autoridades e dignitários. XVIII, atuar com ações preventivas na segurança escolar, zelando pelo entorno e participando de ações educativas nas unidades de ensino municipal, para colaborar com a cultura de paz.",
     "Parágrafo único: no exercício de suas competências, a guarda municipal poderá colaborar ou atuar conjuntamente com órgãos de segurança pública da União, dos Estados e do Distrito Federal ou de congêneres de Municípios vizinhos. A página oficial remete o art. 5º, IV, XIII e XIV, ao Decreto 11.841/2023."
    ],
    "p": [
@@ -158,7 +158,7 @@
       "instaurar inquérito policial, de ofício, para apurar a autoria e a materialidade do crime."
      ],
      "c": 2,
-     "e": "Art. 5º, XIV."
+     "e": "Art. 5º, XIV: em flagrante, leva o autor ao delegado e preserva o local, quando possível e necessário.\nPor que as outras erram:\n• “arbitrar fiança nos casos de infração penal com pena máxima não superior a quatro anos”: fiança é arbitrada pela autoridade policial ou pelo juiz.\n• “lavrar o auto de prisão em flagrante, ouvindo o condutor, as testemunhas e o próprio autor”: o auto de prisão é lavrado pelo delegado.\n• “instaurar inquérito policial, de ofício, para apurar a autoria e a materialidade do crime”: inquérito é da polícia judiciária."
     },
     {
      "q": "As competências de trânsito da guarda municipal são exercidas:",
@@ -169,7 +169,7 @@
       "sempre, em todas as vias, por força da Constituição, independentemente de lei ou de convênio."
      ],
      "c": 1,
-     "e": "Art. 5º, VI."
+     "e": "Art. 5º, VI: competências que lhe forem conferidas pelo CTB, ou de forma concorrente, por convênio.\nPor que as outras erram:\n• “apenas em rodovias federais, mediante delegação do Departamento Nacional de Infraestrutura de Transportes”: a atuação é nas vias municipais, não nas rodovias federais.\n• “somente por delegação da Polícia Militar, por meio de portaria do comandante-geral da corporação”: não depende de delegação da PM.\n• “sempre, em todas as vias, por força da Constituição, independentemente de lei ou de convênio”: depende de lei ou convênio."
     },
     {
      "q": "É competência específica da guarda municipal:",
@@ -180,7 +180,7 @@
       "realizar investigação criminal, mediante inquérito policial instaurado pelo comandante da guarda."
      ],
      "c": 2,
-     "e": "Art. 5º, VIII."
+     "e": "Art. 5º, VIII: cooperar com os órgãos de defesa civil.\nPor que as outras erram:\n• “expedir mandado de busca e apreensão, quando houver suspeita fundada de crime no Município”: mandado é expedido por juiz.\n• “exercer polícia judiciária”: a guarda não exerce polícia judiciária.\n• “realizar investigação criminal, mediante inquérito policial instaurado pelo comandante da guarda”: guarda não instaura inquérito."
     },
     {
      "q": "Proteger o patrimônio ecológico, histórico, cultural, arquitetônico e ambiental do Município, inclusive com medidas educativas e preventivas, é:",
@@ -191,7 +191,7 @@
       "competência específica da guarda municipal."
      ],
      "c": 3,
-     "e": "Art. 5º, VII."
+     "e": "Art. 5º, VII: é competência específica, inclusive com medidas educativas e preventivas.\nPor que as outras erram:\n• “vedado às guardas municipais”: a lei manda proteger, não veda.\n• “competência privativa da polícia militar”: não é privativa da PM.\n• “competência exclusiva do Estado”: não é exclusiva do Estado."
     },
     {
      "q": "Na construção de empreendimentos de grande porte, a guarda contribui no estudo de impacto na segurança local, conforme:",
@@ -202,7 +202,7 @@
       "decreto estadual"
      ],
      "c": 0,
-     "e": "Art. 5º, XV."
+     "e": "Art. 5º, XV: o estudo de impacto segue o plano diretor municipal.\nPor que as outras erram:\n• “o Código Penal”: o Código Penal define crimes, não planeja a cidade.\n• “o Código de Trânsito Brasileiro, aplicado às vias”: o CTB cuida de trânsito.\n• “decreto estadual”: a regra é municipal, não estadual."
     }
    ],
    "q2": [
@@ -215,7 +215,7 @@
       "exclusiva da polícia civil."
      ],
      "c": 1,
-     "e": "Art. 5º, II."
+     "e": "Art. 5º, II: prevenir, inibir e coibir infrações contra bens, serviços e instalações municipais.\nPor que as outras erram:\n• “vedada às guardas”: a lei atribui essa função à guarda.\n• “da Polícia Federal”: não é competência da Polícia Federal.\n• “exclusiva da polícia civil”: não é exclusiva da polícia civil."
     },
     {
      "q": "A colaboração da guarda na pacificação de conflitos que seus integrantes presenciarem deve atentar para o respeito:",
@@ -226,7 +226,7 @@
       "às ordens do Prefeito"
      ],
      "c": 0,
-     "e": "Art. 5º, V."
+     "e": "Art. 5º, V: pacificar conflitos atentando aos direitos fundamentais das pessoas.\nPor que as outras erram:\n• “à hierarquia militar, própria das corporações armadas”: a guarda é civil, sem hierarquia militar.\n• “ao sigilo das investigações, próprio da polícia civil”: o inciso não trata de sigilo de investigação.\n• “às ordens do Prefeito”: o limite citado são os direitos fundamentais, não ordens do Prefeito."
     },
     {
      "q": "Integrar-se com os demais órgãos de poder de polícia administrativa visa à normatização e à fiscalização:",
@@ -237,7 +237,7 @@
       "das posturas e do ordenamento urbano municipais."
      ],
      "c": 3,
-     "e": "Art. 5º, XII."
+     "e": "Art. 5º, XII: normatização e fiscalização das posturas e do ordenamento urbano municipais.\nPor que as outras erram:\n• “das leis penais e processuais penais, em apoio à Polícia Civil e ao Ministério Público”: lei penal é competência da União.\n• “dos tributos federais”: tributos federais não são assunto municipal.\n• “das eleições municipais, em apoio à Justiça Eleitoral durante o período de campanha”: a Justiça Eleitoral não está no inciso."
     },
     {
      "q": "Quanto às ocorrências emergenciais, a guarda deve:",
@@ -248,7 +248,7 @@
       "esperar a Polícia Militar, limitando-se a isolar o local até a chegada da força estadual."
      ],
      "c": 2,
-     "e": "Art. 5º, XIII."
+     "e": "Art. 5º, XIII: garantir o atendimento de emergências ou prestá-lo ao se deparar com elas.\nPor que as outras erram:\n• “atuar somente se autorizada pelo delegado de polícia, após requisição formal por escrito”: não exige autorização do delegado.\n• “atender apenas durante o dia, nos horários de expediente da repartição municipal”: não há limite de horário.\n• “esperar a Polícia Militar, limitando-se a isolar o local até a chegada da força estadual”: a guarda age de imediato, sem esperar a PM."
     },
     {
      "q": "As parcerias da guarda com órgãos estaduais e da União, ou com Municípios vizinhos, para ações preventivas integradas se dão por meio de:",
@@ -259,7 +259,7 @@
       "portaria do delegado."
      ],
      "c": 1,
-     "e": "Art. 5º, X."
+     "e": "Art. 5º, X: parcerias por convênios ou consórcios.\nPor que as outras erram:\n• “medida provisória”: medida provisória não formaliza parceria.\n• “decreto federal”: não é por decreto federal.\n• “portaria do delegado”: delegado não firma parceria pelo Município."
     }
    ],
    "k": "leg-6"
@@ -272,7 +272,7 @@
     "Art. 8º: Municípios limítrofes podem, mediante consórcio público, utilizar-se reciprocamente dos serviços da guarda municipal.",
     "Art. 9º: a guarda é formada por servidores públicos integrantes de carreira única e plano de cargos e salários, conforme lei municipal.",
     "Art. 15: os cargos em comissão da guarda são providos por membros efetivos da carreira. Nos primeiros 4 anos de funcionamento, a direção pode ser exercida por profissional estranho aos quadros, preferencialmente com experiência em segurança (§1º). Deve ser observado percentual mínimo de mulheres na corporação, definido em lei municipal (§2º), e garantida a progressão funcional em todos os níveis (§3º).",
-    "Art. 22: a lei aplica-se às guardas existentes na data de sua publicação, que devem adaptar-se em 2 anos. Admitem-se denominações consagradas pelo uso: guarda civil, guarda civil municipal, guarda metropolitana e guarda civil metropolitana. A lei entra em vigor na data de sua publicação."
+    "Art. 22: a lei aplica-se às guardas existentes na data de sua publicação, que devem adaptar-se em 2 anos. Admitem-se denominações consagradas pelo uso: guarda civil, guarda civil municipal, guarda metropolitana e guarda civil metropolitana. O art. 23 determina a vigência na data da publicação. Atenção ao nome: em abril de 2026 o STF vedou trocar \"guarda municipal\" por \"polícia municipal\"; depois, a EC 142/2026 permitiu criar polícia municipal, mas só cumprindo os requisitos do art. 144, §8º-A."
    ],
    "p": [
     "O efetivo máximo diminui à medida que a população cresce: 0,4%, 0,3% e 0,2%.",
@@ -289,7 +289,7 @@
       "por decreto do Governador, após aprovação da Assembleia Legislativa e da Polícia Militar."
      ],
      "c": 0,
-     "e": "Art. 6º e parágrafo único."
+     "e": "Art. 6º: criada por lei do Município e subordinada ao chefe do Executivo municipal.\nPor que as outras erram:\n• “por lei federal específica para cada Município”: não há lei federal para cada Município.\n• “por resolução da Polícia Militar, que passa a coordenar suas atividades no Município”: a PM não cria nem coordena a guarda.\n• “por decreto do Governador, após aprovação da Assembleia Legislativa e da Polícia Militar”: a criação é municipal, sem Governador ou Assembleia."
     },
     {
      "q": "Em Município com 40.000 habitantes, o efetivo máximo da guarda é, em regra, de:",
@@ -300,7 +300,7 @@
       "160 servidores."
      ],
      "c": 3,
-     "e": "Art. 7º, I: 0,4% de 40.000 = 160."
+     "e": "Art. 7º, I: até 50 mil habitantes, 0,4% da população. 0,4% de 40.000 = 160.\nPor que as outras erram:\n• “120 servidores”: 120 seria 0,3%.\n• “200 servidores”: 200 seria 0,5%.\n• “80 servidores”: 80 seria 0,2%."
     },
     {
      "q": "A guarda municipal é formada por servidores públicos integrantes de:",
@@ -311,7 +311,7 @@
       "cargos temporários, sem plano de carreira, contratados por prazo determinado pelo Município."
      ],
      "c": 2,
-     "e": "Art. 9º."
+     "e": "Art. 9º: carreira única e plano de cargos e salários, conforme lei municipal.\nPor que as outras erram:\n• “carreira estadual, vinculada ao Governo do Estado e à Secretaria de Segurança Pública”: a carreira é municipal, não estadual.\n• “quadro militar federal”: a guarda é civil.\n• “cargos temporários, sem plano de carreira, contratados por prazo determinado pelo Município”: exige carreira, não contratação temporária."
     },
     {
      "q": "As guardas municipais já existentes na data da publicação da lei devem adaptar-se a ela em:",
@@ -322,7 +322,7 @@
       "1 ano."
      ],
      "c": 0,
-     "e": "Art. 22."
+     "e": "Art. 22: as guardas já existentes têm 2 anos para se adaptar.\nPor que as outras erram:\n• “6 meses”: o prazo é maior.\n• “5 anos”: o prazo é menor.\n• “1 ano”: não é 1 ano."
     },
     {
      "q": "Municípios limítrofes podem usar reciprocamente os serviços da guarda por meio de:",
@@ -333,7 +333,7 @@
       "decreto estadual."
      ],
      "c": 1,
-     "e": "Art. 8º."
+     "e": "Art. 8º: Municípios limítrofes usam reciprocamente os serviços mediante consórcio público.\nPor que as outras erram:\n• “lei federal”: não precisa de lei federal.\n• “portaria ministerial”: portaria ministerial não serve para isso.\n• “decreto estadual”: não é por decreto estadual."
     }
    ],
    "q2": [
@@ -346,7 +346,7 @@
       "400 servidores."
      ],
      "c": 2,
-     "e": "Art. 7º, II: 0,3% de 100.000 = 300."
+     "e": "Art. 7º, II: de 50 mil a 500 mil habitantes, 0,3%. 0,3% de 100.000 = 300.\nPor que as outras erram:\n• “100 servidores”: 100 seria 0,1%.\n• “200 servidores”: 200 seria 0,2%, faixa de mais de 500 mil.\n• “400 servidores”: 400 seria 0,4%, faixa de até 50 mil.\nMacete: 0,4 – 0,3 – 0,2: cresce a cidade, cai o percentual."
     },
     {
      "q": "Nos primeiros 4 anos de funcionamento, a guarda pode ser dirigida por:",
@@ -357,7 +357,7 @@
       "profissional estranho aos quadros, preferencialmente com experiência em segurança."
      ],
      "c": 3,
-     "e": "Art. 15, §1º."
+     "e": "Art. 15, §1º: nos 4 primeiros anos, pode ser profissional de fora, de preferência com experiência em segurança.\nPor que as outras erram:\n• “somente delegado de polícia de carreira, cedido pela Secretaria de Segurança Pública”: não precisa ser delegado.\n• “somente oficial das Forças Armadas, da reserva ou da ativa, indicado pelo Ministério da Defesa”: não precisa ser oficial das Forças Armadas.\n• “qualquer pessoa, sem requisito algum, desde que nomeada livremente pelo Prefeito”: a lei indica preferência por experiência e limita a exceção a 4 anos."
     },
     {
      "q": "Os cargos em comissão da guarda devem ser providos por:",
@@ -368,7 +368,7 @@
       "indicados do Prefeito estranhos à carreira."
      ],
      "c": 1,
-     "e": "Art. 15, caput."
+     "e": "Art. 15: cargos em comissão são providos por membros efetivos da carreira.\nPor que as outras erram:\n• “delegados de polícia”: delegados não são membros da carreira.\n• “policiais militares”: policiais militares também não.\n• “indicados do Prefeito estranhos à carreira”: só o §1º admite direção externa, nos 4 primeiros anos."
     },
     {
      "q": "É denominação consagrada pelo uso, admitida pela lei:",
@@ -379,7 +379,7 @@
       "guarda civil metropolitana."
      ],
      "c": 3,
-     "e": "Art. 22, parágrafo único."
+     "e": "Art. 22, parágrafo único: guarda civil, guarda civil municipal, guarda metropolitana e guarda civil metropolitana.\nPor que as outras erram:\n• “guarda militar municipal”: a guarda não é militar.\n• “guarda real, denominação histórica das corporações que protegem bens do patrimônio”: não está na lei.\n• “guarda de elite”: não está na lei."
     },
     {
      "q": "A Lei 13.022/2014 entrou em vigor:",
@@ -390,7 +390,7 @@
       "45 dias após a publicação."
      ],
      "c": 2,
-     "e": "Art. 23."
+     "e": "Art. 23: a lei entrou em vigor na data da publicação.\nPor que as outras erram:\n• “180 dias após a publicação”: não houve 180 dias de espera.\n• “1 ano após a publicação”: não houve 1 ano; os 2 anos do art. 22 são para adaptação.\n• “45 dias após a publicação”: 45 dias é a regra geral quando a lei nada diz, e aqui ela disse."
     }
    ],
    "k": "leg-7"
@@ -419,7 +419,7 @@
       "ensino superior completo."
      ],
      "c": 0,
-     "e": "Art. 10, IV."
+     "e": "Art. 10, IV: nível médio completo.\nPor que as outras erram:\n• “curso técnico completo”: curso técnico não é exigido.\n• “ensino fundamental completo”: o fundamental não basta.\n• “ensino superior completo”: superior não é requisito da lei federal."
     },
     {
      "q": "A idade mínima para ingresso na guarda municipal é de:",
@@ -430,7 +430,7 @@
       "25 anos."
      ],
      "c": 0,
-     "e": "Art. 10, V."
+     "e": "Art. 10, V: idade mínima de 18 anos.\nPor que as outras erram:\n• “21 anos”: 21 não é o mínimo federal.\n• “16 anos”: 16 é insuficiente.\n• “25 anos”: 25 não está na lei."
     },
     {
      "q": "A corregedoria é obrigatória para guardas que tenham:",
@@ -441,7 +441,7 @@
       "qualquer efetivo, se o Prefeito quiser, por ato próprio."
      ],
      "c": 1,
-     "e": "Art. 13, I."
+     "e": "Art. 13, I: corregedoria obrigatória com mais de 50 servidores ou uso de arma de fogo.\nPor que as outras erram:\n• “menos de 50 servidores, que não utilizem arma de fogo”: a regra é o inverso: mais de 50 ou armada.\n• “mais de 500 servidores”: o número é 50.\n• “qualquer efetivo, se o Prefeito quiser, por ato próprio”: não depende da vontade do Prefeito.\nMacete: 50 ou arma = corregedoria."
     },
     {
      "q": "A ouvidoria da guarda municipal deve ser:",
@@ -452,7 +452,7 @@
       "independente em relação à direção da guarda, qualquer que seja o número de servidores."
      ],
      "c": 3,
-     "e": "Art. 13, II."
+     "e": "Art. 13, II: ouvidoria independente da direção, qualquer que seja o efetivo.\nPor que as outras erram:\n• “facultativa nas guardas pequenas, com menos de cem servidores em seu quadro permanente”: não é facultativa.\n• “subordinada ao comandante da guarda, que designará o ouvidor entre os servidores efetivos”: não pode ser subordinada ao comandante.\n• “exclusiva de guardas armadas, vedada às corporações que não possuam porte de arma”: vale para guardas armadas ou não."
     },
     {
      "q": "A guarda municipal:",
@@ -463,7 +463,7 @@
       "segue o estatuto da polícia militar do Estado, naquilo que não contrarie a lei municipal."
      ],
      "c": 2,
-     "e": "Art. 14, parágrafo único."
+     "e": "Art. 14, parágrafo único: é vedado regulamento disciplinar de natureza militar.\nPor que as outras erram:\n• “é regida pelo Código Penal Militar”: o Código Penal Militar não rege a guarda civil.\n• “adota o regulamento disciplinar do Exército”: o regulamento do Exército é militar.\n• “segue o estatuto da polícia militar do Estado, naquilo que não contrarie a lei municipal”: o da PM também é militar."
     }
    ],
    "q2": [
@@ -476,7 +476,7 @@
       "nacionalidade brasileira."
      ],
      "c": 0,
-     "e": "Art. 10."
+     "e": "Curso superior não está no art. 10; o mínimo é o nível médio.\nPor que as outras erram:\n• “idoneidade moral comprovada por investigação social”: é requisito (art. 10, VII).\n• “quitação com as obrigações militares e eleitorais”: é requisito (art. 10, III).\n• “nacionalidade brasileira”: é requisito (art. 10, I)."
     },
     {
      "q": "A idoneidade moral do candidato é comprovada por:",
@@ -487,7 +487,7 @@
       "certidão de nascimento, expedida pelo cartório de registro civil do local de domicílio."
      ],
      "c": 1,
-     "e": "Art. 10, VII."
+     "e": "Art. 10, VII: investigação social e certidões do Judiciário estadual, federal e distrital.\nPor que as outras erram:\n• “atestado do Prefeito, emitido após consulta aos antecedentes do candidato no Município”: atestado do Prefeito não está na lei.\n• “declaração do próprio candidato, firmada sob as penas da lei no ato da inscrição”: autodeclaração não basta.\n• “certidão de nascimento, expedida pelo cartório de registro civil do local de domicílio”: certidão de nascimento não prova idoneidade."
     },
     {
      "q": "As matrizes curriculares nacionais que podem ser adaptadas para a capacitação das guardas são elaboradas pela:",
@@ -498,7 +498,7 @@
       "Polícia Federal"
      ],
      "c": 2,
-     "e": "Art. 11, parágrafo único."
+     "e": "Art. 11, parágrafo único: podem ser adaptadas as matrizes da Senasp.\nPor que as outras erram:\n• “Exército Brasileiro, que as elabora em articulação com os comandos militares de área”: o Exército não forma guardas civis.\n• “Ministério da Educação, que as elabora em articulação com as secretarias municipais”: o MEC não elabora essa matriz.\n• “Polícia Federal”: a Polícia Federal não é citada."
     },
     {
      "q": "A perda do mandato do corregedor e do ouvidor depende de decisão:",
@@ -509,7 +509,7 @@
       "da maioria absoluta da Câmara Municipal, por razão relevante e específica prevista em lei municipal."
      ],
      "c": 3,
-     "e": "Art. 13, §2º."
+     "e": "Art. 13, §2º: maioria absoluta da Câmara, por razão relevante e específica prevista em lei municipal.\nPor que as outras erram:\n• “do comandante da guarda, após procedimento disciplinar instaurado pela corregedoria”: o comandante não decide o mandato de quem o controla.\n• “de dois terços da Câmara, por razão relevante e específica prevista em lei municipal”: o quórum é maioria absoluta, não 2/3.\n• “do Prefeito, a qualquer tempo, por ato próprio e sem necessidade de justificativa legal”: o Prefeito não destitui sozinho."
     },
     {
      "q": "O código de conduta próprio da guarda é instituído por:",
@@ -520,7 +520,7 @@
       "decreto federal."
      ],
      "c": 0,
-     "e": "Art. 14."
+     "e": "Art. 14: o código de conduta é instituído por lei municipal.\nPor que as outras erram:\n• “lei estadual”: não é lei estadual.\n• “resolução do CNJ”: o CNJ cuida do Judiciário.\n• “decreto federal”: não é decreto federal."
     }
    ],
    "k": "leg-8"
@@ -549,7 +549,7 @@
       "somente em Municípios com mais de 500 mil habitantes."
      ],
      "c": 1,
-     "e": "Art. 16."
+     "e": "Art. 16: porte autorizado conforme previsto em lei.\nPor que as outras erram:\n• “apenas durante o serviço noturno”: a lei não limita ao turno da noite.\n• “sem qualquer regulamentação”: há regulamentação.\n• “somente em Municípios com mais de 500 mil habitantes”: o STF (ADI 5.948) afastou o critério de população."
     },
     {
      "q": "O número de telefone destinado às guardas municipais é o:",
@@ -560,7 +560,7 @@
       "199."
      ],
      "c": 2,
-     "e": "Art. 17."
+     "e": "Art. 17: linha 153.\nPor que as outras erram:\n• “193”: 193 é dos bombeiros.\n• “190”: 190 é da polícia militar.\n• “199”: 199 é da defesa civil."
     },
     {
      "q": "O guarda municipal preso antes da condenação definitiva tem direito a:",
@@ -571,7 +571,7 @@
       "recolhimento à cela separada dos demais presos."
      ],
      "c": 3,
-     "e": "Art. 18."
+     "e": "Art. 18: cela separada dos demais presos, antes da condenação definitiva.\nPor que as outras erram:\n• “cumprir a prisão em cela comum, junto aos demais presos do estabelecimento prisional”: a lei garante cela separada.\n• “liberdade automática”: não há liberdade automática.\n• “prisão domiciliar obrigatória, até o trânsito em julgado da sentença condenatória”: não há prisão domiciliar obrigatória."
     },
     {
      "q": "A hierarquia da guarda municipal não pode:",
@@ -582,7 +582,7 @@
       "ter cargos em comissão, destinados à chefia e ao assessoramento da corporação municipal."
      ],
      "c": 1,
-     "e": "Art. 19."
+     "e": "Art. 19: não pode usar denominações, postos, uniformes ou condecorações iguais aos militares.\nPor que as outras erram:\n• “ter corregedoria, órgão de controle interno encarregado de apurar infrações disciplinares”: corregedoria é permitida e pode ser obrigatória.\n• “usar o azul-marinho nos uniformes, por ser cor tradicional das corporações municipais”: azul-marinho é a cor preferencial (art. 21).\n• “ter cargos em comissão, destinados à chefia e ao assessoramento da corporação municipal”: cargos em comissão são previstos no art. 15."
     },
     {
      "q": "Os uniformes e equipamentos da guarda são padronizados, preferencialmente na cor:",
@@ -593,7 +593,7 @@
       "preta."
      ],
      "c": 2,
-     "e": "Art. 21."
+     "e": "Art. 21: preferencialmente azul-marinho.\nPor que as outras erram:\n• “verde-oliva”: verde-oliva lembra o Exército.\n• “branca”: branco não é a cor indicada.\n• “preta”: preto não é a cor indicada."
     }
    ],
    "q2": [
@@ -606,7 +606,7 @@
       "a linha telefônica 153 e faixa exclusiva de frequência de rádio."
      ],
      "c": 3,
-     "e": "Art. 17."
+     "e": "Art. 17: linha 153 e faixa exclusiva de frequência de rádio.\nPor que as outras erram:\n• “um satélite próprio”: não há satélite na lei.\n• “uma emissora de TV, para transmissão de campanhas educativas à população do Município”: não há emissora de TV.\n• “apenas a linha 190, de uso exclusivo da Polícia Militar em todos os Estados da Federação”: 190 é da PM."
     },
     {
      "q": "O porte de arma de fogo do guarda municipal pode ser suspenso em razão de:",
@@ -617,7 +617,7 @@
       "decisão da Câmara de Vereadores"
      ],
      "c": 0,
-     "e": "Art. 16, parágrafo único."
+     "e": "Art. 16, parágrafo único: restrição médica, decisão judicial ou justificativa do dirigente.\nPor que as outras erram:\n• “pedido de qualquer cidadão que se sinta ameaçado pela conduta do guarda em serviço”: pedido de cidadão não está no rol.\n• “decisão do Conselho Tutelar, após denúncia relativa à conduta do guarda municipal”: o Conselho Tutelar não suspende porte.\n• “decisão da Câmara de Vereadores”: a Câmara não está no rol."
     },
     {
      "q": "Na ADI 5.948 (2021), o STF invalidou:",
@@ -628,7 +628,7 @@
       "o art. 144, §8º, da CF, por incompatibilidade com a competência dos Estados."
      ],
      "c": 0,
-     "e": "STF, ADI 5.948."
+     "e": "ADI 5.948: caiu o critério populacional para o porte das guardas.\nPor que as outras erram:\n• “a própria Lei 13.022, por vício formal de iniciativa na tramitação do projeto de lei”: a Lei 13.022 não foi anulada nessa ação.\n• “a existência das guardas municipais, por usurparem competência da polícia militar”: as guardas continuam existindo.\n• “o art. 144, §8º, da CF, por incompatibilidade com a competência dos Estados”: o §8º é norma original da CF e segue válido."
     },
     {
      "q": "O art. 20 reconhece a representatividade das guardas no:",
@@ -639,7 +639,7 @@
       "Conselho Nacional de Justiça, órgão de controle administrativo e financeiro do Judiciário."
      ],
      "c": 1,
-     "e": "Art. 20."
+     "e": "Art. 20: Conselho Nacional de Segurança Pública e Conselho Nacional das Guardas Municipais.\nPor que as outras erram:\n• “Conselho Nacional do Ministério Público”: o CNMP cuida do Ministério Público.\n• “Conselho Federal da OAB”: a OAB representa advogados.\n• “Conselho Nacional de Justiça, órgão de controle administrativo e financeiro do Judiciário”: o CNJ controla o Judiciário."
     },
     {
      "q": "Segundo o art. 18, quando preso antes de condenação definitiva, o guarda municipal será:",
@@ -650,7 +650,7 @@
       "recolhido a cela separada dos demais presos."
      ],
      "c": 3,
-     "e": "Art. 18."
+     "e": "Art. 18: recolhimento à cela separada dos demais presos.\nPor que as outras erram:\n• “posto em liberdade provisória, mediante fiança judicial”: a lei não fala em fiança.\n• “cumprirá a prisão em quartel militar”: não há previsão de quartel militar.\n• “mantido em cela comum”: cela comum é o que a lei evita."
     }
    ],
    "k": "leg-9"
