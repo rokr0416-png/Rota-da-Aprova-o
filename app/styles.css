@@ -240,3 +240,11 @@ li.pday.late{border-left:4px solid var(--bad);padding-left:8px}
 .pnote.lt{color:var(--bad);font-weight:700}
 
 .exp .el{display:block;margin-top:8px}.exp .el.bl{padding-left:16px;text-indent:-16px;margin-top:5px}
+#savewarn{bottom:auto;top:max(12px,env(safe-area-inset-top,0px))}
+#savewarn .lnk{text-decoration:underline}
+.rulebox{margin:10px 0 0;padding:10px 14px;border:2px solid var(--line);border-left:6px solid var(--fg);border-radius:8px;background:var(--surface2);font-size:15px;line-height:1.5}
+.rulebox p{margin:6px 0 0}
+.rulebox .tip{color:var(--muted)}
+.rulebox summary{cursor:pointer;font-weight:700;min-height:24px}
+.rulebox .more{margin:8px 0 0}
+.rulebox .more summary{font-weight:700;cursor:pointer;color:var(--muted)}

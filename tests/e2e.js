@@ -220,6 +220,75 @@ const srv=http.createServer((q,r)=>{
   ok((await pC.textContent('#main')).includes('Chave do GitHub'),'desconectar volta ao formulário');
   ok(pA.errs.length+pB.errs.length+pC.errs.length===0,'sem erros de JS ('+[...pA.errs,...pB.errs,...pC.errs].join(';')+')');
   await cA.close();await cB.close();await cC.close();
+  console.log('Regra relacionada para recuperar o conteúdo errado');
+  {
+    const [cR,pR]=await mk({viewport:{width:390,height:800},isMobile:true,hasTouch:true});
+    await pR.goto(base+'#t-dh-3');await pR.waitForTimeout(400);
+    let wrongSeen=0,consist=true;
+    for(let j=0;j<5;j++){
+      await pR.click('#q-dh-3-'+j+' .opt[data-i="0"]');await pR.waitForTimeout(150);
+      const bad=await pR.evaluate(id=>!!document.querySelector('#q-'+id+' .exp.bad'),'dh-3-'+j);
+      const box=await pR.evaluate(id=>{const b=document.querySelector('#q-'+id+' .rulebox');return b?b.textContent:''},'dh-3-'+j);
+      if(bad){wrongSeen++;if(!(box.includes('Para recuperar')&&box.includes('Caderno de erros')&&box.length>80))consist=false}
+      else if(box&&!box.includes('regra relacionada'))consist=false;
+    }
+    ok(consist,'erro mostra "Para recuperar" com a regra do tópico; acerto com explicação curta mostra a regra recolhida');
+    ok(wrongSeen>0,'ao menos um erro entre as 5 respostas ('+wrongSeen+' erros)');
+    ok(await pR.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'sem rolagem horizontal com a regra aberta');
+    await pR.click('#nav a[href="#erros"]');await pR.waitForTimeout(250);
+    if(wrongSeen>0){
+      await pR.click('.opt[data-i="0"]');await pR.waitForTimeout(200);
+      const t=await pR.textContent('#main');
+      ok(t.includes('Caderno de erros'),'caderno de erros abre');
+      const boxes=await pR.evaluate(()=>[...document.querySelectorAll('.rulebox')].map(b=>b.textContent));
+      ok(boxes.every(x=>!x.includes('foi para o Caderno de erros')),'no caderno de erros não repete que a questão foi para o caderno');
+    }
+    ok(pR.errs.length===0,'sem erros de JS ('+pR.errs.join(';')+')');
+    await cR.close();
+  }
+  console.log('Cópias de segurança, aviso de falha ao salvar e faixa de acerto');
+  {
+    const [cS,pS]=await mk({viewport:{width:390,height:800}});
+    await pS.goto(base);await pS.waitForTimeout(300);
+    const ans={};for(const k of ['port-0','port-1']){for(let j=0;j<5;j++)ans[k+'-'+j]={ok:j!==4,ch:j===4?1:0,t:Date.now()}}
+    await pS.evaluate(a=>{localStorage.setItem('matriz-mucambo-v1',JSON.stringify({v:1,top:{'port-0':{rev:1,open:true,first:'2026-01-01',last:'2026-01-01',due:'2099-01-01'}},ans:a,err:{},fix:{},flag:{},sims:[],run:null,at:5}))},ans);
+    await pS.reload();await pS.waitForTimeout(300);
+    ok((await pS.textContent('.hnote')).includes('faixa provável do acerto'),'faixa de acerto aparece com 10 ou mais respostas');
+    ok(/faixa provável do acerto: (\d+)% a (\d+)%/.test(await pS.textContent('.hnote')),'faixa de acerto tem dois percentuais');
+    await pS.click('#nav a[href="#dados"]');await pS.waitForTimeout(150);
+    ok(!(await pS.textContent('#main')).includes('Cópias de segurança automáticas'),'sem cópias antes de qualquer ação destrutiva');
+    ok((await pS.textContent('#main')).includes('ainda não baixou um arquivo de segurança'),'avisa que ainda não há arquivo de segurança baixado');
+    const [dl]=await Promise.all([pS.waitForEvent('download'),pS.click('[data-act="export"]')]);await pS.waitForTimeout(250);
+    ok(!!dl,'baixar progresso continua funcionando');
+    ok(await pS.evaluate(()=>!!JSON.parse(localStorage.getItem('matriz-mucambo-v1')).bk),'baixar registra a data do último arquivo');
+    ok((await pS.textContent('#main')).includes('Último arquivo baixado em'),'mostra a data do último arquivo baixado');
+    await pS.click('[data-act="reset"]');await pS.click('[data-act="reset2"]');await pS.waitForTimeout(250);
+    ok(await pS.evaluate(()=>Object.keys(JSON.parse(localStorage.getItem('matriz-mucambo-v1')).ans).length===0),'zerar apaga o progresso');
+    ok((await pS.textContent('#main')).includes('Cópias de segurança automáticas')&&(await pS.textContent('#main')).includes('antes de zerar'),'zerar guarda uma cópia antes de apagar');
+    await pS.click('[data-act="snaprest"][data-key="0"]');await pS.waitForTimeout(250);
+    ok(await pS.evaluate(()=>{const s=JSON.parse(localStorage.getItem('matriz-mucambo-v1'));return Object.keys(s.ans).length===10&&s.top['port-0']&&s.top['port-0'].rev===1}),'restaurar devolve as 10 respostas e a revisão');
+    const f='/tmp/prog-snap.json';fs.writeFileSync(f,JSON.stringify({v:1,top:{'mat-0':{rev:1,open:true}},ans:{},err:{},fix:{},flag:{},sims:[],run:null,at:9}));
+    await pS.setInputFiles('#impFile',f);await pS.waitForTimeout(200);await pS.click('[data-act="import2"]');await pS.waitForTimeout(250);
+    ok(await pS.evaluate(()=>{const l=JSON.parse(localStorage.getItem('matriz-mucambo-v1-snap'));return l.some(x=>/importar/.test(x.why)&&Object.keys(x.s.ans).length===10)}),'importar guarda uma cópia do progresso anterior');
+    ok(await pS.evaluate(()=>JSON.parse(localStorage.getItem('matriz-mucambo-v1-snap')).length<=6),'no máximo 6 cópias');
+    ok(pS.errs.length===0,'sem erros de JS ('+pS.errs.join(';')+')');
+    await cS.close();
+  }
+  {
+    const [cF,pF]=await mk({viewport:{width:390,height:800}});
+    await pF.goto(base);await pF.waitForTimeout(300);
+    await pF.click('#nav a[href="#matriz"]');await pF.waitForTimeout(100);
+    await pF.goto(base+'#t-port-0');await pF.waitForTimeout(300);
+    await pF.evaluate(()=>{window.__real=Storage.prototype.setItem;Storage.prototype.setItem=function(){throw new Error('cheio')}});
+    await pF.click('.opt[data-i="0"]');await pF.waitForTimeout(250);
+    ok(await pF.evaluate(()=>!!document.getElementById('savewarn')),'aviso aparece quando o navegador não consegue salvar');
+    ok((await pF.textContent('#savewarn')).includes('Não consegui salvar'),'o aviso explica o que aconteceu');
+    await pF.evaluate(()=>{Storage.prototype.setItem=window.__real});
+    const opts=await pF.$$('.opt:not([aria-disabled="true"])');if(opts.length)await opts[0].click();await pF.waitForTimeout(250);
+    ok(await pF.evaluate(()=>!document.getElementById('savewarn')),'aviso some quando volta a salvar');
+    ok(pF.errs.length===0,'sem erros de JS ('+pF.errs.join(';')+')');
+    await cF.close();
+  }
   await b.close();srv.close();
   console.log(fail?'\n'+fail+' falha(s)':'\nTudo certo');process.exit(fail?1:0);
 })();

@@ -31,10 +31,24 @@ function applyTheme(){
   var b=document.getElementById('themeBtn');
   if(b){b.innerHTML=TICON[t];var lab='Tema '+TNAME[t]+'. Tocar para mudar para '+TNAME[TNEXT[t]].replace(' (segue o aparelho)','')+'.';b.setAttribute('aria-label',lab);b.title=lab}
 }
-var saveTimer=null;
+var saveTimer=null,SAVEFAIL=false,PERSISTED=false;
+/* Aviso quando o navegador não consegue gravar (espaço cheio, navegação privada): sem ele o progresso se perderia em silêncio */
+function warnBar(){
+  var el=document.getElementById('savewarn');
+  if(SAVEFAIL){
+    if(!el){el=document.createElement('div');el.id='savewarn';el.className='upd';el.setAttribute('role','alert');document.body.insertBefore(el,document.body.firstChild)}
+    el.innerHTML='<span>Não consegui salvar o progresso neste navegador. Baixe uma cópia em <a class="lnk" href="#dados">Dados</a> para não perder.</span>';
+  }else if(el)el.remove();
+}
+function askPersist(){
+  /* pede ao navegador que não apague os dados do app quando faltar espaço; só depois de haver progresso */
+  if(PERSISTED)return;PERSISTED=true;
+  try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(function(){})}catch(e){}
+}
 function save(){
   S.at=Date.now();
-  try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+  try{localStorage.setItem(KEY,JSON.stringify(S));if(SAVEFAIL){SAVEFAIL=false;warnBar()}}catch(e){if(!SAVEFAIL){SAVEFAIL=true;warnBar()}}
+  if(!PERSISTED&&hasData(S))askPersist();
   if(syncOn())schedulePush();
   if(dbDoc){clearTimeout(saveTimer);saveTimer=setTimeout(function(){try{dbDoc.set(JSON.parse(JSON.stringify(S))).catch(function(){})}catch(e){}},900)}
 }
@@ -65,6 +79,11 @@ function addDays(n){var d=new Date();d.setDate(d.getDate()+n);return iso(d)}
 function br(s){var p=s.split('-');return p[2]+'/'+p[1]}
 function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var x=a[i];a[i]=a[j];a[j]=x}return a}
 function pct(a,b){return b?Math.round(100*a/b):0}
+/* intervalo de Wilson (95%) para a taxa de acerto; as respostas não são totalmente independentes, então vale como faixa aproximada */
+function wilson(c,n){
+  if(!n)return null;var z=1.96,p=c/n,d=1+z*z/n,m=(p+z*z/(2*n))/d,h=z*Math.sqrt(p*(1-p)/n+z*z/(4*n*n))/d;
+  return [Math.max(0,Math.round(100*(m-h))),Math.min(100,Math.round(100*(m+h)))];
+}
 var L='ABCD';
 
 /* estado derivado */
@@ -128,6 +147,54 @@ function applyFilter(){
   var c=document.getElementById('fcount');if(c)c.textContent=act?(shown?shown+' de '+T.length+' tópicos':'Nenhum tópico encontrado. Tente outra palavra ou limpe o filtro.'):'';
 }
 
+/*RELSTART*/
+/* Regra relacionada: ao lado da explicação, mostra o trecho das regras do próprio tópico que sustenta a resposta.
+   Não cria conteúdo novo: só escolhe, entre as regras e pegadinhas já escritas, a que mais combina com a questão. */
+var STOPW={};'de da do das dos a o as os e em um uma que para por com se ao na no nas nos ou como mais mas sua seu sao ser nao pela pelo entre sobre ate segundo art arts lei esta estao quando onde qual quais so apenas sempre pode podem deve'.split(' ').forEach(function(w){STOPW[w]=1});
+function rtk(s){var m=norm(s).match(/[a-z0-9]{4,}/g)||[],o={};m.forEach(function(w){if(!STOPW[w])o[w.slice(0,6)]=1});return o}
+function rart(s){var o={},re=/\barts?\.?\s*(\d+)(?:-([a-z]))?/gi,m;while((m=re.exec(s)))o[m[1]+(m[2]?m[2].toLowerCase():'')]=1;return o}
+function rscore(x,A,Q,NA){
+  var K=rtk(x),n=0,sc=0,w,RA=rart(x);
+  for(w in K)n++;
+  for(w in A)if(K[w])sc+=2;
+  for(w in Q)if(K[w])sc+=1;
+  for(w in NA)if(RA[w])sc+=8;
+  return sc/(1+0.15*Math.log(1+n));
+}
+function rsent(x){
+  var p=x.replace(/\b(arts?|dec|inc|nº|n)\.\s/gi,function(m){return m.slice(0,-1)+'\u0001'}),parts=p.split(/([.;])\s+(?=[A-ZÀ-Ú"“])/),out=[];
+  for(var i=0;i<parts.length;i+=2)out.push((parts[i]+(parts[i+1]||'')).replace(/\u0001/g,' '));
+  return out;
+}
+var RELC={};
+function relRule(qid){
+  if(Object.prototype.hasOwnProperty.call(RELC,qid))return RELC[qid];
+  var m=QMAP[qid],best=null,bs=0,res=null;
+  if(m){
+    var t=m.o.t,A=rtk(m.q.a[m.q.c]+' '+m.q.e),Q=rtk(m.q.q),NA=rart(m.q.e);
+    t.r.concat(t.p).forEach(function(x){var sc=rscore(x,A,Q,NA);if(sc>bs){bs=sc;best=x}});
+    if(best&&bs>=4){
+      res={full:best,best:best};
+      if(best.length>320){
+        var ss=rsent(best),bi=-1,bv=0;
+        if(ss.length>1){ss.forEach(function(x,i){var v=rscore(x,A,Q,NA);if(v>bv){bv=v;bi=i}});if(bi>=0)res.best=ss[bi]}
+      }
+    }
+  }
+  return RELC[qid]=res;
+}
+/*RELEND*/
+function relBody(r){
+  return r.best===r.full?'<p>'+esc(r.full)+'</p>':'<p>'+esc(r.best)+'</p><details class="more"><summary>Ver a regra completa</summary><p>'+esc(r.full)+'</p></details>';
+}
+function relBlock(rid,q,chosen,ctx){
+  var r=rid?relRule(rid):null,wrong=chosen!==q.c;
+  if(wrong){
+    return '<div class="rulebox"><b>Para recuperar: a regra do tópico</b>'+(r?relBody(r):'<p>Releia as regras e as pegadinhas deste tópico.</p>')+(ctx==='ans'?'<p class="tip">Esta questão foi para o Caderno de erros. Para sair de lá, acerte-a em dois dias diferentes.</p>':'')+'</div>';
+  }
+  if(r&&String(q.e).length<60)return '<details class="rulebox"><summary>Ver a regra relacionada</summary>'+relBody(r)+'</details>';
+  return '';
+}
 function fmtE(t){var ls=String(t).split('\n');return esc(ls[0])+ls.slice(1).map(function(l){return '<span class="el'+(l.charAt(0)==='•'?' bl':'')+'">'+esc(l)+'</span>'}).join('')}
 function qHTML(q,qid,chosen,ctx){
   var done=chosen!==undefined&&chosen!==null;
@@ -143,6 +210,7 @@ function qHTML(q,qid,chosen,ctx){
   h+='</div>';
   if(ctx!=='noop'&&QMAP[qid]){var fl=!!S.flag[qid];h+='<button type="button" class="flagbtn" data-act="flag" data-qid="'+qid+'" aria-pressed="'+fl+'">'+(fl?'★ Marcada para rever':'☆ Marcar para rever')+'</button>'}
   if(done)h+='<div class="exp '+(chosen===q.c?'ok':'bad')+'" role="status" tabindex="-1"><b>'+(chosen===q.c?'Correto.':'Errado. Gabarito: '+L[q.c]+'.')+'</b> '+fmtE(q.e)+'</div>';
+  if(done){var rid=QMAP[qid]?qid:(q.id&&QMAP[q.id]?q.id:null);h+=relBlock(rid,q,chosen,ctx)}
   return h+'</article>';
 }
 
@@ -317,7 +385,7 @@ var PEND=null;
 function vMatriz(){
   var tt=totals(),nx=nextTopic();
   var h='<section class="hero"><h1>Matriz do edital</h1><p>O conteúdo programático do Anexo III em '+DISC.length+' disciplinas e '+T.length+' tópicos. Cada tópico traz as regras essenciais, as pegadinhas e 5 questões comentadas.</p>';
-  h+='<div class="stats"><div class="stat"><b>'+tt.rev+'/'+T.length+'</b><span>tópicos revisados</span></div><div class="stat"><b>'+(tt.a>=10?pct(tt.c,tt.a)+'%':'—')+'</b><span>de acerto</span></div><div class="stat"><b>'+tt.due+'</b><span>revisões vencidas</span></div></div><p class="hnote">'+tt.a+' de '+TOTALQ+' questões respondidas'+(tt.a<10?' · o % de acerto aparece depois de 10 respostas':'')+'.</p>';
+  h+='<div class="stats"><div class="stat"><b>'+tt.rev+'/'+T.length+'</b><span>tópicos revisados</span></div><div class="stat"><b>'+(tt.a>=10?pct(tt.c,tt.a)+'%':'—')+'</b><span>de acerto</span></div><div class="stat"><b>'+tt.due+'</b><span>revisões vencidas</span></div></div><p class="hnote">'+tt.a+' de '+TOTALQ+' questões respondidas'+(tt.a<10?' · o % de acerto aparece depois de 10 respostas':(function(){var w=wilson(tt.c,tt.a);return ' · faixa provável do acerto: '+w[0]+'% a '+w[1]+'% (aproximada)'})())+'.</p>';
   if(nx)h+='<div class="next"><span class="nk">Próximo passo · '+nx.why+'</span><a class="btn pri" href="#t-'+nx.o.key+'">Continuar: '+esc(nx.o.t.t.length>70?nx.o.t.t.slice(0,68)+'…':nx.o.t.t)+' →</a></div>';
   h+='</section>';
   h+=planCard();
@@ -481,6 +549,37 @@ function applyUpdate(){
   location.replace(u);
 }
 
+/* ---------- Cópias de segurança automáticas ----------
+   Antes de qualquer ação que substitui o progresso (importar arquivo, zerar, usar o da nuvem, restaurar) o app guarda
+   uma cópia do que existia. Ficam até 6 neste aparelho; as de sincronização são limitadas a 1 a cada 6 horas. */
+var SNAPK='matriz-mucambo-v1-snap';
+function snapList(){
+  try{var a=JSON.parse(localStorage.getItem(SNAPK)||'[]');return Array.isArray(a)?a.filter(function(x){return x&&x.t&&x.s&&typeof x.s.top==='object'&&x.s.top}):[]}catch(e){return []}
+}
+function snap(why,auto){
+  if(!hasData(S))return;
+  var l=snapList(),now=Date.now();
+  if(auto&&l.some(function(x){return x.auto&&now-x.t<21600000}))return;
+  l.unshift({t:now,why:why,auto:!!auto,s:S});
+  while(l.length>6){var k=-1;for(var i=l.length-1;i>=0;i--){if(l[i].auto){k=i;break}}l.splice(k>=0?k:l.length-1,1)}
+  try{localStorage.setItem(SNAPK,JSON.stringify(l))}catch(e){try{localStorage.setItem(SNAPK,JSON.stringify(l.slice(0,2)))}catch(e2){}}
+}
+function snapPanel(){
+  var l=snapList();if(!l.length)return '';
+  var h='<section class="panel"><h2>Cópias de segurança automáticas</h2><p class="muted">O app guarda neste aparelho uma cópia do progresso antes de importar, zerar ou trocar pelo da nuvem. Restaurar também guarda uma cópia do que existia agora, então dá para desfazer.</p><div class="tw"><table><thead><tr><th>Quando</th><th>Motivo</th><th>Conteúdo</th><th></th></tr></thead><tbody>';
+  l.forEach(function(x,i){
+    var a=Object.keys(x.s.ans||{}).length;
+    h+='<tr><td>'+esc(new Date(x.t).toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}))+'</td><td>'+esc(x.why||'')+'</td><td>'+nRev(x.s)+' revisados · '+a+' respostas</td><td><button class="btn flat" data-act="snaprest" data-key="'+i+'" aria-label="Restaurar a cópia de '+esc(new Date(x.t).toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}))+'">Restaurar</button></td></tr>';
+  });
+  return h+'</tbody></table></div></section>';
+}
+function bkNote(){
+  if(!hasData(S))return '';
+  if(!S.bk)return '<p class="muted" style="margin:10px 0 0">Você ainda não baixou um arquivo de segurança. Baixe de vez em quando: é a cópia que fica fora do navegador.</p>';
+  var d=Math.floor((Date.now()-S.bk)/86400000);
+  return '<p class="muted" style="margin:10px 0 0">Último arquivo baixado em '+new Date(S.bk).toLocaleDateString('pt-BR')+(d>=14?' (há '+d+' dias). Vale baixar outro.':'.')+'</p>';
+}
+
 /* ---------- Sincronização entre aparelhos (Gist secreto do GitHub) ---------- */
 var SKEY='matriz-mucambo-sync',SYNC={token:'',gist:'',last:0},SYNCMSG='',SYNCASK=null,SYNCBUSY=false,SYNCDIRTY=false,SPT=null,SYNCPULL=0;
 var GDESC='Rota da Aprovação — progresso',GFILE='progresso.json';
@@ -506,7 +605,8 @@ function syncErr(e){
   if(e&&e.status===404)return 'O arquivo de sincronização não foi encontrado. Desconecte e conecte de novo.';
   return 'Sem conexão com o GitHub agora. O progresso continua salvo neste aparelho e sincroniza depois.';
 }
-function adopt(rem){
+function adopt(rem,nosnap){
+  if(!nosnap)snap('antes de receber da nuvem',true);
   var th=S.theme;S=Object.assign(blank(),rem);if(th)S.theme=th;else delete S.theme;
   try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
   SYNC.last=Date.now();syncStore();render();
@@ -540,7 +640,7 @@ function syncConnect(tok){
 function syncAsk(use){
   var a=SYNCASK;if(!a)return;SYNCASK=null;
   SYNC={token:a.tok,gist:a.gid,last:Date.now()};syncStore();
-  if(use==='cloud'){adopt(a.rem);SYNCMSG='Pronto. Este aparelho agora usa o progresso da nuvem.'}
+  if(use==='cloud'){snap('antes de usar o progresso da nuvem');adopt(a.rem,true);SYNCMSG='Pronto. Este aparelho agora usa o progresso da nuvem.'}
   else{S.at=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}SYNCMSG='Pronto. A nuvem agora usa o progresso deste aparelho.';syncPush(true)}
   if(route().v==='dados')render();
 }
@@ -609,7 +709,7 @@ function vDados(){
   else if(IMPMSG)h+='</div><div class="row"><p class="muted" role="status" style="margin:6px 0 0">'+esc(IMPMSG)+'</p>';
   if(!CONFIRM)h+='<button class="btn flat" data-act="reset">Zerar progresso</button>';
   else h+='<button class="btn" style="border-color:var(--bad);color:var(--bad)" data-act="reset2">Confirmar: apagar tudo</button><button class="btn flat" data-act="resetno">Cancelar</button>';
-  h+='</div></section>';
+  h+='</div>'+bkNote()+'</section>'+snapPanel();
   h+=syncPanel();
   h+='<section class="panel"><h2>Versão do app</h2><p class="muted">Versão '+esc(BUILD.id)+' de '+esc(BUILD.at)+'.'+(CANUPD?'':' A atualização automática vale quando o app é aberto pelo link do repositório.')+'</p>';
   if(CANUPD)h+='<div class="row"><button class="btn" data-act="upd-check">Verificar atualização</button></div><p class="muted" id="updmsg" role="status" style="margin:8px 0 0">'+esc(UPDMSG)+'</p>';
@@ -752,9 +852,10 @@ document.addEventListener('click',function(e){
     }
     render();window.scrollTo(0,0);
   }else if(a==='simquit'||a==='simagain'){SIM=null;S.run=null;save();render();window.scrollTo(0,0)}
-  else if(a==='export'){dlFile('progresso-matriz-mucambo.json',JSON.stringify(S,null,2))}
+  else if(a==='export'){dlFile('progresso-matriz-mucambo.json',JSON.stringify(S,null,2));S.bk=Date.now();save();render()}
   else if(a==='import'){var fi=document.getElementById('impFile');if(fi){fi.value='';fi.click()}}
-  else if(a==='import2'&&IMP){S=Object.assign(blank(),IMP);IMP=null;IMPMSG='Progresso importado.';save();render()}
+  else if(a==='snaprest'){var sl=snapList(),sn=sl[parseInt(key,10)];if(sn){snap('antes de restaurar uma cópia');var thr=S.theme;S=Object.assign(blank(),sn.s);if(thr)S.theme=thr;IMPMSG='Cópia restaurada. O progresso que existia antes ficou guardado na lista.';save();render()}}
+  else if(a==='import2'&&IMP){snap('antes de importar um arquivo');S=Object.assign(blank(),IMP);IMP=null;IMPMSG='Progresso importado.';save();render()}
   else if(a==='importno'){IMP=null;IMPMSG='';render()}
   else if(a==='sync-connect'){var te=document.getElementById('syncTok');syncConnect(te?te.value:'')}
   else if(a==='sync-now'){syncPull(true)}
@@ -764,7 +865,7 @@ document.addEventListener('click',function(e){
   else if(a==='upd-go'){applyUpdate()}
   else if(a==='upd-check'){checkUpdate(true)}else if(a==='reset'){CONFIRM=true;render()}
   else if(a==='resetno'){CONFIRM=false;render()}
-  else if(a==='reset2'){var th=S.theme,pln=S.plan;S=blank();if(th)S.theme=th;if(pln){S.plan=pln;planBuild()}CONFIRM=false;save();render()}
+  else if(a==='reset2'){snap('antes de zerar o progresso');var th=S.theme,pln=S.plan;S=blank();if(th)S.theme=th;if(pln){S.plan=pln;planBuild()}CONFIRM=false;save();render()}
 });
 onRoute();
 initStore();
