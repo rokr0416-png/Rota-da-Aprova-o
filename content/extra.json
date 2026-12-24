@@ -29,7 +29,7 @@
       "Polícia Civil."
      ],
      "c": 2,
-     "e": "O Sinarm funciona no âmbito da Polícia Federal."
+     "e": "O Sinarm funciona no âmbito da Polícia Federal, que registra as armas de fogo e controla o porte (Lei 10.826/2003).\nPor que as outras erram:\n• A Receita Federal cuida de tributos.\n• A Guarda Municipal pode ter porte, mas não mantém o sistema nacional de registro.\n• A Polícia Civil não mantém o Sinarm.\nDetalhe: as armas de uso restrito são registradas no Comando do Exército."
     },
     {
      "q": "A idade mínima para adquirir arma de fogo, segundo o Estatuto do Desarmamento, é de:",
@@ -40,7 +40,7 @@
       "25 anos."
      ],
      "c": 3,
-     "e": "Art. 28 do Estatuto: o interessado deve ter, no mínimo, 25 anos."
+     "e": "Para adquirir arma de fogo é preciso ter, no mínimo, 25 anos (art. 28).\nPor que as outras erram:\n• 18, 21 e 30 anos não são o limite do art. 28.\nAlém da idade, a lei exige declarar efetiva necessidade, ter ocupação lícita e residência certa, comprovar idoneidade (sem inquérito ou processo criminal) e ter capacidade técnica e aptidão psicológica."
     },
     {
      "q": "A pena do porte ilegal de arma de fogo de uso permitido (art. 14) é de:",
@@ -51,7 +51,7 @@
       "detenção de 1 a 3 anos e multa."
      ],
      "c": 2,
-     "e": "Art. 14."
+     "e": "Porte ilegal de arma de uso permitido (art. 14): reclusão de 2 a 4 anos e multa.\nPor que as outras erram:\n• “3 a 6 anos e multa” é a pena do art. 16, arma de uso restrito.\n• “Detenção de 1 a 3 anos e multa” é a pena do art. 12, posse irregular.\n• “4 a 10 anos” não é pena prevista para esse crime.\nMacete: porte de uso permitido = 2 a 4; uso restrito = 3 a 6."
     },
     {
      "q": "Manter arma de fogo de uso permitido, sem registro, no interior da residência do agente, é crime de:",
@@ -62,7 +62,7 @@
       "disparo de arma de fogo, em local habitado ou em suas adjacências."
      ],
      "c": 1,
-     "e": "Art. 12."
+     "e": "Manter arma de uso permitido sem registro dentro da residência é posse irregular (art. 12): detenção de 1 a 3 anos e multa.\nPor que as outras erram:\n• Omissão de cautela (art. 13) é deixar de tomar cuidados para que menor de 18 anos ou pessoa com deficiência mental se apodere da arma.\n• Porte ilegal (art. 14) é fora da residência ou do local de trabalho.\n• Disparo (art. 15) exige o ato de disparar.\nPosse = dentro de casa ou do local de trabalho; porte = fora."
     },
     {
      "q": "A pena do crime de posse ou porte ilegal de arma de uso restrito é de:",
@@ -73,7 +73,7 @@
       "detenção de 1 a 3 anos."
      ],
      "c": 0,
-     "e": "Art. 16."
+     "e": "Posse ou porte ilegal de arma de uso restrito (art. 16): reclusão de 3 a 6 anos e multa.\nPor que as outras erram:\n• “2 a 4 anos” é a pena dos arts. 14 e 15.\n• “8 a 16 anos” é a do tráfico internacional (art. 18).\n• “Detenção de 1 a 3 anos” é a da posse irregular (art. 12)."
     }
    ],
    "q2": [
@@ -86,7 +86,7 @@
       "A Polícia Civil."
      ],
      "c": 0,
-     "e": "Lei 10.826, art. 1º: o Sinarm funciona no âmbito da Polícia Federal."
+     "e": "A Polícia Federal mantém o Sinarm, que registra as armas e controla o porte (art. 1º).\nPor que as outras erram:\n• O Exército registra as armas de uso restrito, mas o Sinarm é da Polícia Federal.\n• O Município e a Polícia Civil não mantêm o sistema."
     },
     {
      "q": "O registro da arma de fogo autoriza o proprietário a mantê-la:",
@@ -97,7 +97,7 @@
       "no veículo, em trânsito, desde que o proprietário possua o documento de registro."
      ],
      "c": 1,
-     "e": "Art. 5º."
+     "e": "O registro autoriza manter a arma no interior da residência ou domicílio, ou no local de trabalho, se o dono for o titular ou responsável legal do estabelecimento (art. 5º).\nPor que as outras erram:\n• Local de caça, lugar público e veículo em trânsito ficam fora da residência e do trabalho.\n• Fora desses locais a arma só pode estar com quem tem autorização de porte.\nMacete: registro = dentro de casa ou no trabalho; porte = fora."
     },
     {
      "q": "A idade mínima para adquirir arma de fogo é de:",
@@ -108,7 +108,7 @@
       "25 anos."
      ],
      "c": 3,
-     "e": "Art. 28."
+     "e": "A idade mínima para adquirir arma de fogo é 25 anos (art. 28).\nPor que as outras erram:\n• 18, 21 e 30 anos não são o limite legal."
     },
     {
      "q": "Incorre nas penas do art. 16 do Estatuto do Desarmamento quem porta, possui ou transporta arma de fogo:",
@@ -119,7 +119,7 @@
       "com registro vencido há menos de 30 dias, ainda que dentro da residência do dono."
      ],
      "c": 2,
-     "e": "Art. 16, §1º, IV (reclusão de 3 a 6 anos e multa)."
+     "e": "Arma com numeração, marca ou sinal de identificação raspado, suprimido ou adulterado leva à pena do art. 16 (art. 16, §1º, IV): reclusão de 3 a 6 anos e multa.\nPor que as outras erram:\n• Arma de uso permitido, registrada e regular, não é crime.\n• Arma adquirida com autorização e com registro em dia também não.\n• Arma de uso permitido na residência, mesmo com registro vencido, não é o caso do art. 16, que pune arma de uso restrito e arma com identificação adulterada."
     },
     {
      "q": "Vender, entregar ou fornecer, ainda que gratuitamente, arma de fogo, acessório ou munição a criança ou adolescente sujeita o agente à pena de:",
@@ -130,7 +130,7 @@
       "detenção de 1 a 2 anos e multa."
      ],
      "c": 1,
-     "e": "Art. 16, §1º, V, do Estatuto do Desarmamento."
+     "e": "Vender, entregar ou fornecer arma, acessório ou munição a criança ou adolescente, ainda que gratuitamente, tem a pena do art. 16: reclusão de 3 a 6 anos e multa (art. 16, §1º, V).\nPor que as outras erram:\n• “Multa apenas” não existe para esse crime.\n• “2 a 4 anos e multa” é a pena dos arts. 14 e 15.\n• “Detenção de 1 a 2 anos e multa” é a da omissão de cautela (art. 13)."
     }
    ],
    "k": "leg-1"
@@ -138,7 +138,7 @@
   {
    "t": "Lei 13.869/2019: abuso de autoridade (arts. 1º a 9º)",
    "r": [
-    "Art. 1º: o sujeito ativo é o agente público, servidor ou não, da Administração direta, indireta ou fundacional de qualquer dos Poderes, abrangendo servidores públicos, militares e equiparados. Reputa-se agente público quem exerce, ainda que transitoriamente ou sem remuneração, por eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, mandato, cargo, emprego ou função.",
+    "Art. 2º: o sujeito ativo é o agente público, servidor ou não, da Administração direta, indireta ou fundacional de qualquer dos Poderes, abrangendo servidores públicos, militares e equiparados. Reputa-se agente público quem exerce, ainda que transitoriamente ou sem remuneração, por eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, mandato, cargo, emprego ou função.",
     "Dolo específico (art. 1º, §1º): as condutas só são crime se praticadas com a finalidade específica de prejudicar outrem ou beneficiar a si mesmo ou a terceiro, ou por mero capricho ou satisfação pessoal.",
     "A divergência na interpretação de lei ou na avaliação de fatos e provas não configura abuso de autoridade (art. 1º, §2º).",
     "Ação penal (art. 3º): pública incondicionada. Se não oferecida a denúncia no prazo legal, cabe ação privada subsidiária da pública, no prazo de 6 meses.",
@@ -162,7 +162,7 @@
       "apenas culpa, bastando a negligência do agente público no exercício de suas funções."
      ],
      "c": 2,
-     "e": "Art. 1º, §1º."
+     "e": "Os crimes de abuso de autoridade exigem finalidade específica: prejudicar outrem, beneficiar a si ou a terceiro, ou agir por capricho ou satisfação pessoal (art. 1º, §1º).\nPor que as outras erram:\n• Condenação administrativa prévia não é exigida: as penas independem das sanções civis e administrativas.\n• Dano patrimonial efetivo não é requisito.\n• Apenas culpa ou negligência não bastam: sem a finalidade específica não há crime."
     },
     {
      "q": "Os crimes da Lei 13.869/2019 são de ação penal:",
@@ -173,7 +173,7 @@
       "pública incondicionada."
      ],
      "c": 3,
-     "e": "Art. 3º, com ação privada subsidiária da pública."
+     "e": "Os crimes da Lei 13.869/2019 são de ação penal pública incondicionada (art. 3º).\nPor que as outras erram:\n• Não dependem de representação nem de requisição.\n• A ação privada só cabe de forma subsidiária da pública, se o Ministério Público não oferecer a denúncia no prazo legal."
     },
     {
      "q": "A divergência na interpretação de lei ou na avaliação de fatos e provas:",
@@ -184,7 +184,7 @@
       "sempre configura abuso"
      ],
      "c": 0,
-     "e": "Art. 1º, §2º."
+     "e": "A divergência na interpretação de lei ou na avaliação de fatos e provas não configura abuso de autoridade (art. 1º, §2º).\nPor que as outras erram:\n• Não existe abuso culposo: a lei exige finalidade específica.\n• “Configura abuso se dolosa” cria uma ressalva que o §2º não faz.\n• “Sempre configura” inverte a regra.\nAtenção à palavra “sempre”."
     },
     {
      "q": "Entre os efeitos da condenação por abuso de autoridade está a inabilitação para cargo ou função pública pelo período de:",
@@ -195,7 +195,7 @@
       "6 meses."
      ],
      "c": 2,
-     "e": "Art. 4º, II."
+     "e": "A condenação pode gerar inabilitação para cargo, mandato ou função pública por 1 a 5 anos (art. 4º, II).\nPor que as outras erram:\n• “10 a 15 anos” e “vitalício” não existem nessa lei.\n• “6 meses” lembra a suspensão do cargo, que vai de 1 a 6 meses (art. 5º), outra medida.\nA perda do cargo não é automática: depende de reincidência e de declaração motivada na sentença."
     },
     {
      "q": "A pena do crime do art. 9º (decretar prisão em manifesta desconformidade com a lei) é de:",
@@ -206,7 +206,7 @@
       "detenção de 1 a 4 anos e multa."
      ],
      "c": 3,
-     "e": "Art. 9º, caput."
+     "e": "Decretar privação da liberdade em manifesta desconformidade com a lei (art. 9º): detenção de 1 a 4 anos e multa.\nPor que as outras erram:\n• “Multa” sozinha não é a pena.\n• “Reclusão de 2 a 8 anos” e “detenção de 6 meses a 2 anos” não correspondem ao art. 9º.\nAtenção: é detenção, não reclusão."
     }
    ],
    "q2": [
@@ -219,7 +219,7 @@
       "causar prejuízo ao Estado, em razão de ato praticado em desacordo com o orçamento."
      ],
      "c": 1,
-     "e": "Lei 13.869/2019, art. 1º, §1º."
+     "e": "A finalidade específica pode ser prejudicar outrem, beneficiar a si ou a terceiro, ou agir por capricho ou satisfação pessoal (art. 1º, §1º).\nPor que as outras erram:\n• “Apenas obter vantagem econômica” é estreito demais: a lei não se limita a dinheiro.\n• “Somente dano físico, com violência” também restringe demais.\n• “Prejuízo ao Estado por desacordo orçamentário” não é a finalidade prevista."
     },
     {
      "q": "A divergência na interpretação da lei ou na avaliação de fatos e provas:",
@@ -230,7 +230,7 @@
       "configura infração apenas administrativa."
      ],
      "c": 0,
-     "e": "Art. 1º, §2º."
+     "e": "A divergência na interpretação da lei ou na avaliação de fatos e provas não configura abuso de autoridade (art. 1º, §2º).\nPor que as outras erram:\n• “Sempre configura” inverte a regra.\n• “Crime culposo” não existe nessa lei.\n• “Infração apenas administrativa” cria uma consequência que o texto não prevê para a divergência de interpretação."
     },
     {
      "q": "Se a ação penal pública não for oferecida no prazo legal, a vítima pode ajuizar ação privada subsidiária no prazo de:",
@@ -241,7 +241,7 @@
       "um ano."
      ],
      "c": 2,
-     "e": "Art. 3º, §2º."
+     "e": "A ação privada subsidiária é exercida no prazo de seis meses, contado do fim do prazo para oferecer a denúncia (art. 3º, §2º).\nPor que as outras erram:\n• Trinta dias, um ano e dois anos não são o prazo da lei.\nA ação privada só aparece se o Ministério Público ficar inerte."
     },
     {
      "q": "A pena do art. 9º (decretar prisão em manifesta desconformidade com a lei) é de:",
@@ -252,7 +252,7 @@
       "reclusão de 2 a 5 anos."
      ],
      "c": 1,
-     "e": "Art. 9º."
+     "e": "Art. 9º: detenção de 1 a 4 anos e multa.\nPor que as outras erram:\n• “Detenção de 6 meses a 2 anos” é pena menor que a prevista.\n• As alternativas com reclusão erram o tipo de pena: a lei fixa detenção."
     },
     {
      "q": "A inabilitação para o exercício de cargo, mandato ou função pública, efeito da condenação, é pelo período de:",
@@ -263,7 +263,7 @@
       "1 a 5 anos."
      ],
      "c": 3,
-     "e": "Art. 4º, II."
+     "e": "A inabilitação é de 1 a 5 anos (art. 4º, II).\nPor que as outras erram:\n• “2 a 8 anos”, “6 meses a 2 anos” e “5 a 10 anos” não correspondem ao texto.\nMacete: 1 a 5 para a inabilitação; 1 a 6 meses para a suspensão do cargo."
     }
    ],
    "k": "leg-2"
@@ -272,7 +272,7 @@
    "t": "ECA, Lei 8.069/1990: direitos fundamentais, trabalho e prevenção (arts. 1º a 18, 60 a 69, 74 a 85)",
    "r": [
     "Art. 2º: criança é a pessoa até 12 anos de idade incompletos; adolescente, aquela entre 12 e 18 anos de idade. Excepcionalmente, aplica-se às pessoas entre 18 e 21 anos.",
-    "Art. 4º: é dever da família, da comunidade, da sociedade em geral e do poder público assegurar, com absoluta prioridade, a efetivação dos direitos referentes à vida, saúde, alimentação, educação, esporte, lazer, profissionalização, cultura, dignidade, respeito, liberdade e convivência familiar e comunitária. Art. 5º: nenhuma criança ou adolescente será objeto de negligência, discriminação, exploração, violência, crueldade e opressão.",
+    "Art. 4º: é dever da família, da comunidade, da sociedade em geral e do poder público assegurar, com absoluta prioridade, a efetivação dos direitos referentes à vida, saúde, alimentação, educação, esporte, lazer, profissionalização, cultura, dignidade, respeito, liberdade e convivência familiar e comunitária. Art. 5º: nenhuma criança ou adolescente será objeto de negligência, discriminação, exploração, violência, crueldade e opressão. A Lei 15.512/2026 incluiu também o direito à natureza no art. 4º.",
     "Art. 17: o direito ao respeito consiste na inviolabilidade da integridade física, psíquica e moral, abrangendo a preservação da imagem, da identidade, da autonomia, dos valores, ideias e crenças, dos espaços e objetos pessoais. Art. 18: é dever de todos velar pela dignidade, pondo-os a salvo de tratamento desumano, violento, aterrorizante, vexatório ou constrangedor.",
     "Trabalho (arts. 60 a 69): o art. 60 proíbe qualquer trabalho a menores de 14 anos, salvo na condição de aprendiz. A Constituição (art. 7º, XXXIII) fixa a regra em 16 anos, e 14 anos na condição de aprendiz. É vedado ao adolescente trabalho noturno (das 22h às 5h), perigoso, insalubre ou penoso, realizado em locais prejudiciais à sua formação ou em horários que não permitam a frequência à escola.",
     "Art. 81: é proibida a venda a criança ou adolescente de armas, munições e explosivos; bebidas alcoólicas; produtos cujos componentes possam causar dependência física ou psíquica; fogos de estampido e de artifício (exceto os de reduzido potencial); revistas e publicações com conteúdo impróprio; bilhetes lotéricos e equivalentes.",
@@ -295,7 +295,7 @@
       "10 anos de idade completos."
      ],
      "c": 0,
-     "e": "Art. 2º."
+     "e": "Criança é a pessoa até 12 anos incompletos; a partir dos 12 até os 18 é adolescente (art. 2º).\nPor que as outras erram:\n• 14 e 16 anos são marcos do trabalho: 14 para o aprendiz e 16 como regra geral.\n• “10 anos completos” não é o limite do ECA.\nMacete: criança até 11 anos e 364 dias; aos 12 já é adolescente."
     },
     {
      "q": "O trabalho do adolescente como aprendiz é permitido a partir dos:",
@@ -306,7 +306,7 @@
       "14 anos."
      ],
      "c": 3,
-     "e": "Art. 60: proibido qualquer trabalho a menores de 16, salvo na condição de aprendiz, a partir dos 14 anos."
+     "e": "O adolescente pode trabalhar como aprendiz a partir dos 14 anos; qualquer outro trabalho, só a partir dos 16 (CF, art. 7º, XXXIII; ECA, art. 60).\nPor que as outras erram:\n• 16 anos é a regra geral, para quem não é aprendiz.\n• 12 anos não permite trabalho algum.\n• 18 anos é o limite da adolescência, não da aprendizagem."
     },
     {
      "q": "É proibida a venda a criança ou adolescente de:",
@@ -317,7 +317,7 @@
       "livros didáticos."
      ],
      "c": 2,
-     "e": "Art. 81, II."
+     "e": "O art. 81 proíbe vender a criança ou adolescente, entre outros, bebidas alcoólicas.\nPor que as outras erram:\n• Materiais escolares, brinquedos educativos e livros didáticos não estão no rol proibido.\nO rol inclui armas, munições e explosivos, produtos que causem dependência, fogos de estampido, publicações impróprias e bilhetes lotéricos."
     },
     {
      "q": "Segundo o ECA, o dever de assegurar, com absoluta prioridade, os direitos da criança e do adolescente é:",
@@ -328,7 +328,7 @@
       "só da escola, que deve zelar pelo desenvolvimento integral dos alunos."
      ],
      "c": 1,
-     "e": "Art. 4º."
+     "e": "O dever de assegurar, com absoluta prioridade, os direitos da criança e do adolescente é da família, da comunidade, da sociedade em geral e do poder público (art. 4º).\nPor que as outras erram:\n• “Só da família”, “só do Estado” e “só da escola” excluem os demais responsáveis.\nAtenção à palavra “só”."
     },
     {
      "q": "O menor de 16 anos só poderá viajar para fora da comarca onde reside, desacompanhado dos pais, sem autorização judicial, se:",
@@ -339,7 +339,7 @@
       "tiver 8 anos de idade e estiver acompanhado de qualquer pessoa maior de idade, ainda que sem parentesco."
      ],
      "c": 0,
-     "e": "Art. 83, §1º."
+     "e": "A viagem fora da comarca, sem os pais, não exige autorização judicial se for para comarca contígua, na mesma unidade da Federação, ou se a criança estiver acompanhada de ascendente ou colateral maior até o 3º grau, com parentesco comprovado (art. 83, §1º).\nPor que as outras erram:\n• A duração da viagem, o meio de transporte e quem pagou a passagem não afastam a exigência.\n• Estar com “qualquer pessoa maior”, sem parentesco ou autorização expressa dos pais, não basta."
     }
    ],
    "q2": [
@@ -352,7 +352,7 @@
       "12 meses de vida, abrangendo apenas o primeiro ano de desenvolvimento."
      ],
      "c": 2,
-     "e": "Lei 13.257/2016, art. 2º."
+     "e": "A primeira infância abrange os primeiros 6 anos completos, ou 72 meses, de vida (Lei 13.257/2016, art. 2º).\nPor que as outras erram:\n• 12 anos é o limite da infância pelo ECA, que é outro conceito.\n• 3 anos e 12 meses são períodos menores que o previsto na lei."
     },
     {
      "q": "É vedado ao adolescente o trabalho noturno, assim considerado o realizado entre:",
@@ -363,7 +363,7 @@
       "as 18 horas de um dia e as 5 horas do dia seguinte, em atividades insalubres."
      ],
      "c": 0,
-     "e": "ECA, art. 67, I."
+     "e": "O trabalho noturno do adolescente é vedado entre 22 horas de um dia e 5 horas do dia seguinte (ECA, art. 67, I).\nPor que as outras erram:\n• 20h às 6h, 23h às 4h e 18h às 5h são horários que a lei não adota.\nO trabalho insalubre, perigoso ou penoso é vedado em qualquer horário."
     },
     {
      "q": "A criança ou adolescente tem o direito de ser educado e cuidado:",
@@ -374,7 +374,7 @@
       "sem o uso de castigo físico ou de tratamento cruel ou degradante."
      ],
      "c": 3,
-     "e": "ECA, art. 18-A, na redação da Lei 13.010/2014."
+     "e": "A criança e o adolescente têm direito de ser educados e cuidados sem castigo físico nem tratamento cruel ou degradante (art. 18-A, Lei 13.010/2014).\nPor que as outras erram:\n• “Correção física moderada” é justamente o que a lei veda.\n• “Apenas pelos pais biológicos” e “somente em escola pública” não são o que o artigo diz."
     },
     {
      "q": "É proibida a venda a criança ou adolescente de:",
@@ -385,7 +385,7 @@
       "brinquedos educativos, de acordo com a faixa etária indicada pelo fabricante."
      ],
      "c": 1,
-     "e": "ECA, art. 81."
+     "e": "O art. 81 proíbe vender a criança ou adolescente armas, munições, explosivos e bebidas alcoólicas, entre outros produtos.\nPor que as outras erram:\n• Material escolar, pães e brinquedos educativos são de venda livre."
     },
     {
      "q": "A criança ou adolescente menor de 16 anos que viaja para fora da comarca, desacompanhado dos pais, precisa, em regra, de:",
@@ -396,7 +396,7 @@
       "autorização judicial."
      ],
      "c": 3,
-     "e": "ECA, art. 83, com as exceções legais."
+     "e": "Quem tem menos de 16 anos e viaja para fora da comarca, sem os pais ou responsáveis, precisa, em regra, de autorização judicial (art. 83).\nPor que as outras erram:\n• “Nenhuma autorização” só vale nas exceções legais, como comarca contígua ou companhia de parente maior.\n• O Conselho Tutelar e a escola não concedem essa autorização."
     }
    ],
    "k": "leg-3"
@@ -428,7 +428,7 @@
       "prisão, em unidade prisional destinada a menores."
      ],
      "c": 2,
-     "e": "Art. 105."
+     "e": "À criança que pratica ato infracional aplicam-se medidas de proteção do art. 101 (art. 105), pelo Conselho Tutelar.\nPor que as outras erram:\n• Internação e medidas socioeducativas são para adolescentes.\n• Prisão não existe para menores de 18 anos, que são penalmente inimputáveis."
     },
     {
      "q": "Ato infracional é:",
@@ -439,7 +439,7 @@
       "apenas o crime hediondo"
      ],
      "c": 0,
-     "e": "Art. 103."
+     "e": "Ato infracional é a conduta descrita como crime ou contravenção penal (art. 103).\nPor que as outras erram:\n• Indisciplina escolar e falta às aulas não são crime nem contravenção.\n• Não é apenas o crime hediondo: qualquer crime ou contravenção conta."
     },
     {
      "q": "A internação provisória, antes da sentença, pode durar no máximo:",
@@ -450,7 +450,7 @@
       "15 dias."
      ],
      "c": 1,
-     "e": "Art. 108."
+     "e": "A internação provisória dura no máximo 45 dias (art. 108).\nPor que as outras erram:\n• 15, 30 e 90 dias não são o limite legal."
     },
     {
      "q": "Nenhum adolescente será privado de sua liberdade senão:",
@@ -461,7 +461,7 @@
       "por ordem da autoridade policial, sem fundamentação, desde que o ato infracional seja grave."
      ],
      "c": 1,
-     "e": "Art. 106."
+     "e": "Nenhum adolescente é privado de liberdade senão em flagrante de ato infracional ou por ordem escrita e fundamentada da autoridade judiciária (art. 106).\nPor que as outras erram:\n• Diretor de escola e Conselho Tutelar não podem privar o adolescente de liberdade.\n• A polícia só pode apreender em flagrante; ordem sem fundamentação não vale."
     },
     {
      "q": "É medida socioeducativa:",
@@ -472,7 +472,7 @@
       "a prisão preventiva."
      ],
      "c": 0,
-     "e": "Art. 112, IV. As demais são medidas de proteção."
+     "e": "A liberdade assistida é medida socioeducativa (art. 112, IV).\nPor que as outras erram:\n• Acolhimento institucional e colocação em família substituta são medidas de proteção (art. 101).\n• Prisão preventiva não se aplica a adolescente.\nMacete: as socioeducativas próprias são seis, da advertência à internação (art. 112, I a VI)."
     }
    ],
    "q2": [
@@ -485,7 +485,7 @@
       "mediante grave ameaça ou violência a pessoa."
      ],
      "c": 3,
-     "e": "ECA, art. 122, I; também cabe por reiteração em infrações graves (II) e por descumprimento reiterado e injustificável (III)."
+     "e": "A internação cabe, entre outras hipóteses, quando o ato infracional é cometido mediante grave ameaça ou violência a pessoa (art. 122, I).\nPor que as outras erram:\n• Crime contra o patrimônio sem violência não autoriza, por si só, a internação.\n• A idade de 12 anos e o período noturno não são critérios.\nTambém cabe por reiteração em infrações graves (II) e por descumprimento reiterado e injustificável de medida anterior (III)."
     },
     {
      "q": "Ao ato infracional praticado por criança correspondem:",
@@ -496,7 +496,7 @@
       "a internação, em estabelecimento educacional próprio."
      ],
      "c": 2,
-     "e": "ECA, art. 105."
+     "e": "À criança aplicam-se as medidas de proteção do art. 101 (art. 105).\nPor que as outras erram:\n• Medidas socioeducativas, internação e “prisão” são respostas ao adolescente, e a prisão nem existe para menor de 18 anos."
     },
     {
      "q": "A internação provisória do adolescente, antes da sentença, tem prazo máximo de:",
@@ -507,7 +507,7 @@
       "30 dias."
      ],
      "c": 0,
-     "e": "ECA, art. 108."
+     "e": "O prazo máximo da internação provisória é de 45 dias (art. 108).\nPor que as outras erram:\n• 30 dias, 90 dias e 6 meses não correspondem ao texto."
     },
     {
      "q": "Nenhum adolescente será privado de sua liberdade senão:",
@@ -518,7 +518,7 @@
       "por requisição do prefeito, em casos de perturbação da ordem pública no Município."
      ],
      "c": 1,
-     "e": "ECA, art. 106."
+     "e": "A liberdade do adolescente só é restringida em flagrante de ato infracional ou por ordem escrita e fundamentada do juiz (art. 106).\nPor que as outras erram:\n• Conselho Tutelar e prefeito não têm esse poder.\n• Ordem policial sem fundamentação e sem autorização judicial não vale."
     },
     {
      "q": "Entre as medidas socioeducativas do art. 112 NÃO se inclui:",
@@ -529,7 +529,7 @@
       "a prisão."
      ],
      "c": 3,
-     "e": "ECA, art. 112."
+     "e": "A prisão não é medida socioeducativa (art. 112).\nPor que as outras erram:\n• Advertência, liberdade assistida e internação em estabelecimento educacional estão no rol do art. 112.\nComo o enunciado pede “NÃO”, a resposta é a que não integra a lista."
     }
    ],
    "k": "leg-4"
@@ -560,7 +560,7 @@
       "reclusão de 1 a 3 anos e multa"
      ],
      "c": 2,
-     "e": "Art. 28, I, II e III."
+     "e": "Quem porta droga para consumo pessoal (art. 28) recebe advertência, prestação de serviços à comunidade ou medida educativa de comparecimento a programa ou curso. Não há pena de prisão.\nPor que as outras erram:\n• “Multa e prisão simples” e “detenção de 6 meses a 1 ano” preveem prisão, que o art. 28 não prevê.\n• “Reclusão de 1 a 3 anos e multa” não corresponde a nenhum crime dessa lei para o usuário.\nFlagrante: para o art. 28 não se impõe prisão em flagrante; lavra-se termo circunstanciado (art. 48, §2º)."
     },
     {
      "q": "Fabricar, adquirir, fornecer ou possuir maquinário ou objeto destinado à fabricação de drogas (art. 34) é punido com:",
@@ -571,7 +571,7 @@
       "detenção de 6 meses a 2 anos."
      ],
      "c": 2,
-     "e": "Art. 34 da Lei 11.343/2006: reclusão de 3 a 10 anos e 1.200 a 2.000 dias-multa."
+     "e": "O art. 34 pune maquinário ou objeto destinado à fabricação de drogas com reclusão de 3 a 10 anos e multa.\nPor que as outras erram:\n• “1 a 3 anos”, “multa apenas” e “detenção de 6 meses a 2 anos” são penas menores que as do art. 34.\nGuarde: arts. 34 e 35 têm a mesma pena de prisão (3 a 10 anos); o tráfico do art. 33 é 5 a 15."
     },
     {
      "q": "A associação para o tráfico, de duas ou mais pessoas, é punida com reclusão de:",
@@ -582,7 +582,7 @@
       "5 a 15 anos."
      ],
      "c": 1,
-     "e": "Art. 35."
+     "e": "A associação de duas ou mais pessoas para o tráfico (art. 35) é punida com reclusão de 3 a 10 anos.\nPor que as outras erram:\n• 5 a 15 anos é o tráfico do art. 33.\n• 8 a 20 anos é a pena de quem financia ou custeia o tráfico (art. 36).\n• 1 a 3 anos não corresponde ao art. 35."
     },
     {
      "q": "A redução de pena do tráfico privilegiado é de:",
@@ -593,7 +593,7 @@
       "1/3 a 1/2."
      ],
      "c": 0,
-     "e": "Art. 33, §4º."
+     "e": "No tráfico privilegiado (art. 33, §4º), a pena pode ser reduzida de 1/6 a 2/3.\nPor que as outras erram:\n• “1/2 a 2/3”, “1/6 a 1/3” e “1/3 a 1/2” não são a faixa da lei.\nRequisitos: agente primário, de bons antecedentes, que não se dedique a atividades criminosas nem integre organização criminosa."
     },
     {
      "q": "A internação involuntária de dependentes químicos, prevista na Lei 13.840/2019, exige:",
@@ -604,7 +604,7 @@
       "autorização de médico responsável, com prazo máximo de 90 dias."
      ],
      "c": 3,
-     "e": "Art. 23-A, §3º e §5º da Lei de Drogas."
+     "e": "A internação involuntária exige autorização de médico responsável e dura, no máximo, 90 dias (Lei 13.840/2019, art. 23-A).\nPor que as outras erram:\n• Prefeito e delegado de polícia não autorizam internação.\n• A internação não depende de prisão em flagrante, e o art. 28 nem admite flagrante.\nO pedido pode vir de familiar, responsável legal ou servidor da saúde ou da assistência social, mas não de servidor da segurança pública."
     }
    ],
    "q2": [
@@ -617,7 +617,7 @@
       "detenção de 6 meses a 1 ano, sem possibilidade de transação penal."
      ],
      "c": 2,
-     "e": "Lei 11.343/2006, art. 28. Não há pena privativa de liberdade."
+     "e": "O usuário (art. 28) responde com advertência, prestação de serviços à comunidade ou medida educativa. Não há pena privativa de liberdade.\nPor que as outras erram:\n• “Reclusão de 1 a 3 anos e multa” não corresponde ao art. 28.\n• “Prisão em flagrante com fiança” é vedada: lavra-se termo circunstanciado.\n• “Detenção de 6 meses a 1 ano” prevê prisão, que o art. 28 não prevê."
     },
     {
      "q": "O tráfico de drogas (art. 33, caput) é punido com:",
@@ -628,7 +628,7 @@
       "reclusão de 8 a 20 anos e 500 a 1.500 dias-multa."
      ],
      "c": 1,
-     "e": "Art. 33."
+     "e": "O tráfico (art. 33, caput) tem pena de reclusão de 5 a 15 anos e 500 a 1.500 dias-multa.\nPor que as outras erram:\n• 3 a 10 anos é a faixa dos arts. 34 e 35.\n• 8 a 20 anos é a do art. 36, financiamento do tráfico.\n• 1 a 5 anos é menor do que a lei prevê.\nÉ crime equiparado a hediondo: inafiançável e sem graça, indulto ou anistia."
     },
     {
      "q": "A associação para o tráfico (art. 35) tem pena de:",
@@ -639,7 +639,7 @@
       "detenção de 6 meses a 2 anos e 100 a 300 dias-multa."
      ],
      "c": 0,
-     "e": "Art. 35."
+     "e": "A associação para o tráfico (art. 35): reclusão de 3 a 10 anos e 700 a 1.200 dias-multa.\nPor que as outras erram:\n• 5 a 15 anos e 500 a 1.500 dias-multa é o tráfico do art. 33.\n• “1 a 4 anos” e “detenção de 6 meses a 2 anos” não correspondem ao art. 35."
     },
     {
      "q": "O tráfico privilegiado (art. 33, §4º) permite a redução da pena de:",
@@ -650,7 +650,7 @@
       "1/6 a 2/3, ao agente primário, de bons antecedentes e sem dedicação a atividades criminosas."
      ],
      "c": 3,
-     "e": "Art. 33, §4º."
+     "e": "A redução de 1/6 a 2/3 vale para o agente primário, de bons antecedentes, que não se dedica a atividades criminosas nem integra organização criminosa (art. 33, §4º).\nPor que as outras erram:\n• Outras alternativas estendem o benefício a reincidentes, a integrantes de organização criminosa ou a quem se dedica ao crime, o que a lei veda.\n• As frações “1/3 a 1/2”, “metade a 2/3” e “1/6 a 1/3” também não são as da lei.\nO STF entende que o tráfico privilegiado não é crime hediondo."
     },
     {
      "q": "Quanto à internação involuntária prevista na Lei 13.840/2019, o prazo máximo é de:",
@@ -661,7 +661,7 @@
       "6 meses."
      ],
      "c": 0,
-     "e": "Lei 13.840/2019, que alterou a Lei 11.343/2006."
+     "e": "O prazo máximo da internação involuntária é de 90 dias (Lei 13.840/2019).\nPor que as outras erram:\n• 30 dias, 6 meses e 1 ano não são o limite da lei.\nÉ preciso laudo e autorização de médico responsável, e a internação dura o tempo necessário à desintoxicação, até 90 dias."
     }
    ],
    "k": "leg-5"
@@ -672,8 +672,8 @@
     "Art. 5º: violência doméstica e familiar contra a mulher é qualquer ação ou omissão baseada no gênero que cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial: no âmbito da unidade doméstica; no âmbito da família; em qualquer relação íntima de afeto, na qual o agressor conviva ou tenha convivido com a ofendida, independentemente de coabitação. Independe de orientação sexual.",
     "Art. 7º, formas de violência: física, psicológica, sexual, patrimonial, moral e vicária (esta incluída pela Lei 15.384/2026).",
     "Art. 41: aos crimes praticados com violência doméstica e familiar contra a mulher, independentemente da pena prevista, não se aplica a Lei 9.099/1995. Súmula 536 do STJ: não cabem suspensão condicional do processo nem transação penal. Súmula 542 do STJ: a lesão corporal no contexto de violência doméstica é de ação penal pública incondicionada.",
-    "Art. 16: a renúncia à representação só pode ser feita perante o juiz, em audiência especialmente designada, antes do recebimento da denúncia e ouvido o Ministério Público.",
-    "Art. 22, medidas protetivas que obrigam o agressor: suspensão da posse ou restrição do porte de armas; afastamento do lar; proibição de aproximação da ofendida, de contato e de frequentar determinados lugares; restrição ou suspensão de visitas aos dependentes; prestação de alimentos provisionais. O juiz decide em até 48 horas.",
+    "Art. 16: a renúncia à representação só pode ser feita perante o juiz, em audiência especialmente designada, antes do recebimento da denúncia e ouvido o Ministério Público. Lei 15.380/2026: a audiência serve para confirmar a retratação e só é marcada se a ofendida manifestar esse desejo, por escrito ou oralmente, antes do recebimento da denúncia. Art. 16-A (Lei 15.438/2026): o prazo para queixa ou representação nesses crimes é de 12 meses.",
+    "Art. 22, medidas protetivas que obrigam o agressor: suspensão da posse ou restrição do porte de armas; afastamento do lar; proibição de aproximação da ofendida, de contato e de frequentar determinados lugares; restrição ou suspensão de visitas aos dependentes; prestação de alimentos provisionais. O juiz decide em até 48 horas. Lei 15.383/2026: a monitoração eletrônica também é medida protetiva (art. 22, VIII).",
     "Art. 24-A: descumprir decisão judicial que defere medidas protetivas de urgência é crime: reclusão de 2 a 5 anos e multa (Lei 14.994/2024).",
     "Atendimento policial: a autoridade policial deve garantir proteção, encaminhar a ofendida ao hospital ou posto de saúde e ao IML, fornecer transporte para abrigo ou local seguro e acompanhá-la para retirar seus pertences do local da ocorrência (art. 11). O atendimento deve ser, preferencialmente, por servidores previamente capacitados, de preferência do sexo feminino (art. 10-A)."
    ],
@@ -692,7 +692,7 @@
       "somente de trabalho"
      ],
      "c": 2,
-     "e": "Art. 5º, I a III."
+     "e": "A Lei Maria da Penha alcança a violência no âmbito da unidade doméstica, da família e de qualquer relação íntima de afeto (art. 5º, I a III).\nPor que as outras erram:\n• “Somente conjugal sob o mesmo teto” e “apenas unidade doméstica” exigem coabitação ou excluem relações de afeto, o que a lei não faz.\n• “Somente de trabalho” não é o âmbito da lei.\nBasta a relação íntima de afeto, com ou sem coabitação."
     },
     {
      "q": "Aos crimes de violência doméstica e familiar contra a mulher:",
@@ -703,7 +703,7 @@
       "não se aplica a Lei 9.099/1995."
      ],
      "c": 3,
-     "e": "Art. 41 e Súmula 536 do STJ."
+     "e": "Aos crimes de violência doméstica e familiar contra a mulher não se aplica a Lei 9.099/1995, qualquer que seja a pena (art. 41).\nPor que as outras erram:\n• Aplicar a Lei 9.099/1995 contraria o art. 41.\n• Suspensão condicional do processo e transação penal são institutos dessa lei, e o STJ (Súmula 536) os afasta."
     },
     {
      "q": "O descumprimento de medida protetiva de urgência (art. 24-A) é punido atualmente com:",
@@ -714,7 +714,7 @@
       "reclusão de 8 anos"
      ],
      "c": 1,
-     "e": "Art. 24-A, com a pena dada pela Lei 14.994/2024."
+     "e": "Descumprir medida protetiva de urgência é crime do art. 24-A: reclusão de 2 a 5 anos e multa (Lei 14.994/2024).\nPor que as outras erram:\n• “Multa” e “prestação de serviços” são menos severas do que a lei prevê.\n• “Reclusão de 8 anos” não é a pena do art. 24-A.\nAntes de 2024 a pena era de detenção de 3 meses a 2 anos."
     },
     {
      "q": "A renúncia à representação, na violência doméstica, é admitida:",
@@ -725,7 +725,7 @@
       "na delegacia, a qualquer tempo, mediante simples termo lavrado pela autoridade policial."
      ],
      "c": 1,
-     "e": "Art. 16."
+     "e": "A renúncia à representação só pode ser feita perante o juiz, em audiência especialmente designada, antes do recebimento da denúncia, ouvido o Ministério Público (art. 16).\nPor que as outras erram:\n• “Nunca” é exagero: a lei admite a renúncia nessas condições.\n• Telefone e delegacia não bastam: é preciso audiência com o juiz.\nAtualização: pela Lei 15.380/2026, essa audiência só é marcada se a ofendida pedir para se retratar."
     },
     {
      "q": "São formas de violência doméstica e familiar contra a mulher:",
@@ -736,7 +736,7 @@
       "física, psicológica, sexual, patrimonial, moral e vicária."
      ],
      "c": 3,
-     "e": "Art. 7º."
+     "e": "O art. 7º lista as formas de violência: física, psicológica, sexual, patrimonial, moral e vicária (esta incluída pela Lei 15.384/2026).\nPor que as outras erram:\n• “Apenas física”, “apenas psicológica” e “apenas física e sexual” deixam de fora formas que a lei prevê.\nAtenção ao “apenas”."
     }
    ],
    "q2": [
@@ -749,7 +749,7 @@
       "apenas entre heterossexuais."
      ],
      "c": 2,
-     "e": "Lei 11.340/2006, art. 5º, III, e parágrafo único."
+     "e": "A relação íntima de afeto configura violência doméstica independentemente de coabitação (art. 5º, III).\nPor que as outras erram:\n• “Somente com coabitação” e “somente entre casados” restringem o que a lei amplia.\n• “Apenas entre heterossexuais” é errado: a lei independe de orientação sexual."
     },
     {
      "q": "Aos crimes cometidos com violência doméstica contra a mulher:",
@@ -760,7 +760,7 @@
       "aplica-se a transação penal."
      ],
      "c": 0,
-     "e": "Art. 41."
+     "e": "A Lei 9.099/1995 não se aplica a esses crimes (art. 41).\nPor que as outras erram:\n• Juizados Especiais, suspensão condicional do processo e transação penal pertencem à Lei 9.099/1995, afastada nesses casos."
     },
     {
      "q": "A renúncia à representação da ofendida só pode ocorrer:",
@@ -771,7 +771,7 @@
       "a qualquer momento por escrito, mesmo após o recebimento da denúncia pelo juiz."
      ],
      "c": 1,
-     "e": "Art. 16."
+     "e": "A renúncia só pode ocorrer perante o juiz, em audiência especialmente designada, antes do recebimento da denúncia (art. 16).\nPor que as outras erram:\n• Delegado e promotor não recebem a renúncia.\n• Depois do recebimento da denúncia, a renúncia não é mais possível.\nAtualização: pela Lei 15.380/2026, essa audiência só é marcada se a ofendida pedir para se retratar."
     },
     {
      "q": "Descumprir decisão judicial que defere medida protetiva de urgência é crime com pena de:",
@@ -782,7 +782,7 @@
       "detenção de 3 meses a 2 anos."
      ],
      "c": 0,
-     "e": "Art. 24-A, após a Lei 14.994/2024."
+     "e": "Descumprir decisão que defere medida protetiva (art. 24-A): reclusão de 2 a 5 anos e multa, após a Lei 14.994/2024.\nPor que as outras erram:\n• “Detenção de 3 meses a 2 anos” era a pena anterior.\n• “Reclusão de 1 a 3 anos” e “multa apenas” não são as da lei atual."
     },
     {
      "q": "Segundo a Súmula 542 do STJ, a lesão corporal no contexto de violência doméstica contra a mulher é de ação penal:",
@@ -793,7 +793,7 @@
       "pública incondicionada."
      ],
      "c": 3,
-     "e": "Súmula 542 do STJ."
+     "e": "Pela Súmula 542 do STJ, a lesão corporal no contexto de violência doméstica contra a mulher é de ação penal pública incondicionada.\nPor que as outras erram:\n• Não depende de representação, nem é de iniciativa privada.\nA renúncia à representação (art. 16) vale para crimes que dependem de representação, não para a lesão corporal."
     }
    ],
    "k": "dh-0"
@@ -824,7 +824,7 @@
       "55 anos."
      ],
      "c": 2,
-     "e": "Art. 1º."
+     "e": "O Estatuto da Pessoa Idosa vale para quem tem 60 anos ou mais (art. 1º).\nPor que as outras erram:\n• 65 anos é a idade da gratuidade no transporte coletivo urbano (art. 39).\n• 70 e 55 anos não são o marco do Estatuto.\nAtenção: 60 define o idoso; 65 libera o transporte; 80 traz a prioridade especial."
     },
     {
      "q": "A gratuidade nos transportes coletivos urbanos é assegurada aos maiores de:",
@@ -835,7 +835,7 @@
       "80 anos."
      ],
      "c": 0,
-     "e": "Art. 39."
+     "e": "A gratuidade nos transportes coletivos urbanos e semiurbanos é para maiores de 65 anos (art. 39).\nPor que as outras erram:\n• 60 anos é a idade do Estatuto, mas a gratuidade começa aos 65.\n• 70 anos não é o marco da lei.\n• 80 anos é a idade da prioridade especial."
     },
     {
      "q": "A reserva de vagas nos estacionamentos para idosos é de:",
@@ -846,7 +846,7 @@
       "2%."
      ],
      "c": 1,
-     "e": "Art. 41."
+     "e": "A reserva nos estacionamentos é de 5% das vagas (art. 41).\nPor que as outras erram:\n• 10% é a reserva de assentos nos veículos de transporte coletivo.\n• 2% é a reserva de vagas para pessoas com deficiência (Lei 13.146/2015, art. 47).\n• 20% não é percentual dessa lei."
     },
     {
      "q": "Apropriar-se de proventos ou pensão do idoso é crime punido com:",
@@ -857,7 +857,7 @@
       "reclusão de 8 a 15 anos."
      ],
      "c": 2,
-     "e": "Art. 102."
+     "e": "Apropriar-se de proventos, pensão ou rendimentos do idoso (art. 102): reclusão de 1 a 4 anos e multa.\nPor que as outras erram:\n• “Detenção de 6 meses a 1 ano” é a pena de quem deixa de prestar assistência (art. 97).\n• “Multa” sozinha e “8 a 15 anos” não correspondem ao art. 102."
     },
     {
      "q": "Os casos de suspeita ou confirmação de violência contra idosos são objeto de:",
@@ -868,7 +868,7 @@
       "notificação compulsória pelos serviços de saúde."
      ],
      "c": 3,
-     "e": "Art. 19."
+     "e": "Casos de suspeita ou confirmação de violência contra idosos são de notificação compulsória pelos serviços de saúde (art. 19), com comunicação também à autoridade policial, ao Ministério Público e aos conselhos.\nPor que as outras erram:\n• “Registro opcional”, “apenas à família” e “sigilo absoluto” deixam de fora o dever de notificar."
     }
    ],
    "q2": [
@@ -881,7 +881,7 @@
       "a dispensa de prestar contas em juízo, mesmo quando administrar bens de terceiros."
      ],
      "c": 2,
-     "e": "Estatuto da Pessoa Idosa, art. 3º, §1º, I."
+     "e": "A prioridade compreende o atendimento preferencial imediato e individualizado junto aos órgãos públicos e privados prestadores de serviços à população (art. 3º, §1º, I).\nPor que as outras erram:\n• Aposentadoria compulsória aos 60, isenção de todos os tributos e dispensa de prestar contas em juízo não existem no Estatuto."
     },
     {
      "q": "Aos maiores de 65 anos é assegurada a gratuidade dos transportes coletivos:",
@@ -892,7 +892,7 @@
       "apenas urbanos."
      ],
      "c": 0,
-     "e": "Art. 39."
+     "e": "A gratuidade para maiores de 65 anos é nos transportes coletivos urbanos e semiurbanos (art. 39).\nPor que as outras erram:\n• “Apenas urbanos” deixa de fora os semiurbanos.\n• No interestadual a regra é outra: 2 vagas gratuitas por veículo, para renda de até 2 salários mínimos, e desconto de 50% nas demais (art. 40).\n• Transporte internacional não está nessa regra."
     },
     {
      "q": "A notificação de suspeita ou confirmação de violência contra o idoso é:",
@@ -903,7 +903,7 @@
       "compulsória pelos serviços de saúde públicos e privados."
      ],
      "c": 3,
-     "e": "Art. 19."
+     "e": "A notificação é compulsória, pelos serviços de saúde públicos e privados (art. 19).\nPor que as outras erram:\n• “Facultativa”, “só pela família” e “só pelo idoso” afastam o dever do serviço de saúde."
     },
     {
      "q": "Aos crimes previstos no Estatuto da Pessoa Idosa:",
@@ -914,7 +914,7 @@
       "aplica-se a Lei 9.099/1995."
      ],
      "c": 1,
-     "e": "Art. 94, com a redação da Lei 15.163/2025."
+     "e": "Aos crimes do Estatuto não se aplica a Lei 9.099/1995 (art. 94, com a redação da Lei 15.163/2025).\nPor que as outras erram:\n• Transação penal e Juizados Especiais são da Lei 9.099/1995, afastada nesses crimes.\nAplicam-se o Código Penal e o Código de Processo Penal."
     },
     {
      "q": "Expor a perigo a integridade e a saúde do idoso (art. 99) é punido, na forma simples, com:",
@@ -925,7 +925,7 @@
       "detenção de 6 meses a 1 ano."
      ],
      "c": 0,
-     "e": "Art. 99, com a redação da Lei 15.163/2025."
+     "e": "Expor a perigo a integridade e a saúde do idoso (art. 99), na forma simples: reclusão de 2 a 5 anos (Lei 15.163/2025).\nPor que as outras erram:\n• “Detenção de 2 meses a 1 ano” é a pena anterior à Lei 15.163/2025.\n• “Reclusão de 1 a 4 anos” é a do art. 102 (apropriação de bens).\n• “Detenção de 6 meses a 1 ano” é a do art. 97 (omissão de assistência).\nSe resulta lesão grave, 3 a 7 anos; se resulta morte, 8 a 14 anos."
     }
    ],
    "k": "dh-1"
@@ -956,7 +956,7 @@
       "afiançável e prescritível, como os crimes comuns."
      ],
      "c": 2,
-     "e": "CF, art. 5º, XLII."
+     "e": "O racismo é crime inafiançável e imprescritível (CF, art. 5º, XLII).\nPor que as outras erram:\n• “Afiançável e prescritível” e “apenas prescritível” contrariam a Constituição.\n• A ação penal não é privada: é pública incondicionada, em regra."
     },
     {
      "q": "A injúria racial está atualmente prevista no art.:",
@@ -967,7 +967,7 @@
       "129 do Código Penal."
      ],
      "c": 1,
-     "e": "Lei 14.532/2023."
+     "e": "A injúria racial está no art. 2º-A da Lei 7.716/1989 (Lei 14.532/2023).\nPor que as outras erram:\n• O art. 20 da Lei 7.716 trata de praticar, induzir ou incitar a discriminação.\n• O art. 140, §3º, do Código Penal era o lugar anterior da injúria racial.\n• O art. 129 do Código Penal trata de lesão corporal."
     },
     {
      "q": "A pena da injúria racial (art. 2º-A da Lei 7.716/1989) é de:",
@@ -978,7 +978,7 @@
       "reclusão de 2 a 5 anos e multa."
      ],
      "c": 3,
-     "e": "Art. 2º-A."
+     "e": "Injúria racial (art. 2º-A): reclusão de 2 a 5 anos e multa.\nPor que as outras erram:\n• “Reclusão de 1 a 3 anos” é a pena do art. 20 na forma simples.\n• “Detenção de 1 a 6 meses” é a pena da injúria comum do Código Penal.\n• “Multa isolada” não corresponde ao crime."
     },
     {
      "q": "O Estatuto da Igualdade Racial considera população negra:",
@@ -989,7 +989,7 @@
       "o conjunto de pessoas que se autodeclaram pretas e pardas."
      ],
      "c": 3,
-     "e": "Art. 1º, parágrafo único, IV."
+     "e": "População negra é o conjunto de pessoas que se autodeclaram pretas e pardas, conforme o quesito cor ou raça do IBGE (art. 1º, parágrafo único, IV).\nPor que as outras erram:\n• “Apenas pretos” e “apenas pardos” excluem uma das duas categorias.\n• “Todos os brasileiros” não é o conceito."
     },
     {
      "q": "A Lei 7.716/1989 define crimes resultantes de preconceito de:",
@@ -1000,7 +1000,7 @@
       "apenas raça e cor, excluídos os casos de discriminação por etnia ou religião."
      ],
      "c": 0,
-     "e": "Art. 1º."
+     "e": "A Lei 7.716/1989 define crimes resultantes de preconceito de raça, cor, etnia, religião ou procedência nacional (art. 1º).\nPor que as outras erram:\n• “Apenas religião”, “apenas gênero” e “apenas raça e cor” restringem o alcance da lei.\nAtenção ao “apenas”."
     }
    ],
    "q2": [
@@ -1013,7 +1013,7 @@
       "válida apenas para universidades privadas."
      ],
      "c": 1,
-     "e": "ADPF 186 (2012); em 2017, na ADC 41, o STF validou também as cotas em concursos públicos federais."
+     "e": "Na ADPF 186 (2012), o STF considerou constitucional a política de cotas raciais para ingresso em universidades públicas.\nPor que as outras erram:\n• “Inconstitucional” contraria a decisão.\n• “Só por renda” e “apenas universidades privadas” não são o que o STF decidiu.\nEm 2017, na ADC 41, o STF validou também as cotas em concursos públicos federais."
     },
     {
      "q": "Praticar, induzir ou incitar a discriminação ou preconceito (Lei 7.716/1989, art. 20) tem pena de:",
@@ -1024,7 +1024,7 @@
       "multa, aplicada de forma isolada pelo juiz."
      ],
      "c": 2,
-     "e": "Art. 20."
+     "e": "Praticar, induzir ou incitar a discriminação ou o preconceito (art. 20): reclusão de 1 a 3 anos e multa.\nPor que as outras erram:\n• “Detenção de 1 a 3 meses”, “reclusão de 6 a 10 anos” e “multa isolada” não são as penas desse artigo.\nSe cometido por meios de comunicação social, redes sociais ou internet, a pena sobe para 2 a 5 anos e multa."
     },
     {
      "q": "Recusar ou impedir o acesso a estabelecimento comercial, negando-se a servir, atender ou receber cliente ou comprador, por preconceito de raça ou cor, é punido (Lei 7.716, art. 5º) com:",
@@ -1035,7 +1035,7 @@
       "detenção de 1 a 3 meses."
      ],
      "c": 1,
-     "e": "Lei 7.716/1989, art. 5º."
+     "e": "Recusar ou impedir o acesso a estabelecimento comercial por preconceito (art. 5º): reclusão de 1 a 3 anos.\nPor que as outras erram:\n• “4 a 8 anos” é maior que a pena prevista.\n• “Multa apenas” e “detenção de 1 a 3 meses” são menores que a prevista.\nComparação: impedir acesso a cargo público (art. 3º) e negar emprego em empresa privada (art. 4º) têm reclusão de 2 a 5 anos."
     },
     {
      "q": "Para o Estatuto da Igualdade Racial, população negra é o conjunto de pessoas que se autodeclaram:",
@@ -1046,7 +1046,7 @@
       "brancas e pardas, conforme o IBGE."
      ],
      "c": 2,
-     "e": "Lei 12.288/2010, art. 1º, parágrafo único, IV."
+     "e": "A população negra é composta pelos que se autodeclaram pretos e pardos, conforme o IBGE.\nPor que as outras erram:\n• “Apenas pretas” e “apenas pardas” deixam uma categoria de fora.\n• “Brancas e pardas” inclui um grupo que não integra o conceito."
     },
     {
      "q": "Ações afirmativas são:",
@@ -1057,7 +1057,7 @@
       "programas e medidas especiais para a correção das desigualdades raciais."
      ],
      "c": 3,
-     "e": "Lei 12.288/2010, art. 1º, parágrafo único, VI."
+     "e": "Ações afirmativas são programas e medidas especiais adotados pelo Estado e pela iniciativa privada para corrigir as desigualdades raciais (art. 1º, parágrafo único, VI).\nPor que as outras erram:\n• Benefícios fiscais exclusivos, penas a autores de crimes e sanções administrativas a servidores não são o conceito legal."
     }
    ],
    "k": "dh-2"
@@ -1088,7 +1088,7 @@
       "apenas psicológica, realizada por psicólogo com base em testes de aptidão."
      ],
      "c": 0,
-     "e": "Art. 2º, §1º."
+     "e": "A avaliação da deficiência é biopsicossocial, feita por equipe multiprofissional e interdisciplinar (art. 2º, §1º).\nPor que as outras erram:\n• “Apenas médica”, “apenas psicológica” e “feita pelo juiz” reduzem a avaliação a uma só visão ou a um só agente.\nPalavra-chave: biopsicossocial, com equipe multiprofissional."
     },
     {
      "q": "Segundo o Estatuto, a deficiência:",
@@ -1099,7 +1099,7 @@
       "impede a guarda."
      ],
      "c": 0,
-     "e": "Art. 6º."
+     "e": "A deficiência não afeta a plena capacidade civil da pessoa (art. 6º).\nPor que as outras erram:\n• “Afeta a capacidade civil”, “impede o casamento” e “impede a guarda” contrariam o art. 6º, que garante casar, constituir união estável, exercer direitos sexuais e reprodutivos, a guarda, a tutela, a curatela e a adoção."
     },
     {
      "q": "Discriminar pessoa em razão de sua deficiência é crime punido com:",
@@ -1110,7 +1110,7 @@
       "reclusão de 1 a 3 anos e multa."
      ],
      "c": 3,
-     "e": "Art. 88."
+     "e": "Discriminar pessoa em razão de sua deficiência (art. 88): reclusão de 1 a 3 anos e multa.\nPor que as outras erram:\n• “10 anos”, “multa apenas” e “detenção de 15 dias a 3 meses” não correspondem ao art. 88.\nA lei fixa reclusão, e a pena é maior que a de simples multa."
     },
     {
      "q": "O percentual de vagas de estacionamento reservado a veículos que transportem pessoa com deficiência é de:",
@@ -1121,7 +1121,7 @@
       "5%."
      ],
      "c": 1,
-     "e": "Art. 47."
+     "e": "A reserva em estacionamentos de uso público é de 2% das vagas (art. 47).\nPor que as outras erram:\n• 5% é a reserva para idosos (Estatuto da Pessoa Idosa, art. 41).\n• 1% e 10% não são os percentuais dessa lei.\nMacete: PcD = 2%; idoso = 5%."
     },
     {
      "q": "A pessoa com deficiência tem direito a:",
@@ -1132,7 +1132,7 @@
       "atendimento apenas em hospitais e unidades de saúde da rede pública mais próxima."
      ],
      "c": 2,
-     "e": "Art. 9º, I."
+     "e": "A pessoa com deficiência tem direito a atendimento prioritário, sobretudo para proteção e socorro em quaisquer circunstâncias (art. 9º, I).\nPor que as outras erram:\n• “Nada além da população geral” nega o direito.\n• “Apenas em filas bancárias e comércio” e “apenas em hospitais” restringem demais, pois o direito vale em todas as instituições e serviços de atendimento ao público."
     }
    ],
    "q2": [
@@ -1145,7 +1145,7 @@
       "feita pelo juiz, após audiência de instrução e julgamento do processo."
      ],
      "c": 0,
-     "e": "Lei 13.146/2015, art. 2º, §1º."
+     "e": "A avaliação é biopsicossocial, por equipe multiprofissional e interdisciplinar (art. 2º, §1º).\nPor que as outras erram:\n• “Apenas médica”, “apenas social” e “feita pelo juiz” não são o modelo da lei."
     },
     {
      "q": "Em estacionamentos de uso público, devem ser reservadas para pessoas com deficiência:",
@@ -1156,7 +1156,7 @@
       "2% das vagas."
      ],
      "c": 3,
-     "e": "Art. 47."
+     "e": "São reservadas 2% das vagas em estacionamentos de uso público (art. 47).\nPor que as outras erram:\n• 5% é a reserva para idosos.\n• 1% e 10% não são os percentuais legais."
     },
     {
      "q": "A deficiência:",
@@ -1167,7 +1167,7 @@
       "retira a capacidade civil, sujeitando a pessoa à curatela plena e integral."
      ],
      "c": 2,
-     "e": "Art. 6º."
+     "e": "A deficiência não afeta a plena capacidade civil (art. 6º).\nPor que as outras erram:\n• “Impede a adoção” e “impede o casamento” contrariam o art. 6º.\n• “Retira a capacidade civil, com curatela plena” também: a curatela é medida extraordinária e afeta apenas os atos patrimoniais e negociais (art. 85)."
     },
     {
      "q": "Discriminar pessoa em razão de sua deficiência (art. 88) é punido com:",
@@ -1178,7 +1178,7 @@
       "detenção de 1 a 6 meses e multa."
      ],
      "c": 1,
-     "e": "Art. 88."
+     "e": "Discriminar em razão da deficiência (art. 88): reclusão de 1 a 3 anos e multa.\nPor que as outras erram:\n• “Multa” e “detenção de 1 a 6 meses” são penas menores.\n• “Reclusão de 2 a 5 anos” é a do abandono em hospitais ou abrigos (art. 90)."
     },
     {
      "q": "Apropriar-se de bens, proventos ou benefícios da pessoa com deficiência (art. 89) é punido com:",
@@ -1189,7 +1189,7 @@
       "detenção de 1 a 3 anos."
      ],
      "c": 2,
-     "e": "Art. 89."
+     "e": "Apropriar-se de bens, proventos ou benefícios da pessoa com deficiência (art. 89): reclusão de 1 a 4 anos e multa.\nPor que as outras erram:\n• “Reclusão de 2 a 6 anos” é maior que a pena do art. 89.\n• “Detenção de 6 meses a 1 ano” e “detenção de 1 a 3 anos” erram o tipo de pena: a lei fixa reclusão."
     }
    ],
    "k": "dh-3"
@@ -1218,7 +1218,7 @@
       "apenas as substâncias ilícitas listadas no Código Penal, em relação taxativa e nominal, vedada qualquer atualização por ato do Poder Executivo."
      ],
      "c": 1,
-     "e": "Art. 1º, parágrafo único."
+     "e": "Drogas são as substâncias ou produtos capazes de causar dependência, especificados em lei ou relacionados em listas atualizadas periodicamente pelo Poder Executivo da União (art. 1º, parágrafo único).\nPor que as outras erram:\n• “Somente de origem vegetal” restringe demais: a lei não limita a origem.\n• “Definidas por cada Município” desloca a competência: a lista é do Executivo da União.\n• “Relação taxativa, vedada a atualização” é o oposto: a lista é atualizada periodicamente."
     },
     {
      "q": "O plantio de vegetais dos quais possam ser extraídas drogas é permitido, entre outras hipóteses, para:",
@@ -1229,7 +1229,7 @@
       "uso estritamente ritualístico-religioso, conforme a lei."
      ],
      "c": 3,
-     "e": "Art. 2º, caput."
+     "e": "O plantio de vegetais de que se extraem drogas é permitido para uso estritamente ritualístico-religioso, conforme a lei (art. 2º), além de autorização legal ou regulamentar. A União também pode autorizar plantio para fins medicinais ou científicos.\nPor que as outras erram:\n• Finalidade comercial e uso recreativo não são hipóteses legais.\n• Plantar para consumo pessoal continua sendo crime sujeito às medidas do art. 28, §1º."
     },
     {
      "q": "A Semana Nacional de Políticas sobre Drogas é realizada na:",
@@ -1240,7 +1240,7 @@
       "última semana de dezembro."
      ],
      "c": 0,
-     "e": "Art. 19-A."
+     "e": "A Semana Nacional de Políticas sobre Drogas ocorre anualmente, na quarta semana de junho (art. 19-A).\nPor que as outras erram:\n• Janeiro, março e dezembro não são o período previsto.\nMacete: junho, quarta semana."
     },
     {
      "q": "O Plano Nacional de Políticas sobre Drogas tem vigência de:",
@@ -1251,7 +1251,7 @@
       "5 anos."
      ],
      "c": 3,
-     "e": "Art. 8º-D, §1º."
+     "e": "O Plano Nacional de Políticas sobre Drogas tem vigência de 5 anos (art. 8º-D, §1º).\nPor que as outras erram:\n• 1, 2 e 10 anos não são o prazo da lei."
     },
     {
      "q": "O Sisnad tem por finalidade articular, integrar e coordenar atividades de prevenção, atenção e reinserção social, e de:",
@@ -1262,7 +1262,7 @@
       "legalização do consumo de drogas"
      ],
      "c": 2,
-     "e": "Art. 3º."
+     "e": "O Sisnad articula, integra, organiza e coordena as atividades de prevenção, atenção e reinserção social e também de repressão da produção não autorizada e do tráfico ilícito (art. 3º).\nPor que as outras erram:\n• Fiscalização apenas de farmácias e tratamento exclusivo em hospitais militares não são as finalidades.\n• A lei não legaliza o consumo: as drogas continuam proibidas (art. 2º)."
     }
    ],
    "k": "leg-10"
@@ -1291,7 +1291,7 @@
       "6 meses, prazo máximo de internação para fins de reinserção social do dependente."
      ],
      "c": 0,
-     "e": "Art. 23-A, §5º, II."
+     "e": "A internação involuntária dura, no máximo, 90 dias, tempo necessário à desintoxicação (art. 23-A, §5º, II).\nPor que as outras erram:\n• 30 dias, 6 meses e 1 ano não são o limite legal."
     },
     {
      "q": "A internação involuntária deve ser comunicada ao Ministério Público, à Defensoria Pública e a outros órgãos de fiscalização no prazo de:",
@@ -1302,7 +1302,7 @@
       "48 horas."
      ],
      "c": 1,
-     "e": "Art. 23-A, §7º."
+     "e": "A internação involuntária deve ser comunicada em 72 horas ao Ministério Público, à Defensoria Pública e a outros órgãos de fiscalização (art. 23-A, §7º).\nPor que as outras erram:\n• 10 dias, 24 horas e 48 horas não são o prazo da lei.\nGuarde: 72 horas para comunicar; 90 dias de duração máxima."
     },
     {
      "q": "Não pode requerer a internação involuntária o servidor público da área de:",
@@ -1313,7 +1313,7 @@
       "saúde."
      ],
      "c": 1,
-     "e": "Art. 23-A, §3º, II."
+     "e": "Servidor da área de segurança pública não pode requerer a internação involuntária (art. 23-A, §3º, II).\nPor que as outras erram:\n• Servidores da saúde, da assistência social e de órgãos do Sisnad não ligados à segurança podem pedir, na absoluta falta de familiar ou responsável legal."
     },
     {
      "q": "É vedada a internação de dependentes em:",
@@ -1324,7 +1324,7 @@
       "redes de atenção à saúde."
      ],
      "c": 2,
-     "e": "Art. 23-A, §9º."
+     "e": "É vedada a internação em comunidades terapêuticas acolhedoras (art. 23-A, §9º).\nPor que as outras erram:\n• Unidades de saúde e hospitais gerais com equipes multidisciplinares, dentro da rede de atenção à saúde, são justamente os locais onde a internação ocorre, de forma excepcional.\nA comunidade terapêutica acolhe, mas não interna; a adesão é voluntária e formalizada por escrito."
     },
     {
      "q": "O Plano Individual de Atendimento (PIA) deve ser elaborado no prazo de:",
@@ -1335,7 +1335,7 @@
       "30 dias."
      ],
      "c": 3,
-     "e": "Art. 23-B, §6º."
+     "e": "O Plano Individual de Atendimento (PIA) é elaborado no prazo de 30 dias (art. 23-B, §6º).\nPor que as outras erram:\n• 72 horas é o prazo de comunicação da internação involuntária.\n• 90 dias é a duração máxima da internação involuntária.\n• 5 dias não é prazo dessa regra."
     }
    ],
    "k": "leg-11"
@@ -1364,7 +1364,7 @@
       "detenção de 6 meses a 1 ano, com possibilidade de suspensão condicional do processo."
      ],
      "c": 0,
-     "e": "Art. 28, I a III."
+     "e": "A pena do usuário (art. 28) é advertência, prestação de serviços à comunidade e medida educativa de comparecimento a programa ou curso.\nPor que as outras erram:\n• “Reclusão de 1 a 3 anos”, “multa e prisão simples” e “detenção de 6 meses a 1 ano” preveem prisão, que o art. 28 não prevê."
     },
     {
      "q": "As medidas de prestação de serviços e de comparecimento a programa educativo têm prazo máximo de:",
@@ -1375,7 +1375,7 @@
       "1 ano, e de 2 anos em caso de reincidência."
      ],
      "c": 0,
-     "e": "Art. 28, §§3º e 4º."
+     "e": "As medidas duram no máximo 5 meses e, em caso de reincidência, 10 meses (art. 28, §§3º e 4º).\nPor que as outras erram:\n• “2 anos”, “3 e 6 meses” e “1 ano e 2 anos” não são os prazos da lei.\nGuarde: 5 meses; reincidente, 10 meses."
     },
     {
      "q": "Os crimes do art. 28 prescrevem em:",
@@ -1386,7 +1386,7 @@
       "2 anos."
      ],
      "c": 3,
-     "e": "Art. 30."
+     "e": "Os crimes do art. 28 prescrevem em 2 anos (art. 30).\nPor que as outras erram:\n• 4, 8 e 12 anos são prazos do Código Penal para penas bem maiores."
     },
     {
      "q": "Para distinguir uso pessoal de tráfico, o juiz considera, entre outros fatores:",
@@ -1397,7 +1397,7 @@
       "apenas a quantidade apreendida, sendo irrelevantes o local e as circunstâncias da ação."
      ],
      "c": 2,
-     "e": "Art. 28, §2º."
+     "e": "O juiz considera a natureza e a quantidade da substância, o local e as condições da ação, as circunstâncias sociais e pessoais, a conduta e os antecedentes do agente (art. 28, §2º).\nPor que as outras erram:\n• Profissão, renda e escolaridade não estão no rol.\n• “Somente os antecedentes” e “apenas a quantidade” olham um fator só, quando a lei manda considerar o conjunto."
     },
     {
      "q": "As plantações ilícitas são destruídas pelo delegado de polícia, e as glebas podem ser expropriadas na forma do:",
@@ -1408,7 +1408,7 @@
       "art. 144 da Constituição Federal."
      ],
      "c": 1,
-     "e": "Art. 32, §4º."
+     "e": "As glebas com plantações ilícitas podem ser expropriadas na forma do art. 243 da Constituição Federal (art. 32, §4º).\nPor que as outras erram:\n• Art. 5º da CF trata de direitos e garantias individuais.\n• Art. 37 trata da Administração Pública.\n• Art. 144 trata da segurança pública."
     }
    ],
    "k": "leg-12"
@@ -1437,7 +1437,7 @@
       "detenção de 1 a 3 anos e 500 a 1.500 dias-multa."
      ],
      "c": 1,
-     "e": "Art. 33, caput."
+     "e": "Tráfico (art. 33, caput): reclusão de 5 a 15 anos e 500 a 1.500 dias-multa.\nPor que as outras erram:\n• “3 a 10 anos” é a faixa dos arts. 34 e 35.\n• “8 a 20 anos” é a do financiamento (art. 36).\n• “Detenção de 1 a 3 anos” é a do induzimento ao uso (art. 33, §2º)."
     },
     {
      "q": "Induzir, instigar ou auxiliar alguém ao uso indevido de droga é punido com:",
@@ -1448,7 +1448,7 @@
       "reclusão de 5 a 15 anos e multa de 500 a 1.500 dias-multa."
      ],
      "c": 0,
-     "e": "Art. 33, §2º."
+     "e": "Induzir, instigar ou auxiliar alguém ao uso indevido de droga (art. 33, §2º): detenção de 1 a 3 anos e 100 a 300 dias-multa.\nPor que as outras erram:\n• “Detenção de 6 meses a 1 ano” é a pena de oferecer droga, eventualmente e sem lucro, a pessoa de seu relacionamento, para consumirem juntos (§3º).\n• As alternativas com reclusão são penas do tráfico e de crimes correlatos mais graves."
     },
     {
      "q": "Financiar ou custear o tráfico (art. 36) é punido com reclusão de:",
@@ -1459,7 +1459,7 @@
       "8 a 20 anos e multa de 1.500 a 4.000 dias-multa."
      ],
      "c": 3,
-     "e": "Art. 36."
+     "e": "Financiar ou custear o tráfico (art. 36): reclusão de 8 a 20 anos e 1.500 a 4.000 dias-multa, a maior pena do capítulo.\nPor que as outras erram:\n• “3 a 10 anos” é a do art. 35 (associação).\n• “5 a 15 anos” é a do art. 33 (tráfico).\n• “2 a 6 anos” é a do art. 37 (informante)."
     },
     {
      "q": "Colaborar, como informante, com grupo destinado ao tráfico (art. 37) é punido com reclusão de:",
@@ -1470,7 +1470,7 @@
       "8 a 20 anos e multa de 1.500 a 4.000 dias-multa."
      ],
      "c": 2,
-     "e": "Art. 37."
+     "e": "Colaborar como informante com grupo destinado ao tráfico (art. 37): reclusão de 2 a 6 anos e 300 a 700 dias-multa.\nPor que as outras erram:\n• “1 a 3 anos” é a pena do induzimento ao uso (art. 33, §2º).\n• “3 a 10 anos” é a do art. 35.\n• “8 a 20 anos” é a do art. 36.\nSequência: 33 = 5–15; 34 e 35 = 3–10; 36 = 8–20; 37 = 2–6."
     },
     {
      "q": "As penas dos arts. 33 a 37 são dobradas, nos termos do art. 40-A, quando o crime é praticado por:",
@@ -1481,7 +1481,7 @@
       "pessoa reincidente, em qualquer espécie de crime e com condenação definitiva."
      ],
      "c": 0,
-     "e": "Art. 40-A, incluído pela Lei 15.358/2026."
+     "e": "As penas dos arts. 33 a 37 são dobradas quando o crime é praticado por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada (art. 40-A, Lei 15.358/2026).\nPor que as outras erram:\n• Concurso de agentes, função pública e reincidência não dobram a pena do art. 40-A.\n• Função pública é causa de aumento de 1/6 a 2/3 do art. 40, não de dobro."
     }
    ],
    "k": "leg-13"
@@ -1509,7 +1509,7 @@
       "1/2 a 3/4."
      ],
      "c": 2,
-     "e": "Art. 41."
+     "e": "A colaboração voluntária com a investigação (art. 41) reduz a pena de 1/3 a 2/3.\nPor que as outras erram:\n• “Metade”, “1/6 a 1/3” e “1/2 a 3/4” não são a fração da lei.\nA mesma faixa de 1/3 a 2/3 aparece no art. 46 (capacidade reduzida por dependência)."
     },
     {
      "q": "Segundo o art. 44, os crimes dos arts. 33, caput e §1º, e 34 a 37 são:",
@@ -1520,7 +1520,7 @@
       "inafiançáveis e insuscetíveis de sursis, graça, indulto, anistia e liberdade provisória."
      ],
      "c": 3,
-     "e": "Art. 44, caput."
+     "e": "Os crimes dos arts. 33, caput e §1º, e 34 a 37 são inafiançáveis e insuscetíveis de sursis, graça, indulto, anistia e liberdade provisória (art. 44).\nPor que as outras erram:\n• “Sujeitos a sursis”, “afiançáveis para primário” e “passíveis de anistia” contrariam o texto do art. 44.\nO STF afastou a vedação de liberdade provisória em julgados, mas a prova costuma cobrar a letra da lei."
     },
     {
      "q": "No tráfico, o livramento condicional só é possível após o cumprimento de:",
@@ -1531,7 +1531,7 @@
       "metade da pena"
      ],
      "c": 1,
-     "e": "Art. 44, parágrafo único."
+     "e": "O livramento condicional exige o cumprimento de 2/3 da pena e é vedado ao reincidente específico (art. 44, parágrafo único).\nPor que as outras erram:\n• 1/3, 1/4 e metade são frações do Código Penal para crimes comuns, menores do que a exigida no tráfico."
     },
     {
      "q": "É isento de pena o agente que, em razão da dependência, era ao tempo da ação:",
@@ -1542,7 +1542,7 @@
       "inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento."
      ],
      "c": 3,
-     "e": "Art. 45."
+     "e": "É isento de pena o agente que, por dependência, era ao tempo da ação inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se conforme esse entendimento (art. 45).\nPor que as outras erram:\n• “Parcialmente capaz” leva à redução de 1/3 a 2/3 (art. 46), não à isenção.\n• Menoridade é outra causa de inimputabilidade, sem ligação com o art. 45.\n• Usuário eventual, sem dependência, não se enquadra."
     },
     {
      "q": "Se o agente, por dependência, não possuía a plena capacidade de entendimento, a pena pode ser reduzida de:",
@@ -1553,7 +1553,7 @@
       "1/6 a 1/3."
      ],
      "c": 0,
-     "e": "Art. 46."
+     "e": "Se, por dependência, o agente não tinha a plena capacidade de entendimento, a pena pode ser reduzida de 1/3 a 2/3 (art. 46).\nPor que as outras erram:\n• “1/2” e “metade a 2/3” e “1/6 a 1/3” não são as frações da lei.\nMacete: incapacidade total isenta (art. 45); capacidade reduzida diminui a pena de 1/3 a 2/3 (art. 46)."
     }
    ],
    "k": "leg-14"
@@ -1583,7 +1583,7 @@
       "10 dias, se o indiciado estiver preso, e 30 dias, se solto."
      ],
      "c": 2,
-     "e": "Art. 51."
+     "e": "O inquérito é concluído em 30 dias se o indiciado estiver preso e em 90 dias se solto (art. 51), prazos duplicáveis pelo juiz, ouvido o Ministério Público.\nPor que as outras erram:\n• 15/60, 60/120 e 10/30 dias não são os prazos da Lei de Drogas.\nO inquérito comum do CPP é de 10 dias (preso) e 30 dias (solto); a Lei de Drogas é diferente."
     },
     {
      "q": "Após a denúncia, o acusado é notificado para oferecer defesa prévia no prazo de:",
@@ -1594,7 +1594,7 @@
       "15 dias."
      ],
      "c": 1,
-     "e": "Art. 55."
+     "e": "A defesa prévia é oferecida em 10 dias após a notificação, com até 5 testemunhas (art. 55).\nPor que as outras erram:\n• 30, 5 e 15 dias não são o prazo da lei.\nO Ministério Público também tem 10 dias para denunciar (art. 54)."
     },
     {
      "q": "A audiência de instrução e julgamento deve ocorrer em até:",
@@ -1605,7 +1605,7 @@
       "30 dias do recebimento da denúncia, ou 90 dias se for necessária avaliação de dependência."
      ],
      "c": 3,
-     "e": "Art. 56, §2º."
+     "e": "A audiência de instrução e julgamento ocorre em até 30 dias do recebimento da denúncia, ou em 90 dias se for necessária avaliação de dependência (art. 56, §2º).\nPor que as outras erram:\n• 10 dias improrrogáveis, 60 dias em qualquer caso e 15/45 dias não são os prazos legais."
     },
     {
      "q": "Para a lavratura do auto de prisão em flagrante e a materialidade do delito, é suficiente:",
@@ -1616,7 +1616,7 @@
       "o depoimento do réu"
      ],
      "c": 1,
-     "e": "Art. 50, §1º."
+     "e": "Para o auto de prisão em flagrante e a materialidade do delito, basta o laudo de constatação da natureza e quantidade da droga (art. 50, §1º).\nPor que as outras erram:\n• O laudo definitivo, assinado por perito oficial, é exigido depois, para a condenação, não para a lavratura do flagrante.\n• Confissão do usuário e depoimento do réu não substituem a prova da materialidade."
     },
     {
      "q": "Ao autuado por uso pessoal (art. 28), a autoridade deve:",
@@ -1627,7 +1627,7 @@
       "encaminhá-lo à prisão preventiva, por determinação do delegado."
      ],
      "c": 0,
-     "e": "Art. 48, §2º."
+     "e": "Para o usuário (art. 28) lavra-se termo circunstanciado, sem impor prisão em flagrante (art. 48, §2º).\nPor que as outras erram:\n• Auto de prisão em flagrante, prisão preventiva e manter o autor preso na delegacia contrariam o art. 48, §2º.\nO caso segue para o Juizado Especial Criminal."
     }
    ],
    "k": "leg-15"
@@ -1656,7 +1656,7 @@
       "65 anos."
      ],
      "c": 2,
-     "e": "Art. 1º."
+     "e": "O Estatuto regula os direitos das pessoas com idade igual ou superior a 60 anos (art. 1º).\nPor que as outras erram:\n• 65 anos é a idade da gratuidade no transporte coletivo urbano (art. 39).\n• 70 e 75 anos não são marcos do Estatuto."
     },
     {
      "q": "Entre as pessoas idosas, tem prioridade especial aquela com idade superior a:",
@@ -1667,7 +1667,7 @@
       "70 anos."
      ],
      "c": 0,
-     "e": "Art. 3º, §2º."
+     "e": "Entre os idosos, tem prioridade especial quem tem mais de 80 anos (art. 3º, §2º).\nPor que as outras erram:\n• 70, 75 e 90 anos não são o marco legal.\nGuarde: 60 = idoso; 65 = transporte gratuito; 80 = prioridade especial."
     },
     {
      "q": "A obrigação alimentar em favor da pessoa idosa é:",
@@ -1678,7 +1678,7 @@
       "exclusiva do Estado, que deve custear a manutenção do idoso em qualquer caso."
      ],
      "c": 2,
-     "e": "Art. 12."
+     "e": "A obrigação alimentar em favor do idoso é solidária, e ele pode escolher entre os prestadores (art. 12).\nPor que as outras erram:\n• “Subsidiária e exclusiva dos filhos”, “limitada ao cônjuge” e “exclusiva do Estado” restringem a quem pode ser cobrado.\nO Poder Público só provê o sustento, na assistência social, se o idoso e seus familiares não puderem (art. 14)."
     },
     {
      "q": "O acordo de alimentos referendado pelo Ministério Público tem força de:",
@@ -1689,7 +1689,7 @@
       "título executivo judicial."
      ],
      "c": 1,
-     "e": "Art. 13."
+     "e": "O acordo de alimentos referendado pelo Ministério Público tem força de título executivo extrajudicial (art. 13).\nPor que as outras erram:\n• Título executivo judicial e sentença transitada em julgado dependem de decisão do juiz.\n• “Mera recomendação” nega a eficácia que a lei dá ao acordo."
     },
     {
      "q": "O envelhecimento é, segundo o Estatuto:",
@@ -1700,7 +1700,7 @@
       "direito personalíssimo, sendo sua proteção um direito social."
      ],
      "c": 3,
-     "e": "Art. 8º."
+     "e": "O envelhecimento é direito personalíssimo, e sua proteção é um direito social (art. 8º).\nPor que as outras erram:\n• “Faculdade do Estado”, “dever apenas da família” e “direito exclusivo dos aposentados” restringem ou invertem a garantia do art. 8º."
     }
    ],
    "k": "leg-16"
@@ -1729,7 +1729,7 @@
       "30%."
      ],
      "c": 0,
-     "e": "Art. 23."
+     "e": "O desconto mínimo em ingressos para eventos artísticos, culturais, esportivos e de lazer é de 50% (art. 23).\nPor que as outras erram:\n• 20%, 30% e 100% não são o percentual da lei.\nO Estatuto também garante acesso preferencial aos locais."
     },
     {
      "q": "O primeiro critério de desempate em concurso público, segundo o Estatuto, é:",
@@ -1740,7 +1740,7 @@
       "o sorteio, realizado em sessão pública, com a presença dos candidatos."
      ],
      "c": 2,
-     "e": "Art. 27, parágrafo único."
+     "e": "O primeiro critério de desempate em concurso público é a idade, com preferência para a pessoa de idade mais elevada (art. 27, parágrafo único).\nPor que as outras erram:\n• Tempo de serviço, nota em redação e sorteio não são o critério fixado pelo Estatuto."
     },
     {
      "q": "Na admissão a qualquer trabalho ou emprego, é vedada a fixação de limite máximo de idade, ressalvados os casos em que:",
@@ -1751,7 +1751,7 @@
       "o empregador preferir."
      ],
      "c": 1,
-     "e": "Art. 27."
+     "e": "É vedada a fixação de limite máximo de idade na admissão, ressalvados os casos em que a natureza do cargo o exigir (art. 27).\nPor que as outras erram:\n• Salário elevado, idade acima de 70 anos e preferência do empregador não justificam o limite.\nA exceção é objetiva: a natureza do cargo."
     },
     {
      "q": "Os casos de suspeita ou confirmação de violência contra a pessoa idosa serão objeto de:",
@@ -1762,7 +1762,7 @@
       "notificação compulsória pelos serviços de saúde públicos e privados."
      ],
      "c": 3,
-     "e": "Art. 19."
+     "e": "Suspeita ou confirmação de violência contra o idoso é de notificação compulsória pelos serviços de saúde públicos e privados (art. 19).\nPor que as outras erram:\n• “Facultativa”, “apenas à família” e “sigilo médico absoluto” afastam o dever de notificar.\nA comunicação vai também à autoridade policial, ao Ministério Público e aos conselhos."
     },
     {
      "q": "À pessoa idosa internada ou em observação é assegurado:",
@@ -1773,7 +1773,7 @@
       "apenas visitas semanais, em horário definido pela administração do hospital."
      ],
      "c": 2,
-     "e": "Art. 16."
+     "e": "O idoso internado ou em observação tem direito a acompanhante em tempo integral, segundo o critério médico (art. 16).\nPor que as outras erram:\n• Acompanhante só em fins de semana, por 2 horas ou apenas visitas semanais restringem o direito que a lei garante."
     }
    ],
    "k": "leg-17"
@@ -1781,7 +1781,7 @@
   {
    "t": "Pessoa Idosa: previdência, assistência, habitação e transporte (arts. 29 a 42)",
    "r": [
-    "Art. 29: os benefícios de aposentadoria e pensão do RGPS serão reajustados na mesma data de reajuste dos benefícios do RGPS, com base em percentual definido em regulamento. Art. 30: a perda da condição de segurado não será considerada para a concessão da aposentadoria por idade, desde que a pessoa conte com, no mínimo, o tempo de contribuição correspondente ao exigido para efeito de carência.",
+    "Art. 29: os benefícios de aposentadoria e pensão do RGPS serão reajustados na mesma data do reajuste do salário mínimo, com base em percentual definido em regulamento. Art. 30: a perda da condição de segurado não será considerada para a concessão da aposentadoria por idade, desde que a pessoa conte com, no mínimo, o tempo de contribuição correspondente ao exigido para efeito de carência.",
     "Assistência social (arts. 33 e 34): a assistência social à pessoa idosa será prestada de forma articulada, a quem dela necessitar. Às pessoas idosas a partir de 65 anos que não tenham meios de prover a própria subsistência ou de tê-la provida por sua família, é assegurado o benefício mensal de 1 salário mínimo (BPC), nos termos da LOAS. O benefício já concedido a qualquer membro da família não será computado no cálculo da renda familiar per capita.",
     "Habitação (arts. 37 e 38): a pessoa idosa tem direito a moradia digna, no seio da família natural ou substituta, ou desacompanhada, ou em instituição pública ou privada. Nos programas habitacionais, públicos ou subsidiados com recursos públicos, será observada a reserva de 3% das unidades residenciais para atendimento às pessoas idosas, além da eliminação de barreiras arquitetônicas e critérios de financiamento compatíveis com aposentadoria e pensão.",
     "Transporte coletivo (art. 39): é assegurada a gratuidade dos transportes coletivos públicos urbanos e semiurbanos aos maiores de 65 anos, bastando documento pessoal que comprove a idade. Serão reservados 10% dos assentos para as pessoas idosas, devidamente identificados. Entre 60 e 65 anos, a legislação local dispõe sobre as condições da gratuidade.",
@@ -1802,7 +1802,7 @@
       "75 anos."
      ],
      "c": 0,
-     "e": "Art. 39."
+     "e": "A gratuidade nos transportes coletivos urbanos e semiurbanos vale para maiores de 65 anos (art. 39).\nPor que as outras erram:\n• 60 anos é a idade do Estatuto; entre 60 e 65, a lei local decide as condições da gratuidade.\n• 70 e 75 anos não são marcos da lei."
     },
     {
      "q": "Nos programas habitacionais públicos ou subsidiados, a reserva de unidades para pessoas idosas é de:",
@@ -1813,7 +1813,7 @@
       "3%."
      ],
      "c": 3,
-     "e": "Art. 38, I."
+     "e": "Nos programas habitacionais públicos ou subsidiados, 3% das unidades são reservadas aos idosos (art. 38, I).\nPor que as outras erram:\n• 5% é a reserva de vagas de estacionamento.\n• 10% é a de assentos no transporte coletivo.\n• 15% não é percentual da lei."
     },
     {
      "q": "Nos veículos de transporte coletivo, são reservados às pessoas idosas:",
@@ -1824,7 +1824,7 @@
       "20% dos assentos."
      ],
      "c": 1,
-     "e": "Art. 39, §2º."
+     "e": "São reservados 10% dos assentos aos idosos, devidamente identificados (art. 39, §2º).\nPor que as outras erram:\n• “Metade” e 20% superam a reserva legal.\n• 5% é a reserva de vagas nos estacionamentos."
     },
     {
      "q": "No transporte interestadual, a reserva de vagas gratuitas por veículo para pessoas idosas de baixa renda é de:",
@@ -1835,7 +1835,7 @@
       "4 vagas."
      ],
      "c": 2,
-     "e": "Art. 40, I."
+     "e": "No transporte interestadual, são reservadas 2 vagas gratuitas por veículo para idosos com renda de até 2 salários mínimos (art. 40, I).\nPor que as outras erram:\n• “10% dos assentos”, “1 vaga” e “4 vagas” não são o critério da lei.\nPara as vagas além das gratuitas, o desconto é de, no mínimo, 50% no valor da passagem."
     },
     {
      "q": "Nos estacionamentos públicos e privados, é reservado às pessoas idosas o percentual mínimo de:",
@@ -1846,7 +1846,7 @@
       "2% das vagas."
      ],
      "c": 0,
-     "e": "Art. 41."
+     "e": "A reserva nos estacionamentos públicos e privados é de, no mínimo, 5% das vagas (art. 41).\nPor que as outras erram:\n• 10% é a de assentos no transporte coletivo.\n• 2% é a reserva para pessoas com deficiência.\n• 20% não é percentual dessa lei."
     }
    ],
    "k": "leg-18"
@@ -1874,7 +1874,7 @@
       "30% do benefício previdenciário ou assistencial que a pessoa idosa receba."
      ],
      "c": 1,
-     "e": "Art. 35, §2º."
+     "e": "A participação no custeio da entidade de longa permanência pode chegar a 70% de qualquer benefício previdenciário ou assistencial recebido (art. 35, §2º).\nPor que as outras erram:\n• 30%, 50% do salário mínimo e 100% não são o limite legal.\nO limite protege o idoso: a entidade não pode ficar com todo o benefício."
     },
     {
      "q": "As medidas de proteção do art. 45 podem ser determinadas pelo:",
@@ -1885,7 +1885,7 @@
       "Ministério Público ou pelo Poder Judiciário, a requerimento daquele."
      ],
      "c": 3,
-     "e": "Art. 45."
+     "e": "As medidas do art. 45 são determinadas pelo Ministério Público ou pelo Poder Judiciário, a requerimento daquele.\nPor que as outras erram:\n• Conselho Tutelar, delegado de polícia e Corpo de Bombeiros não têm essa atribuição no Estatuto.\nO Conselho Tutelar cuida de crianças e adolescentes, não de idosos."
     },
     {
      "q": "Entre as medidas de proteção do art. 45 está:",
@@ -1896,7 +1896,7 @@
       "a interdição do idoso, com nomeação de curador para os atos da vida civil."
      ],
      "c": 2,
-     "e": "Art. 45, V e VI."
+     "e": "Entre as medidas do art. 45 estão o abrigo em entidade e o abrigo temporário (incisos V e VI).\nPor que as outras erram:\n• Prisão ou confisco de bens da família não são medidas de proteção do Estatuto.\n• A interdição com curador não consta do rol do art. 45.\nO rol inclui ainda encaminhamento à família mediante termo de responsabilidade, orientação e acompanhamento, e requisição de tratamento de saúde."
     },
     {
      "q": "A fiscalização das entidades de atendimento cabe ao Conselho da Pessoa Idosa, ao Ministério Público e:",
@@ -1907,7 +1907,7 @@
       "às guardas municipais."
      ],
      "c": 0,
-     "e": "Art. 52."
+     "e": "As entidades de atendimento são fiscalizadas pelo Conselho da Pessoa Idosa, pelo Ministério Público e pela Vigilância Sanitária (art. 52).\nPor que as outras erram:\n• Receita Federal, Corpo de Bombeiros isolado e guardas municipais não integram esse rol."
     },
     {
      "q": "A prestação de serviço entre a entidade de longa permanência e a pessoa idosa deve ser formalizada por:",
@@ -1918,7 +1918,7 @@
       "contrato escrito."
      ],
      "c": 3,
-     "e": "Art. 50, I."
+     "e": "A prestação de serviços entre a entidade de longa permanência e o idoso é formalizada por contrato escrito (art. 50, I), que especifica o tipo de atendimento, as obrigações da entidade e o preço.\nPor que as outras erram:\n• Acordo verbal, portaria da entidade e decisão do Conselho Tutelar não são a forma da lei."
     }
    ],
    "k": "leg-19"
@@ -1929,14 +1929,14 @@
     "Art. 71: é assegurada prioridade na tramitação dos processos e procedimentos e na execução dos atos e diligências judiciais em que figure como parte ou interveniente pessoa com idade igual ou superior a 60 anos, em qualquer instância. A prioridade se estende ao cônjuge ou companheiro supérstite. Aos maiores de 80 anos, prioridade especial (§5º). Art. 75: nos processos em que não for parte, o Ministério Público atuará obrigatoriamente, sob pena de nulidade.",
     "Crimes: art. 94: aos crimes do Estatuto aplicam-se, no que couber, o CP e o CPP; a Lei 9.099/1995 não se aplica aos crimes previstos no Estatuto nem aos crimes praticados com violência contra a pessoa idosa, qualquer que seja a pena (redação da Lei 15.163/2025). Art. 95: os crimes são de ação penal pública incondicionada, não se aplicando os arts. 181 e 182 do Código Penal (escusas absolutórias).",
     "Art. 96: discriminar a pessoa idosa, impedindo ou dificultando seu acesso a operações bancárias, meios de transporte, direito de contratar ou outro meio necessário ao exercício da cidadania, por motivo de idade: reclusão de 6 meses a 1 ano e multa. Quem desdenhar, humilhar, menosprezar ou discriminar pessoa idosa, por qualquer motivo, incorre na mesma pena (§1º). Aumento de 1/3 se a vítima estiver sob os cuidados ou responsabilidade do agente (§2º). Art. 97: deixar de prestar assistência, quando possível sem risco pessoal, em situação de iminente perigo, ou recusar, retardar ou dificultar assistência à saúde: detenção de 6 meses a 1 ano e multa; aumentada de metade se resultar lesão grave e triplicada se resultar morte.",
-    "Art. 98: abandonar a pessoa idosa em hospitais, casas de saúde, entidades de longa permanência ou congêneres, ou não prover suas necessidades básicas, quando obrigado por lei ou mandado: detenção de 6 meses a 3 anos e multa. Art. 99: expor a perigo a integridade e a saúde da pessoa idosa, submetendo-a a condições desumanas ou degradantes, privando-a de alimentos e cuidados indispensáveis ou sujeitando-a a trabalho excessivo: detenção de 2 meses a 1 ano e multa; lesão grave: reclusão de 1 a 4 anos; morte: reclusão de 4 a 12 anos.",
+    "Art. 98: abandonar a pessoa idosa em hospitais, casas de saúde, entidades de longa permanência ou congêneres, ou não prover suas necessidades básicas, quando obrigado por lei ou mandado: detenção de 6 meses a 3 anos e multa. Art. 99: expor a perigo a integridade e a saúde da pessoa idosa, submetendo-a a condições desumanas ou degradantes, privando-a de alimentos e cuidados indispensáveis ou sujeitando-a a trabalho excessivo: reclusão de 2 a 5 anos e multa; lesão grave: reclusão de 3 a 7 anos; morte: reclusão de 8 a 14 anos (redação da Lei 15.163/2025).",
     "Art. 102: apropriar-se de ou desviar bens, proventos, pensão ou rendimento da pessoa idosa, dando-lhes aplicação diversa da finalidade: reclusão de 1 a 4 anos e multa. Art. 104: reter o cartão magnético de conta bancária relativa a benefícios, proventos ou pensão da pessoa idosa, bem como qualquer outro documento, com objetivo de assegurar recebimento ou ressarcimento de dívida: detenção de 6 meses a 2 anos e multa. Art. 105: exibir ou veicular informações ou imagens depreciativas ou injuriosas à pessoa idosa: detenção de 1 a 3 anos e multa.",
     "Art. 106: induzir pessoa idosa sem discernimento de seus atos a outorgar procuração para administração de bens ou deles dispor livremente: reclusão de 2 a 4 anos. Art. 107: coagir, de qualquer modo, a pessoa idosa a doar, contratar, testar ou outorgar procuração: reclusão de 2 a 5 anos. Art. 108: lavrar ato notarial que envolva pessoa idosa sem discernimento de seus atos, sem a devida representação legal: reclusão de 2 a 4 anos."
    ],
    "p": [
     "Crimes do Estatuto: ação penal pública incondicionada; não valem as escusas absolutórias dos arts. 181 e 182 do CP.",
     "Abandono (art. 98): detenção de 6 meses a 3 anos; apropriação de bens (art. 102): reclusão de 1 a 4 anos; coagir a doar/contratar/testar (art. 107): reclusão de 2 a 5 anos.",
-    "Procedimento da Lei 9.099 para crimes com pena máxima de até 4 anos."
+    "A Lei 9.099/1995 não se aplica aos crimes do Estatuto nem aos praticados com violência contra a pessoa idosa, qualquer que seja a pena (Lei 15.163/2025). O limite antigo de 4 anos não vale mais."
    ],
    "q": [
     {
@@ -1948,7 +1948,7 @@
       "privada."
      ],
      "c": 1,
-     "e": "Art. 95."
+     "e": "Os crimes do Estatuto são de ação penal pública incondicionada (art. 95), e as escusas absolutórias dos arts. 181 e 182 do Código Penal não se aplicam.\nPor que as outras erram:\n• “Privada”, “privada subsidiária apenas” e “condicionada à representação” exigem iniciativa da vítima, que a lei dispensa."
     },
     {
      "q": "Abandonar a pessoa idosa em hospital ou entidade de longa permanência (art. 98) é punido com:",
@@ -1959,7 +1959,7 @@
       "detenção de 6 meses a 3 anos e multa."
      ],
      "c": 3,
-     "e": "Art. 98."
+     "e": "Abandonar o idoso em hospital, casa de saúde ou entidade de longa permanência (art. 98): detenção de 6 meses a 3 anos e multa.\nPor que as outras erram:\n• “Reclusão de 2 a 5 anos” é a pena da coação para doar, contratar ou testar (art. 107).\n• “Reclusão de 1 a 4 anos” é a da apropriação de bens (art. 102).\n• “Detenção de 2 meses a 1 ano” é a pena anterior do art. 99."
     },
     {
      "q": "Apropriar-se de bens, proventos ou pensão da pessoa idosa (art. 102) é punido com:",
@@ -1970,7 +1970,7 @@
       "detenção de 6 meses a 1 ano."
      ],
      "c": 2,
-     "e": "Art. 102."
+     "e": "Apropriar-se de bens, proventos ou pensão do idoso (art. 102): reclusão de 1 a 4 anos e multa.\nPor que as outras erram:\n• “Reclusão de 2 a 5 anos” é a do art. 107.\n• “Detenção de 1 a 3 anos” é a da divulgação de imagens depreciativas (art. 105).\n• “Detenção de 6 meses a 1 ano” é a da omissão de assistência (art. 97)."
     },
     {
      "q": "Coagir a pessoa idosa a doar, contratar, testar ou outorgar procuração (art. 107) é punido com:",
@@ -1981,7 +1981,7 @@
       "detenção de 1 a 3 anos."
      ],
      "c": 1,
-     "e": "Art. 107."
+     "e": "Coagir o idoso a doar, contratar, testar ou outorgar procuração (art. 107): reclusão de 2 a 5 anos.\nPor que as outras erram:\n• “Reclusão de 1 a 4 anos” é a pena do art. 102.\n• “Detenção de 6 meses a 2 anos” é a da retenção de cartão ou documento (art. 104).\n• “Detenção de 1 a 3 anos” é a do art. 105.\nO art. 106, que trata de induzir o idoso sem discernimento a outorgar procuração, tem reclusão de 2 a 4 anos."
     },
     {
      "q": "Segundo o art. 94 do Estatuto da Pessoa Idosa, a Lei 9.099/1995 (Juizados Especiais):",
@@ -1992,7 +1992,7 @@
       "aplica-se aos crimes do Estatuto cuja pena máxima não ultrapasse 4 anos, inclusive aos praticados com violência."
      ],
      "c": 0,
-     "e": "Art. 94, parágrafo único, com a redação da Lei 15.163/2025 (antes, o limite era de 4 anos)."
+     "e": "A Lei 9.099/1995 não se aplica aos crimes do Estatuto nem aos praticados com violência contra o idoso, qualquer que seja a pena (art. 94, redação da Lei 15.163/2025).\nPor que as outras erram:\n• “Aplica-se a todos os crimes de menor potencial ofensivo” e “aplica-se até 4 anos” descrevem a regra anterior.\n• “Apenas a transação penal” cria uma divisão que a lei não faz: os institutos da Lei 9.099 ficam todos afastados."
     }
    ],
    "k": "leg-20"
@@ -2003,12 +2003,12 @@
     "Art. 1º: a Lei cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher, nos termos do art. 226, §8º, da Constituição, da Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher (CEDAW) e da Convenção Interamericana para Prevenir, Punir e Erradicar a Violência contra a Mulher (Belém do Pará); dispõe sobre a criação dos Juizados de Violência Doméstica e Familiar contra a Mulher e estabelece medidas de assistência e proteção.",
     "Art. 2º: toda mulher, independentemente de classe, raça, etnia, orientação sexual, renda, cultura, nível educacional, idade e religião, goza dos direitos fundamentais inerentes à pessoa humana. Art. 6º: a violência doméstica e familiar contra a mulher constitui uma das formas de violação dos direitos humanos.",
     "Art. 5º: configura violência doméstica e familiar contra a mulher qualquer ação ou omissão baseada no gênero que lhe cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial: I) no âmbito da unidade doméstica, espaço de convívio permanente de pessoas, com ou sem vínculo familiar, inclusive as esporadicamente agregadas; II) no âmbito da família, comunidade formada por indivíduos que são ou se consideram aparentados, unidos por laços naturais, por afinidade ou por vontade expressa; III) em qualquer relação íntima de afeto, na qual o agressor conviva ou tenha convivido com a ofendida, independentemente de coabitação. Parágrafo único: as relações pessoais independem de orientação sexual.",
-    "Art. 7º, formas de violência: I) física, qualquer conduta que ofenda sua integridade ou saúde corporal; II) psicológica, qualquer conduta que cause dano emocional e diminuição da autoestima, ou prejudique e perturbe o pleno desenvolvimento, ou vise degradar ou controlar suas ações, comportamentos, crenças e decisões, mediante ameaça, constrangimento, humilhação, manipulação, isolamento, vigilância constante, perseguição contumaz, insulto, chantagem, violação de sua intimidade, ridicularização, exploração e limitação do direito de ir e vir; III) sexual; IV) patrimonial, retenção, subtração, destruição parcial ou total de objetos, instrumentos de trabalho, documentos pessoais, bens, valores e direitos ou recursos econômicos; V) moral, qualquer conduta que configure calúnia, difamação ou injúria."
+    "Art. 7º, formas de violência: I) física, qualquer conduta que ofenda sua integridade ou saúde corporal; II) psicológica, qualquer conduta que cause dano emocional e diminuição da autoestima, ou prejudique e perturbe o pleno desenvolvimento, ou vise degradar ou controlar suas ações, comportamentos, crenças e decisões, mediante ameaça, constrangimento, humilhação, manipulação, isolamento, vigilância constante, perseguição contumaz, insulto, chantagem, violação de sua intimidade, ridicularização, exploração e limitação do direito de ir e vir; III) sexual; IV) patrimonial, retenção, subtração, destruição parcial ou total de objetos, instrumentos de trabalho, documentos pessoais, bens, valores e direitos ou recursos econômicos; V) moral, qualquer conduta que configure calúnia, difamação ou injúria; VI) vicária (Lei 15.384/2026), violência contra descendente, ascendente, dependente, enteado, parente, pessoa sob guarda da mulher ou da sua rede de apoio, para atingi-la."
    ],
    "p": [
     "Sujeito passivo: a mulher; a violência deve ser baseada no gênero e ocorrer na unidade doméstica, na família ou em relação íntima de afeto.",
     "Coabitação não é exigida na relação íntima de afeto, e a lei independe de orientação sexual.",
-    "As cinco formas: física, psicológica, sexual, patrimonial e moral."
+    "São seis formas: física, psicológica, sexual, patrimonial, moral e vicária (incluída pela Lei 15.384/2026)."
    ],
    "q": [
     {
@@ -2020,7 +2020,7 @@
       "Convenção de Genebra."
      ],
      "c": 0,
-     "e": "Art. 1º."
+     "e": "A Lei Maria da Penha foi editada nos termos do art. 226, §8º, da Constituição, da CEDAW e da Convenção de Belém do Pará (art. 1º).\nPor que as outras erram:\n• Viena trata do direito dos tratados e Genebra, do direito humanitário.\n• Palermo trata de crime organizado transnacional.\nMacete: Belém do Pará = violência contra a mulher."
     },
     {
      "q": "Segundo o art. 5º, a violência doméstica e familiar contra a mulher é a ação ou omissão baseada:",
@@ -2031,7 +2031,7 @@
       "na raça."
      ],
      "c": 2,
-     "e": "Art. 5º, caput."
+     "e": "A violência doméstica e familiar é a ação ou omissão baseada no gênero (art. 5º, caput).\nPor que as outras erram:\n• Renda, idade e raça não definem o conceito: a lei protege toda mulher, independentemente de classe, raça, etnia, renda ou idade (art. 2º)."
     },
     {
      "q": "Para a incidência da lei em relação íntima de afeto:",
@@ -2042,7 +2042,7 @@
       "não se exige coabitação entre agressor e ofendida."
      ],
      "c": 3,
-     "e": "Art. 5º, III."
+     "e": "Na relação íntima de afeto, a lei não exige coabitação entre agressor e ofendida (art. 5º, III): basta que o agressor conviva ou tenha convivido com a ofendida.\nPor que as outras erram:\n• Coabitação por 2 anos, união estável registrada e casamento civil acrescentam exigências que a lei não faz."
     },
     {
      "q": "Retenção ou destruição de documentos pessoais da mulher configura violência:",
@@ -2053,7 +2053,7 @@
       "moral."
      ],
      "c": 1,
-     "e": "Art. 7º, IV."
+     "e": "Reter ou destruir documentos pessoais da mulher é violência patrimonial (art. 7º, IV).\nPor que as outras erram:\n• Psicológica envolve dano emocional e controle.\n• Sexual envolve a liberdade sexual.\n• Moral envolve calúnia, difamação e injúria.\nPalavra-chave: bens, documentos, valores, recursos econômicos."
     },
     {
      "q": "Calúnia, difamação ou injúria contra a mulher no âmbito doméstico configuram violência:",
@@ -2064,7 +2064,7 @@
       "psicológica."
      ],
      "c": 1,
-     "e": "Art. 7º, V."
+     "e": "Calúnia, difamação e injúria configuram violência moral (art. 7º, V).\nPor que as outras erram:\n• Patrimonial atinge bens e documentos.\n• Física atinge a integridade corporal.\n• Psicológica atinge o emocional, mediante ameaça, humilhação ou controle."
     }
    ],
    "k": "leg-21"
@@ -2074,9 +2074,9 @@
    "r": [
     "Art. 8º: a política pública que visa coibir a violência doméstica e familiar contra a mulher far-se-á por meio de um conjunto articulado de ações da União, dos Estados, do DF e dos Municípios e de ações não governamentais, com integração do Judiciário, do Ministério Público, da Defensoria e das áreas de segurança, assistência social, saúde, educação, trabalho e habitação. Art. 9º: a assistência será prestada em caráter prioritário, de forma articulada, conforme os princípios da LOAS, do SUS e do SUSP.",
     "Art. 9º, §2º: o juiz assegurará à mulher, para preservar sua integridade física e psicológica, acesso prioritário à remoção quando servidora pública e manutenção do vínculo trabalhista, quando necessário o afastamento do local de trabalho, por até 6 meses. Art. 10: na iminência ou prática de violência doméstica, a autoridade policial que tomar conhecimento adotará, de imediato, as providências legais cabíveis.",
-    "Art. 11: no atendimento, a autoridade policial deverá, entre outras providências: garantir proteção policial, comunicando de imediato ao Ministério Público e ao Judiciário; encaminhar a ofendida ao hospital ou posto de saúde e ao IML; fornecer transporte para a ofendida e seus dependentes para abrigo ou local seguro, quando houver risco de vida; acompanhá-la para retirada de seus pertences do local da ocorrência ou do domicílio familiar; informá-la dos direitos conferidos pela Lei e dos serviços disponíveis.",
+    "Art. 11: no atendimento, a autoridade policial deverá, entre outras providências: garantir proteção policial, comunicando de imediato ao Ministério Público e ao Judiciário; encaminhar a ofendida ao hospital ou posto de saúde e ao IML; fornecer transporte para a ofendida e seus dependentes para abrigo ou local seguro, quando houver risco de vida; acompanhá-la para retirada de seus pertences do local da ocorrência ou do domicílio familiar; informá-la dos direitos conferidos pela Lei e dos serviços disponíveis. Lei 15.455/2026: havendo indícios de trabalho doméstico análogo à escravidão ou outra violência contra a trabalhadora doméstica, a autoridade policial comunica o Ministério do Trabalho e Emprego e o Ministério Público do Trabalho em até 48 horas (art. 11, parágrafo único).",
     "Art. 12: feito o registro da ocorrência, a autoridade policial deve adotar, de imediato, entre outros procedimentos: ouvir a ofendida, lavrar o boletim de ocorrência e tomar a representação a termo; colher provas; remeter, no prazo de 48 horas, expediente ao juiz com o pedido da ofendida para a concessão de medidas protetivas de urgência; determinar exame de corpo de delito e outros exames periciais; ouvir o agressor e as testemunhas; ordenar a identificação do agressor e juntar sua folha de antecedentes, informando se possui registro de porte ou posse de arma de fogo; remeter os autos do inquérito ao juiz e ao Ministério Público no prazo legal.",
-    "Art. 10-A: é direito da mulher em situação de violência doméstica o atendimento policial e pericial especializado, ininterrupto e prestado por servidores, preferencialmente do sexo feminino, previamente capacitados. A inquirição deve salvaguardar a integridade física, psíquica e emocional da mulher e impedir a revitimização, sem contato direto com suspeitos. Art. 12-C: verificado risco atual ou iminente à vida ou à integridade física ou psicológica da mulher, o agressor será imediatamente afastado do lar, domicílio ou local de convivência, pela autoridade judicial; pelo delegado de polícia, quando o Município não for sede de comarca; ou pelo policial, quando o Município não for sede de comarca e não houver delegado disponível. Nesses dois últimos casos, o juiz é comunicado em até 24 horas e decide em igual prazo sobre a manutenção ou revogação da medida."
+    "Art. 10-A: é direito da mulher em situação de violência doméstica o atendimento policial e pericial especializado, ininterrupto e prestado por servidores, preferencialmente do sexo feminino, previamente capacitados. A inquirição deve salvaguardar a integridade física, psíquica e emocional da mulher e impedir a revitimização, sem contato direto com suspeitos. Art. 12-C: verificado risco atual ou iminente à vida ou à integridade física ou psicológica da mulher, o agressor será imediatamente afastado do lar, domicílio ou local de convivência, pela autoridade judicial; pelo delegado de polícia, quando o Município não for sede de comarca; ou pelo policial, quando o Município não for sede de comarca e não houver delegado disponível. Nesses dois últimos casos, o juiz é comunicado em até 24 horas e decide em igual prazo sobre a manutenção ou revogação da medida. Art. 12-C (Lei 15.411/2026): o afastamento cabe no risco à vida ou à integridade física, sexual, psicológica, moral ou patrimonial da mulher ou de seus dependentes."
    ],
    "p": [
     "Prazo do delegado para remeter ao juiz o pedido de medidas protetivas: 48 horas.",
@@ -2093,7 +2093,7 @@
       "48 horas."
      ],
      "c": 3,
-     "e": "Art. 12, III."
+     "e": "O delegado remete ao juiz, em 48 horas, o pedido da ofendida de medidas protetivas de urgência (art. 12, III).\nPor que as outras erram:\n• 24 horas é o prazo de comunicação ao juiz do afastamento feito por delegado ou policial.\n• 5 e 10 dias não são prazos dessa regra."
     },
     {
      "q": "A manutenção do vínculo trabalhista da mulher afastada do local de trabalho é assegurada por até:",
@@ -2104,7 +2104,7 @@
       "3 meses."
      ],
      "c": 0,
-     "e": "Art. 9º, §2º, II."
+     "e": "A manutenção do vínculo trabalhista, quando necessário o afastamento do local de trabalho, é de até 6 meses (art. 9º, §2º, II).\nPor que as outras erram:\n• 1 mês, 3 meses e 1 ano não são o prazo da lei."
     },
     {
      "q": "Quando o afastamento do agressor é determinado pelo delegado ou pelo policial, o juiz deve ser comunicado em até:",
@@ -2115,7 +2115,7 @@
       "5 dias."
      ],
      "c": 2,
-     "e": "Art. 12-C, §1º."
+     "e": "Quando o afastamento do agressor é determinado pelo delegado ou pelo policial, o juiz é comunicado em até 24 horas e decide em igual prazo sobre manter ou revogar a medida (art. 12-C, §1º).\nPor que as outras erram:\n• 48 e 72 horas e 5 dias são prazos maiores que o da lei.\nGuarde: 48 horas para o pedido de protetivas; 24 horas para comunicar o afastamento."
     },
     {
      "q": "O policial pode afastar imediatamente o agressor do lar quando o Município:",
@@ -2126,7 +2126,7 @@
       "for capital do Estado, onde há delegacias especializadas funcionando em plantão."
      ],
      "c": 2,
-     "e": "Art. 12-C, III."
+     "e": "O policial só pode afastar o agressor quando o Município não for sede de comarca e não houver delegado disponível no momento da denúncia (art. 12-C, III).\nPor que as outras erram:\n• Município grande, com Juizado ou capital tem estrutura: o afastamento é feito pelo juiz ou pelo delegado.\nSequência: juiz; na falta, delegado (Município não sede de comarca); na falta, policial."
     },
     {
      "q": "O atendimento policial e pericial especializado à mulher em situação de violência deve ser prestado, preferencialmente, por servidores:",
@@ -2137,7 +2137,7 @@
       "voluntários, sem vínculo com a segurança pública."
      ],
      "c": 1,
-     "e": "Art. 10-A."
+     "e": "O atendimento policial e pericial especializado é prestado por servidores, preferencialmente do sexo feminino, previamente capacitados (art. 10-A).\nPor que as outras erram:\n• “De qualquer sexo” e “do sexo masculino” ignoram a preferência da lei.\n• Voluntários sem vínculo com a segurança pública não são os servidores previstos.\nO atendimento deve evitar a revitimização."
     }
    ],
    "k": "leg-22"
@@ -2147,9 +2147,9 @@
    "r": [
     "Art. 18: recebido o expediente com o pedido da ofendida, o juiz, no prazo de 48 horas, conhece do expediente e decide sobre as medidas protetivas; determina o encaminhamento da ofendida à assistência judiciária, quando for o caso; comunica o Ministério Público; e determina a apreensão imediata de arma de fogo sob a posse do agressor. Art. 19: as medidas podem ser concedidas pelo juiz a requerimento do Ministério Público ou a pedido da ofendida, de imediato, independentemente de audiência das partes e de manifestação do MP, e podem ser aplicadas isolada ou cumulativamente e substituídas a qualquer tempo por outras de maior eficácia.",
     "Art. 20: em qualquer fase do inquérito policial ou da instrução criminal, caberá a prisão preventiva do agressor, decretada pelo juiz, de ofício, a requerimento do Ministério Público ou por representação da autoridade policial. Art. 21: a ofendida será notificada dos atos processuais relativos ao agressor, especialmente ao ingresso e à saída da prisão, e não poderá entregar intimação ou notificação ao agressor.",
-    "Art. 22, medidas que obrigam o agressor: suspensão da posse ou restrição do porte de armas; afastamento do lar, domicílio ou local de convivência com a ofendida; proibição de condutas, como aproximação da ofendida, de seus familiares e testemunhas (com limite mínimo de distância), contato por qualquer meio de comunicação e frequentação de determinados lugares; restrição ou suspensão de visitas a dependentes menores, ouvida a equipe multidisciplinar; prestação de alimentos provisionais ou provisórios; comparecimento a programas de recuperação e reeducação; acompanhamento psicossocial.",
+    "Art. 22, medidas que obrigam o agressor: suspensão da posse ou restrição do porte de armas; afastamento do lar, domicílio ou local de convivência com a ofendida; proibição de condutas, como aproximação da ofendida, de seus familiares e testemunhas (com limite mínimo de distância), contato por qualquer meio de comunicação e frequentação de determinados lugares; restrição ou suspensão de visitas a dependentes menores, ouvida a equipe multidisciplinar; prestação de alimentos provisionais ou provisórios; comparecimento a programas de recuperação e reeducação; acompanhamento psicossocial. Lei 15.383/2026: a monitoração eletrônica também é medida protetiva (art. 22, VIII). Lei 15.412/2026: as medidas cíveis, inclusive alimentos, são título executivo judicial e dispensam ação principal (art. 22, §10).",
     "Art. 23, medidas à ofendida: encaminhamento a programa oficial ou comunitário de proteção; recondução ao domicílio após o afastamento do agressor; afastamento da ofendida do lar, sem prejuízo de seus direitos relativos a bens, guarda dos filhos e alimentos; separação de corpos; matrícula dos dependentes em instituição de educação básica mais próxima do domicílio. Art. 24: proteção patrimonial, com restituição de bens subtraídos, proibição temporária de atos de compra, venda e locação de propriedade em comum, suspensão de procurações e caução provisória.",
-    "Art. 24-A: descumprir decisão judicial que defere medida protetiva de urgência: reclusão de 2 a 5 anos e multa (pena dada pela Lei 14.994/2024). A configuração do crime independe da competência civil ou criminal do juiz que deferiu as medidas. Na prisão em flagrante, apenas a autoridade judicial poderá conceder fiança. Art. 41: aos crimes praticados com violência doméstica e familiar contra a mulher, independentemente da pena prevista, não se aplica a Lei 9.099/1995. Art. 17: é vedada a aplicação de penas de cesta básica ou outras de prestação pecuniária, bem como a substituição de pena que implique o pagamento isolado de multa."
+    "Art. 24-A: descumprir decisão judicial que defere medida protetiva de urgência: reclusão de 2 a 5 anos e multa (pena dada pela Lei 14.994/2024). A configuração do crime independe da competência civil ou criminal do juiz que deferiu as medidas. Na prisão em flagrante, apenas a autoridade judicial poderá conceder fiança. Art. 41: aos crimes praticados com violência doméstica e familiar contra a mulher, independentemente da pena prevista, não se aplica a Lei 9.099/1995. Art. 17: é vedada a aplicação de penas de cesta básica ou outras de prestação pecuniária, bem como a substituição de pena que implique o pagamento isolado de multa. Lei 15.383/2026: a pena aumenta de 1/3 até a metade se o descumprimento envolver área de exclusão monitorada eletronicamente."
    ],
    "p": [
     "Prazo do juiz para decidir sobre as medidas: 48 horas; podem ser concedidas sem audiência das partes e sem manifestação do MP.",
@@ -2166,7 +2166,7 @@
       "72 horas."
      ],
      "c": 0,
-     "e": "Art. 18, caput."
+     "e": "O juiz decide sobre as medidas protetivas em 48 horas, contadas do recebimento do expediente com o pedido da ofendida (art. 18).\nPor que as outras erram:\n• 24 horas é o prazo de comunicação ao juiz quando o afastamento é feito por delegado ou policial.\n• 72 horas e 5 dias não são o prazo da lei.\nAs medidas podem ser concedidas sem audiência das partes e sem manifestação do Ministério Público (art. 19)."
     },
     {
      "q": "O descumprimento de decisão judicial que defere medida protetiva de urgência é crime punido com:",
@@ -2177,7 +2177,7 @@
       "reclusão de 2 a 5 anos e multa."
      ],
      "c": 3,
-     "e": "Art. 24-A, com a pena dada pela Lei 14.994/2024 (antes, detenção de 3 meses a 2 anos)."
+     "e": "Descumprir decisão que defere medida protetiva (art. 24-A): reclusão de 2 a 5 anos e multa (Lei 14.994/2024).\nPor que as outras erram:\n• “Detenção de 3 meses a 2 anos” é a pena anterior à Lei 14.994/2024.\n• “Multa apenas” e “reclusão de 1 a 4 anos” não correspondem ao art. 24-A."
     },
     {
      "q": "No crime do art. 24-A, em caso de prisão em flagrante, a fiança:",
@@ -2188,7 +2188,7 @@
       "é sempre vedada"
      ],
      "c": 2,
-     "e": "Art. 24-A, §2º."
+     "e": "No flagrante do art. 24-A, a fiança só pode ser concedida pela autoridade judicial (art. 24-A, §2º).\nPor que as outras erram:\n• O policial não concede fiança. O delegado também não: a lei reserva a fiança ao juiz (e a pena máxima, de 5 anos, passa do limite de 4 anos do delegado).\n• “Sempre vedada” é exagero: o juiz pode conceder."
     },
     {
      "q": "São medidas protetivas que obrigam o agressor, entre outras:",
@@ -2199,7 +2199,7 @@
       "suspensão da posse ou restrição do porte de armas e proibição de contato com a ofendida."
      ],
      "c": 3,
-     "e": "Art. 22, I e III."
+     "e": "O art. 22 prevê a suspensão da posse ou a restrição do porte de armas (I) e a proibição de condutas, como aproximação e contato com a ofendida (III).\nPor que as outras erram:\n• “Apenas multa”, “perda automática e definitiva do poder familiar” e “prisão domiciliar obrigatória em todas as hipóteses” não são medidas do art. 22.\nA restrição de visitas a dependentes menores exige a oitiva da equipe multidisciplinar."
     },
     {
      "q": "Nos crimes com violência doméstica contra a mulher, a Lei 9.099/1995:",
@@ -2210,7 +2210,7 @@
       "aplica-se aos crimes de lesão corporal leve e ameaça."
      ],
      "c": 1,
-     "e": "Art. 41."
+     "e": "Nos crimes com violência doméstica e familiar contra a mulher, a Lei 9.099/1995 não se aplica, independentemente da pena prevista (art. 41).\nPor que as outras erram:\n• “Aplica-se sempre”, “até 2 anos” e “lesão leve e ameaça” abrem exceções que a lei não faz.\nA Súmula 536 do STJ afasta a suspensão condicional do processo e a transação penal."
     }
    ],
    "k": "leg-23"
@@ -2219,7 +2219,7 @@
    "t": "Maria da Penha: Ministério Público, advogado, Juizados e disposições finais (arts. 13 a 17 e 25 a 46)",
    "r": [
     "Art. 14: os Juizados de Violência Doméstica e Familiar contra a Mulher, órgãos da Justiça Ordinária, com competência cível e criminal, podem ser criados pela União (no DF e Territórios) e pelos Estados. Art. 33: enquanto não estruturados os Juizados, as varas criminais acumularão as competências cível e criminal. Art. 15: é competente, por opção da ofendida, o Juizado do seu domicílio ou de sua residência, do lugar do fato ou do domicílio do agressor.",
-    "Art. 16: nas ações penais públicas condicionadas à representação da ofendida, só será admitida a renúncia à representação perante o juiz, em audiência especialmente designada com tal finalidade, antes do recebimento da denúncia e ouvido o Ministério Público. Observação: a Súmula 542 do STJ firma que a lesão corporal contra a mulher no âmbito doméstico é de ação penal pública incondicionada.",
+    "Art. 16: nas ações penais públicas condicionadas à representação da ofendida, só será admitida a renúncia à representação perante o juiz, em audiência especialmente designada com tal finalidade, antes do recebimento da denúncia e ouvido o Ministério Público. Observação: a Súmula 542 do STJ firma que a lesão corporal contra a mulher no âmbito doméstico é de ação penal pública incondicionada. Lei 15.380/2026: a audiência serve para confirmar a retratação e só é marcada se a ofendida manifestar esse desejo, por escrito ou oralmente, antes do recebimento da denúncia. Art. 16-A (Lei 15.438/2026): o prazo para queixa ou representação nesses crimes é de 12 meses.",
     "Art. 25: o Ministério Público intervirá, quando não for parte, nas causas cíveis e criminais decorrentes de violência doméstica. Art. 26: cabe ao MP requisitar força policial e serviços públicos de saúde, educação, assistência social e segurança; fiscalizar os estabelecimentos públicos e particulares de atendimento à mulher; cadastrar os casos de violência doméstica. Art. 27: em todos os atos processuais, cíveis e criminais, a mulher deverá estar acompanhada de advogado, ressalvado o art. 19. Art. 28: é garantido o acesso à Defensoria Pública ou à Assistência Judiciária Gratuita.",
     "Arts. 29 a 32: os Juizados poderão contar com equipe de atendimento multidisciplinar, integrada por profissionais especializados nas áreas psicossocial, jurídica e de saúde. Art. 35: a União, os Estados, o DF e os Municípios poderão criar centros de atendimento integral e multidisciplinar, casas-abrigo, delegacias especializadas, núcleos de defensoria pública, serviços de saúde e centros de perícia médico-legal, programas e campanhas de enfrentamento e centros de educação e de reabilitação para os agressores.",
     "Art. 45: o juiz poderá determinar o comparecimento obrigatório do agressor a programas de recuperação e reeducação (alteração da Lei de Execução Penal). Art. 46: a Lei entrou em vigor 45 dias após sua publicação."
@@ -2239,7 +2239,7 @@
       "domicílio do delegado, responsável pela condução do inquérito policial."
      ],
      "c": 0,
-     "e": "Art. 15, I a III."
+     "e": "Por opção da ofendida, é competente o Juizado do domicílio ou da residência dela, do lugar do fato ou do domicílio do agressor (art. 15, I a III).\nPor que as outras erram:\n• Local de trabalho do agressor, domicílio da testemunha e domicílio do delegado não estão no rol legal.\nA escolha é da ofendida, e não do agressor."
     },
     {
      "q": "A renúncia à representação nas ações condicionadas só pode ocorrer:",
@@ -2250,7 +2250,7 @@
       "perante o juiz, em audiência especialmente designada, antes do recebimento da denúncia, ouvido o Ministério Público."
      ],
      "c": 3,
-     "e": "Art. 16."
+     "e": "A renúncia à representação só vale perante o juiz, em audiência especialmente designada, antes do recebimento da denúncia, ouvido o Ministério Público (art. 16).\nPor que as outras erram:\n• Delegado, petição escrita sem audiência e momento posterior à sentença não atendem aos requisitos do art. 16.\nAtualização: pela Lei 15.380/2026, essa audiência só é marcada se a ofendida pedir para se retratar."
     },
     {
      "q": "A lesão corporal praticada contra a mulher no âmbito doméstico é, segundo a Súmula 542 do STJ, de ação penal:",
@@ -2261,7 +2261,7 @@
       "privada subsidiária."
      ],
      "c": 2,
-     "e": "Súmula 542/STJ."
+     "e": "A lesão corporal contra a mulher no âmbito doméstico é de ação penal pública incondicionada (Súmula 542 do STJ).\nPor que as outras erram:\n• “Privada”, “privada subsidiária” e “condicionada à representação” exigem a iniciativa da vítima, o que a súmula afasta.\nA renúncia do art. 16 não alcança a lesão corporal."
     },
     {
      "q": "Em todos os atos processuais, cíveis e criminais, a mulher em situação de violência deverá estar acompanhada de:",
@@ -2272,7 +2272,7 @@
       "promotor de justiça"
      ],
      "c": 1,
-     "e": "Art. 27."
+     "e": "Em todos os atos processuais, cíveis e criminais, a mulher deve estar acompanhada de advogado, ressalvado o art. 19 (art. 27).\nPor que as outras erram:\n• Delegado, promotor e assistente social não substituem o advogado.\nA ressalva do art. 19 permite que as medidas protetivas sejam concedidas de imediato, sem advogado.\nSe a mulher não puder pagar, o acesso é pela Defensoria Pública ou pela Assistência Judiciária Gratuita (art. 28)."
     },
     {
      "q": "Cabe ao Ministério Público, entre outras funções:",
@@ -2283,7 +2283,7 @@
       "decretar a separação de corpos, como medida protetiva, independentemente de ordem judicial."
      ],
      "c": 0,
-     "e": "Art. 26."
+     "e": "Cabe ao Ministério Público requisitar força policial e serviços públicos, fiscalizar estabelecimentos de atendimento e cadastrar os casos de violência doméstica (art. 26).\nPor que as outras erram:\n• Julgar e aplicar penas é função do juiz.\n• Decretar a separação de corpos sem ordem judicial também compete ao Judiciário.\n• Multas administrativas não são atribuição do MP."
     }
    ],
    "k": "leg-24"
@@ -2312,7 +2312,7 @@
       "Comando do Exército, no Ministério da Defesa, com registro nacional de armas."
      ],
      "c": 1,
-     "e": "Art. 1º."
+     "e": "O Sinarm funciona no Ministério da Justiça, no âmbito da Polícia Federal, com circunscrição em todo o território nacional (art. 1º).\nPor que as outras erram:\n• Polícia Rodoviária Federal e Polícia Civil não administram o sistema.\n• O Comando do Exército, no Ministério da Defesa, registra as armas de uso restrito, não o Sinarm."
     },
     {
      "q": "As armas de fogo de uso restrito são registradas no:",
@@ -2323,7 +2323,7 @@
       "órgão de trânsito."
      ],
      "c": 0,
-     "e": "Art. 3º, parágrafo único."
+     "e": "As armas de uso restrito são registradas no Comando do Exército (art. 3º, parágrafo único).\nPor que as outras erram:\n• O Sinarm (Polícia Federal) registra as armas de uso permitido.\n• Ministério da Fazenda e órgão de trânsito não registram armas.\nMacete: restrito = Exército; permitido = Polícia Federal."
     },
     {
      "q": "Para adquirir arma de uso permitido, o interessado deve, além de declarar a efetiva necessidade, comprovar:",
@@ -2334,7 +2334,7 @@
       "apenas ser maior de 18 anos, sem necessidade de comprovar ocupação lícita ou residência."
      ],
      "c": 2,
-     "e": "Art. 4º, I a III."
+     "e": "Para adquirir arma de uso permitido, é preciso declarar a efetiva necessidade e comprovar idoneidade, ocupação lícita e residência certa, e capacidade técnica e aptidão psicológica (art. 4º, I a III).\nPor que as outras erram:\n• “Apenas residência”, “apenas aptidão psicológica” e “apenas ser maior de 18 anos” dispensam requisitos que a lei exige em conjunto.\nA idade mínima é 25 anos (art. 28), salvo para os integrantes das entidades do art. 6º."
     },
     {
      "q": "O certificado de Registro de Arma de Fogo autoriza o proprietário a mantê-la:",
@@ -2345,7 +2345,7 @@
       "no interior da residência ou domicílio, ou dependência, ou no local de trabalho, se for titular ou responsável legal."
      ],
      "c": 3,
-     "e": "Art. 5º."
+     "e": "O certificado de registro autoriza manter a arma no interior da residência ou domicílio, ou dependência, ou no local de trabalho, se o proprietário for titular ou responsável legal (art. 5º).\nPor que as outras erram:\n• Veículo particular em deslocamento, eventos com aglomeração e lugares públicos exigem porte, não só registro.\nRegistro = manter; porte = trazer consigo."
     },
     {
      "q": "A autorização de compra de arma de fogo é:",
@@ -2356,7 +2356,7 @@
       "permanente e irrevogável."
      ],
      "c": 1,
-     "e": "Art. 4º, §1º."
+     "e": "A autorização de compra de arma de fogo é intransferível (art. 4º, §1º).\nPor que as outras erram:\n• Transferível a parentes ou a amigos contraria a lei.\n• “Permanente e irrevogável” não consta do Estatuto."
     }
    ],
    "k": "leg-25"
@@ -2385,7 +2385,7 @@
       "proibido, salvo nos casos previstos em legislação própria e nas exceções legais."
      ],
      "c": 3,
-     "e": "Art. 6º, caput."
+     "e": "O porte de arma de fogo é proibido em todo o território nacional, salvo os casos previstos em legislação própria e as exceções do art. 6º.\nPor que as outras erram:\n• “Livre para maiores de 18”, “livre para quem tem registro” e “livre em área rural” tratam como regra o que é exceção.\nRegistro autoriza manter a arma em casa ou no trabalho; porte é outra autorização."
     },
     {
      "q": "A autorização para o porte de arma de fogo de uso permitido é de competência da:",
@@ -2396,7 +2396,7 @@
       "Polícia Civil estadual, após autorização do Sinarm e parecer da Secretaria de Segurança."
      ],
      "c": 2,
-     "e": "Art. 10."
+     "e": "A autorização de porte de arma de uso permitido é da Polícia Federal, depois da autorização do Sinarm (art. 10).\nPor que as outras erram:\n• Câmara de Vereadores, guarda municipal por portaria e Polícia Civil estadual não têm essa competência.\nOs integrantes das instituições do art. 6º portam por força da própria lei, sem essa autorização."
     },
     {
      "q": "O porte de arma perde automaticamente a eficácia se o portador:",
@@ -2407,7 +2407,7 @@
       "mudar de endereço, sem comunicar a alteração à Polícia Federal no prazo legal."
      ],
      "c": 0,
-     "e": "Art. 10, §2º."
+     "e": "A autorização de porte perde automaticamente a eficácia se o portador for detido ou abordado em estado de embriaguez ou sob efeito de substâncias químicas ou alucinógenas (art. 10, §2º).\nPor que as outras erram:\n• Falta de documentos, multa de trânsito e mudança de endereço não geram perda automática da eficácia."
     },
     {
      "q": "O porte na categoria caçador para subsistência é permitido ao morador de área rural maior de:",
@@ -2418,7 +2418,7 @@
       "25 anos."
      ],
      "c": 3,
-     "e": "Art. 6º, §5º."
+     "e": "O porte na categoria caçador para subsistência é para morador de área rural com mais de 25 anos que dependa da arma para o sustento da família (art. 6º, §5º).\nPor que as outras erram:\n• 18, 21 e 30 anos não são a idade da lei.\nA idade de 25 anos é a mesma da vedação de venda de arma (art. 28)."
     },
     {
      "q": "Na ADI 5538, o STF declarou inconstitucionais as distinções entre guardas municipais fundadas:",
@@ -2429,7 +2429,7 @@
       "no gênero do agente de segurança pública."
      ],
      "c": 0,
-     "e": "Art. 6º, III e IV; ADI 5538."
+     "e": "Na ADI 5538, o STF declarou inconstitucionais as distinções entre guardas municipais por número de habitantes do Município (art. 6º, III e IV).\nPor que as outras erram:\n• Idade, carga horária e gênero do agente não foram o critério discutido.\nResultado: o porte alcança as guardas municipais em geral, nas condições do regulamento."
     }
    ],
    "k": "leg-26"
@@ -2439,7 +2439,7 @@
    "r": [
     "Art. 12 (posse irregular de arma de fogo de uso permitido): possuir ou manter sob sua guarda arma de fogo, acessório ou munição, de uso permitido, em desacordo com determinação legal ou regulamentar, no interior de sua residência ou dependência desta, ou, ainda no seu local de trabalho, desde que seja o titular ou o responsável legal do estabelecimento ou empresa: detenção de 1 a 3 anos e multa. Art. 13 (omissão de cautela): deixar de observar as cautelas necessárias para impedir que menor de 18 anos ou pessoa portadora de deficiência mental se apodere de arma de fogo que esteja sob sua posse ou que seja de sua propriedade: detenção de 1 a 2 anos e multa. Mesma pena para o proprietário ou diretor responsável de empresa de segurança e transporte de valores que deixe de registrar ocorrência policial e de comunicar à PF perda, furto, roubo ou outras formas de extravio de arma, acessório ou munição em 24 horas.",
     "Art. 14 (porte ilegal de arma de fogo de uso permitido): portar, deter, adquirir, fornecer, receber, ter em depósito, transportar, ceder, emprestar, remeter, empregar, manter sob guarda ou ocultar arma de fogo, acessório ou munição, de uso permitido, sem autorização e em desacordo com determinação legal ou regulamentar: reclusão de 2 a 4 anos e multa. Art. 15 (disparo de arma de fogo): disparar arma de fogo ou acionar munição em lugar habitado ou em suas adjacências, em via pública ou em direção a ela, desde que essa conduta não tenha como finalidade a prática de outro crime: reclusão de 2 a 4 anos e multa.",
-    "Art. 16 (posse ou porte de arma de uso restrito): possuir, deter, portar, adquirir, fornecer, receber, ter em depósito, transportar, ceder, emprestar, remeter, empregar, manter sob sua guarda ou ocultar arma de fogo, acessório ou munição de uso restrito, sem autorização e em desacordo com determinação legal ou regulamentar: reclusão de 3 a 6 anos e multa. Nas mesmas penas incorre quem suprimir ou alterar marca, numeração ou qualquer sinal de identificação de arma de fogo ou artefato; modificar as características de arma de fogo, de forma a torná-la equivalente a arma de fogo de uso proibido ou restrito ou para fins de dificultar ou de qualquer modo induzir a erro autoridade policial, perito ou juiz; possuir, detiver, fabricar ou empregar artefato explosivo ou incendiário, sem autorização; portar, possuir, adquirir, transportar ou fornecer arma de fogo com numeração, marca ou qualquer sinal de identificação raspado, suprimido ou adulterado; vender, entregar ou fornecer, ainda que gratuitamente, arma de fogo, acessório, munição ou explosivo a criança ou adolescente; produzir, recarregar ou reciclar, sem autorização, munição ou explosivo (§1º). Se a arma de fogo, acessório ou munição for de uso proibido: reclusão de 4 a 12 anos (§2º).",
+    "Art. 16 (posse ou porte de arma de uso restrito): possuir, deter, portar, adquirir, fornecer, receber, ter em depósito, transportar, ceder, emprestar, remeter, empregar, manter sob sua guarda ou ocultar arma de fogo, acessório ou munição de uso restrito, sem autorização e em desacordo com determinação legal ou regulamentar: reclusão de 3 a 6 anos e multa. Nas mesmas penas incorre quem suprimir ou alterar marca, numeração ou qualquer sinal de identificação de arma de fogo ou artefato; modificar as características de arma de fogo, de forma a torná-la equivalente a arma de fogo de uso proibido ou restrito ou para fins de dificultar ou de qualquer modo induzir a erro autoridade policial, perito ou juiz; possuir, detiver, fabricar ou empregar artefato explosivo ou incendiário, sem autorização; portar, possuir, adquirir, transportar ou fornecer arma de fogo com numeração, marca ou qualquer sinal de identificação raspado, suprimido ou adulterado; vender, entregar ou fornecer, ainda que gratuitamente, arma de fogo, acessório, munição ou explosivo a criança ou adolescente; produzir, recarregar ou reciclar, sem autorização, munição ou explosivo (§1º). Se a arma de fogo, acessório ou munição for de uso proibido: reclusão de 4 a 12 anos (§2º). Art. 21-A (Lei 15.358/2026): as penas dos arts. 12, 14 e 16 aumentam de 2/3 quando o crime se liga ao tráfico de drogas.",
     "Observação de estudo: o STF (ADI 3112) afastou a inafiançabilidade prevista para os arts. 14 e 15 e a vedação de liberdade provisória do art. 21; a prova de lei seca, porém, costuma cobrar as penas-base."
    ],
    "p": [
@@ -2457,7 +2457,7 @@
       "detenção de 1 a 2 anos e multa."
      ],
      "c": 1,
-     "e": "Art. 12."
+     "e": "Posse irregular de arma de uso permitido (art. 12): detenção de 1 a 3 anos e multa.\nPor que as outras erram:\n• “Reclusão de 2 a 4 anos” é a pena do porte ilegal e do disparo.\n• “Reclusão de 3 a 6 anos” é a do uso restrito.\n• “Detenção de 1 a 2 anos” é a da omissão de cautela (art. 13).\nPosse = em casa ou no trabalho; porte = fora."
     },
     {
      "q": "O porte ilegal de arma de fogo de uso permitido (art. 14) é punido com:",
@@ -2468,7 +2468,7 @@
       "reclusão de 3 a 6 anos."
      ],
      "c": 2,
-     "e": "Art. 14."
+     "e": "Porte ilegal de arma de uso permitido (art. 14): reclusão de 2 a 4 anos e multa.\nPor que as outras erram:\n• “Detenção de 1 a 3 anos” é a pena da posse irregular (art. 12).\n• “Detenção de 6 meses a 1 ano” não é pena desse crime.\n• “Reclusão de 3 a 6 anos” é a do uso restrito (art. 16)."
     },
     {
      "q": "O crime de disparo de arma de fogo (art. 15) é punido com:",
@@ -2479,7 +2479,7 @@
       "multa apenas, sem pena privativa."
      ],
      "c": 0,
-     "e": "Art. 15."
+     "e": "Disparo de arma de fogo (art. 15): reclusão de 2 a 4 anos e multa, desde que a conduta não tenha como finalidade a prática de outro crime.\nPor que as outras erram:\n• “3 a 6 anos” é a pena do uso restrito.\n• “Detenção de 1 a 2 anos” é a da omissão de cautela.\n• “Multa apenas” não corresponde ao tipo.\nO crime se configura em lugar habitado, nas adjacências, em via pública ou em direção a ela."
     },
     {
      "q": "A posse ou porte de arma de fogo de uso restrito (art. 16, caput) é punida com:",
@@ -2490,7 +2490,7 @@
       "reclusão de 4 a 12 anos e multa."
      ],
      "c": 1,
-     "e": "Art. 16, caput."
+     "e": "Posse ou porte de arma de uso restrito (art. 16, caput): reclusão de 3 a 6 anos e multa.\nPor que as outras erram:\n• “Detenção de 1 a 3 anos” é a da posse de uso permitido.\n• “Reclusão de 2 a 4 anos” é a do porte de uso permitido.\n• “Reclusão de 4 a 12 anos” é a das armas de uso proibido (art. 16, §2º)."
     },
     {
      "q": "A omissão de cautela (art. 13) consiste em deixar de observar as cautelas para impedir que menor de 18 anos ou pessoa com deficiência mental se apodere de arma, e é punida com:",
@@ -2501,7 +2501,7 @@
       "detenção de 1 a 2 anos e multa."
      ],
      "c": 3,
-     "e": "Art. 13."
+     "e": "Omissão de cautela (art. 13): detenção de 1 a 2 anos e multa.\nPor que as outras erram:\n• “Reclusão de 2 a 4 anos” é a do porte ilegal e do disparo.\n• “Detenção de 1 a 3 anos” é a da posse irregular.\n• “Reclusão de 3 a 6 anos” é a do uso restrito.\nO crime é deixar de observar cautelas para que menor de 18 anos ou pessoa com deficiência mental se apodere da arma."
     }
    ],
    "k": "leg-27"
@@ -2530,7 +2530,7 @@
       "reclusão de 3 a 6 anos e multa."
      ],
      "c": 2,
-     "e": "Art. 17."
+     "e": "Comércio ilegal de arma de fogo (art. 17): reclusão de 6 a 12 anos e multa.\nPor que as outras erram:\n• “8 a 16 anos” é o tráfico internacional (art. 18).\n• “Detenção de 1 a 3 anos” é a posse irregular.\n• “3 a 6 anos” é a do uso restrito (art. 16).\nPalavra-chave: atividade comercial ou industrial, inclusive a exercida em residência."
     },
     {
      "q": "O tráfico internacional de arma de fogo (art. 18) é punido com:",
@@ -2541,7 +2541,7 @@
       "reclusão de 2 a 4 anos e multa."
      ],
      "c": 1,
-     "e": "Art. 18."
+     "e": "Tráfico internacional de arma de fogo (art. 18): reclusão de 8 a 16 anos e multa.\nPor que as outras erram:\n• “6 a 12 anos” é o comércio ilegal (art. 17).\n• “4 a 12 anos” é a pena da arma de uso proibido (art. 16, §2º).\n• “2 a 4 anos” é a do porte ilegal de uso permitido.\nPalavra-chave: importar, exportar, favorecer entrada ou saída do território nacional."
     },
     {
      "q": "Nos arts. 17 e 18, a pena é aumentada da metade se a arma, acessório ou munição for de uso:",
@@ -2552,7 +2552,7 @@
       "esportivo, de tiro desportivo."
      ],
      "c": 2,
-     "e": "Art. 19."
+     "e": "Nos arts. 17 e 18, a pena aumenta da metade se a arma, o acessório ou a munição for de uso proibido ou restrito (art. 19).\nPor que as outras erram:\n• Uso permitido, obsoleto e esportivo não agravam a pena."
     },
     {
      "q": "Nos crimes dos arts. 14 a 18, a pena é aumentada da metade se o agente for integrante dos órgãos dos arts. 6º a 8º ou:",
@@ -2563,7 +2563,7 @@
       "maior de 60 anos"
      ],
      "c": 0,
-     "e": "Art. 20."
+     "e": "Nos arts. 14 a 18, a pena aumenta da metade se o agente integrar os órgãos e empresas dos arts. 6º a 8º ou for reincidente específico em crimes dessa natureza (art. 20).\nPor que as outras erram:\n• Nacionalidade, primariedade e idade acima de 60 anos não são causas de aumento."
     },
     {
      "q": "As armas apreendidas, quando não mais interessarem à persecução penal, são encaminhadas ao Comando do Exército no prazo máximo de:",
@@ -2574,7 +2574,7 @@
       "48 horas."
      ],
      "c": 3,
-     "e": "Art. 25."
+     "e": "As armas apreendidas, quando não mais interessarem à persecução penal, são enviadas pelo juiz ao Comando do Exército em até 48 horas, para destruição ou doação (art. 25).\nPor que as outras erram:\n• 24 horas, 10 dias e 30 dias não são o prazo da lei.\nA remessa só ocorre depois do laudo pericial e de sua juntada aos autos."
     }
    ],
    "k": "leg-28"
@@ -2584,7 +2584,7 @@
    "r": [
     "Art. 1º: o Estatuto dispõe sobre a proteção integral à criança e ao adolescente. Art. 2º: considera-se criança a pessoa até 12 anos de idade incompletos e adolescente aquela entre 12 e 18 anos de idade. Nos casos expressos em lei, aplica-se excepcionalmente às pessoas entre 18 e 21 anos de idade.",
     "Art. 3º: a criança e o adolescente gozam de todos os direitos fundamentais inerentes à pessoa humana, sem prejuízo da proteção integral, assegurando-se-lhes, por lei ou por outros meios, todas as oportunidades e facilidades, a fim de lhes facultar o desenvolvimento físico, mental, moral, espiritual e social, em condições de liberdade e de dignidade.",
-    "Art. 4º: é dever da família, da comunidade, da sociedade em geral e do Poder Público assegurar, com absoluta prioridade, a efetivação dos direitos referentes à vida, à saúde, à alimentação, à educação, ao esporte, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária. A garantia de prioridade compreende: primazia de receber proteção e socorro em quaisquer circunstâncias; precedência de atendimento nos serviços públicos ou de relevância pública; preferência na formulação e na execução das políticas sociais públicas; destinação privilegiada de recursos públicos nas áreas relacionadas com a proteção à infância e à juventude.",
+    "Art. 4º: é dever da família, da comunidade, da sociedade em geral e do Poder Público assegurar, com absoluta prioridade, a efetivação dos direitos referentes à vida, à saúde, à alimentação, à educação, ao esporte, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária. A garantia de prioridade compreende: primazia de receber proteção e socorro em quaisquer circunstâncias; precedência de atendimento nos serviços públicos ou de relevância pública; preferência na formulação e na execução das políticas sociais públicas; destinação privilegiada de recursos públicos nas áreas relacionadas com a proteção à infância e à juventude. A Lei 15.512/2026 incluiu também o direito à natureza.",
     "Art. 5º: nenhuma criança ou adolescente será objeto de qualquer forma de negligência, discriminação, exploração, violência, crueldade e opressão, punido na forma da lei qualquer atentado, por ação ou omissão, aos seus direitos fundamentais. Art. 6º: na interpretação da Lei levar-se-ão em conta os fins sociais a que ela se dirige, as exigências do bem comum, os direitos e deveres individuais e coletivos, e a condição peculiar da criança e do adolescente como pessoas em desenvolvimento."
    ],
    "p": [
@@ -2602,7 +2602,7 @@
       "14 anos de idade incompletos."
      ],
      "c": 1,
-     "e": "Art. 2º."
+     "e": "Criança é a pessoa de até 12 anos de idade incompletos (art. 2º).\nPor que as outras erram:\n• “12 anos completos” já faz parte da adolescência: aos 12 anos completos a pessoa é adolescente.\n• “10 anos” e “14 anos” não são o marco da lei.\nAdolescente: de 12 a 18 anos."
     },
     {
      "q": "O ECA se aplica excepcionalmente às pessoas entre 18 e 21 anos nos casos:",
@@ -2613,7 +2613,7 @@
       "de qualquer crime."
      ],
      "c": 2,
-     "e": "Art. 2º, parágrafo único."
+     "e": "Entre 18 e 21 anos, o ECA se aplica excepcionalmente nos casos expressos em lei (art. 2º, parágrafo único).\nPor que as outras erram:\n• Pedido dos pais, falta de emprego e prática de qualquer crime não ampliam a aplicação do Estatuto.\nExemplo: medida socioeducativa pode se estender até os 21 anos."
     },
     {
      "q": "A garantia de prioridade absoluta compreende, entre outras, a:",
@@ -2624,7 +2624,7 @@
       "precedência de atendimento nos serviços públicos ou de relevância pública."
      ],
      "c": 3,
-     "e": "Art. 4º, parágrafo único, b."
+     "e": "A prioridade absoluta compreende a precedência de atendimento nos serviços públicos ou de relevância pública (art. 4º, parágrafo único, b).\nPor que as outras erram:\n• Punição reduzida, isenção de tributos e dispensa escolar não fazem parte da garantia de prioridade.\nOs outros itens são: primazia de proteção e socorro, preferência nas políticas sociais e destinação privilegiada de recursos."
     },
     {
      "q": "É dever de assegurar com absoluta prioridade os direitos da criança e do adolescente:",
@@ -2635,7 +2635,7 @@
       "somente do Estado"
      ],
      "c": 0,
-     "e": "Art. 4º, caput."
+     "e": "A prioridade absoluta é dever da família, da comunidade, da sociedade em geral e do Poder Público (art. 4º, caput).\nPor que as outras erram:\n• “Apenas a família”, “somente a escola” e “somente o Estado” restringem o dever, que é compartilhado.\nIsso reflete o art. 227 da Constituição."
     },
     {
      "q": "Na interpretação do Estatuto levar-se-á em conta, entre outros fatores, a condição peculiar da criança e do adolescente como:",
@@ -2646,7 +2646,7 @@
       "cidadãos plenos."
      ],
      "c": 0,
-     "e": "Art. 6º."
+     "e": "A interpretação do Estatuto considera a condição peculiar da criança e do adolescente como pessoas em desenvolvimento (art. 6º).\nPor que as outras erram:\n• “Dependentes econômicos”, “menores infratores” e “cidadãos plenos” não são a expressão da lei.\nO Estatuto os vê como sujeitos de direitos, em desenvolvimento."
     }
    ],
    "k": "leg-29"
@@ -2675,7 +2675,7 @@
       "30 anos."
      ],
      "c": 1,
-     "e": "Art. 10, I."
+     "e": "Os hospitais mantêm prontuários individuais pelo prazo de 18 anos (art. 10, I).\nPor que as outras erram:\n• 5, 10 e 30 anos não são o prazo do ECA.\nMacete: 18 anos, a mesma idade em que a pessoa deixa de ser adolescente."
     },
     {
      "q": "Os casos de suspeita ou confirmação de maus-tratos contra criança ou adolescente são obrigatoriamente comunicados ao:",
@@ -2686,7 +2686,7 @@
       "Conselho Tutelar."
      ],
      "c": 3,
-     "e": "Art. 13."
+     "e": "Suspeita ou confirmação de maus-tratos é comunicada obrigatoriamente ao Conselho Tutelar (art. 13), sem prejuízo de outras providências legais.\nPor que as outras erram:\n• Tribunal de Contas, Conselho Municipal de Saúde e Corpo de Bombeiros não recebem essa comunicação.\nO mesmo vale para castigo físico e tratamento cruel ou degradante."
     },
     {
      "q": "A gestante que manifesta interesse em entregar o filho para adoção será obrigatoriamente encaminhada à:",
@@ -2697,7 +2697,7 @@
       "Secretaria de Obras do Município."
      ],
      "c": 2,
-     "e": "Art. 13, §1º."
+     "e": "A gestante ou mãe que quer entregar o filho para adoção é encaminhada obrigatoriamente à Justiça da Infância e da Juventude (art. 13, §1º).\nPor que as outras erram:\n• Delegacia, Secretaria de Obras e “Defensoria apenas” não são o destino previsto.\nA entrega é feita pela via judicial, de forma legal e acompanhada."
     },
     {
      "q": "Nos casos de internação de criança ou adolescente, os estabelecimentos de saúde devem proporcionar condições para a permanência em tempo integral de:",
@@ -2708,7 +2708,7 @@
       "apenas a mãe."
      ],
      "c": 0,
-     "e": "Art. 12."
+     "e": "Nos casos de internação, os estabelecimentos de saúde devem permitir a permanência em tempo integral de um dos pais ou responsável (art. 12).\nPor que as outras erram:\n• “Qualquer pessoa indicada”, “ninguém, salvo autorização judicial” e “apenas a mãe” alteram o direito: a lei fala em um dos pais ou responsável."
     },
     {
      "q": "A vacinação das crianças nas hipóteses recomendadas pelas autoridades sanitárias é:",
@@ -2719,7 +2719,7 @@
       "dependente de ordem judicial."
      ],
      "c": 1,
-     "e": "Art. 14, §1º."
+     "e": "A vacinação das crianças nas hipóteses recomendadas pelas autoridades sanitárias é obrigatória (art. 14, §1º).\nPor que as outras erram:\n• “Facultativa”, “proibida a menores de 5 anos” e “dependente de ordem judicial” contrariam a lei."
     }
    ],
    "k": "leg-30"
@@ -2747,7 +2747,7 @@
       "física, psíquica e moral."
      ],
      "c": 3,
-     "e": "Art. 17."
+     "e": "O direito ao respeito é a inviolabilidade da integridade física, psíquica e moral, abrangendo a imagem, a identidade, a autonomia, os valores, as ideias e crenças, e os espaços e objetos pessoais (art. 17).\nPor que as outras erram:\n• “Física e patrimonial”, “apenas física” e “apenas psíquica” deixam de fora uma ou mais dimensões da lei."
     },
     {
      "q": "O castigo físico, para o ECA, é a ação de natureza disciplinar ou punitiva aplicada com o uso da força física que resulte em:",
@@ -2758,7 +2758,7 @@
       "apenas lesão grave, não o sofrimento."
      ],
      "c": 2,
-     "e": "Art. 18-A, parágrafo único, I."
+     "e": "Castigo físico é a ação disciplinar ou punitiva com uso de força física que resulte em sofrimento físico ou lesão (art. 18-A, parágrafo único, I).\nPor que as outras erram:\n• “Apenas hospitalização”, “apenas morte” e “apenas lesão grave” restringem o conceito: sofrimento já basta."
     },
     {
      "q": "Constitui tratamento cruel ou degradante a conduta que:",
@@ -2769,7 +2769,7 @@
       "apenas imponha trabalho"
      ],
      "c": 0,
-     "e": "Art. 18-A, parágrafo único, II."
+     "e": "Tratamento cruel ou degradante é a conduta que humilhe, ameace gravemente ou ridicularize a criança ou o adolescente (art. 18-A, parágrafo único, II).\nPor que as outras erram:\n• “Apenas lesão corporal”, “apenas privação de alimentos” e “apenas imposição de trabalho” reduzem o conceito a um caso só.\nDiferença: castigo físico envolve força física; tratamento cruel ou degradante envolve humilhação, ameaça ou ridicularização."
     },
     {
      "q": "O direito à liberdade da criança e do adolescente compreende, entre outros aspectos:",
@@ -2780,7 +2780,7 @@
       "portar armas"
      ],
      "c": 1,
-     "e": "Art. 16, IV."
+     "e": "O direito à liberdade compreende brincar, praticar esportes e divertir-se (art. 16, IV).\nPor que as outras erram:\n• Votar aos 12 anos, dirigir e portar armas não estão no rol e dependem de idade e regras próprias.\nO rol inclui ir, vir e estar nos logradouros públicos, opinião e expressão, crença e culto religioso, participação na vida familiar, comunitária e política, e buscar refúgio, auxílio e orientação."
     },
     {
      "q": "Velar pela dignidade da criança e do adolescente, pondo-os a salvo de tratamento desumano, violento, aterrorizante, vexatório ou constrangedor, é dever:",
@@ -2791,7 +2791,7 @@
       "apenas do Ministério Público."
      ],
      "c": 2,
-     "e": "Art. 18."
+     "e": "Velar pela dignidade da criança e do adolescente, protegendo-os de tratamento desumano, violento, aterrorizante, vexatório ou constrangedor, é dever de todos (art. 18).\nPor que as outras erram:\n• “Apenas Conselho Tutelar”, “apenas pais” e “apenas Ministério Público” restringem o dever."
     }
    ],
    "k": "leg-31"
@@ -2820,7 +2820,7 @@
       "22 horas de um dia e 5 horas do dia seguinte."
      ],
      "c": 3,
-     "e": "Art. 67, I."
+     "e": "O trabalho noturno, vedado ao adolescente, é o realizado entre as 22 horas de um dia e as 5 horas do dia seguinte (art. 67, I).\nPor que as outras erram:\n• 23h–4h, 18h–5h e 20h–6h não são o intervalo da lei.\nA Constituição também proíbe o trabalho noturno, perigoso ou insalubre a menores de 18 anos."
     },
     {
      "q": "Segundo o art. 7º, XXXIII, da Constituição, a idade mínima para o trabalho, salvo na condição de aprendiz, é de:",
@@ -2831,7 +2831,7 @@
       "14 anos sem exceção, inclusive para a condição de aprendiz."
      ],
      "c": 2,
-     "e": "CF, art. 7º, XXXIII."
+     "e": "A Constituição (art. 7º, XXXIII) proíbe qualquer trabalho a menores de 16 anos, salvo na condição de aprendiz, a partir de 14 anos.\nPor que as outras erram:\n• “18 anos sem exceção” e “12 anos, aprendiz aos 10” não são o texto constitucional.\n• “14 anos sem exceção” ignora a regra de 16 anos para o trabalho comum.\nO art. 60 do ECA fala em 14 anos; vale a regra constitucional posterior (EC 20/1998)."
     },
     {
      "q": "Ao adolescente aprendiz, maior de 14 anos, são assegurados:",
@@ -2842,7 +2842,7 @@
       "os direitos trabalhistas e previdenciários."
      ],
      "c": 3,
-     "e": "Art. 65."
+     "e": "Ao aprendiz maior de 14 anos são assegurados os direitos trabalhistas e previdenciários (art. 65).\nPor que as outras erram:\n• “Apenas auxílio-alimentação”, “apenas bolsa de estudos sem vínculo” e “somente seguro de vida” reduzem os direitos a um item.\nA bolsa de aprendizagem (art. 64) é para o adolescente até 14 anos."
     },
     {
      "q": "No trabalho educativo, prevalecem:",
@@ -2853,7 +2853,7 @@
       "a jornada integral, em substituição à frequência regular à escola pelo adolescente."
      ],
      "c": 0,
-     "e": "Art. 68, §1º."
+     "e": "No trabalho educativo, prevalecem as exigências pedagógicas relativas ao desenvolvimento pessoal e social do educando sobre o aspecto produtivo (art. 68, §1º).\nPor que as outras erram:\n• “Aspecto produtivo”, “lucro da entidade” e “jornada integral” invertem a regra e prejudicam a frequência escolar."
     },
     {
      "q": "Ao adolescente com deficiência é assegurado:",
@@ -2864,7 +2864,7 @@
       "trabalho apenas noturno."
      ],
      "c": 1,
-     "e": "Art. 66."
+     "e": "Ao adolescente com deficiência é assegurado trabalho protegido (art. 66).\nPor que as outras erram:\n• “Pensão vitalícia”, “dispensa do trabalho” e “trabalho apenas noturno” não estão na lei.\nO trabalho noturno é vedado ao adolescente (art. 67)."
     }
    ],
    "k": "leg-32"
@@ -2875,13 +2875,13 @@
     "Art. 74: o Poder Público, através do órgão competente, regulará as diversões e espetáculos públicos, informando sobre a natureza deles, as faixas etárias a que não se recomendem, locais e horários em que sua apresentação se mostre inadequada. Art. 75: toda criança ou adolescente terá acesso às diversões e espetáculos públicos classificados como adequados à sua faixa etária. As crianças menores de 10 anos somente poderão ingressar e permanecer nos locais de apresentação ou exibição quando acompanhadas dos pais ou responsável.",
     "Art. 76: as emissoras de rádio e televisão somente exibirão, no horário recomendado para o público infanto-juvenil, programas com finalidades educativas, artísticas, culturais e informativas. Art. 78: as revistas e publicações contendo material impróprio ou inadequado a crianças e adolescentes deverão ser comercializadas em embalagem lacrada, com a advertência de seu conteúdo. Art. 79: as publicações destinadas ao público infanto-juvenil não poderão conter ilustrações, fotografias, legendas, crônicas ou anúncios de bebidas alcoólicas, tabaco, armas e munições. Art. 80: os responsáveis por estabelecimentos que explorem bilhar, sinuca ou congênere ou casas de jogos cuidarão para que não seja permitida a entrada e a permanência de crianças e adolescentes.",
     "Art. 81: é proibida a venda à criança ou ao adolescente de: armas, munições e explosivos; bebidas alcoólicas; produtos cujos componentes possam causar dependência física ou psíquica ainda que por utilização indevida; fogos de estampido e de artifício, exceto aqueles que, pelo reduzido potencial, sejam incapazes de provocar dano físico em caso de utilização indevida; revistas e publicações a que alude o art. 78; bilhetes lotéricos e equivalentes.",
-    "Art. 82: é proibido hospedar criança ou adolescente em hotel, motel, pensão ou estabelecimento congênere, salvo se autorizado ou acompanhado pelos pais ou responsável. Art. 83: nenhuma criança poderá viajar para fora da comarca onde reside, desacompanhada dos pais ou responsável, sem expressa autorização judicial. A autorização não será exigida quando se tratar de comarca contígua à da residência da criança, se na mesma unidade da Federação ou incluída na mesma região metropolitana, ou quando a criança estiver acompanhada de ascendente ou colateral maior, até o terceiro grau, comprovado documentalmente o parentesco, ou de pessoa maior expressamente autorizada pelo pai, mãe ou responsável. A autorização judicial pode ser válida por 2 anos.",
+    "Art. 82: é proibido hospedar criança ou adolescente em hotel, motel, pensão ou estabelecimento congênere, salvo se autorizado ou acompanhado pelos pais ou responsável. Art. 83: nenhuma criança ou adolescente menor de 16 anos poderá viajar para fora da comarca onde reside, desacompanhada dos pais ou responsável, sem expressa autorização judicial. A autorização não será exigida quando se tratar de comarca contígua à da residência da criança, se na mesma unidade da Federação ou incluída na mesma região metropolitana, ou quando a criança ou o adolescente estiver acompanhada de ascendente ou colateral maior, até o terceiro grau, comprovado documentalmente o parentesco, ou de pessoa maior expressamente autorizada pelo pai, mãe ou responsável. A autorização judicial pode ser válida por 2 anos.",
     "Art. 84: quando se tratar de viagem ao exterior, a autorização é dispensável se a criança ou o adolescente estiver acompanhado de ambos os pais ou responsável, ou viajar na companhia de um dos pais, autorizado expressamente pelo outro através de documento com firma reconhecida. Art. 85: sem prévia e expressa autorização judicial, nenhuma criança ou adolescente nascido em território nacional poderá sair do País em companhia de estrangeiro residente ou domiciliado no exterior."
    ],
    "p": [
     "Menores de 10 anos só entram em diversões acompanhados dos pais ou responsável.",
     "Proibida a venda a criança ou adolescente de armas, bebidas alcoólicas, produtos que causem dependência, fogos de estampido, revistas impróprias e bilhetes lotéricos.",
-    "A autorização judicial para viajar (art. 83) vale para criança que sai da comarca desacompanhada; a validade máxima da autorização judicial é de 2 anos."
+    "A autorização judicial para viajar (art. 83) vale para menor de 16 anos que sai da comarca desacompanhado; a validade máxima da autorização judicial é de 2 anos."
    ],
    "q": [
     {
@@ -2893,7 +2893,7 @@
       "portando documento de identidade."
      ],
      "c": 2,
-     "e": "Art. 75, parágrafo único."
+     "e": "Crianças menores de 10 anos só ingressam e permanecem em diversões e espetáculos acompanhadas dos pais ou responsável (art. 75, parágrafo único).\nPor que as outras erram:\n• Horário noturno, autorização de qualquer adulto e documento de identidade não substituem o acompanhamento dos pais ou responsável."
     },
     {
      "q": "É proibida a venda à criança ou ao adolescente de:",
@@ -2904,10 +2904,10 @@
       "livros didáticos, de uso obrigatório nas escolas públicas e privadas."
      ],
      "c": 1,
-     "e": "Art. 81."
+     "e": "É proibida a venda à criança ou ao adolescente de bebidas alcoólicas, armas, munições, explosivos e bilhetes lotéricos, entre outros (art. 81).\nPor que as outras erram:\n• Material escolar, livros didáticos e medicamentos prescritos não estão no rol.\nO rol inclui também produtos que causem dependência, fogos de estampido e revistas impróprias."
     },
     {
-     "q": "Nenhuma criança poderá viajar para fora da comarca onde reside, desacompanhada dos pais ou responsável, sem:",
+     "q": "Nenhuma criança ou adolescente menor de 16 anos poderá viajar para fora da comarca onde reside, desacompanhado dos pais ou responsável, sem:",
      "a": [
       "expressa autorização judicial.",
       "autorização verbal da escola.",
@@ -2915,7 +2915,7 @@
       "ordem do Conselho Tutelar."
      ],
      "c": 0,
-     "e": "Art. 83."
+     "e": "Quem tem menos de 16 anos e viaja para fora da comarca sem os pais ou responsável precisa de expressa autorização judicial (art. 83).\nPor que as outras erram:\n• Escola, prefeitura e Conselho Tutelar não autorizam viagem.\nA autorização é dispensada em comarca contígua da mesma unidade da Federação ou região metropolitana, ou se estiver com parente maior até o terceiro grau ou pessoa autorizada pelos pais."
     },
     {
      "q": "A autorização judicial para viagem de criança, a pedido dos pais ou responsável, pode ser válida por:",
@@ -2926,7 +2926,7 @@
       "2 anos."
      ],
      "c": 3,
-     "e": "Art. 83, §2º."
+     "e": "A autorização judicial para viagem de criança pode ser válida por até 2 anos (art. 83, §2º).\nPor que as outras erram:\n• 5 anos, 1 ano e 6 meses não são o prazo da lei."
     },
     {
      "q": "Para sair do País em companhia de estrangeiro residente no exterior, a criança ou o adolescente brasileiro precisa de:",
@@ -2937,7 +2937,7 @@
       "apenas passaporte válido e visto."
      ],
      "c": 0,
-     "e": "Art. 85."
+     "e": "Para sair do País em companhia de estrangeiro residente ou domiciliado no exterior, a criança ou o adolescente brasileiro precisa de prévia e expressa autorização judicial (art. 85).\nPor que as outras erram:\n• Autorização escrita dos pais, passaporte com visto ou nenhuma autorização especial não bastam.\nNa viagem ao exterior com ambos os pais ou com um deles, autorizado pelo outro com firma reconhecida, a autorização judicial é dispensada (art. 84)."
     }
    ],
    "k": "leg-33"
@@ -2965,7 +2965,7 @@
       "12 meses, salvo comprovada necessidade judicial."
      ],
      "c": 1,
-     "e": "Art. 19, §2º."
+     "e": "A permanência em acolhimento institucional não se prolonga por mais de 18 meses, salvo comprovada necessidade fundamentada pela autoridade judiciária (art. 19, §2º).\nPor que as outras erram:\n• 3 anos, 12 meses e 6 meses não são o limite da lei."
     },
     {
      "q": "A situação da criança ou do adolescente em acolhimento deve ser reavaliada, no máximo, a cada:",
@@ -2976,7 +2976,7 @@
       "6 meses."
      ],
      "c": 2,
-     "e": "Art. 19, §1º."
+     "e": "A situação de quem está em acolhimento é reavaliada, no máximo, a cada 3 meses (art. 19, §1º).\nPor que as outras erram:\n• 30 dias, 6 meses e 12 meses não são o prazo da lei.\nGuarde: reavaliação a cada 3 meses; permanência de até 18 meses."
     },
     {
      "q": "O acolhimento institucional e o familiar são medidas:",
@@ -2987,7 +2987,7 @@
       "provisórias e excepcionais, que não implicam privação de liberdade."
      ],
      "c": 3,
-     "e": "Art. 101, §1º."
+     "e": "O acolhimento institucional e o familiar são medidas provisórias e excepcionais, que não implicam privação de liberdade (art. 101, §1º).\nPor que as outras erram:\n• “Privativas de liberdade” e “definitivas até os 18 anos” contrariam o art. 101, §1º.\n• “Somente a adolescentes infratores” confunde medida de proteção com medida socioeducativa.\nSão forma de transição para a reintegração familiar ou, se impossível, para a família substituta."
     },
     {
      "q": "O afastamento da criança do convívio familiar é, ressalvadas medidas emergenciais, de competência:",
@@ -2998,7 +2998,7 @@
       "da escola, quando constatar situação de risco ou de negligência dos responsáveis."
      ],
      "c": 2,
-     "e": "Art. 101, §2º."
+     "e": "O afastamento da criança do convívio familiar é de competência exclusiva da autoridade judiciária, ressalvadas as medidas emergenciais para proteção de vítimas de violência ou abuso sexual (art. 101, §2º).\nPor que as outras erram:\n• Polícia, Conselho Tutelar e escola não podem decidir o afastamento sem ordem judicial."
     },
     {
      "q": "As medidas de proteção do ECA são aplicáveis quando os direitos forem ameaçados ou violados, entre outros motivos:",
@@ -3009,7 +3009,7 @@
       "por decisão da escola"
      ],
      "c": 1,
-     "e": "Art. 98, III."
+     "e": "As medidas de proteção são aplicadas quando os direitos forem ameaçados ou violados por ação ou omissão da sociedade ou do Estado, por falta, omissão ou abuso dos pais ou responsável, ou em razão da conduta da criança ou do adolescente (art. 98, I a III).\nPor que as outras erram:\n• Exigência de empresas, vontade dos vizinhos e decisão da escola não são hipóteses do art. 98."
     }
    ],
    "k": "leg-34"
@@ -3037,7 +3037,7 @@
       "somente o crime hediondo, praticado por adolescente com idade entre 12 e 18 anos."
      ],
      "c": 0,
-     "e": "Art. 103."
+     "e": "Ato infracional é a conduta descrita como crime ou contravenção penal (art. 103).\nPor que as outras erram:\n• “Apenas o ato violento” e “somente o crime hediondo” restringem o conceito.\n• Indisciplina escolar sem repercussão penal não é ato infracional.\nOs menores de 18 anos são penalmente inimputáveis (art. 104), mas respondem pelas medidas do Estatuto."
     },
     {
      "q": "A internação provisória do adolescente, antes da sentença, pode ser determinada pelo prazo máximo de:",
@@ -3048,7 +3048,7 @@
       "45 dias."
      ],
      "c": 3,
-     "e": "Art. 108."
+     "e": "A internação provisória, antes da sentença, tem prazo máximo de 45 dias (art. 108).\nPor que as outras erram:\n• 30 dias, 90 dias e 6 meses não são o prazo da lei.\nNão confundir com o limite da internação como medida: 3 anos (art. 121, §3º)."
     },
     {
      "q": "O adolescente só pode ser privado de sua liberdade em flagrante de ato infracional ou por:",
@@ -3059,7 +3059,7 @@
       "ordem escrita e fundamentada da autoridade judiciária competente."
      ],
      "c": 3,
-     "e": "Art. 106."
+     "e": "O adolescente só é privado de liberdade em flagrante de ato infracional ou por ordem escrita e fundamentada da autoridade judiciária competente (art. 106).\nPor que as outras erram:\n• Ordem verbal do delegado, requisição da escola e decisão do Conselho Tutelar não autorizam a privação de liberdade."
     },
     {
      "q": "Ao ato infracional praticado por criança correspondem as medidas:",
@@ -3070,7 +3070,7 @@
       "socioeducativas do art. 112."
      ],
      "c": 0,
-     "e": "Art. 105."
+     "e": "Ao ato infracional praticado por criança correspondem as medidas de proteção do art. 101, aplicadas pelo Conselho Tutelar (art. 105).\nPor que as outras erram:\n• Medidas socioeducativas (art. 112), internação e penas do Código Penal só alcançam adolescentes.\nCriança: até 12 anos incompletos; adolescente: de 12 a 18 anos."
     },
     {
      "q": "A apreensão de qualquer adolescente e o local onde se encontra recolhido serão comunicados incontinenti:",
@@ -3081,7 +3081,7 @@
       "apenas ao delegado"
      ],
      "c": 1,
-     "e": "Art. 107."
+     "e": "A apreensão do adolescente e o local onde está recolhido são comunicados, de imediato, à autoridade judiciária competente e à família ou à pessoa por ele indicada (art. 107).\nPor que as outras erram:\n• Comunicar apenas à escola, apenas ao delegado ou somente à imprensa deixa de lado juiz e família."
     }
    ],
    "k": "leg-35"
@@ -3110,7 +3110,7 @@
       "5 anos."
      ],
      "c": 2,
-     "e": "Art. 121, §3º."
+     "e": "O período máximo de internação não excede 3 anos (art. 121, §3º).\nPor que as outras erram:\n• 1, 2 e 5 anos não são o limite da lei.\nAtingido o limite, o adolescente é liberado, colocado em semiliberdade ou liberdade assistida."
     },
     {
      "q": "A liberação do adolescente em internação é compulsória aos:",
@@ -3121,7 +3121,7 @@
       "21 anos de idade."
      ],
      "c": 3,
-     "e": "Art. 121, §5º."
+     "e": "A liberação é compulsória aos 21 anos de idade (art. 121, §5º).\nPor que as outras erram:\n• 18, 19 e 25 anos não são o marco da lei.\nÉ o caso típico de aplicação do ECA entre 18 e 21 anos."
     },
     {
      "q": "A manutenção da internação deve ser reavaliada, mediante decisão fundamentada, no máximo a cada:",
@@ -3132,7 +3132,7 @@
       "3 meses."
      ],
      "c": 2,
-     "e": "Art. 121, §2º."
+     "e": "A manutenção da internação é reavaliada, mediante decisão fundamentada, no máximo a cada 6 meses (art. 121, §2º).\nPor que as outras erram:\n• 3 meses é a reavaliação do acolhimento (art. 19, §1º).\n• 12 meses e 2 anos não são o prazo da lei.\nA internação não comporta prazo determinado."
     },
     {
      "q": "A prestação de serviços à comunidade não poderá exceder o período de:",
@@ -3143,7 +3143,7 @@
       "2 anos, com jornada máxima de 8 horas diárias"
      ],
      "c": 0,
-     "e": "Art. 117."
+     "e": "A prestação de serviços à comunidade não excede 6 meses, com jornada máxima de 8 horas semanais (art. 117).\nPor que as outras erram:\n• “3 meses com 4 horas diárias”, “12 meses com 20 horas semanais” e “2 anos com 8 horas diárias” não são os limites da lei.\nA jornada não pode prejudicar a escola nem o trabalho."
     },
     {
      "q": "A internação por descumprimento reiterado e injustificável de medida anterior não poderá ser superior a:",
@@ -3154,7 +3154,7 @@
       "6 meses."
      ],
      "c": 1,
-     "e": "Art. 122, §1º."
+     "e": "A internação por descumprimento reiterado e injustificável de medida anterior dura, no máximo, 3 meses (art. 122, §1º).\nPor que as outras erram:\n• 45 dias é o prazo da internação provisória.\n• 6 meses e 1 ano não são o limite desse caso.\nAs hipóteses de internação são: grave ameaça ou violência a pessoa; reiteração de infrações graves; e esse descumprimento."
     }
    ],
    "k": "leg-36"
@@ -3183,7 +3183,7 @@
       "biopsicossocial, realizada por equipe multiprofissional e interdisciplinar."
      ],
      "c": 3,
-     "e": "Art. 2º, §1º."
+     "e": "A avaliação da deficiência é biopsicossocial, realizada por equipe multiprofissional e interdisciplinar (art. 2º, §1º).\nPor que as outras erram:\n• “Pelo juiz”, “apenas médica” e “apenas psicológica” reduzem a avaliação a um só agente ou a um só olhar."
     },
     {
      "q": "A deficiência, segundo o art. 6º do Estatuto:",
@@ -3194,7 +3194,7 @@
       "impede a adoção, como adotante ou adotado."
      ],
      "c": 2,
-     "e": "Art. 6º."
+     "e": "A deficiência não afeta a plena capacidade civil da pessoa (art. 6º).\nPor que as outras erram:\n• “Afeta a capacidade para casar, sempre”, “impede a adoção” e “impede a curatela de terceiros” contrariam o art. 6º, que garante casar, adotar e exercer guarda, tutela e curatela em igualdade com as demais pessoas."
     },
     {
      "q": "A Convenção sobre os Direitos das Pessoas com Deficiência foi aprovada no Brasil com status de:",
@@ -3205,7 +3205,7 @@
       "lei complementar."
      ],
      "c": 0,
-     "e": "Decreto Legislativo 186/2008 e Decreto 6.949/2009."
+     "e": "A Convenção sobre os Direitos das Pessoas com Deficiência foi aprovada com status de emenda constitucional, pelo rito do art. 5º, §3º, da CF (Decreto Legislativo 186/2008 e Decreto 6.949/2009).\nPor que as outras erram:\n• “Lei ordinária”, “lei complementar” e “decreto administrativo” são patamares inferiores ao dado pelo Congresso."
     },
     {
      "q": "Constitui barreira atitudinal:",
@@ -3216,7 +3216,7 @@
       "a escada sem corrimão, que impede o acesso de pessoas com mobilidade reduzida ao local."
      ],
      "c": 1,
-     "e": "Art. 3º, IV, e."
+     "e": "Barreira atitudinal é o comportamento que impeça ou prejudique a participação social da pessoa com deficiência em igualdade de condições (art. 3º, IV, e).\nPor que as outras erram:\n• Falta de sinalização em Libras é barreira nas comunicações e na informação.\n• Transporte sem plataforma é barreira nos transportes.\n• Escada sem corrimão é barreira arquitetônica.\nAtitudinal = comportamento, preconceito."
     },
     {
      "q": "A pessoa com deficiência tem direito a atendimento prioritário, que inclui:",
@@ -3227,7 +3227,7 @@
       "isenção total de impostos, em todas as operações de compra e venda realizadas."
      ],
      "c": 1,
-     "e": "Art. 9º."
+     "e": "O atendimento prioritário inclui a tramitação processual e a restituição de imposto de renda com prioridade, entre outros direitos (art. 9º).\nPor que as outras erram:\n• Dispensa de concurso, aposentadoria automática aos 50 anos e isenção total de impostos não existem no Estatuto."
     }
    ],
    "k": "leg-37"
@@ -3256,7 +3256,7 @@
       "3%."
      ],
      "c": 3,
-     "e": "Art. 32."
+     "e": "Nos programas habitacionais públicos ou subsidiados, a reserva mínima é de 3% das unidades para pessoas com deficiência (art. 32).\nPor que as outras erram:\n• 1%, 5% e 10% não são o percentual da lei.\nO idoso tem reserva de 3% nos programas habitacionais (Estatuto da Pessoa Idosa, art. 38); no estacionamento, PcD tem 2% (art. 47) e idoso 5%."
     },
     {
      "q": "As escolas privadas, no cumprimento do dever de inclusão, podem cobrar valores adicionais nas mensalidades?",
@@ -3267,7 +3267,7 @@
       "Sim, até 10% do valor, para custear as adaptações necessárias do espaço escolar."
      ],
      "c": 0,
-     "e": "Art. 28, §1º."
+     "e": "Escolas privadas não podem cobrar valores adicionais de qualquer natureza em mensalidades, anuidades e matrículas para cumprir os deveres de inclusão (art. 28, §1º).\nPor que as outras erram:\n• Cobrança por acompanhante, por contrato escrito ou de até 10% para adaptações contraria a vedação do §1º."
     },
     {
      "q": "A pessoa com deficiência tem direito ao trabalho de sua livre escolha e aceitação, em ambiente:",
@@ -3278,7 +3278,7 @@
       "isolado dos demais trabalhadores, com horários e espaços diferenciados."
      ],
      "c": 2,
-     "e": "Art. 34."
+     "e": "O trabalho de livre escolha e aceitação deve ocorrer em ambiente acessível e inclusivo, em igualdade de oportunidades (art. 34).\nPor que as outras erram:\n• Ambiente protegido, isolado ou exclusivamente público contraria a ideia de inclusão.\nO trabalho protegido é a exceção, não a regra, e não deve isolar a pessoa dos demais trabalhadores."
     },
     {
      "q": "A atenção integral à saúde da pessoa com deficiência é assegurada por intermédio do:",
@@ -3289,7 +3289,7 @@
       "plano privado obrigatório"
      ],
      "c": 0,
-     "e": "Art. 18."
+     "e": "A atenção integral à saúde é assegurada pelo SUS, com acesso universal e igualitário (art. 18).\nPor que as outras erram:\n• Ministério da Educação, INSS e plano privado obrigatório não são o meio previsto."
     },
     {
      "q": "O Estatuto garante à pessoa com deficiência, no trabalho, igual remuneração por:",
@@ -3300,7 +3300,7 @@
       "qualquer trabalho."
      ],
      "c": 1,
-     "e": "Art. 34, §2º."
+     "e": "O Estatuto garante igual remuneração por trabalho de igual valor (art. 34, §2º).\nPor que as outras erram:\n• “Trabalho em casa”, “trabalho noturno” e “qualquer trabalho” não são a expressão da lei: o critério é o valor do trabalho.\nO art. 34, §3º veda discriminação em todas as etapas, do recrutamento à ascensão profissional, e a exigência de aptidão plena."
     }
    ],
    "k": "leg-38"
@@ -3311,7 +3311,7 @@
     "Art. 46: o direito ao transporte e à mobilidade da pessoa com deficiência ou com mobilidade reduzida será assegurado em igualdade de oportunidades, mediante a identificação e a eliminação de barreiras. Art. 47: em todas as áreas de estacionamento aberto ao público, de uso público ou privado de uso coletivo e em vias públicas, serão reservados, no mínimo, 2% do total de vagas para veículos que transportem pessoa com deficiência com comprovada dificuldade de locomoção, sendo, no mínimo, 1 vaga.",
     "Art. 84: a pessoa com deficiência tem assegurado o direito ao exercício de sua capacidade legal em igualdade de condições. Quando necessário, será submetida à curatela, que constitui medida protetiva extraordinária, proporcional às necessidades e às circunstâncias de cada caso, e durará o menor tempo possível. A curatela afetará tão somente os atos relacionados aos direitos de natureza patrimonial e negocial (art. 85) e não alcança o direito ao próprio corpo, à sexualidade, ao matrimônio, à privacidade, à educação, à saúde, ao trabalho e ao voto. Art. 84, §2º: é facultado à pessoa com deficiência adotar processo de tomada de decisão apoiada.",
     "Art. 88: praticar, induzir ou incitar discriminação de pessoa em razão de sua deficiência: reclusão de 1 a 3 anos e multa. A pena é aumentada de 1/3 se a vítima encontrar-se sob cuidado e responsabilidade do agente, e é de reclusão de 2 a 5 anos e multa se o crime é cometido por intermédio de meios de comunicação social ou publicação de qualquer natureza.",
-    "Art. 89: apropriar-se de ou desviar bens, proventos, pensão, benefícios, remuneração ou qualquer outro rendimento de pessoa com deficiência: reclusão de 1 a 4 anos e multa. Art. 90: abandonar pessoa com deficiência em hospitais, casas de saúde, entidades de abrigamento ou congêneres: reclusão, na redação dada pela Lei 15.163/2025, de 2 a 5 anos e multa. Art. 91: reter ou utilizar cartão magnético, qualquer meio eletrônico ou documento de pessoa com deficiência destinados ao recebimento de benefícios, proventos, pensões ou remuneração ou à realização de operações financeiras, com o objetivo de obter vantagem indevida para si ou para outrem: reclusão de 6 meses a 2 anos e multa."
+    "Art. 89: apropriar-se de ou desviar bens, proventos, pensão, benefícios, remuneração ou qualquer outro rendimento de pessoa com deficiência: reclusão de 1 a 4 anos e multa. Art. 90: abandonar pessoa com deficiência em hospitais, casas de saúde, entidades de abrigamento ou congêneres: reclusão, na redação dada pela Lei 15.163/2025, de 2 a 5 anos e multa. Art. 91: reter ou utilizar cartão magnético, qualquer meio eletrônico ou documento de pessoa com deficiência destinados ao recebimento de benefícios, proventos, pensões ou remuneração ou à realização de operações financeiras, com o objetivo de obter vantagem indevida para si ou para outrem: detenção de 6 meses a 2 anos e multa."
    ],
    "p": [
     "Vagas de estacionamento: no mínimo 2% do total, com pelo menos 1 vaga.",
@@ -3328,7 +3328,7 @@
       "10% do total"
      ],
      "c": 2,
-     "e": "Art. 47."
+     "e": "São reservados, no mínimo, 2% do total de vagas, com pelo menos 1 vaga, para veículos que transportem pessoa com deficiência (art. 47).\nPor que as outras erram:\n• 1%, 5% e 10% não são o percentual da lei.\n• “3 vagas” não é o mínimo da lei.\nMacete: 2% para PcD; 5% para idosos."
     },
     {
      "q": "A curatela da pessoa com deficiência afeta tão somente os atos relacionados aos direitos de natureza:",
@@ -3339,7 +3339,7 @@
       "patrimonial e negocial."
      ],
      "c": 3,
-     "e": "Art. 85."
+     "e": "A curatela afeta tão somente os atos de natureza patrimonial e negocial (art. 85).\nPor que as outras erram:\n• Direitos sexuais, voto e casamento são existenciais e não são alcançados pela curatela.\nA curatela é medida extraordinária, proporcional e pelo menor tempo possível."
     },
     {
      "q": "Praticar, induzir ou incitar discriminação de pessoa em razão de sua deficiência é punido com:",
@@ -3350,7 +3350,7 @@
       "multa apenas, sem pena privativa."
      ],
      "c": 1,
-     "e": "Art. 88."
+     "e": "Praticar, induzir ou incitar discriminação por deficiência (art. 88): reclusão de 1 a 3 anos e multa.\nPor que as outras erram:\n• “Detenção de 6 meses” e “multa apenas” são penas menores.\n• “Reclusão de 4 a 8 anos” é maior que a pena do art. 88.\nA pena sobe para 2 a 5 anos se o crime for cometido por meios de comunicação social."
     },
     {
      "q": "Apropriar-se de bens, proventos ou pensão de pessoa com deficiência é punido com:",
@@ -3361,7 +3361,7 @@
       "detenção de 1 a 3 anos."
      ],
      "c": 0,
-     "e": "Art. 89."
+     "e": "Apropriar-se de bens, proventos ou pensão da pessoa com deficiência (art. 89): reclusão de 1 a 4 anos e multa.\nPor que as outras erram:\n• “Reclusão de 2 a 5 anos” é a pena do abandono em hospitais ou abrigos (art. 90).\n• Detenção de 6 meses a 1 ano ou de 1 a 3 anos erra o tipo de pena: a lei fixa reclusão."
     },
     {
      "q": "A tomada de decisão apoiada é:",
@@ -3372,7 +3372,7 @@
       "exclusiva dos idosos"
      ],
      "c": 2,
-     "e": "Art. 84, §2º."
+     "e": "A tomada de decisão apoiada é faculdade da pessoa com deficiência (art. 84, §2º).\nPor que as outras erram:\n• “Imposta pelo juiz”, “obrigatória a todos” e “exclusiva dos idosos” negam o caráter facultativo e o público do instituto.\nÉ diferente da curatela: na decisão apoiada a pessoa escolhe quem a apoia."
     }
    ],
    "k": "leg-39"
@@ -3400,7 +3400,7 @@
       "reclusão de 2 a 5 anos e multa."
      ],
      "c": 3,
-     "e": "Art. 2º-A, incluído pela Lei 14.532/2023."
+     "e": "Injúria racial (art. 2º-A): reclusão de 2 a 5 anos e multa (Lei 14.532/2023).\nPor que as outras erram:\n• “Detenção de 6 meses a 1 ano” e “detenção de 1 a 3 meses” são penas muito menores que a do art. 2º-A. A injúria comum do Código Penal (art. 140) tem detenção de 1 a 6 meses ou multa.\n• “Reclusão de 1 a 3 anos” é a pena do art. 20 na forma simples.\nA pena é aumentada de metade se houver concurso de 2 ou mais pessoas."
     },
     {
      "q": "Recusar ou impedir o ingresso de aluno em estabelecimento de ensino por preconceito de raça ou cor é punido com reclusão de:",
@@ -3411,7 +3411,7 @@
       "3 a 5 anos."
      ],
      "c": 3,
-     "e": "Art. 6º."
+     "e": "Recusar, negar ou impedir a inscrição ou o ingresso de aluno em estabelecimento de ensino (art. 6º): reclusão de 3 a 5 anos.\nPor que as outras erram:\n• “1 a 3 anos” é a pena de comércio e locais abertos ao público.\n• “2 a 4 anos” é a das Forças Armadas e do casamento.\n• “6 meses a 2 anos” não corresponde ao art. 6º.\nA pena é agravada de 1/3 se a vítima é menor de 18 anos."
     },
     {
      "q": "Negar ou obstar emprego em empresa privada por preconceito é punido com reclusão de:",
@@ -3422,7 +3422,7 @@
       "3 a 5 anos."
      ],
      "c": 2,
-     "e": "Art. 4º."
+     "e": "Negar ou obstar emprego em empresa privada (art. 4º): reclusão de 2 a 5 anos.\nPor que as outras erram:\n• “1 a 3 anos” é a de acesso a comércio.\n• “3 a 5 anos” é a de escola e hospedagem.\n• “6 meses a 1 ano” não corresponde ao art. 4º.\nCargo público (art. 3º) tem a mesma pena: 2 a 5 anos."
     },
     {
      "q": "Os efeitos da condenação previstos no art. 16 (perda do cargo e suspensão do estabelecimento por até 3 meses) são:",
@@ -3433,7 +3433,7 @@
       "dispensados em qualquer hipótese"
      ],
      "c": 1,
-     "e": "Art. 18."
+     "e": "Os efeitos da condenação (perda do cargo ou função pública e suspensão do estabelecimento por até 3 meses) não são automáticos e precisam ser motivadamente declarados na sentença (art. 18).\nPor que as outras erram:\n• “Automáticos” e “dispensados em qualquer hipótese” contrariam o art. 18.\n• Conselho Tutelar não aplica efeitos de condenação criminal."
     },
     {
      "q": "O crime de racismo é, segundo a Constituição, inafiançável e:",
@@ -3444,7 +3444,7 @@
       "de menor potencial ofensivo."
      ],
      "c": 0,
-     "e": "CF, art. 5º, XLII."
+     "e": "A prática de racismo é crime inafiançável e imprescritível (CF, art. 5º, XLII).\nPor que as outras erram:\n• “Afiançável pelo delegado” e “prescritível em 2 anos” contrariam a Constituição.\n• Racismo não é infração de menor potencial ofensivo."
     }
    ],
    "k": "leg-40"
@@ -3472,7 +3472,7 @@
       "multa apenas, sem pena privativa."
      ],
      "c": 1,
-     "e": "Art. 20, caput."
+     "e": "Praticar, induzir ou incitar a discriminação ou o preconceito (art. 20, caput): reclusão de 1 a 3 anos e multa.\nPor que as outras erram:\n• “Reclusão de 2 a 5 anos e multa” é a pena das formas qualificadas (meios de comunicação, redes sociais, internet, suástica).\n• “Detenção de 6 meses” e “multa apenas” são penas inferiores às da lei."
     },
     {
      "q": "Se o crime do art. 20 é cometido por intermédio de redes sociais ou da internet, a pena é de:",
@@ -3483,7 +3483,7 @@
       "reclusão de 1 a 3 anos e multa."
      ],
      "c": 0,
-     "e": "Art. 20, §2º."
+     "e": "Se o crime do art. 20 é cometido por meios de comunicação social, redes sociais ou internet, a pena é de reclusão de 2 a 5 anos e multa (art. 20, §2º).\nPor que as outras erram:\n• “Reclusão de 1 a 3 anos” é a pena da forma simples.\n• “Detenção de 1 a 2 anos” e “reclusão de 4 a 8 anos” não correspondem ao §2º."
     },
     {
      "q": "Fabricar, distribuir ou veicular símbolos que utilizem a cruz suástica para divulgação do nazismo é punido com:",
@@ -3494,7 +3494,7 @@
       "multa apenas, sem pena privativa."
      ],
      "c": 2,
-     "e": "Art. 20, §1º."
+     "e": "Fabricar, comercializar, distribuir ou veicular símbolos com a cruz suástica para divulgar o nazismo (art. 20, §1º): reclusão de 2 a 5 anos e multa.\nPor que as outras erram:\n• “Reclusão de 1 a 3 anos” é a pena do caput.\n• “Detenção de 1 a 6 meses” e “multa apenas” são penas inferiores às da lei."
     },
     {
      "q": "No julgamento do HC 82.424 (caso Ellwanger), o STF decidiu que o antissemitismo configura:",
@@ -3505,7 +3505,7 @@
       "crime de racismo."
      ],
      "c": 3,
-     "e": "HC 82.424/RS."
+     "e": "No HC 82.424 (caso Ellwanger), o STF decidiu que o antissemitismo é crime de racismo, por entender que raça é um conceito sociopolítico, não apenas biológico.\nPor que as outras erram:\n• “Injúria simples”, “contravenção penal” e “fato atípico” negariam a natureza de racismo, com seus efeitos de inafiançabilidade e imprescritibilidade."
     },
     {
      "q": "Na interpretação da Lei 7.716, é discriminatória a atitude que cause a pessoa ou a grupos minoritários:",
@@ -3516,7 +3516,7 @@
       "apenas prisão, decretada por autoridade judiciária competente em processo penal."
      ],
      "c": 1,
-     "e": "Art. 20-C."
+     "e": "É discriminatória a atitude que cause constrangimento, humilhação, vergonha, medo ou exposição indevida a pessoa ou a grupos minoritários e que usualmente não se dispensaria a outros grupos (art. 20-C).\nPor que as outras erram:\n• “Apenas prejuízo patrimonial”, “apenas lesão física” e “apenas prisão” reduzem o conceito a um só efeito."
     }
    ],
    "k": "leg-41"
@@ -3544,7 +3544,7 @@
       "apenas pretas, conforme o quesito cor ou raça do IBGE, sem incluir as autodefinições."
      ],
      "c": 2,
-     "e": "Art. 1º, parágrafo único, IV."
+     "e": "População negra: pessoas que se autodeclaram pretas e pardas, conforme o quesito cor ou raça do IBGE, ou que adotam autodefinição análoga (art. 1º, parágrafo único, IV).\nPor que as outras erram:\n• “Apenas pardas” e “apenas pretas” deixam uma categoria de fora.\n• “Pretas, pardas e amarelas” inclui um grupo que não integra o conceito."
     },
     {
      "q": "As ações afirmativas são:",
@@ -3555,7 +3555,7 @@
       "programas e medidas especiais do Estado e da iniciativa privada para corrigir desigualdades raciais e promover a igualdade de oportunidades."
      ],
      "c": 3,
-     "e": "Art. 1º, parágrafo único, VI."
+     "e": "Ações afirmativas são programas e medidas especiais do Estado e da iniciativa privada para corrigir desigualdades raciais e promover a igualdade de oportunidades (art. 1º, parágrafo único, VI).\nPor que as outras erram:\n• Normas tributárias, benefícios a servidores e punições a autores de racismo não são o conceito.\nPunição de racismo está na Lei 7.716/1989, não nas ações afirmativas."
     },
     {
      "q": "O Estatuto da Igualdade Racial destina-se a garantir à população negra, entre outros objetivos:",
@@ -3566,7 +3566,7 @@
       "a isenção de impostos, em todas as operações realizadas por pessoas negras no País."
      ],
      "c": 0,
-     "e": "Art. 1º."
+     "e": "O Estatuto destina-se a garantir à população negra a igualdade de oportunidades, a defesa dos direitos étnicos individuais, coletivos e difusos e o combate à discriminação e às demais formas de intolerância étnica (art. 1º).\nPor que as outras erram:\n• Expulsão de estrangeiros, cargos sem concurso e isenção de impostos não são finalidades da lei."
     },
     {
      "q": "Aos remanescentes das comunidades dos quilombos que estejam ocupando suas terras o Estatuto reconhece:",
@@ -3577,7 +3577,7 @@
       "apenas direito de uso temporário"
      ],
      "c": 2,
-     "e": "Estatuto da Igualdade Racial, art. 31."
+     "e": "Aos remanescentes das comunidades dos quilombos que estejam ocupando suas terras é reconhecida a propriedade definitiva, com emissão dos títulos pelo Estado (art. 31).\nPor que as outras erram:\n• “Posse precária”, “uso temporário” e “transferência para áreas urbanas” são menos protetores e não estão na lei.\nEsse direito vem do art. 68 do ADCT da Constituição."
     },
     {
      "q": "O Sistema Nacional de Promoção da Igualdade Racial é conhecido pela sigla:",
@@ -3588,7 +3588,7 @@
       "Sinapir."
      ],
      "c": 3,
-     "e": "Estatuto da Igualdade Racial."
+     "e": "Sinapir é o Sistema Nacional de Promoção da Igualdade Racial, que organiza e articula as ações e políticas do Estatuto.\nPor que as outras erram:\n• Sinarm é o Sistema Nacional de Armas.\n• Sinase é o Sistema Nacional de Atendimento Socioeducativo.\n• Sisnad é o Sistema Nacional de Políticas Públicas sobre Drogas."
     }
    ],
    "k": "leg-42"
@@ -3617,7 +3617,7 @@
       "pública condicionada à requisição do Ministro da Justiça."
      ],
      "c": 1,
-     "e": "Art. 3º."
+     "e": "Os crimes de abuso de autoridade são de ação penal pública incondicionada (art. 3º).\nPor que as outras erram:\n• “Privada exclusiva”, “condicionada à representação” e “condicionada à requisição do Ministro da Justiça” exigem manifestação de terceiros.\nHá apenas a ação privada subsidiária, se o Ministério Público não agir no prazo."
     },
     {
      "q": "A ação privada subsidiária da pública, no abuso de autoridade, deve ser exercida no prazo de:",
@@ -3628,7 +3628,7 @@
       "1 ano do fato, contado da data em que o ofendido tomou conhecimento da autoria."
      ],
      "c": 0,
-     "e": "Art. 3º, §2º (o §1º admite a ação privada se a pública não for intentada no prazo legal)."
+     "e": "A ação privada subsidiária é exercida no prazo de 6 meses, contado do fim do prazo para o oferecimento da denúncia (art. 3º, §2º).\nPor que as outras erram:\n• 3 meses, 30 dias e 1 ano do fato ou da ciência da autoria não são a contagem da lei.\nO Ministério Público pode aditar a queixa, repudiá-la, oferecer denúncia substitutiva e retomar a ação em caso de negligência."
     },
     {
      "q": "A inabilitação para o exercício de cargo, mandato ou função pública, como efeito da condenação, é pelo período de:",
@@ -3639,7 +3639,7 @@
       "1 a 5 anos."
      ],
      "c": 3,
-     "e": "Art. 4º, II."
+     "e": "A inabilitação para o exercício de cargo, mandato ou função pública é por 1 a 5 anos (art. 4º, II).\nPor que as outras erram:\n• “6 meses a 1 ano”, “5 a 10 anos” e “perpétua” não são o prazo da lei.\nA inabilitação e a perda do cargo dependem de reincidência e de declaração motivada na sentença, não são automáticas."
     },
     {
      "q": "Decretar medida de privação da liberdade em manifesta desconformidade com as hipóteses legais (art. 9º) é punido com:",
@@ -3650,7 +3650,7 @@
       "reclusão de 2 a 8 anos."
      ],
      "c": 1,
-     "e": "Art. 9º."
+     "e": "Decretar privação de liberdade em manifesta desconformidade com as hipóteses legais (art. 9º): detenção de 1 a 4 anos e multa.\nPor que as outras erram:\n• “Reclusão de 1 a 4 anos” e “reclusão de 2 a 8 anos” trocam o tipo de pena: a lei prevê detenção.\n• “Detenção de 6 meses a 1 ano” é menor que a pena do art. 9º."
     },
     {
      "q": "A suspensão do exercício do cargo, como pena restritiva de direitos, é pelo prazo de:",
@@ -3661,7 +3661,7 @@
       "1 a 3 anos, com perda dos vencimentos e vantagens do cargo."
      ],
      "c": 2,
-     "e": "Art. 5º, II."
+     "e": "A suspensão do exercício do cargo, função ou mandato, como pena restritiva de direitos, dura de 1 a 6 meses, com perda dos vencimentos e das vantagens (art. 5º, II).\nPor que as outras erram:\n• “30 dias”, “6 meses a 2 anos” e “1 a 3 anos” não são o prazo da lei.\nA outra pena restritiva é a prestação de serviços à comunidade ou a entidades públicas."
     }
    ],
    "k": "leg-52"
