@@ -9,9 +9,9 @@
    "r": [
     "Homicídio simples (art. 121, caput): reclusão de 6 a 20 anos. Privilegiado (§1º): relevante valor social ou moral, ou domínio de violenta emoção logo em seguida a injusta provocação da vítima; redução de 1/6 a 1/3.",
     "Homicídio qualificado (§2º): reclusão de 12 a 30 anos. Motivo torpe ou fútil; emprego de veneno, fogo, explosivo, asfixia, tortura ou meio cruel; traição, emboscada, dissimulação ou recurso que dificulte a defesa; para assegurar a execução, ocultação, impunidade ou vantagem de outro crime.",
-    "Também qualifica o homicídio praticado contra autoridade ou agente descrito nos arts. 142 e 144 da CF, integrantes do sistema prisional e da Força Nacional de Segurança Pública, no exercício da função ou em decorrência dela, ou contra seu cônjuge, companheiro ou parente até o 3º grau; também o praticado com arma de fogo de uso restrito ou proibido, contra menor de 14 anos e nas dependências de instituição de ensino.",
+    "Também qualifica o homicídio praticado contra autoridade ou agente descrito nos arts. 142 e 144 da CF, integrantes do sistema prisional e da Força Nacional de Segurança Pública, no exercício da função ou em decorrência dela, ou contra seu cônjuge, companheiro ou parente até o 3º grau; também o praticado com arma de fogo de uso restrito ou proibido, contra menor de 14 anos e nas dependências de instituição de ensino. A Lei 15.134/2025 incluiu também membros do Judiciário e do Ministério Público, entre outros.",
     "Homicídio culposo (§3º): detenção de 1 a 3 anos. A pena aumenta em 1/3 se há inobservância de regra técnica, omissão de socorro, ou fuga para evitar prisão em flagrante. No homicídio doloso, aumenta de 1/3 se a vítima é menor de 14 ou maior de 60 anos (§4º).",
-    "Feminicídio: crime autônomo (art. 121-A, Lei 14.994/2024), reclusão de 20 a 40 anos, quando praticado contra a mulher por razões da condição do sexo feminino (violência doméstica e familiar, ou menosprezo ou discriminação à condição de mulher). A pena aumenta de 1/3 até a metade em hipóteses como gestação, vítima menor de 14 ou maior de 60 anos, ou descumprimento de medida protetiva.",
+    "Feminicídio: crime autônomo (art. 121-A, Lei 14.994/2024), reclusão de 20 a 40 anos, quando praticado contra a mulher por razões da condição do sexo feminino (violência doméstica e familiar, ou menosprezo ou discriminação à condição de mulher). A pena aumenta de 1/3 até a metade em hipóteses como gestação, vítima menor de 14 ou maior de 60 anos, ou descumprimento de medida protetiva. Vicaricídio (art. 121-B, Lei 15.384/2026): matar descendente, ascendente, dependente, enteado ou pessoa sob guarda ou responsabilidade direta da mulher, para atingi-la: reclusão de 20 a 40 anos.",
     "Induzimento, instigação ou auxílio ao suicídio ou à automutilação (art. 122): reclusão de 6 meses a 2 anos. Se resulta lesão grave ou gravíssima: 1 a 3 anos. Se resulta morte: 2 a 6 anos.",
     "Infanticídio (art. 123): matar, sob a influência do estado puerperal, o próprio filho, durante o parto ou logo após: detenção de 2 a 6 anos.",
     "Aborto: provocado pela gestante ou com seu consentimento (art. 124): detenção de 1 a 3 anos. Por terceiro sem consentimento (art. 125): reclusão de 3 a 10 anos. Por terceiro com consentimento (art. 126): reclusão de 1 a 4 anos. Não se pune o aborto necessário (risco de vida da gestante) e o aborto no caso de gravidez resultante de estupro (art. 128)."
@@ -31,7 +31,7 @@
       "detenção de 1 a 3 anos."
      ],
      "c": 0,
-     "e": "Art. 121, caput."
+     "e": "Homicídio simples (art. 121, caput): reclusão de 6 a 20 anos.\nPor que as outras erram:\n• “reclusão de 12 a 30 anos”: essa é a pena do homicídio qualificado.\n• “reclusão de 4 a 12 anos”: é a pena da lesão corporal seguida de morte.\n• “detenção de 1 a 3 anos”: é a pena do homicídio culposo."
     },
     {
      "q": "Constitui qualificadora do homicídio:",
@@ -42,7 +42,7 @@
       "o domínio de violenta emoção, logo após injusta provocação."
      ],
      "c": 2,
-     "e": "Veneno, fogo, explosivo, asfixia, tortura ou meio cruel são qualificadoras (art. 121, §2º, III)."
+     "e": "Veneno, fogo, explosivo, asfixia, tortura e meio cruel qualificam o homicídio (art. 121, §2º, III).\nPor que as outras erram:\n• “o motivo de relevante valor moral”: relevante valor moral faz o contrário: é privilégio e reduz a pena.\n• “a ausência de dolo”: sem dolo o homicídio é, no máximo, culposo.\n• “o domínio de violenta emoção, logo após injusta provocação”: é a outra forma de homicídio privilegiado (§1º).\nMacete: qualificadora aumenta a pena; privilégio diminui."
     },
     {
      "q": "O feminicídio é punido atualmente com reclusão de:",
@@ -53,7 +53,7 @@
       "12 a 30 anos."
      ],
      "c": 1,
-     "e": "Art. 121-A, introduzido pela Lei 14.994/2024."
+     "e": "Feminicídio é crime autônomo (art. 121-A, Lei 14.994/2024): reclusão de 20 a 40 anos.\nPor que as outras erram:\n• “6 a 20 anos”: é o homicídio simples.\n• “2 a 6 anos”: é a pena do induzimento ao suicídio com resultado morte.\n• “12 a 30 anos”: é o homicídio qualificado."
     },
     {
      "q": "O infanticídio é praticado:",
@@ -64,7 +64,7 @@
       "pela mãe contra o próprio filho, sob influência do estado puerperal, durante o parto ou logo após."
      ],
      "c": 3,
-     "e": "Art. 123: o sujeito ativo é a parturiente, que age sob a influência do estado puerperal."
+     "e": "Infanticídio (art. 123): a própria mãe mata o filho, sob o estado puerperal, durante o parto ou logo após.\nPor que as outras erram:\n• “pelo pai contra o filho, sob influência do estado puerperal, durante o parto ou logo após”: o tipo exige a mãe como autora; o pai que agisse sozinho responderia por homicídio.\n• “por qualquer pessoa contra recém-nascido, independentemente do estado emocional do agente”: não é crime de qualquer pessoa e exige o estado puerperal.\n• “pela mãe contra o filho, a qualquer tempo, desde que sob forte emoção após o nascimento”: não vale a qualquer tempo, e forte emoção não substitui o estado puerperal."
     },
     {
      "q": "Não se pune o aborto praticado por médico:",
@@ -75,7 +75,7 @@
       "se não há outro meio de salvar a vida da gestante."
      ],
      "c": 3,
-     "e": "Art. 128, I (aborto necessário). O inciso II trata da gravidez resultante de estupro."
+     "e": "Aborto necessário (art. 128, I): não se pune quando não há outro meio de salvar a vida da gestante.\nPor que as outras erram:\n• “por motivo econômico”: motivo econômico não exclui a punição.\n• “após o sexto mês”: o art. 128 não autoriza o aborto pelo tempo de gestação.\n• “quando a gestante o solicita, em qualquer caso”: a vontade da gestante, sozinha, não basta.\nMacete: art. 128: risco de vida ou gravidez resultante de estupro."
     }
    ],
    "q2": [
@@ -88,7 +88,7 @@
       "reclusão de 12 a 30 anos."
      ],
      "c": 1,
-     "e": "Art. 121, caput."
+     "e": "Art. 121, caput: matar alguém, reclusão de 6 a 20 anos.\nPor que as outras erram:\n• “detenção de 1 a 3 anos”: é o homicídio culposo.\n• “reclusão de 20 a 40 anos”: é a pena do feminicídio e do vicaricídio.\n• “reclusão de 12 a 30 anos”: é o homicídio qualificado."
     },
     {
      "q": "O feminicídio, previsto no art. 121-A do Código Penal, é punido com:",
@@ -99,7 +99,7 @@
       "reclusão de 6 a 20 anos."
      ],
      "c": 0,
-     "e": "Art. 121-A, incluído pela Lei 14.994/2024."
+     "e": "Art. 121-A (Lei 14.994/2024): reclusão de 20 a 40 anos.\nPor que as outras erram:\n• “reclusão de 12 a 30 anos”: é o homicídio qualificado.\n• “reclusão de 24 a 30 anos”: é a pena do latrocínio (art. 157, §3º, II).\n• “reclusão de 6 a 20 anos”: é o homicídio simples."
     },
     {
      "q": "O homicídio praticado por motivo torpe ou fútil é:",
@@ -110,7 +110,7 @@
       "culposo, com detenção de 1 a 3 anos, por não haver intenção de matar na conduta."
      ],
      "c": 2,
-     "e": "Art. 121, §2º, I e II."
+     "e": "Motivo torpe ou fútil qualifica o homicídio (art. 121, §2º, I e II): 12 a 30 anos.\nPor que as outras erram:\n• “privilegiado, com redução de pena de um sexto a um terço pelo motivo de relevante valor”: o privilégio exige relevante valor social ou moral, ou violenta emoção.\n• “simples, com reclusão de 6 a 20 anos”: com essas circunstâncias deixa de ser simples.\n• “culposo, com detenção de 1 a 3 anos, por não haver intenção de matar na conduta”: há intenção de matar, então não é culposo."
     },
     {
      "q": "Matar, sob a influência do estado puerperal, o próprio filho durante o parto ou logo após é:",
@@ -121,7 +121,7 @@
       "infanticídio, com detenção de 2 a 6 anos."
      ],
      "c": 3,
-     "e": "Art. 123."
+     "e": "É infanticídio (art. 123): detenção de 2 a 6 anos.\nPor que as outras erram:\n• “aborto provocado pela gestante, com detenção de 1 a 3 anos, pela morte do feto durante o parto”: matar o filho durante o parto ou logo após já não é aborto, que atinge a vida intrauterina.\n• “homicídio privilegiado”: o art. 123 é tipo próprio e prevalece sobre o privilégio.\n• “homicídio qualificado”: o estado puerperal afasta o homicídio."
     },
     {
      "q": "O aborto provocado pela gestante ou com seu consentimento (art. 124) tem pena de:",
@@ -132,7 +132,7 @@
       "reclusão de 3 a 10 anos."
      ],
      "c": 1,
-     "e": "Art. 124. Provocado por terceiro sem consentimento: reclusão de 3 a 10 anos (art. 125)."
+     "e": "Art. 124: detenção de 1 a 3 anos.\nPor que as outras erram:\n• “reclusão de 6 a 20 anos”: é o homicídio simples.\n• “reclusão de 1 a 4 anos”: é o aborto provocado por terceiro com consentimento (art. 126).\n• “reclusão de 3 a 10 anos”: é o aborto provocado por terceiro sem consentimento (art. 125).\nMacete: sem consentimento é a pena mais alta."
     }
    ]
   },
@@ -163,7 +163,7 @@
       "leve."
      ],
      "c": 0,
-     "e": "Art. 129, §1º, I."
+     "e": "Incapacidade para as ocupações habituais por mais de 30 dias é lesão grave (art. 129, §1º, I).\nPor que as outras erram:\n• “gravíssima”: gravíssima exige, por exemplo, incapacidade permanente para o trabalho.\n• “culposa”: culposa é definida pela falta de intenção, não pela duração.\n• “leve”: mais de 30 dias de incapacidade tira a lesão da forma leve.\nMacete: 30 dias = grave; permanente = gravíssima."
     },
     {
      "q": "A lesão corporal seguida de morte, em que o agente não quis nem assumiu o risco do resultado morte, é crime:",
@@ -174,7 +174,7 @@
       "culposo."
      ],
      "c": 2,
-     "e": "Há dolo na lesão e culpa no resultado morte (art. 129, §3º)."
+     "e": "Dolo na lesão e culpa na morte: crime preterdoloso (art. 129, §3º).\nPor que as outras erram:\n• “doloso”: não é doloso quanto à morte, pois o agente não a quis nem assumiu o risco.\n• “privilegiado”: privilégio é causa de redução de pena.\n• “culposo”: a lesão foi intencional; só o resultado é culposo."
     },
     {
      "q": "A omissão de socorro (art. 135) tem pena de:",
@@ -185,7 +185,7 @@
       "detenção de 1 a 6 meses ou multa."
      ],
      "c": 3,
-     "e": "A pena é de detenção de 1 a 6 meses ou multa, com aumentos de metade ou triplicação quando há lesão grave ou morte."
+     "e": "Art. 135: detenção de 1 a 6 meses, ou multa. Aumenta de metade com lesão grave e triplica com morte.\nPor que as outras erram:\n• “reclusão de 1 a 4 anos e multa”: é a pena do perigo de contágio de moléstia grave (art. 131).\n• “multa apenas, sem pena privativa”: há pena de detenção, alternativa à multa.\n• “reclusão de 6 a 20 anos e multa”: é a pena do homicídio simples, com multa que não existe."
     },
     {
      "q": "Configura o crime de maus-tratos expor a perigo a vida ou a saúde de pessoa:",
@@ -196,7 +196,7 @@
       "apenas criança, ainda que não esteja sob autoridade, guarda ou vigilância do agente do crime."
      ],
      "c": 2,
-     "e": "Art. 136."
+     "e": "Maus-tratos (art. 136) exigem vítima sob autoridade, guarda ou vigilância, para educação, ensino, tratamento ou custódia.\nPor que as outras erram:\n• “desconhecida, que se encontre em via pública, sem qualquer relação de autoridade ou guarda com o agente”: sem relação de autoridade ou guarda não há esse crime.\n• “apenas pessoa idosa, desde que esteja internada em instituição de longa permanência do agente”: o tipo não se limita à pessoa idosa nem à internação.\n• “apenas criança, ainda que não esteja sob autoridade, guarda ou vigilância do agente do crime”: criança também precisa estar sob a autoridade, guarda ou vigilância do agente."
     },
     {
      "q": "Entre as hipóteses de lesão corporal gravíssima está:",
@@ -207,7 +207,7 @@
       "aceleração de parto."
      ],
      "c": 0,
-     "e": "Art. 129, §2º, IV."
+     "e": "Deformidade permanente é lesão gravíssima (art. 129, §2º, IV).\nPor que as outras erram:\n• “incapacidade por mais de 30 dias”: é lesão grave (§1º, I).\n• “perigo de vida”: é lesão grave (§1º, II).\n• “aceleração de parto”: é lesão grave (§1º, IV).\nMacete: gravíssima costuma ser o que é permanente ou perdido, além do aborto."
     }
    ],
    "q2": [
@@ -220,7 +220,7 @@
       "reclusão de 4 a 12 anos."
      ],
      "c": 1,
-     "e": "Art. 129, §1º."
+     "e": "Art. 129, §1º: reclusão de 1 a 5 anos.\nPor que as outras erram:\n• “reclusão de 2 a 8 anos”: é a lesão gravíssima (§2º).\n• “detenção de 3 meses a 1 ano”: é a lesão leve (caput).\n• “reclusão de 4 a 12 anos”: é a lesão seguida de morte (§3º)."
     },
     {
      "q": "Perda ou inutilização de membro, sentido ou função caracteriza lesão corporal:",
@@ -231,7 +231,7 @@
       "leve."
      ],
      "c": 0,
-     "e": "Art. 129, §2º."
+     "e": "Perda ou inutilização de membro, sentido ou função é lesão gravíssima (art. 129, §2º, III): 2 a 8 anos.\nPor que as outras erram:\n• “culposa”: a classificação culposa depende da falta de intenção.\n• “grave, com reclusão de 1 a 5 anos”: na grave há apenas debilidade permanente, não perda.\n• “leve”: o dano é muito mais sério que a forma leve.\nMacete: debilidade = grave; perda ou inutilização = gravíssima."
     },
     {
      "q": "A lesão corporal seguida de morte (art. 129, §3º) é crime:",
@@ -242,7 +242,7 @@
       "doloso quanto à lesão e à morte."
      ],
      "c": 2,
-     "e": "Há dolo na lesão e culpa na morte."
+     "e": "Art. 129, §3º: dolo na lesão, culpa na morte; reclusão de 4 a 12 anos.\nPor que as outras erram:\n• “qualificado pelo resultado, com detenção de 1 a 3 anos”: a pena de detenção de 1 a 3 anos é do homicídio culposo.\n• “culposo, com detenção”: há dolo na lesão, então não é só culposo.\n• “doloso quanto à lesão e à morte”: se houvesse dolo quanto à morte, seria homicídio."
     },
     {
      "q": "O abandono de incapaz (art. 133), na forma simples, é punido, após a Lei 15.163/2025, com:",
@@ -253,7 +253,7 @@
       "reclusão de 2 a 5 anos."
      ],
      "c": 3,
-     "e": "Art. 133, caput. Com lesão grave: reclusão de 3 a 7 anos; com morte: de 8 a 14 anos."
+     "e": "Art. 133, caput, com a Lei 15.163/2025: reclusão de 2 a 5 anos. Lesão grave: 3 a 7; morte: 8 a 14.\nPor que as outras erram:\n• “detenção de 6 meses a 3 anos”: é a pena do abandono de pessoa idosa (art. 98 do Estatuto).\n• “reclusão de 1 a 3 anos”: não é a pena atual; o mínimo é de 2 anos.\n• “multa apenas”: o crime tem pena de reclusão."
     },
     {
      "q": "Os maus-tratos (art. 136), após a Lei 15.163/2025, são punidos com:",
@@ -264,7 +264,7 @@
       "reclusão de 1 a 4 anos."
      ],
      "c": 1,
-     "e": "Art. 136. Com lesão grave: 3 a 7 anos; com morte: 8 a 14 anos."
+     "e": "Maus-tratos (art. 136), com a Lei 15.163/2025: reclusão de 2 a 5 anos.\nPor que as outras erram:\n• “detenção de 2 meses a 1 ano”: é a pena da lesão culposa (art. 129, §6º).\n• “detenção de 6 meses a 2 anos”: não corresponde ao art. 136 atual.\n• “reclusão de 1 a 4 anos”: é a pena de outros crimes, como a apropriação indébita.\nMacete: arts. 133 e 136 passaram a ter a mesma escala: 2–5, 3–7, 8–14."
     }
    ]
   },
@@ -276,8 +276,8 @@
     "Injúria (art. 140): ofender a dignidade ou o decoro. Honra subjetiva. Detenção de 1 a 6 meses ou multa. Injúria preconceituosa (§3º, que usa elementos de religião, idade, deficiência, condição de pessoa idosa): reclusão de 1 a 3 anos e multa. A injúria racial está no art. 2º-A da Lei 7.716/1989.",
     "Art. 141: as penas aumentam de 1/3 se o crime é contra o Presidente, contra funcionário público em razão de suas funções, na presença de várias pessoas ou por meio que facilite a divulgação; em dobro se mediante paga ou promessa de recompensa.",
     "Constrangimento ilegal (art. 146): constranger alguém, mediante violência ou grave ameaça, a não fazer o que a lei permite ou a fazer o que ela não manda. Detenção de 3 meses a 1 ano ou multa. Não configura a coação para impedir suicídio, nem a intervenção médica em iminente perigo de vida.",
-    "Ameaça (art. 147): ameaçar alguém, por palavra, escrito ou gesto, de causar-lhe mal injusto e grave. Detenção de 1 a 6 meses ou multa. Ação penal pública condicionada à representação.",
-    "Perseguição (art. 147-A, stalking): reclusão de 6 meses a 2 anos e multa. Violência psicológica contra a mulher (art. 147-B): reclusão de 6 meses a 2 anos e multa.",
+    "Ameaça (art. 147): ameaçar alguém, por palavra, escrito ou gesto, de causar-lhe mal injusto e grave. Detenção de 1 a 6 meses ou multa. Ação penal pública condicionada à representação. Ameaça contra a mulher por razões da condição do sexo feminino (art. 147, §1º): pena em dobro e ação pública incondicionada.",
+    "Perseguição (art. 147-A, stalking): reclusão de 6 meses a 2 anos e multa. Violência psicológica contra a mulher (art. 147-B): reclusão de 6 meses a 2 anos e multa. A pena do art. 147-B aumenta de metade se usada inteligência artificial para alterar imagem ou som da vítima (Lei 15.123/2025).",
     "Sequestro e cárcere privado (art. 148): reclusão de 1 a 3 anos. Violação de domicílio (art. 150): entrar ou permanecer, clandestina ou astuciosamente, ou contra a vontade expressa ou tácita de quem de direito, em casa alheia: detenção de 1 a 3 meses ou multa. Não é crime entrar em casa alheia, a qualquer hora, quando algum crime está sendo praticado ou na iminência de o ser; nem, durante o dia, com as formalidades legais, para prisão ou outra diligência."
    ],
    "p": [
@@ -295,7 +295,7 @@
       "injúria."
      ],
      "c": 1,
-     "e": "Art. 138."
+     "e": "Calúnia (art. 138): imputar falsamente fato definido como crime.\nPor que as outras erram:\n• “difamação”: difamação imputa fato ofensivo que não precisa ser crime nem falso.\n• “ameaça”: ameaça é prometer mal injusto e grave.\n• “injúria”: injúria é ofensa à dignidade, sem imputar fato.\nMacete: Calúnia = Crime."
     },
     {
      "q": "A injúria atinge:",
@@ -306,7 +306,7 @@
       "a honra subjetiva (dignidade ou decoro)."
      ],
      "c": 3,
-     "e": "A injúria ofende o sentimento que a pessoa tem de si; a difamação, a reputação perante terceiros."
+     "e": "A injúria atinge a honra subjetiva: a dignidade ou o decoro (art. 140).\nPor que as outras erram:\n• “a honra objetiva (reputação perante terceiros)”: a honra objetiva é atingida por calúnia e difamação.\n• “o patrimônio da vítima (bens materiais)”: crimes contra o patrimônio protegem os bens.\n• “a liberdade de locomoção (ir e vir)”: a liberdade de locomoção é protegida, por exemplo, no sequestro."
     },
     {
      "q": "Constitui o crime de ameaça:",
@@ -317,7 +317,7 @@
       "chamar alguém de ladrão sem imputar fato determinado, ofendendo a dignidade ou o decoro da vítima."
      ],
      "c": 2,
-     "e": "Art. 147."
+     "e": "Ameaça (art. 147): prometer mal injusto e grave, por palavra, escrito, gesto ou outro meio simbólico.\nPor que as outras erram:\n• “entrar em casa alheia, sem consentimento de quem de direito”: é violação de domicílio (art. 150).\n• “privar alguém da liberdade, mediante sequestro ou cárcere privado, por qualquer meio”: é sequestro ou cárcere privado (art. 148).\n• “chamar alguém de ladrão sem imputar fato determinado, ofendendo a dignidade ou o decoro da vítima”: xingamento sem fato determinado é injúria."
     },
     {
      "q": "Não constitui violação de domicílio entrar em casa alheia, a qualquer hora do dia ou da noite:",
@@ -328,7 +328,7 @@
       "a pedido de vizinho ou de terceiro que alegue haver perturbação do sossego do local."
      ],
      "c": 0,
-     "e": "Art. 150, §3º, II."
+     "e": "Art. 150, §3º, II: pode-se entrar a qualquer hora quando um crime está sendo praticado ou na iminência de ser.\nPor que as outras erram:\n• “quando se tem suspeita genérica de que ali possa estar ocorrendo algum delito qualquer”: suspeita genérica não basta.\n• “para cobrar dívida de morador”: cobrança de dívida não autoriza a entrada.\n• “a pedido de vizinho ou de terceiro que alegue haver perturbação do sossego do local”: o pedido de terceiro por perturbação do sossego não está entre as exceções."
     },
     {
      "q": "A pena de sequestro e cárcere privado (art. 148, caput) é de:",
@@ -339,7 +339,7 @@
       "reclusão de 6 a 20 anos."
      ],
      "c": 0,
-     "e": "Art. 148, caput. A extorsão mediante sequestro (art. 159) é crime diverso."
+     "e": "Art. 148, caput: reclusão de 1 a 3 anos.\nPor que as outras erram:\n• “reclusão de 8 a 15 anos”: é a extorsão mediante sequestro (art. 159).\n• “detenção de 1 a 3 meses”: é a pena da violação de domicílio (art. 150).\n• “reclusão de 6 a 20 anos”: é o homicídio simples.\nMacete: sequestro para exigir vantagem muda o crime para o art. 159."
     }
    ],
    "q2": [
@@ -352,7 +352,7 @@
       "denunciação caluniosa."
      ],
      "c": 3,
-     "e": "Art. 339 do Código Penal. A calúnia (art. 138) é a imputação falsa feita a terceiros, sem provocar a instauração de investigação."
+     "e": "Dar causa a investigação contra quem sabe inocente, imputando-lhe crime, é denunciação caluniosa (art. 339).\nPor que as outras erram:\n• “calúnia”: a calúnia não exige que se instaure investigação.\n• “falso testemunho”: falso testemunho é mentir como testemunha, perito, contador, tradutor ou intérprete.\n• “prevaricação”: prevaricação é crime de funcionário por interesse ou sentimento pessoal."
     },
     {
      "q": "A difamação atinge a honra:",
@@ -363,7 +363,7 @@
       "apenas de pessoas falecidas."
      ],
      "c": 1,
-     "e": "Art. 139."
+     "e": "A difamação (art. 139) atinge a honra objetiva, a reputação perante os outros.\nPor que as outras erram:\n• “apenas de funcionários públicos”: qualquer pessoa pode ser difamada.\n• “subjetiva, ou seja, o decoro”: honra subjetiva é a da injúria.\n• “apenas de pessoas falecidas”: a difamação não se volta aos mortos; a lei só prevê isso para a calúnia."
     },
     {
      "q": "A injúria atinge a honra:",
@@ -374,7 +374,7 @@
       "apenas pública, quando a ofensa é proferida diante de várias pessoas em local aberto."
      ],
      "c": 2,
-     "e": "Art. 140."
+     "e": "A injúria (art. 140) atinge a honra subjetiva: dignidade ou decoro.\nPor que as outras erram:\n• “objetiva, ou seja”: honra objetiva é reputação (calúnia e difamação).\n• “coletiva, ou seja, a imagem de grupos, categorias e instituições perante a sociedade”: o art. 140 protege a pessoa ofendida, não a imagem de instituições.\n• “apenas pública, quando a ofensa é proferida diante de várias pessoas em local aberto”: a presença de várias pessoas é causa de aumento, não muda o bem protegido."
     },
     {
      "q": "O crime de ameaça (art. 147), em regra, se procede mediante:",
@@ -385,7 +385,7 @@
       "ação penal pública condicionada à representação."
      ],
      "c": 3,
-     "e": "Art. 147, §2º (o §1º dobra a pena se o crime é cometido contra a mulher por razões da condição do sexo feminino, caso em que a ação é pública incondicionada)."
+     "e": "A ameaça depende de representação (art. 147, §2º). Exceção: contra a mulher por razões do sexo feminino (§1º), em que é incondicionada.\nPor que as outras erram:\n• “ação penal pública incondicionada”: é a exceção, não a regra.\n• “requisição do Ministro da Justiça”: não há requisição do Ministro da Justiça na ameaça.\n• “ação penal privada, que depende de queixa-crime apresentada pela própria vítima do delito”: queixa é da ação privada."
     },
     {
      "q": "O crime de perseguição (stalking, art. 147-A) é punido com:",
@@ -396,7 +396,7 @@
       "detenção de 1 a 3 meses e multa."
      ],
      "c": 0,
-     "e": "Art. 147-A."
+     "e": "Perseguição (art. 147-A): reclusão de 6 meses a 2 anos e multa.\nPor que as outras erram:\n• “reclusão de 1 a 3 anos e multa”: não é a pena do art. 147-A.\n• “detenção de 3 meses a 1 ano e multa”: o art. 147-A prevê reclusão, não essa detenção.\n• “detenção de 1 a 3 meses e multa”: detenção de 1 a 3 meses lembra a violação de domicílio, que não é a perseguição."
     }
    ]
   },
@@ -406,7 +406,7 @@
     "Furto (art. 155): subtrair, para si ou para outrem, coisa alheia móvel. Reclusão de 1 a 6 anos e multa (Lei 15.397/2026). Aumenta de metade se praticado durante o repouso noturno (§1º).",
     "Furto privilegiado (§2º): réu primário e coisa de pequeno valor. Furto qualificado (§4º), reclusão de 2 a 8 anos e multa: destruição ou rompimento de obstáculo; abuso de confiança, fraude, escalada ou destreza; chave falsa; concurso de duas ou mais pessoas; crime contra bens que comprometam órgãos públicos ou serviços essenciais. Outras formas com 4 a 10 anos: explosivo (§4º-A), fraude por dispositivo eletrônico (§4º-B), veículo levado a outro Estado ou ao exterior (§5º), celular, computador e animal doméstico (§6º).",
     "Roubo (art. 157): subtrair coisa móvel alheia mediante grave ameaça ou violência a pessoa, ou depois de reduzi-la à impossibilidade de resistência. Reclusão de 6 a 10 anos e multa (Lei 15.397/2026). Roubo impróprio (§1º): a violência ou grave ameaça é empregada logo depois da subtração, para assegurar a impunidade ou a detenção da coisa.",
-    "Causas de aumento do roubo (§2º, de 1/3 até a metade): concurso de pessoas; vítima em serviço de transporte de valores; veículo transportado para outro Estado ou exterior; restrição da liberdade da vítima; arma branca. Com arma de fogo (§2º-A): aumento de 2/3.",
+    "Causas de aumento do roubo (§2º, de 1/3 até a metade): concurso de pessoas; vítima em serviço de transporte de valores; veículo transportado para outro Estado ou exterior; restrição da liberdade da vítima; arma branca. Com arma de fogo (§2º-A): aumento de 2/3. Leis de 2026 criaram ainda formas agravadas: roubo contra bens que comprometam serviços essenciais (§1º-A, 6 a 12 anos), furto e roubo de combustíveis (Lei 15.517/2026) e crimes por organização criminosa ultraviolenta ou milícia (Lei 15.358/2026).",
     "Roubo com lesão corporal grave: reclusão de 7 a 18 anos. Roubo seguido de morte (latrocínio): reclusão de 24 a 30 anos.",
     "Súmula 582 do STJ: o roubo se consuma com a inversão da posse, ainda que por breve tempo, sendo prescindível a posse mansa e pacífica.",
     "Extorsão (art. 158): constranger alguém, mediante violência ou grave ameaça, com o intuito de obter indevida vantagem econômica, a fazer, tolerar que se faça ou deixar de fazer alguma coisa. Reclusão de 4 a 10 anos. Súmula 96 do STJ: consuma-se independentemente da obtenção da vantagem indevida.",
@@ -428,7 +428,7 @@
       "a profissão da vítima, sendo roubo quando esta for funcionária pública no exercício da função."
      ],
      "c": 2,
-     "e": "Furto: subtração sem violência ou grave ameaça. Roubo: subtração com violência ou grave ameaça."
+     "e": "Roubo (art. 157) tem violência ou grave ameaça; o furto (art. 155), não.\nPor que as outras erram:\n• “o horário do fato”: o horário só importa como aumento (repouso noturno).\n• “o valor da coisa subtraída, sendo roubo quando o bem tiver valor superior a um salário mínimo”: o valor não separa os dois crimes.\n• “a profissão da vítima, sendo roubo quando esta for funcionária pública no exercício da função”: a profissão da vítima não define o tipo."
     },
     {
      "q": "O roubo seguido de morte, chamado de latrocínio, tem pena de:",
@@ -439,7 +439,7 @@
       "detenção de 6 meses a 2 anos."
      ],
      "c": 1,
-     "e": "Art. 157, §3º, II."
+     "e": "Latrocínio (art. 157, §3º, II): reclusão de 24 a 30 anos e multa.\nPor que as outras erram:\n• “reclusão de 4 a 10 anos”: é a extorsão simples (art. 158).\n• “reclusão de 7 a 18 anos”: é o roubo com lesão corporal grave.\n• “detenção de 6 meses a 2 anos”: é a pena do furto de coisa comum, muito menor."
     },
     {
      "q": "A pena do furto simples (art. 155, caput), após a Lei 15.397/2026, é de:",
@@ -450,7 +450,7 @@
       "detenção de 3 meses a 1 ano."
      ],
      "c": 0,
-     "e": "Reclusão de 1 a 6 anos e multa. Antes da lei de 2026, o máximo era de 4 anos."
+     "e": "Furto simples, com a Lei 15.397/2026: reclusão de 1 a 6 anos e multa (antes, o máximo era 4).\nPor que as outras erram:\n• “detenção de 1 a 4 anos”: não é a pena do art. 155; o furto é punido com reclusão.\n• “reclusão de 2 a 8 anos”: é o furto qualificado (§4º).\n• “detenção de 3 meses a 1 ano”: não corresponde ao furto."
     },
     {
      "q": "Segundo a Súmula 96 do STJ, o crime de extorsão:",
@@ -461,7 +461,7 @@
       "não admite tentativa, por ser crime formal que se aperfeiçoa com o simples constrangimento."
      ],
      "c": 2,
-     "e": "É crime formal."
+     "e": "Súmula 96 do STJ: a extorsão se consuma independentemente de o agente obter a vantagem.\nPor que as outras erram:\n• “só se consuma com a obtenção da vantagem”: obter a vantagem é mero exaurimento.\n• “é sempre tentado”: pode ser consumada, como diz a súmula.\n• “não admite tentativa, por ser crime formal que se aperfeiçoa com o simples constrangimento”: a extorsão admite tentativa, quando a vítima não chega a se submeter à exigência."
     },
     {
      "q": "No roubo impróprio, a violência ou grave ameaça é empregada:",
@@ -472,7 +472,7 @@
       "logo depois de subtraída a coisa, para assegurar a impunidade ou a detenção da coisa."
      ],
      "c": 3,
-     "e": "Art. 157, §1º."
+     "e": "Roubo impróprio (art. 157, §1º): a violência vem logo depois da subtração, para garantir a impunidade ou a coisa.\nPor que as outras erram:\n• “durante o repouso noturno, hipótese em que a pena é aumentada de um terço até a metade”: repouso noturno é causa de aumento do furto.\n• “somente contra policiais que tentem impedir a fuga do agente com a coisa subtraída”: a violência pode ser contra qualquer pessoa.\n• “antes da subtração da coisa, para facilitar a execução do crime contra o patrimônio”: violência antes ou durante a subtração é o roubo próprio.\nMacete: impróprio = violência depois."
     }
    ],
    "q2": [
@@ -485,7 +485,7 @@
       "reclusão de 1 a 4 anos e multa."
      ],
      "c": 1,
-     "e": "Art. 155, caput."
+     "e": "Art. 155, caput, com a Lei 15.397/2026: reclusão de 1 a 6 anos e multa.\nPor que as outras erram:\n• “reclusão de 2 a 8 anos”: é o furto qualificado.\n• “detenção de 6 meses a 2 anos”: não é pena do furto.\n• “reclusão de 1 a 4 anos e multa”: é a pena antiga do furto simples (agora o máximo é 6)."
     },
     {
      "q": "O furto qualificado pelo concurso de duas ou mais pessoas é punido com:",
@@ -496,7 +496,7 @@
       "reclusão de 4 a 10 anos e multa."
      ],
      "c": 0,
-     "e": "Art. 155, §4º, IV."
+     "e": "Concurso de duas ou mais pessoas qualifica o furto (art. 155, §4º, IV): 2 a 8 anos e multa.\nPor que as outras erram:\n• “reclusão de 1 a 4 anos e multa”: é a apropriação indébita.\n• “detenção de 1 a 3 anos e multa”: o furto qualificado é punido com reclusão maior.\n• “reclusão de 4 a 10 anos e multa”: 4 a 10 anos vale para outras formas, como veículo levado a outro Estado ou celular.\nMacete: no roubo, o concurso de pessoas é causa de aumento; no furto, qualifica."
     },
     {
      "q": "O roubo simples (art. 157, caput) é punido com:",
@@ -507,7 +507,7 @@
       "reclusão de 4 a 10 anos e multa."
      ],
      "c": 1,
-     "e": "Art. 157, caput, após a Lei 15.397/2026."
+     "e": "Art. 157, caput, com a Lei 15.397/2026: reclusão de 6 a 10 anos e multa.\nPor que as outras erram:\n• “reclusão de 8 a 15 anos e multa”: é a extorsão mediante sequestro (art. 159).\n• “reclusão de 1 a 6 anos e multa”: é o furto simples.\n• “reclusão de 4 a 10 anos e multa”: é a pena antiga do roubo e a atual da extorsão."
     },
     {
      "q": "O roubo seguido de morte (latrocínio) é punido com reclusão de:",
@@ -518,7 +518,7 @@
       "20 a 30 anos."
      ],
      "c": 2,
-     "e": "Art. 157, §3º, II."
+     "e": "Art. 157, §3º, II: reclusão de 24 a 30 anos e multa.\nPor que as outras erram:\n• “12 a 30 anos”: é o homicídio qualificado.\n• “7 a 18 anos”: é o roubo com lesão corporal grave.\n• “20 a 30 anos”: não é a faixa do latrocínio; o mínimo é 24."
     },
     {
      "q": "Segundo a Súmula 582 do STJ, o roubo consuma-se:",
@@ -529,7 +529,7 @@
       "com a inversão da posse, ainda que por breve tempo, sendo prescindível a posse mansa e pacífica."
      ],
      "c": 3,
-     "e": "Súmula 582 do STJ."
+     "e": "Súmula 582 do STJ: basta a inversão da posse, ainda que breve, mesmo com perseguição e recuperação da coisa.\nPor que as outras erram:\n• “somente com a posse mansa e pacífica, ou seja, tranquila e sem perseguição ou vigilância”: a posse mansa e pacífica é dispensável.\n• “com a saída do agente do local do crime, ainda que a coisa tenha sido retomada logo em seguida”: o critério é a inversão da posse, não a saída do local.\n• “apenas se houver lesão corporal à vítima, em razão da violência empregada durante a subtração”: a lesão não é requisito da consumação."
     }
    ]
   },
@@ -560,7 +560,7 @@
       "apenas por documento falso, sendo vedada a configuração do crime por outros meios fraudulentos."
      ],
      "c": 1,
-     "e": "Art. 171, caput."
+     "e": "Estelionato (art. 171): a vítima é induzida ou mantida em erro por artifício, ardil ou fraude.\nPor que as outras erram:\n• “com grave ameaça, constrangendo a vítima a entregar a vantagem indevida ao agente do crime”: grave ameaça aponta para extorsão ou roubo.\n• “mediante violência física contra a vítima”: violência física caracteriza roubo ou extorsão.\n• “apenas por documento falso, sendo vedada a configuração do crime por outros meios fraudulentos”: qualquer meio fraudulento serve, não só documento falso.\nMacete: no estelionato a vítima entrega enganada."
     },
     {
      "q": "A apropriação indébita (art. 168) se caracteriza quando o agente:",
@@ -571,7 +571,7 @@
       "subtrai a coisa alheia por violência"
      ],
      "c": 0,
-     "e": "A posse ou detenção é lícita; o crime nasce da inversão do ânimo sobre a coisa."
+     "e": "Apropriação indébita (art. 168): o agente já tem a posse ou detenção lícita e passa a agir como dono.\nPor que as outras erram:\n• “destrói, inutiliza ou deteriora coisa alheia, com intenção de causar prejuízo ao proprietário”: é o crime de dano (art. 163).\n• “engana a vítima por artifício ou ardil para obter a coisa, mediante fraude e erro induzido”: é o estelionato (art. 171).\n• “subtrai a coisa alheia por violência”: subtrair com violência é roubo."
     },
     {
      "q": "A pena da receptação dolosa simples (art. 180, caput), após a Lei 15.397/2026, é de:",
@@ -582,7 +582,7 @@
       "reclusão de 8 a 15 anos e multa."
      ],
      "c": 2,
-     "e": "Art. 180, caput."
+     "e": "Art. 180, caput, com a Lei 15.397/2026: reclusão de 2 a 6 anos e multa.\nPor que as outras erram:\n• “detenção de 1 a 6 meses e multa”: é pena de crimes leves, como o dano.\n• “reclusão de 6 a 20 anos e multa”: é a pena do homicídio simples, que não tem multa.\n• “reclusão de 8 a 15 anos e multa”: é a faixa da extorsão mediante sequestro."
     },
     {
      "q": "Ficam isentos de pena os crimes patrimoniais, sem violência, praticados contra:",
@@ -593,7 +593,7 @@
       "o cônjuge, na constância da sociedade conjugal."
      ],
      "c": 3,
-     "e": "Art. 181, I (imunidade absoluta). Não vale para pessoa com 60 anos ou mais (art. 183, III)."
+     "e": "Art. 181, I: isento de pena quem age contra o cônjuge na constância da sociedade conjugal, sem violência.\nPor que as outras erram:\n• “pessoa idosa, em qualquer hipótese”: a imunidade não vale contra pessoa de 60 anos ou mais (art. 183, III).\n• “o vizinho, quando houver relação de amizade e confiança entre o agente e a vítima”: vizinho não entra nas imunidades.\n• “qualquer parente”: nem todo parente: isenção só para cônjuge, ascendente ou descendente."
     },
     {
      "q": "A imunidade dos arts. 181 e 182 NÃO se aplica:",
@@ -604,7 +604,7 @@
       "ao furto simples."
      ],
      "c": 2,
-     "e": "Art. 183, I: não se aplica ao roubo, à extorsão e a qualquer crime com violência ou grave ameaça."
+     "e": "Art. 183, I: as imunidades não alcançam roubo, extorsão nem crime com violência ou grave ameaça.\nPor que as outras erram:\n• “à apropriação indébita”: é crime sem violência, então a imunidade pode valer.\n• “ao dano”: o dano sem violência pode ser alcançado.\n• “ao furto simples”: o furto não envolve violência."
     }
    ],
    "q2": [
@@ -617,7 +617,7 @@
       "reclusão de 1 a 5 anos e multa."
      ],
      "c": 3,
-     "e": "Art. 171, caput."
+     "e": "Art. 171, caput: reclusão de 1 a 5 anos e multa.\nPor que as outras erram:\n• “reclusão de 4 a 8 anos e multa”: é a fraude eletrônica (§2º-A).\n• “detenção de 1 a 3 anos e multa”: o estelionato é punido com reclusão de 1 a 5.\n• “reclusão de 2 a 6 anos e multa”: é a pena da receptação simples."
     },
     {
      "q": "A fraude eletrônica (art. 171, §2º-A) é punida com reclusão de:",
@@ -628,7 +628,7 @@
       "2 a 6 anos."
      ],
      "c": 0,
-     "e": "Art. 171, §2º-A."
+     "e": "Fraude eletrônica (art. 171, §2º-A): reclusão de 4 a 8 anos e multa.\nPor que as outras erram:\n• “6 a 10 anos”: é a faixa do roubo simples.\n• “1 a 5 anos”: é o estelionato comum.\n• “2 a 6 anos”: é a receptação simples."
     },
     {
      "q": "Após a Lei 15.397/2026, a ação penal no estelionato é, em regra:",
@@ -639,7 +639,7 @@
       "privada."
      ],
      "c": 1,
-     "e": "O §5º do art. 171 foi revogado."
+     "e": "A Lei 15.397/2026 revogou o §5º do art. 171: a ação voltou a ser pública incondicionada.\nPor que as outras erram:\n• “pública condicionada à representação”: era a regra antes da revogação.\n• “privada subsidiária”: subsidiária só cabe quando o Ministério Público fica inerte.\n• “privada”: não há exigência de queixa."
     },
     {
      "q": "A receptação simples (art. 180, caput) é punida com:",
@@ -650,7 +650,7 @@
       "reclusão de 2 a 6 anos e multa."
      ],
      "c": 3,
-     "e": "Art. 180, caput, após a Lei 15.397/2026."
+     "e": "Art. 180, caput, com a Lei 15.397/2026: reclusão de 2 a 6 anos e multa.\nPor que as outras erram:\n• “detenção de 1 mês a 1 ano e multa”: detenção de 1 mês a 1 ano é a receptação culposa (§3º), e ali a multa é alternativa.\n• “reclusão de 3 a 8 anos e multa”: 3 a 8 anos é a receptação qualificada (§1º).\n• “reclusão de 1 a 4 anos e multa”: é a pena antiga do caput."
     },
     {
      "q": "As imunidades dos arts. 181 e 182 não se aplicam:",
@@ -661,7 +661,7 @@
       "ao dano, praticado contra ascendente ou descendente sem violência ou grave ameaça."
      ],
      "c": 0,
-     "e": "Art. 183."
+     "e": "Art. 183, I: não há imunidade no roubo, na extorsão e em crimes com violência ou grave ameaça.\nPor que as outras erram:\n• “à apropriação indébita”: sem violência, a imunidade pode valer.\n• “ao furto simples”: o furto não tem violência.\n• “ao dano, praticado contra ascendente ou descendente sem violência ou grave ameaça”: dano sem violência contra ascendente ou descendente é justamente alcançado."
     }
    ]
   },
@@ -691,7 +691,7 @@
       "peculato."
      ],
      "c": 2,
-     "e": "Art. 316: o verbo é exigir."
+     "e": "Exigir vantagem indevida em razão da função é concussão (art. 316).\nPor que as outras erram:\n• “corrupção passiva”: na corrupção passiva o verbo é solicitar, receber ou aceitar promessa.\n• “prevaricação”: prevaricação é omitir ou retardar ato por sentimento pessoal.\n• “peculato”: peculato é apropriar-se ou desviar bem.\nMacete: concussão = exigir."
     },
     {
      "q": "A prevaricação exige, como elemento subjetivo específico:",
@@ -702,7 +702,7 @@
       "culpa em sentido estrito"
      ],
      "c": 1,
-     "e": "Art. 319."
+     "e": "A prevaricação (art. 319) exige o fim de satisfazer interesse ou sentimento pessoal.\nPor que as outras erram:\n• “intenção de lucro, própria dos crimes de corrupção passiva e concussão”: o tipo não exige intenção de lucro.\n• “dolo de matar, que caracteriza o homicídio e não a prevaricação funcional”: não há vontade de matar nesse crime.\n• “culpa em sentido estrito”: a prevaricação é dolosa; não há forma culposa."
     },
     {
      "q": "Considera-se funcionário público, para fins penais, quem:",
@@ -713,7 +713,7 @@
       "exerce cargo, emprego ou função pública, ainda que transitoriamente ou sem remuneração."
      ],
      "c": 3,
-     "e": "Art. 327, caput."
+     "e": "Art. 327: é funcionário público quem exerce cargo, emprego ou função pública, mesmo transitoriamente ou sem remuneração.\nPor que as outras erram:\n• “somente exerce mandato eletivo”: não se limita a mandato eletivo.\n• “apenas ocupa cargo efetivo, devendo ser servidor estatutário nomeado após concurso público”: não exige cargo efetivo nem concurso.\n• “apenas é concursado, excluídos os ocupantes de cargos em comissão e os contratados temporários”: comissionados e temporários também entram."
     },
     {
      "q": "A pena da corrupção passiva é de:",
@@ -724,7 +724,7 @@
       "reclusão de 1 a 4 anos."
      ],
      "c": 1,
-     "e": "Art. 317, caput."
+     "e": "Corrupção passiva (art. 317): reclusão de 2 a 12 anos e multa.\nPor que as outras erram:\n• “reclusão de 6 a 20 anos”: é a pena do homicídio simples.\n• “detenção de 3 meses a 1 ano”: é a pena da prevaricação (com multa) e do peculato culposo.\n• “reclusão de 1 a 4 anos”: é a pena do peculato mediante erro de outrem, que tem multa."
     },
     {
      "q": "A pena do funcionário público ocupante de cargo em comissão que comete crime funcional é:",
@@ -735,7 +735,7 @@
       "inalterada."
      ],
      "c": 2,
-     "e": "Art. 327, §2º: aumentada de 1/3 para ocupantes de cargos em comissão ou de função de direção ou assessoramento."
+     "e": "Art. 327, §2º: aumento de 1/3 para cargo em comissão ou função de direção ou assessoramento.\nPor que as outras erram:\n• “dobrada”: não há duplicação.\n• “reduzida em 1/3”: a lei agrava, não reduz.\n• “inalterada”: a pena muda por causa da posição de confiança."
     }
    ],
    "q2": [
@@ -748,7 +748,7 @@
       "reclusão de 1 a 4 anos."
      ],
      "c": 0,
-     "e": "Art. 312."
+     "e": "Peculato doloso (art. 312): reclusão de 2 a 12 anos e multa.\nPor que as outras erram:\n• “reclusão de 2 a 5 anos”: não é a pena do art. 312.\n• “detenção de 3 meses a 1 ano”: é o peculato culposo (§2º).\n• “reclusão de 1 a 4 anos”: é o peculato mediante erro de outrem (art. 313)."
     },
     {
      "q": "Exigir vantagem indevida, em razão da função, caracteriza:",
@@ -759,7 +759,7 @@
       "corrupção ativa."
      ],
      "c": 0,
-     "e": "Art. 316. Na corrupção passiva, o funcionário solicita ou recebe."
+     "e": "O verbo exigir define a concussão (art. 316).\nPor que as outras erram:\n• “corrupção passiva”: nela o funcionário solicita, recebe ou aceita promessa.\n• “prevaricação”: prevaricação não envolve vantagem exigida.\n• “corrupção ativa”: é o particular que oferece ou promete."
     },
     {
      "q": "Retardar ato de ofício para satisfazer interesse ou sentimento pessoal configura:",
@@ -770,7 +770,7 @@
       "prevaricação."
      ],
      "c": 3,
-     "e": "Art. 319: detenção de 3 meses a 1 ano e multa."
+     "e": "Retardar ato de ofício por interesse ou sentimento pessoal é prevaricação (art. 319).\nPor que as outras erram:\n• “advocacia administrativa”: é patrocinar interesse privado perante a Administração.\n• “peculato”: peculato envolve apropriação ou desvio de bem.\n• “concussão”: concussão exige vantagem."
     },
     {
      "q": "Patrocinar interesse privado perante a Administração, valendo-se da qualidade de funcionário, é crime de:",
@@ -781,7 +781,7 @@
       "corrupção ativa."
      ],
      "c": 1,
-     "e": "Art. 321."
+     "e": "Art. 321: patrocinar interesse privado valendo-se da qualidade de funcionário é advocacia administrativa.\nPor que as outras erram:\n• “exercício arbitrário das próprias razões”: é fazer justiça pelas próprias mãos (art. 345).\n• “tráfico de influência”: é crime de particular que cobra vantagem a pretexto de influir.\n• “corrupção ativa”: é oferecer vantagem a funcionário."
     },
     {
      "q": "Para fins penais, considera-se funcionário público quem exerce cargo, emprego ou função pública:",
@@ -792,7 +792,7 @@
       "apenas em caráter permanente"
      ],
      "c": 2,
-     "e": "Art. 327, caput."
+     "e": "Art. 327, caput: inclui quem exerce a função transitoriamente ou sem remuneração.\nPor que as outras erram:\n• “apenas se concursado, excluídos os ocupantes de cargo em comissão e de função de confiança”: comissionados também são funcionários para fins penais.\n• “apenas com remuneração”: a remuneração é dispensável.\n• “apenas em caráter permanente”: o exercício pode ser temporário."
     }
    ]
   },
@@ -823,7 +823,7 @@
       "tráfico de influência."
      ],
      "c": 1,
-     "e": "Art. 333."
+     "e": "Oferecer vantagem indevida ao funcionário é corrupção ativa (art. 333).\nPor que as outras erram:\n• “corrupção passiva”: passiva é o funcionário solicitar, receber ou aceitar.\n• “concussão”: concussão é o funcionário exigir.\n• “tráfico de influência”: tráfico de influência é pedir vantagem a pretexto de influir.\nMacete: ativa = quem oferece."
     },
     {
      "q": "Opor-se à execução de ato legal mediante violência ou ameaça a funcionário competente é:",
@@ -834,7 +834,7 @@
       "desacato."
      ],
      "c": 2,
-     "e": "Art. 329. Se não houver violência ou ameaça, pode haver desobediência."
+     "e": "Opor-se a ato legal com violência ou ameaça é resistência (art. 329).\nPor que as outras erram:\n• “coação no curso do processo”: coação no curso do processo busca favorecer interesse em processo.\n• “desobediência”: na desobediência não há violência nem ameaça.\n• “desacato”: desacato é desrespeitar o funcionário, sem visar impedir o ato."
     },
     {
      "q": "Desacatar funcionário público no exercício da função ou em razão dela tem pena de:",
@@ -845,7 +845,7 @@
       "multa apenas, sem pena privativa de liberdade."
      ],
      "c": 0,
-     "e": "Art. 331."
+     "e": "Desacato (art. 331): detenção de 6 meses a 2 anos, ou multa.\nPor que as outras erram:\n• “reclusão de 2 a 12 anos e multa”: é a pena de peculato, concussão e corrupção.\n• “detenção de 15 dias a 6 meses ou multa”: é quase a pena da desobediência, que tem multa somada.\n• “multa apenas, sem pena privativa de liberdade”: há pena de detenção, alternativa à multa."
     },
     {
      "q": "Importar mercadoria proibida caracteriza:",
@@ -856,7 +856,7 @@
       "contrabando."
      ],
      "c": 3,
-     "e": "Art. 334-A. O descaminho envolve a fraude no pagamento do tributo de mercadoria permitida."
+     "e": "Importar ou exportar mercadoria proibida é contrabando (art. 334-A).\nPor que as outras erram:\n• “receptação”: receptação lida com produto de crime.\n• “descaminho”: descaminho é fraudar o tributo de mercadoria permitida.\n• “estelionato”: estelionato é obter vantagem enganando alguém.\nMacete: contrabando = proibida; descaminho = imposto."
     },
     {
      "q": "A desobediência a ordem legal de funcionário público (art. 330) tem pena de:",
@@ -867,7 +867,7 @@
       "reclusão de 1 a 4 anos"
      ],
      "c": 1,
-     "e": "Art. 330."
+     "e": "Desobediência (art. 330): detenção de 15 dias a 6 meses e multa.\nPor que as outras erram:\n• “reclusão de 2 a 5 anos, sem possibilidade de substituição por pena restritiva de direitos”: a pena é muito menor e de detenção.\n• “detenção de 2 a 6 anos e multa”: não é a faixa do art. 330.\n• “reclusão de 1 a 4 anos”: é reclusão de outros crimes, como o descaminho."
     }
    ],
    "q2": [
@@ -880,7 +880,7 @@
       "resistência."
      ],
      "c": 3,
-     "e": "Art. 329."
+     "e": "Art. 329: opor-se a ato legal com violência ou ameaça é resistência.\nPor que as outras erram:\n• “coação no curso do processo”: esse crime protege o andamento de processo ou investigação.\n• “desacato”: desacato é ofender o funcionário.\n• “desobediência”: desobediência não usa violência nem ameaça."
     },
     {
      "q": "O crime de desacato (art. 331) é punido com:",
@@ -891,7 +891,7 @@
       "detenção de 2 meses a 2 anos."
      ],
      "c": 0,
-     "e": "Art. 331. O STF o considera compatível com a Constituição (ADPF 496)."
+     "e": "Art. 331: detenção de 6 meses a 2 anos, ou multa.\nPor que as outras erram:\n• “reclusão de 2 a 5 anos”: é a pena de contrabando e tráfico de influência.\n• “detenção de 15 dias a 6 meses e multa”: é a desobediência.\n• “detenção de 2 meses a 2 anos”: é a resistência simples."
     },
     {
      "q": "A corrupção ativa (art. 333) consiste em:",
@@ -902,7 +902,7 @@
       "solicitar vantagem indevida, para si ou para outrem, em razão da função pública exercida."
      ],
      "c": 2,
-     "e": "Art. 333."
+     "e": "Art. 333: oferecer ou prometer vantagem indevida ao funcionário para ato de ofício.\nPor que as outras erram:\n• “receber vantagem indevida, para si ou para outrem, em razão da função pública exercida”: receber é corrupção passiva.\n• “exigir vantagem indevida, para si ou para outrem, em razão da função pública exercida”: exigir é concussão.\n• “solicitar vantagem indevida, para si ou para outrem, em razão da função pública exercida”: solicitar é corrupção passiva."
     },
     {
      "q": "Importar ou exportar mercadoria proibida configura:",
@@ -913,7 +913,7 @@
       "descaminho, com reclusão de 1 a 4 anos."
      ],
      "c": 2,
-     "e": "Art. 334-A."
+     "e": "Art. 334-A: mercadoria proibida é contrabando, com reclusão de 2 a 5 anos.\nPor que as outras erram:\n• “tráfico de influência”: é cobrar vantagem a pretexto de influir.\n• “usurpação de função”: é exercer função pública sem tê-la.\n• “descaminho, com reclusão de 1 a 4 anos”: descaminho trata do tributo de mercadoria permitida."
     },
     {
      "q": "A desobediência (art. 330) é punida com:",
@@ -924,7 +924,7 @@
       "detenção de 15 dias a 6 meses e multa."
      ],
      "c": 3,
-     "e": "Art. 330."
+     "e": "Art. 330: detenção de 15 dias a 6 meses e multa.\nPor que as outras erram:\n• “detenção de 6 meses a 2 anos e multa”: é próxima do desacato, que é até 2 anos.\n• “multa apenas, sem pena privativa de liberdade”: há detenção além da multa.\n• “reclusão de 2 a 5 anos e multa”: não é a pena da desobediência."
     }
    ]
   },
@@ -935,13 +935,13 @@
     "Correspondência comercial (art. 152): desviar, sonegar, subtrair ou suprimir correspondência, ou revelar a estranho seu conteúdo, sendo sócio ou empregado de estabelecimento comercial ou industrial. Detenção de 3 meses a 2 anos. Procede-se mediante representação.",
     "Divulgação de segredo (art. 153): divulgar a alguém, sem justa causa, conteúdo de documento particular ou de correspondência confidencial, de que é destinatário ou detentor, e cuja divulgação possa produzir dano a outrem. Detenção de 1 a 6 meses ou multa. Se a divulgação é de informações sigilosas ou reservadas da Administração Pública (§1º-A): detenção de 1 a 4 anos e multa. Se há prejuízo para a Administração, a ação é pública incondicionada (§2º).",
     "Violação do segredo profissional (art. 154): revelar a alguém, sem justa causa, segredo de que tem ciência em razão de função, ministério, ofício ou profissão, e cuja revelação possa produzir dano a outrem. Detenção de 3 meses a 1 ano ou multa. Procede-se mediante representação.",
-    "Invasão de dispositivo informático (art. 154-A): invadir dispositivo informático de uso alheio, conectado ou não à rede, mediante violação indevida de mecanismo de segurança e com o fim de obter, adulterar ou destruir dados ou informações sem autorização do titular, ou instalar vulnerabilidades para obter vantagem ilícita. Reclusão de 1 a 4 anos e multa. Se resulta obtenção de conteúdo de comunicações privadas, segredos comerciais ou industriais ou informações sigilosas (§3º): reclusão de 2 a 5 anos e multa.",
+    "Invasão de dispositivo informático (art. 154-A): invadir dispositivo informático de uso alheio, conectado ou não à rede, com o fim de obter, adulterar ou destruir dados ou informações sem autorização expressa ou tácita do usuário do dispositivo, ou instalar vulnerabilidades para obter vantagem ilícita. Reclusão de 1 a 4 anos e multa. Se resulta obtenção de conteúdo de comunicações privadas, segredos comerciais ou industriais ou informações sigilosas (§3º): reclusão de 2 a 5 anos e multa. Desde a Lei 14.155/2021 não se exige mais violação de mecanismo de segurança.",
     "Art. 154-B: nos crimes dos arts. 154-A, a ação penal depende de representação, salvo se o crime é cometido contra a Administração Pública direta ou indireta de qualquer dos Poderes, ou contra empresas concessionárias de serviços públicos."
    ],
    "p": [
     "Violação de correspondência exige que ela esteja fechada e seja dirigida a outra pessoa.",
     "Divulgação de segredo e segredo profissional exigem possibilidade de dano a outrem.",
-    "Invasão de dispositivo informático exige violação indevida de mecanismo de segurança."
+    "A invasão de dispositivo informático não exige mais violação de mecanismo de segurança (Lei 14.155/2021). O que o tipo exige é a finalidade: obter, adulterar ou destruir dados sem autorização, ou instalar vulnerabilidades para vantagem ilícita."
    ],
    "q": [
     {
@@ -953,7 +953,7 @@
       "segredo profissional."
      ],
      "c": 1,
-     "e": "Art. 151: detenção de 1 a 6 meses ou multa."
+     "e": "Art. 151: devassar correspondência fechada dirigida a outrem é violação de correspondência.\nPor que as outras erram:\n• “violação de domicílio”: envolve entrar ou permanecer em casa alheia.\n• “divulgação de segredo”: na divulgação, o destinatário ou detentor revela o conteúdo.\n• “segredo profissional”: envolve sigilo conhecido pela função ou profissão."
     },
     {
      "q": "O crime de invasão de dispositivo informático (art. 154-A), na forma simples, é punido com:",
@@ -964,7 +964,7 @@
       "detenção de 1 a 6 meses e multa."
      ],
      "c": 0,
-     "e": "Art. 154-A, caput."
+     "e": "Art. 154-A, caput: reclusão de 1 a 4 anos e multa (Lei 14.155/2021).\nPor que as outras erram:\n• “reclusão de 6 a 20 anos e multa”: é uma pena muito superior à do tipo.\n• “multa apenas”: há pena de reclusão além da multa.\n• “detenção de 1 a 6 meses e multa”: o crime é punido com reclusão de 1 a 4 anos, não com detenção de meses."
     },
     {
      "q": "Revelar, sem justa causa, segredo de que se tem ciência em razão de profissão, podendo causar dano a outrem, é crime de:",
@@ -975,7 +975,7 @@
       "falsa identidade."
      ],
      "c": 1,
-     "e": "Art. 154: detenção de 3 meses a 1 ano ou multa, mediante representação."
+     "e": "Art. 154: violação do segredo profissional, com detenção de 3 meses a 1 ano, ou multa.\nPor que as outras erram:\n• “desacato”: desacato é contra funcionário público.\n• “violação de correspondência”: o segredo não veio de correspondência fechada devassada.\n• “falsa identidade”: falsa identidade é atribuir-se identidade falsa."
     },
     {
      "q": "A divulgação de informações sigilosas ou reservadas da Administração Pública, definidas em lei (art. 153, §1º-A), tem pena de:",
@@ -986,7 +986,7 @@
       "detenção de 1 a 4 anos e multa."
      ],
      "c": 3,
-     "e": "Art. 153, §1º-A."
+     "e": "Art. 153, §1º-A: detenção de 1 a 4 anos e multa.\nPor que as outras erram:\n• “reclusão de 6 a 20 anos e multa”: é pena muito superior.\n• “multa apenas”: há detenção, não só multa.\n• “detenção de 1 a 6 meses e multa”: é próxima da divulgação simples, que é alternativa à multa."
     },
     {
      "q": "Nos crimes de invasão de dispositivo informático, a ação penal, em regra, é:",
@@ -997,7 +997,7 @@
       "dependente de requisição do Ministro da Justiça, quando houver repercussão internacional."
      ],
      "c": 0,
-     "e": "Art. 154-B."
+     "e": "Art. 154-B: depende de representação, salvo contra a Administração ou concessionárias de serviços públicos.\nPor que as outras erram:\n• “sempre pública incondicionada, mesmo quando a vítima for particular e não houver prejuízo”: a regra é condicionada.\n• “privada, iniciada mediante queixa-crime ofertada pela vítima no prazo decadencial legal”: não se exige queixa.\n• “dependente de requisição do Ministro da Justiça, quando houver repercussão internacional”: não há requisição do Ministro da Justiça."
     }
    ],
    "q2": [
@@ -1010,7 +1010,7 @@
       "detenção de 3 meses a 1 ano ou multa."
      ],
      "c": 2,
-     "e": "Art. 151."
+     "e": "Art. 151: detenção de 1 a 6 meses, ou multa.\nPor que as outras erram:\n• “reclusão de 1 a 4 anos ou multa”: não há reclusão nesse crime.\n• “reclusão de 2 a 5 anos ou multa”: também não é reclusão.\n• “detenção de 3 meses a 1 ano ou multa”: é a pena da violação de segredo profissional."
     },
     {
      "q": "A violação do segredo profissional (art. 154) exige que a revelação:",
@@ -1021,18 +1021,18 @@
       "possa produzir dano a outrem."
      ],
      "c": 3,
-     "e": "Art. 154."
+     "e": "Art. 154: a revelação sem justa causa precisa poder causar dano a outrem.\nPor que as outras erram:\n• “seja pública, perante vários ouvintes”: não se exige publicidade.\n• “seja feita em juízo, perante autoridade”: não precisa ocorrer em juízo.\n• “gere lucro ao agente”: lucro não é requisito.\nMacete: basta o dano possível."
     },
     {
      "q": "A invasão de dispositivo informático exige, entre outros requisitos:",
      "a": [
       "que o titular seja pessoa jurídica.",
-      "violação indevida de mecanismo de segurança.",
+      "o fim de obter, adulterar ou destruir dados sem autorização do usuário, ou de instalar vulnerabilidades.",
       "que o dispositivo esteja conectado à internet.",
       "dano material superior a um salário mínimo."
      ],
      "c": 1,
-     "e": "Art. 154-A: o dispositivo pode ou não estar conectado à rede."
+     "e": "Art. 154-A: exige a finalidade de obter, adulterar ou destruir dados sem autorização, ou instalar vulnerabilidades. A violação de mecanismo de segurança deixou de ser exigida (Lei 14.155/2021).\nPor que as outras erram:\n• “que o titular seja pessoa jurídica”: a vítima pode ser pessoa física.\n• “que o dispositivo esteja conectado à internet”: o dispositivo pode estar conectado ou não.\n• “dano material superior a um salário mínimo”: não há valor mínimo de dano."
     },
     {
      "q": "A divulgação de segredo (art. 153, caput) é punida com:",
@@ -1043,7 +1043,7 @@
       "multa apenas, sem pena privativa de liberdade, por ser infração de menor potencial ofensivo."
      ],
      "c": 0,
-     "e": "Art. 153, caput."
+     "e": "Art. 153, caput: detenção de 1 a 6 meses, ou multa.\nPor que as outras erram:\n• “detenção de 1 a 4 anos e multa”: é a forma do §1º-A, com informação sigilosa da Administração.\n• “reclusão de 1 a 4 anos”: a divulgação simples não tem reclusão.\n• “multa apenas, sem pena privativa de liberdade, por ser infração de menor potencial ofensivo”: há detenção, alternativa à multa."
     },
     {
      "q": "Se da invasão de dispositivo informático resulta a obtenção de conteúdo de comunicações privadas, a pena é de:",
@@ -1054,7 +1054,7 @@
       "detenção de 1 a 6 meses."
      ],
      "c": 2,
-     "e": "Art. 154-A, §3º."
+     "e": "Art. 154-A, §3º: conteúdo de comunicações privadas eleva para reclusão de 2 a 5 anos e multa.\nPor que as outras erram:\n• “reclusão de 6 a 20 anos”: é pena muito superior.\n• “reclusão de 1 a 4 anos e multa”: é a pena do caput.\n• “detenção de 1 a 6 meses”: o crime é punido com reclusão maior."
     }
    ]
   },
@@ -1086,7 +1086,7 @@
       "dano, pela destruição parcial da coisa comum em prejuízo dos demais condôminos."
      ],
      "c": 1,
-     "e": "Art. 156: detenção de 6 meses a 2 anos ou multa, mediante representação."
+     "e": "Art. 156: condômino, coerdeiro ou sócio que subtrai coisa comum pratica furto de coisa comum.\nPor que as outras erram:\n• “roubo, por haver violência indireta contra o outro condômino em razão da subtração”: não há violência nem ameaça à pessoa.\n• “estelionato, pela fraude empregada contra o condômino para subtrair a coisa comum”: não há fraude para enganar alguém.\n• “dano, pela destruição parcial da coisa comum em prejuízo dos demais condôminos”: a coisa é subtraída, não destruída."
     },
     {
      "q": "Tomar refeição em restaurante sem dispor de recursos para o pagamento configura:",
@@ -1097,7 +1097,7 @@
       "estelionato qualificado."
      ],
      "c": 0,
-     "e": "Art. 176: detenção de 15 dias a 2 meses ou multa. Procede-se mediante representação."
+     "e": "Art. 176: tomar refeição sem ter como pagar é o crime de outras fraudes.\nPor que as outras erram:\n• “fraude à execução”: fraude à execução é desfazer-se de bens para frustrar cobrança.\n• “furto”: não há subtração de coisa.\n• “estelionato qualificado”: há tipo específico, mais brando que o estelionato.\nMacete: art. 176: comer, hospedar-se ou viajar sem poder pagar."
     },
     {
      "q": "A pena do abuso de incapazes (art. 173) é de:",
@@ -1108,7 +1108,7 @@
       "reclusão de 2 a 6 anos e multa."
      ],
      "c": 3,
-     "e": "Art. 173."
+     "e": "Art. 173: reclusão de 2 a 6 anos e multa.\nPor que as outras erram:\n• “detenção de 15 dias a 2 meses”: é a pena das outras fraudes (art. 176), que admite multa.\n• “reclusão de 1 a 3 anos”: é a pena do induzimento à especulação (art. 174).\n• “multa”: há reclusão além da multa."
     },
     {
      "q": "Fraude no comércio (art. 175) consiste em:",
@@ -1119,7 +1119,7 @@
       "falsificar moeda metálica ou papel-moeda de curso legal no País, para colocá-la em circulação."
      ],
      "c": 2,
-     "e": "Art. 175: detenção de 6 meses a 2 anos ou multa."
+     "e": "Art. 175: enganar o adquirente ou consumidor no comércio, como ao entregar uma mercadoria por outra.\nPor que as outras erram:\n• “furtar mercadorias do estabelecimento comercial, subtraindo-as de dentro do estabelecimento”: subtrair mercadoria é furto.\n• “omitir imposto devido na atividade comercial, com redução do tributo devido à Fazenda Pública”: não pagar tributo é crime tributário.\n• “falsificar moeda metálica ou papel-moeda de curso legal no País, para colocá-la em circulação”: falsificar moeda é o art. 289."
     },
     {
      "q": "O crime de fraude à execução (art. 179) se processa:",
@@ -1130,7 +1130,7 @@
       "por ação pública incondicionada."
      ],
      "c": 1,
-     "e": "Art. 179, parágrafo único."
+     "e": "Art. 179, parágrafo único: somente se procede mediante queixa.\nPor que as outras erram:\n• “mediante requisição do Ministro da Justiça”: requisição do Ministro da Justiça não se aplica.\n• “sem necessidade de provocação”: a vítima precisa agir.\n• “por ação pública incondicionada”: a ação é privada, não pública."
     }
    ],
    "q2": [
@@ -1143,7 +1143,7 @@
       "reclusão de 1 a 4 anos ou multa."
      ],
      "c": 2,
-     "e": "Art. 163."
+     "e": "Dano simples (art. 163): detenção de 1 a 6 meses, ou multa.\nPor que as outras erram:\n• “reclusão de 2 a 5 anos ou multa”: não há reclusão no dano.\n• “detenção de 3 meses a 1 ano ou multa”: não é a faixa do caput.\n• “reclusão de 1 a 4 anos ou multa”: não é pena de dano."
     },
     {
      "q": "Emitir duplicata que não corresponda à mercadoria vendida ou ao serviço prestado é:",
@@ -1154,7 +1154,7 @@
       "duplicata simulada, com detenção de 2 a 4 anos e multa."
      ],
      "c": 3,
-     "e": "Art. 172."
+     "e": "Art. 172: emitir duplicata sem correspondência com a venda ou o serviço é duplicata simulada (detenção de 2 a 4 anos e multa).\nPor que as outras erram:\n• “apropriação indébita, por reter indevidamente valores recebidos de cliente pela venda da mercadoria”: não há coisa alheia em posse do agente.\n• “estelionato privilegiado, com pena de detenção reduzida pela pequena quantia do prejuízo causado”: há tipo próprio para o título simulado.\n• “fraude no comércio”: fraude no comércio engana o comprador sobre a mercadoria."
     },
     {
      "q": "Na apropriação de coisa havida por erro, caso fortuito ou força da natureza (art. 169), a pena é de:",
@@ -1165,7 +1165,7 @@
       "reclusão de 2 a 5 anos ou multa."
      ],
      "c": 0,
-     "e": "Art. 169."
+     "e": "Art. 169: detenção de 1 mês a 1 ano, ou multa.\nPor que as outras erram:\n• “detenção de 6 meses a 2 anos ou multa”: é a pena do furto de coisa comum e da fraude no comércio, não do art. 169.\n• “reclusão de 1 a 4 anos ou multa”: é a pena da apropriação indébita, que tem multa somada.\n• “reclusão de 2 a 5 anos ou multa”: é faixa muito acima do art. 169."
     },
     {
      "q": "Quem acha coisa alheia perdida e não a restitui ao dono nem a entrega à autoridade no prazo de:",
@@ -1176,7 +1176,7 @@
       "60 dias comete estelionato, por induzir a erro a autoridade a quem deveria entregar."
      ],
      "c": 2,
-     "e": "O prazo legal é de quinze dias."
+     "e": "Art. 169, parágrafo único, II: o prazo para restituir ou entregar a coisa achada é de 15 dias.\nPor que as outras erram:\n• “5 dias comete roubo impróprio”: o prazo legal não é de 5 dias, e não há violência.\n• “30 dias comete furto de coisa achada”: o prazo não é de 30 dias.\n• “60 dias comete estelionato, por induzir a erro a autoridade a quem deveria entregar”: o prazo não é de 60 dias, nem há estelionato."
     },
     {
      "q": "O crime de induzimento à especulação (art. 174) é punido com:",
@@ -1187,7 +1187,7 @@
       "reclusão de 1 a 3 anos e multa."
      ],
      "c": 3,
-     "e": "Art. 174."
+     "e": "Art. 174: reclusão de 1 a 3 anos e multa.\nPor que as outras erram:\n• “reclusão de 2 a 6 anos”: é a pena do abuso de incapazes (art. 173).\n• “detenção de 15 dias a 2 meses”: é a pena das outras fraudes (art. 176).\n• “multa apenas”: há reclusão além da multa."
     }
    ]
   },
@@ -1197,7 +1197,7 @@
     "Art. 127 (forma qualificada): as penas dos arts. 125 (aborto provocado por terceiro sem consentimento) e 126 (com consentimento) são aumentadas de um terço, se, em consequência do aborto ou dos meios empregados para provocá-lo, a gestante sofre lesão corporal de natureza grave; e são duplicadas, se, por qualquer dessas causas, lhe sobrevém a morte.",
     "Art. 130 (perigo de contágio venéreo): expor alguém, por meio de relações sexuais ou qualquer ato libidinoso, a contágio de moléstia venérea, de que sabe ou deve saber que está contaminado: detenção de 3 meses a 1 ano, ou multa. Se é intenção do agente transmitir a moléstia: reclusão de 1 a 4 anos e multa. Somente se procede mediante representação. Art. 134 (exposição ou abandono de recém-nascido): expor ou abandonar recém-nascido, para ocultar desonra própria: detenção de 6 meses a 2 anos; lesão corporal de natureza grave: detenção de 1 a 3 anos; morte: detenção de 2 a 6 anos.",
     "Art. 135-A (condicionamento de atendimento médico-hospitalar emergencial): exigir cheque-caução, nota promissória ou qualquer garantia, bem como o preenchimento prévio de formulários administrativos, como condição para o atendimento médico-hospitalar emergencial: detenção de 3 meses a 1 ano e multa. A pena é aumentada até o dobro se da negativa de atendimento resulta lesão corporal de natureza grave, e até o triplo se resulta a morte (Lei 12.653/2012).",
-    "Honra, disposições comuns: Art. 141: as penas são aumentadas de 1/3 se qualquer dos crimes é cometido contra o Presidente da República ou chefe de governo estrangeiro; contra funcionário público, em razão de suas funções; na presença de várias pessoas, ou por meio que facilite a divulgação; contra pessoa maior de 60 anos ou com deficiência (exceto injúria). Se o crime é cometido mediante paga ou promessa de recompensa, aplica-se a pena em dobro. Se cometido ou divulgado em redes sociais da rede mundial de computadores, aplica-se em triplo a pena.",
+    "Honra, disposições comuns: Art. 141: as penas são aumentadas de 1/3 se qualquer dos crimes é cometido contra o Presidente da República ou chefe de governo estrangeiro; contra funcionário público, em razão de suas funções; na presença de várias pessoas, ou por meio que facilite a divulgação; contra criança, adolescente, pessoa maior de 60 anos ou com deficiência (exceto na injúria qualificada do art. 140, §3º). Se o crime é cometido mediante paga ou promessa de recompensa, aplica-se a pena em dobro. Se cometido ou divulgado em redes sociais da rede mundial de computadores, aplica-se em triplo a pena.",
     "Art. 142: não constituem injúria ou difamação punível a ofensa irrogada em juízo, na discussão da causa, pela parte ou por seu procurador; a opinião desfavorável da crítica literária, artística ou científica, salvo quando inequívoca a intenção de injuriar ou difamar; e o conceito desfavorável emitido por funcionário público, em apreciação ou informação que preste no cumprimento de dever do ofício. Art. 143: o querelado que, antes da sentença, se retrata cabalmente da calúnia ou da difamação fica isento de pena (a injúria não admite retratação). Art. 145: nos crimes contra a honra somente se procede mediante queixa, salvo no caso de injúria real com lesão corporal; procede-se mediante requisição do Ministro da Justiça, no caso do art. 141, I, e mediante representação do ofendido, no caso do art. 141, II."
    ],
    "p": [
@@ -1215,7 +1215,7 @@
       "reclusão de 1 a 4 anos e multa."
      ],
      "c": 1,
-     "e": "Art. 135-A."
+     "e": "Art. 135-A: detenção de 3 meses a 1 ano e multa.\nPor que as outras erram:\n• “detenção de 6 meses a 2 anos e multa”: é a pena do abandono de recém-nascido, sem multa.\n• “multa apenas, sem pena privativa”: há detenção além da multa.\n• “reclusão de 1 a 4 anos e multa”: o crime é punido com detenção, não reclusão."
     },
     {
      "q": "No art. 135-A, a pena é aumentada até o triplo se da negativa de atendimento resulta:",
@@ -1226,7 +1226,7 @@
       "prejuízo patrimonial."
      ],
      "c": 0,
-     "e": "Art. 135-A, parágrafo único."
+     "e": "Art. 135-A, parágrafo único: até o dobro com lesão grave e até o triplo com morte.\nPor que as outras erram:\n• “apenas dano moral”: dano moral não está entre os resultados que aumentam a pena.\n• “lesão leve”: só a lesão grave aumenta, e até o dobro.\n• “prejuízo patrimonial”: prejuízo patrimonial não é previsto.\nMacete: grave = dobro; morte = triplo."
     },
     {
      "q": "A retratação cabal antes da sentença isenta de pena o querelado nos crimes de:",
@@ -1237,7 +1237,7 @@
       "calúnia e difamação."
      ],
      "c": 3,
-     "e": "Art. 143."
+     "e": "Art. 143: a retratação cabal antes da sentença isenta de pena na calúnia e na difamação.\nPor que as outras erram:\n• “apenas difamação”: a calúnia também admite.\n• “calúnia, difamação e injúria”: a injúria não admite retratação.\n• “injúria apenas”: é justamente o crime que fica de fora."
     },
     {
      "q": "Se o crime contra a honra é cometido ou divulgado em redes sociais da rede mundial de computadores, a pena é aplicada:",
@@ -1248,7 +1248,7 @@
       "aumentada da metade."
      ],
      "c": 1,
-     "e": "Art. 141, §2º."
+     "e": "Art. 141, §2º: crime cometido ou divulgado em redes sociais tem a pena aplicada em triplo.\nPor que as outras erram:\n• “aumentada de 1/3”: 1/3 vale para as hipóteses do caput, como na presença de várias pessoas.\n• “em dobro”: o dobro é para o crime mediante paga ou promessa.\n• “aumentada da metade”: não há aumento de metade para redes sociais."
     },
     {
      "q": "Expor ou abandonar recém-nascido para ocultar desonra própria (art. 134) é punido com:",
@@ -1259,7 +1259,7 @@
       "reclusão de 1 a 4 anos"
      ],
      "c": 2,
-     "e": "Art. 134."
+     "e": "Art. 134: detenção de 6 meses a 2 anos.\nPor que as outras erram:\n• “reclusão de 4 a 8 anos”: é a fraude eletrônica.\n• “detenção de 1 a 3 meses, sem multa”: é a pena da violação de domicílio.\n• “reclusão de 1 a 4 anos”: é a faixa de outros crimes, como a receptação antiga.\nMacete: lesão grave: 1 a 3; morte: 2 a 6."
     }
    ]
   },
@@ -1274,7 +1274,7 @@
    ],
    "p": [
     "Trabalho análogo ao de escravo: reclusão de 2 a 8 anos e multa, além da pena da violência; tráfico de pessoas: reclusão de 4 a 8 anos e multa.",
-    "Extorsão indireta: reclusão de 1 a 3 anos; apropriação indébita previdenciária: reclusão de 2 a 5 anos; receptação de animal: reclusão de 2 a 5 anos.",
+    "Extorsão indireta: reclusão de 1 a 3 anos; apropriação indébita previdenciária: reclusão de 2 a 5 anos; receptação de animal: reclusão de 3 a 8 anos (Lei 15.397/2026).",
     "Art. 149: modos de execução são trabalhos forçados, jornada exaustiva, condições degradantes e restrição de locomoção por dívida."
    ],
    "q": [
@@ -1287,7 +1287,7 @@
       "detenção de 6 meses a 2 anos, com possibilidade de substituição por penas alternativas."
      ],
      "c": 0,
-     "e": "Art. 149."
+     "e": "Art. 149: reclusão de 2 a 8 anos e multa, além da pena da violência.\nPor que as outras erram:\n• “detenção de 1 a 3 anos”: o crime é punido com reclusão bem maior.\n• “reclusão de 4 a 8 anos, sem previsão de multa e sem pena correspondente à violência”: 4 a 8 é o tráfico de pessoas, e há multa.\n• “detenção de 6 meses a 2 anos, com possibilidade de substituição por penas alternativas”: não há essa detenção no art. 149."
     },
     {
      "q": "O tráfico de pessoas (art. 149-A) é punido com:",
@@ -1298,7 +1298,7 @@
       "reclusão de 2 a 8 anos e multa."
      ],
      "c": 0,
-     "e": "Art. 149-A."
+     "e": "Art. 149-A: reclusão de 4 a 8 anos e multa.\nPor que as outras erram:\n• “detenção de 1 a 3 anos e multa”: o crime é punido com reclusão.\n• “reclusão de 6 a 12 anos e multa”: não é a faixa do art. 149-A.\n• “reclusão de 2 a 8 anos e multa”: é a pena da redução a condição análoga à de escravo."
     },
     {
      "q": "Exigir ou receber, como garantia de dívida, documento que pode dar causa a procedimento criminal contra a vítima configura:",
@@ -1309,7 +1309,7 @@
       "coação no curso do processo."
      ],
      "c": 2,
-     "e": "Art. 160."
+     "e": "Art. 160: documento que pode gerar processo criminal, exigido como garantia de dívida, é extorsão indireta.\nPor que as outras erram:\n• “apropriação indébita”: não há coisa alheia em posse do agente.\n• “estelionato”: não há engano: há abuso da situação da vítima.\n• “coação no curso do processo”: coação no curso do processo usa violência ou ameaça para influir em processo."
     },
     {
      "q": "A apropriação indébita previdenciária (art. 168-A) é punida com:",
@@ -1320,7 +1320,7 @@
       "reclusão de 1 a 4 anos e multa."
      ],
      "c": 1,
-     "e": "Art. 168-A."
+     "e": "Art. 168-A: reclusão de 2 a 5 anos e multa.\nPor que as outras erram:\n• “detenção de 6 meses e multa”: o crime é punido com reclusão.\n• “detenção de 1 a 3 anos e multa”: não há essa detenção.\n• “reclusão de 1 a 4 anos e multa”: é a pena da apropriação indébita comum (art. 168)."
     },
     {
      "q": "A receptação de animal (art. 180-A) é punida com:",
@@ -1331,7 +1331,7 @@
       "reclusão de 3 a 8 anos e multa."
      ],
      "c": 3,
-     "e": "Art. 180-A, com a pena dada pela Lei 15.397/2026 (antes, 2 a 5 anos)."
+     "e": "Art. 180-A, com a Lei 15.397/2026: reclusão de 3 a 8 anos e multa.\nPor que as outras erram:\n• “reclusão de 2 a 5 anos e multa”: era a pena antiga.\n• “detenção de 1 a 3 anos”: não há essa detenção.\n• “reclusão de 1 a 4 anos”: não é a faixa do art. 180-A."
     }
    ]
   },
@@ -1359,7 +1359,7 @@
       "reclusão de 1 a 4 anos e multa."
      ],
      "c": 3,
-     "e": "Art. 313."
+     "e": "Art. 313 (peculato mediante erro de outrem): reclusão de 1 a 4 anos e multa.\nPor que as outras erram:\n• “reclusão de 2 a 12 anos”: é o peculato doloso (art. 312).\n• “reclusão de 3 a 8 anos”: é a facilitação de contrabando (art. 318).\n• “detenção de 3 meses a 1 ano”: é o peculato culposo."
     },
     {
      "q": "A inserção de dados falsos em sistema de informações da Administração (art. 313-A) é punida com:",
@@ -1370,7 +1370,7 @@
       "detenção de 3 meses a 2 anos."
      ],
      "c": 1,
-     "e": "Art. 313-A."
+     "e": "Art. 313-A: reclusão de 2 a 12 anos e multa, como o peculato.\nPor que as outras erram:\n• “detenção de 1 a 3 meses”: é o emprego irregular de verbas.\n• “reclusão de 1 a 4 anos”: é o peculato mediante erro de outrem.\n• “detenção de 3 meses a 2 anos”: é a modificação não autorizada de sistema (art. 313-B)."
     },
     {
      "q": "A facilitação de contrabando ou descaminho (art. 318) é punida com:",
@@ -1381,7 +1381,7 @@
       "detenção de 6 meses a 2 anos."
      ],
      "c": 2,
-     "e": "Art. 318."
+     "e": "Art. 318: reclusão de 3 a 8 anos e multa.\nPor que as outras erram:\n• “reclusão de 1 a 4 anos”: é a pena do descaminho (art. 334).\n• “reclusão de 2 a 5 anos”: é a pena do contrabando (art. 334-A).\n• “detenção de 6 meses a 2 anos”: não é a faixa do art. 318.\nMacete: o funcionário que facilita tem pena maior que o contrabandista comum."
     },
     {
      "q": "O emprego irregular de verbas ou rendas públicas (art. 315) é punido com:",
@@ -1392,7 +1392,7 @@
       "detenção de 1 a 3 anos e multa, por se tratar de crime contra a Administração em geral."
      ],
      "c": 0,
-     "e": "Art. 315."
+     "e": "Art. 315: detenção de 1 a 3 meses, ou multa.\nPor que as outras erram:\n• “reclusão de 3 a 8 anos e multa”: é a facilitação de contrabando.\n• “reclusão de 2 a 5 anos”: o crime é punido com detenção.\n• “detenção de 1 a 3 anos e multa, por se tratar de crime contra a Administração em geral”: não é essa faixa; o art. 315 é bem mais brando."
     },
     {
      "q": "Praticar violência no exercício de função ou a pretexto de exercê-la (art. 322) é punido com detenção de 6 meses a 3 anos:",
@@ -1403,7 +1403,7 @@
       "sem prejuízo de multa apenas."
      ],
      "c": 0,
-     "e": "Art. 322."
+     "e": "Art. 322: a pena é de detenção de 6 meses a 3 anos, além da correspondente à violência.\nPor que as outras erram:\n• “apenas se houver lesão grave”: a lesão grave não é requisito.\n• “em substituição à pena da violência”: as penas se somam, não se substituem.\n• “sem prejuízo de multa apenas”: o texto acrescenta a pena da violência, não multa."
     }
    ]
   }
