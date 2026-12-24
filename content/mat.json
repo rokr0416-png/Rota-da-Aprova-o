@@ -7,6 +7,8 @@
   {
    "t": "Raciocínio lógico e noções de lógica",
    "r": [
+    "COMO RESOLVER (lógica):\n1. Descubra o que pedem: é proposição, negação, equivalência, valor lógico ou sequência?\n2. Troque as frases por letras (p, q).\n3. Aplique a regra daquele tipo (negação, contrapositiva, tabela).\n4. Teste: a negação tem de ter sempre o valor contrário ao da original.",
+    "EXEMPLO RESOLVIDO: negar “Se chove, a rua molha”.\n1. p = chove; q = a rua molha.\n2. A frase é p → q.\n3. Negação: p e não q, ou seja, “Chove e a rua não molha”.\n4. Teste: a promessa só é quebrada se chover e a rua ficar seca.",
     "Proposição é uma frase declarativa que pode ser julgada verdadeira (V) ou falsa (F), nunca as duas. Perguntas, ordens, exclamações e frases com incógnita (“x + 2 = 5”, “ele é alto”) não são proposições. Teste prático: dá para perguntar “isso é V ou F?”. Exemplo: “7 é primo” é proposição verdadeira; “8 é primo” é proposição falsa; “Que horas são?” não é proposição.",
     "Conectivos: ~p (não p), p ∧ q (p e q), p ∨ q (p ou q, inclusivo), p → q (se p, então q), p ↔ q (p se e somente se q) e p ⊻ q (ou p ou q, exclusivo). Para saber o valor de uma proposição composta, troque as letras por V ou F e resolva de dentro para fora, um conectivo de cada vez.",
     "Tabela-verdade (p, q → e | ou | se…então | se e somente se): VV → V, V, V, V. VF → F, V, F, F. FV → F, V, V, F. FF → F, F, V, V. Em palavras: o “e” só é V se as duas forem V; o “ou” só é F se as duas forem F; o “ou … ou” é V quando os valores são diferentes; o “se e somente se” é V quando os valores são iguais.",
@@ -38,7 +40,7 @@
       "Alguns guardas são pontuais, pelo menos um deles."
      ],
      "c": 1,
-     "e": "Ideia: negar uma frase é dizer que ela não vale. Para derrubar um “todos”, basta UM caso contrário.\nPasso a passo: “todos os guardas são pontuais” fica falsa se existir pelo menos um guarda que não é pontual. Então a negação é “pelo menos um guarda não é pontual” (o mesmo que “algum guarda não é pontual”).\nPor que as outras erram:\n• “Nenhum guarda é pontual” é forte demais. É o contrário da frase, não a negação: se só um guarda se atrasa, “todos” já é falsa, mas “nenhum” também é falsa.\n• “Todos os guardas são pontuais, sem exceção alguma” só repete a frase original.\n• “Alguns guardas são pontuais” não nega nada, porque pode ser verdadeira junto com a original (se todos são pontuais, alguns também são).\nMacete: negação de TODO = ALGUM NÃO."
+     "e": "Ideia: negar “todo” é achar pelo menos um que foge.\nOriginal: todos são pontuais.\nBasta UM não ser pontual para a frase cair.\nPor que as outras erram:\n• “Nenhum guarda é pontual”: é exagero; um só impontual já basta.\n• “Todos os guardas são pontuais, sem exceção alguma”: repete a original, não nega.\n• “Alguns guardas são pontuais, pelo menos um deles”: pode ser verdade junto com a original, então não nega."
     },
     {
      "q": "A proposição “se p, então q” é falsa somente quando:",
@@ -49,7 +51,7 @@
       "p e q são verdadeiras."
      ],
      "c": 0,
-     "e": "A condicional funciona como uma promessa: “se p, então q”. Ela só é descumprida (falsa) quando a condição acontece (p verdadeira) e a consequência não (q falsa).\nExemplo: “Se chover, levo guarda-chuva.” Só é mentira se choveu e eu não levei.\nPor que as outras erram: quando p é falsa (não choveu), a promessa nem foi testada, então a frase é verdadeira, com q verdadeira ou falsa. E com p e q verdadeiras a promessa foi cumprida.\nMacete: V → F é a única linha falsa; todo o resto é verdadeiro."
+     "e": "Ideia: “se p, então q” é uma promessa.\nEla só é quebrada quando a condição acontece (p = V) e o prometido não (q = F).\nPor que as outras erram:\n• “p é falsa e q é verdadeira”: a condição nem aconteceu, a promessa não foi quebrada.\n• “p é falsa e q é falsa”: com p falsa, a condicional é verdadeira.\n• “p e q são verdadeiras”: promessa cumprida: verdadeira."
     },
     {
      "q": "A proposição “Se estudo, então passo” é equivalente a:",
@@ -60,7 +62,7 @@
       "Se não passo, então não estudo."
      ],
      "c": 3,
-     "e": "“Equivalente” quer dizer que tem o mesmo valor lógico em todos os casos. A equivalente da condicional p → q é a contrapositiva: ~q → ~p (inverte a ordem E nega as duas partes).\nAqui: p = “estudo”, q = “passo”. Invertendo e negando: “Se não passo, então não estudo.”\nOs outros três são armadilhas clássicas:\n• “Se passo, então estudo” é a recíproca (só inverte). Não é equivalente: dá para passar sem ter estudado.\n• “Se não estudo, então não passo” é a inversa (só nega). Também não é equivalente.\n• “Estudo e não passo” é a negação da frase original (o caso V → F), não uma equivalente.\nMacete: para ser equivalente, inverta E negue."
+     "e": "Passo 1: p = estudo; q = passo.\nPasso 2: a equivalente é a contrapositiva, não q → não p.\nPasso 3: “Se não passo, então não estudo”.\nPor que as outras erram:\n• “Se não estudo, então não passo”: é a inversa: só nega, sem inverter.\n• “Estudo e não passo”: é a negação da frase.\n• “Se passo, então estudo”: é a recíproca: só inverte.\nMacete: contrapositiva: inverte E nega."
     },
     {
      "q": "A negação de “Ana viaja ou Bia estuda” é:",
@@ -71,7 +73,7 @@
       "Ana não viaja ou Bia não estuda."
      ],
      "c": 2,
-     "e": "Use De Morgan: ~(p ∨ q) = ~p ∧ ~q. São duas ações: (1) negar cada parte; (2) trocar “ou” por “e”.\nAqui: p = “Ana viaja”, q = “Bia estuda”. Resultado: “Ana não viaja E Bia não estuda.”\nPor que precisa do “e”: o “ou” só é falso quando as DUAS partes são falsas. Então, para a frase original ser falsa, é preciso que Ana não viaje e Bia não estude, as duas coisas.\nPor que as outras erram:\n• “Ana viaja ou Bia não estuda” nega só uma parte e mantém o “ou”.\n• “Ana viaja e Bia não estuda” troca para “e”, mas esquece de negar a primeira parte.\n• “Ana não viaja ou Bia não estuda” nega as duas partes, mas mantém o “ou”. Ela seria a negação de “Ana viaja e Bia estuda”."
+     "e": "Passo 1: p = Ana viaja; q = Bia estuda.\nPasso 2: negar “ou” é negar as duas e trocar por “e”.\nPasso 3: Ana não viaja e Bia não estuda.\nPor que as outras erram:\n• “Ana viaja ou Bia não estuda”: manteve o “ou” e negou só uma parte.\n• “Ana viaja e Bia não estuda”: negou só Bia.\n• “Ana não viaja ou Bia não estuda”: negou as duas, mas esqueceu de trocar o “ou” por “e”."
     },
     {
      "q": "Entre as sentenças, a única que é proposição é:",
@@ -82,7 +84,7 @@
       "Que horas são?"
      ],
      "c": 1,
-     "e": "Proposição é uma frase declarativa (afirma algo) que podemos julgar verdadeira ou falsa. O teste é perguntar: “isso é verdadeiro ou falso?”\n• “7 + 5 = 12” afirma um fato (e é verdadeiro): é proposição.\n• “Venha cá!” e “Feche a porta.” são ordens: não são nem V nem F.\n• “Que horas são?” é pergunta: também não é nem V nem F.\nMacete: pergunta, ordem e exclamação nunca são proposições."
+     "e": "Ideia: proposição é frase que pode ser V ou F.\n“7 + 5 = 12” é verdadeira, logo é proposição.\nPor que as outras erram:\n• “Venha cá!”: é ordem.\n• “Feche a porta”: é pedido ou ordem.\n• “Que horas são?”: é pergunta.\nMacete: dá para responder “é verdade”? Então é proposição."
     }
    ],
    "q2": [
@@ -95,7 +97,7 @@
       "“7 é um número primo.”"
      ],
      "c": 3,
-     "e": "Faça o teste do V ou F: só se pode julgar uma frase que afirma algo.\n• “7 é um número primo” afirma um fato (e é verdadeiro, pois 7 só é divisível por 1 e por ele mesmo): é proposição.\n• “Que horas são?” é pergunta, “Feche a porta.” é ordem e “Que dia lindo!” é exclamação. Nenhuma pode ser julgada V ou F.\nAtenção: uma proposição pode ser falsa (“8 é primo” é uma proposição falsa). O que importa é poder ser julgada, não ser verdadeira."
+     "e": "Passo 1: teste “isso é V ou F?” em cada frase.\nPasso 2: só “7 é um número primo” passa (é V: divide só por 1 e 7).\nPor que as outras erram:\n• ““Que horas são?””: é pergunta.\n• ““Feche a porta.””: é ordem.\n• ““Que dia lindo!””: é exclamação."
     },
     {
      "q": "A negação de “Todo policial é honesto” é:",
@@ -106,7 +108,7 @@
       "Nenhum policial é honesto."
      ],
      "c": 0,
-     "e": "Mesma ideia da negação de “todos”: para derrubar “todo policial é honesto”, basta um policial que não seja. A negação é “algum policial não é honesto” (pelo menos um é desonesto).\nPor que as outras erram:\n• “Todo policial é desonesto” e “Nenhum policial é honesto” vão ao extremo oposto. As duas podem ser falsas ao mesmo tempo que a original (basta haver policiais honestos e desonestos).\n• “Algum policial é honesto” não contradiz a original: as duas podem ser verdadeiras juntas.\nTeste final: uma negação e a frase original nunca podem ser as duas verdadeiras nem as duas falsas."
+     "e": "Ideia: negar “todo” é achar pelo menos um que foge.\nTodo policial é honesto → Algum policial não é honesto.\nPor que as outras erram:\n• “Algum policial é honesto”: falta o “não”; pode ser verdade junto com a original.\n• “Todo policial é desonesto”: vai ao extremo oposto; não é a negação.\n• “Nenhum policial é honesto”: basta um não ser honesto, não precisa ser ninguém."
     },
     {
      "q": "A condicional p → q só é falsa quando:",
@@ -117,7 +119,7 @@
       "p é falsa e q é verdadeira."
      ],
      "c": 0,
-     "e": "Pense em uma promessa: “se p, então q” só é quebrada quando p acontece e q não acontece (V → F).\nTabela da condicional: V → V = V; V → F = F; F → V = V; F → F = V. Só uma linha é falsa.\nPor que as outras erram: as duas verdadeiras (V → V) é promessa cumprida. As duas falsas (F → F) e p falsa com q verdadeira (F → V) são casos em que a promessa nem chegou a ser testada, então a frase não pode ser chamada de falsa."
+     "e": "Teste as quatro linhas:\nV→V = V; V→F = F; F→V = V; F→F = V.\nSó uma dá falso: V → F.\nPor que as outras erram:\n• “ambas são verdadeiras”: cumpriu a promessa: V.\n• “ambas são falsas”: condição falsa: V.\n• “p é falsa e q é verdadeira”: condição falsa: V.\nMacete: “Vera Fischer é Falsa”: V → F = F."
     },
     {
      "q": "A negação de “p e q” é:",
@@ -128,7 +130,7 @@
       "não p e não q."
      ],
      "c": 2,
-     "e": "Pela lei de De Morgan: ~(p ∧ q) = ~p ∨ ~q. Nega cada parte e troca “e” por “ou”.\nPor que faz sentido: “p e q” só é verdadeira se as duas forem verdadeiras. Para ela ser falsa, basta UMA falhar: ou p é falsa, ou q é falsa (ou as duas). Isso é exatamente “não p ou não q”.\nPor que as outras erram:\n• “p ou q” não nega nada, nem as partes.\n• “p e não q” nega só q e mantém o “e”.\n• “não p e não q” nega as duas partes, mas mantém o “e”: ela exigiria as duas falsas, o que é demais (é a negação de “p ou q”)."
+     "e": "Passo 1: negar cada parte: não p, não q.\nPasso 2: trocar “e” por “ou”.\nResultado: não p ou não q.\nPor que as outras erram:\n• “p ou q”: não negou nada.\n• “p e não q”: negou só uma parte.\n• “não p e não q”: negou, mas não trocou o conectivo."
     },
     {
      "q": "Qual é o próximo termo da sequência 2, 6, 18, 54, ...?",
@@ -139,7 +141,7 @@
       "108"
      ],
      "c": 1,
-     "e": "Passo 1: compare os termos vizinhos pela soma. 6 − 2 = 4, 18 − 6 = 12, 54 − 18 = 36. As diferenças não são iguais, então não é soma fixa.\nPasso 2: teste a divisão. 6 ÷ 2 = 3, 18 ÷ 6 = 3, 54 ÷ 18 = 3. A razão é constante (3): cada termo é o anterior multiplicado por 3.\nPasso 3: próximo termo = 54 × 3 = 162.\nPor que as outras erram: 72 viria de somar 18 e 108 de multiplicar por 2, regras que não valem entre os termos anteriores; 148 não segue regra nenhuma."
+     "e": "Passo 1: compare vizinhos: 6 ÷ 2 = 3; 18 ÷ 6 = 3; 54 ÷ 18 = 3.\nPasso 2: a razão é 3.\nPasso 3: 54 × 3 = 162.\nPor que as outras erram:\n• “72”: somou 18 (54 + 18) em vez de multiplicar.\n• “148”: não segue a razão 3.\n• “108”: multiplicou 54 por 2, e a razão é 3."
     }
    ],
    "q3": [
@@ -203,6 +205,8 @@
   {
    "t": "Conjuntos numéricos e operações fundamentais",
    "r": [
+    "COMO RESOLVER (contas):\n1. Circule a operação pedida e os sinais.\n2. Siga a ordem: parênteses, potências, × e ÷, depois + e −.\n3. Reescreva a expressão inteira a cada passo, fazendo uma conta por vez.\n4. Confira com a operação inversa ou estimando o resultado.",
+    "EXEMPLO RESOLVIDO: MMC de 4 e 10.\nMúltiplos de 4: 4, 8, 12, 16, 20…\nMúltiplos de 10: 10, 20…\nO primeiro que aparece nas duas listas é 20.\nMDC é o caminho contrário: o maior número que DIVIDE os dois (de 4 e 10, é 2).",
     "Naturais (0, 1, 2…), inteiros (…, −1, 0, 1…) e racionais (que podem ser escritos como fração, inclusive decimais finitos e dízimas periódicas). Naturais ⊂ inteiros ⊂ racionais.",
     "Ordem das operações: parênteses, potências e raízes, multiplicação e divisão, soma e subtração.",
     "Regra dos sinais: sinais iguais na multiplicação ou divisão dão positivo; diferentes, negativo.",
@@ -224,7 +228,7 @@
       "22."
      ],
      "c": 3,
-     "e": "Primeiro a multiplicação: 3 × 4 = 12. Depois 12 + 12 − 2 = 22."
+     "e": "Passo 1: primeiro a multiplicação: 3 × 4 = 12.\nPasso 2: fica 12 + 12 − 2.\nPasso 3: da esquerda para a direita: 24 − 2 = 22.\nPor que as outras erram:\n• “10”: não respeita a ordem das operações.\n• “58”: somou 12 + 3 antes de multiplicar: 15 × 4 − 2.\n• “28”: não respeita a ordem das operações.\nMacete: × antes de + e −."
     },
     {
      "q": "O MMC de 6 e 8 é:",
@@ -235,7 +239,7 @@
       "12."
      ],
      "c": 1,
-     "e": "Múltiplos de 6: 6, 12, 18, 24. Múltiplos de 8: 8, 16, 24. O primeiro comum é 24."
+     "e": "Passo 1: múltiplos de 8: 8, 16, 24…\nPasso 2: o primeiro que também é múltiplo de 6 é 24.\nPor que as outras erram:\n• “48”: é 6 × 8: múltiplo comum, mas não o menor.\n• “14”: é 6 + 8; MMC não é soma.\n• “12”: é múltiplo de 6, mas não de 8."
     },
     {
      "q": "O resultado de 1/2 + 1/3 é:",
@@ -246,7 +250,7 @@
       "2/5."
      ],
      "c": 0,
-     "e": "MMC = 6: 3/6 + 2/6 = 5/6."
+     "e": "Passo 1: MMC de 2 e 3 é 6.\nPasso 2: 1/2 = 3/6 e 1/3 = 2/6.\nPasso 3: 3/6 + 2/6 = 5/6.\nConfira: meia pizza mais um terço é quase inteira.\nPor que as outras erram:\n• “1/5”: somou os denominadores (2 + 3).\n• “2/6”: trocou só o denominador, sem ajustar os numeradores.\n• “2/5”: somou em cima e embaixo, o que não se faz."
     },
     {
      "q": "Entre os números, o único racional que NÃO é inteiro é:",
@@ -257,7 +261,7 @@
       "3/4."
      ],
      "c": 3,
-     "e": "3/4 (0,75) é fração e não é inteiro. Os demais são inteiros."
+     "e": "Ideia: racional pode ser escrito como fração; inteiro não tem parte decimal.\n3/4 = 0,75: é racional e não é inteiro.\nPor que as outras erram:\n• “0”: é inteiro.\n• “−5”: inteiro negativo.\n• “12”: é inteiro."
     },
     {
      "q": "O número divisível por 3 é:",
@@ -268,7 +272,7 @@
       "1.238."
      ],
      "c": 2,
-     "e": "1 + 2 + 3 + 6 = 12, divisível por 3. As somas das outras (10, 14 e 7) não são."
+     "e": "Regra do 3: some os algarismos.\n1.236: 1 + 2 + 3 + 6 = 12, e 12 ÷ 3 = 4. Divisível.\nPor que as outras erram:\n• “1.234”: soma 10, não divide por 3.\n• “1.240”: soma 7.\n• “1.238”: soma 14."
     }
    ],
    "q2": [
@@ -281,7 +285,7 @@
       "6"
      ],
      "c": 1,
-     "e": "12 = 2²·3 e 18 = 2·3²: MMC = 2²·3² = 36."
+     "e": "Passo 1: múltiplos de 18: 18, 36…\nPasso 2: 36 ÷ 12 = 3, então 36 serve aos dois.\nPor que as outras erram:\n• “72”: é múltiplo comum, mas não o menor.\n• “24”: é múltiplo de 12, não de 18.\n• “6”: é o MDC, o maior divisor."
     },
     {
      "q": "Qual é o MDC de 24 e 36?",
@@ -292,7 +296,7 @@
       "12"
      ],
      "c": 3,
-     "e": "24 = 2³·3 e 36 = 2²·3²: MDC = 2²·3 = 12."
+     "e": "Passo 1: divisores de 24: 1, 2, 3, 4, 6, 8, 12, 24.\nPasso 2: o maior que também divide 36 é 12.\nPor que as outras erram:\n• “24”: 36 ÷ 24 não é exato.\n• “6”: divide os dois, mas não é o maior.\n• “18”: divide 36, mas não 24.\nMacete: MDC divide; MMC é múltiplo."
     },
     {
      "q": "Qual é o valor de 2 + 3 × 4?",
@@ -303,7 +307,7 @@
       "11"
      ],
      "c": 0,
-     "e": "Multiplica-se antes de somar: 2 + 12."
+     "e": "Passo 1: 3 × 4 = 12.\nPasso 2: 2 + 12 = 14.\nPor que as outras erram:\n• “20”: somou antes: (2 + 3) × 4.\n• “24”: multiplicou tudo: 2 × 3 × 4.\n• “11”: não sai da conta certa, que é 2 + 12."
     },
     {
      "q": "Um número é divisível por 3 quando:",
@@ -314,7 +318,7 @@
       "é par, isto é, termina em 0, 2, 4"
      ],
      "c": 2,
-     "e": "Critério de divisibilidade por 3."
+     "e": "Regra: some os algarismos; se a soma divide por 3, o número também divide.\nEx.: 471 → 4 + 7 + 1 = 12.\nPor que as outras erram:\n• “termina em 0 ou 5, regra de divisibilidade que se aplica ao número 5”: essa é a regra do 5.\n• “termina em 3, ou seja”: 13 termina em 3 e não divide por 3.\n• “é par, isto é, termina em 0, 2, 4”: essa é a regra do 2."
     },
     {
      "q": "Qual é o resultado de (−4) × (−5)?",
@@ -325,13 +329,15 @@
       "−20"
      ],
      "c": 1,
-     "e": "Sinais iguais na multiplicação dão positivo."
+     "e": "Passo 1: multiplique os números: 4 × 5 = 20.\nPasso 2: sinais iguais dão positivo.\nResultado: +20.\nPor que as outras erram:\n• “9”: somou e ignorou a operação: 4 + 5.\n• “−9”: somou os negativos.\n• “−20”: errou o sinal: menos com menos dá mais."
     }
    ]
   },
   {
    "t": "Regra de três simples e porcentagem",
    "r": [
+    "COMO RESOLVER (regra de três e porcentagem):\n1. Escreva em duas colunas o que se compara, com as unidades.\n2. Pergunte: se uma grandeza aumenta, a outra aumenta (direta) ou diminui (inversa)?\n3. Direta: multiplique em cruz. Inversa: multiplique em linha.\n4. Porcentagem: ache 10% (divida por 10) e monte o resto a partir dele.\n5. Confira se a resposta cresceu ou diminuiu como o bom senso espera.",
+    "EXEMPLO RESOLVIDO: 3 guardas vigiam um pátio em turnos de 8 h. Com 4 guardas, quanto cada um faz?\n1. 3 guardas → 8 h; 4 guardas → x.\n2. Mais guardas, menos horas: inversa.\n3. Em linha: 3 × 8 = 4 × x, então x = 24 ÷ 4 = 6 h.\n4. Deu menos que 8, como esperado.",
     "Regra de três direta: as grandezas variam no mesmo sentido (mais máquinas, mais peças). Inversa: sentidos opostos (mais operários, menos dias).",
     "Porcentagem: x% de y = (x/100) × y. Para aumentos e descontos, use o fator: +25% → ×1,25; −10% → ×0,90.",
     "Aumentos ou descontos sucessivos não se somam: multiplicam-se os fatores.",
@@ -352,7 +358,7 @@
       "120 peças."
      ],
      "c": 0,
-     "e": "Cada máquina faz 20 peças. Oito máquinas fazem 8 × 20 = 160."
+     "e": "Direta: mais máquinas, mais peças.\nPasso 1: 1 máquina faz 100 ÷ 5 = 20 peças.\nPasso 2: 8 × 20 = 160.\nPor que as outras erram:\n• “140 peças”: seria o de 7 máquinas.\n• “200 peças”: seria o de 10 máquinas.\n• “120 peças”: seria o de 6 máquinas.\nMacete: ache primeiro o valor de 1."
     },
     {
      "q": "Seis operários terminam uma obra em 10 dias. Quinze operários, no mesmo ritmo, terminam em:",
@@ -363,7 +369,7 @@
       "4 dias."
      ],
      "c": 3,
-     "e": "Regra inversa: 6 × 10 = 60 operário-dias; 60 ÷ 15 = 4 dias."
+     "e": "Inversa: mais operários, menos dias.\nPasso 1: trabalho total = 6 × 10 = 60 diárias.\nPasso 2: 60 ÷ 15 = 4 dias.\nPor que as outras erram:\n• “15 dias”: não sai da conta; além disso, o prazo tem de cair.\n• “25 dias”: montou como direta: 10 × 15 ÷ 6.\n• “6 dias”: não fecha: 15 × 6 = 90 diárias, e são 60."
     },
     {
      "q": "20% de 250 equivalem a:",
@@ -374,7 +380,7 @@
       "20."
      ],
      "c": 2,
-     "e": "0,20 × 250 = 50."
+     "e": "Passo 1: 10% de 250 = 25.\nPasso 2: 20% é o dobro: 50.\nPor que as outras erram:\n• “100”: é 40%.\n• “25”: é 10%.\n• “20”: é 8%; repare que 20% não é o número 20."
     },
     {
      "q": "Dois descontos sucessivos de 10% equivalem a um único desconto de:",
@@ -385,7 +391,7 @@
       "10%."
      ],
      "c": 1,
-     "e": "Fator: 0,9 × 0,9 = 0,81, ou seja, desconto total de 19%."
+     "e": "Imagine R$ 100.\nPasso 1: −10% → R$ 90.\nPasso 2: −10% de 90 = 9 → R$ 81.\nPasso 3: caiu 19, ou seja, 19%.\nPor que as outras erram:\n• “20%”: somou os descontos; o 2º incide sobre 90.\n• “1%”: é só a diferença entre 20% e 19%.\n• “10%”: é apenas o primeiro desconto.\nMacete: use R$ 100 como base."
     },
     {
      "q": "Um produto de R$ 80,00 sofre aumento de 25%. O novo preço é:",
@@ -396,7 +402,7 @@
       "R$ 100,00."
      ],
      "c": 3,
-     "e": "25% de 80 = 20. Novo preço: 80 + 20 = R$ 100,00."
+     "e": "Passo 1: 25% é 1/4: 80 ÷ 4 = 20.\nPasso 2: 80 + 20 = 100.\nPor que as outras erram:\n• “R$ 120,00”: somou 40, que é 50%.\n• “R$ 95,00”: somou 15.\n• “R$ 85,00”: somou 5; 25% não são R$ 5."
     }
    ],
    "q2": [
@@ -409,7 +415,7 @@
       "700"
      ],
      "c": 2,
-     "e": "0,2 × 350 = 70."
+     "e": "Passo 1: 10% de 350 = 35.\nPasso 2: 20% = 2 × 35 = 70.\nPor que as outras erram:\n• “17,5”: é 5%.\n• “35”: é só 10%.\n• “700”: é 200%: errou a vírgula."
     },
     {
      "q": "Um produto de R$ 200,00 recebe desconto de 15%. O novo preço é:",
@@ -420,7 +426,7 @@
       "R$ 150,00"
      ],
      "c": 0,
-     "e": "200 × 0,85 = 170."
+     "e": "Passo 1: 10% = 20; 5% = 10.\nPasso 2: 15% = 30.\nPasso 3: 200 − 30 = 170.\nPor que as outras erram:\n• “R$ 185,00”: é 200 − 15: tirou reais, não porcentagem.\n• “R$ 160,00”: é desconto de 20%.\n• “R$ 150,00”: é desconto de 25%."
     },
     {
      "q": "Se 4 operários fazem uma obra em 12 dias, 6 operários, no mesmo ritmo, farão em:",
@@ -431,7 +437,7 @@
       "6 dias."
      ],
      "c": 0,
-     "e": "Grandezas inversas: 4 × 12 ÷ 6 = 8."
+     "e": "Inversa: mais operários, menos dias.\nPasso 1: 4 × 12 = 48 diárias.\nPasso 2: 48 ÷ 6 = 8 dias.\nPor que as outras erram:\n• “9 dias”: não fecha: 6 × 9 = 54 diárias.\n• “18 dias”: montou como direta: 12 × 6 ÷ 4.\n• “6 dias”: é metade do prazo, mas os operários não dobraram."
     },
     {
      "q": "Se 5 canetas custam R$ 15,00, 8 canetas custam:",
@@ -442,7 +448,7 @@
       "R$ 25,00"
      ],
      "c": 1,
-     "e": "Grandezas diretas: 15 ÷ 5 × 8 = 24."
+     "e": "Passo 1: 1 caneta = 15 ÷ 5 = R$ 3.\nPasso 2: 8 × 3 = R$ 24.\nPor que as outras erram:\n• “R$ 20,00”: somou 5 reais por 3 canetas a mais; são R$ 9.\n• “R$ 18,00”: é o preço de 6 canetas.\n• “R$ 25,00”: não fecha: 25 ÷ 8 não dá R$ 3."
     },
     {
      "q": "Dois aumentos sucessivos de 10% equivalem a um aumento de:",
@@ -453,13 +459,15 @@
       "21%."
      ],
      "c": 3,
-     "e": "1,10 × 1,10 = 1,21."
+     "e": "Imagine R$ 100.\nPasso 1: +10% → 110.\nPasso 2: +10% de 110 = 11 → 121.\nPasso 3: subiu 21%.\nPor que as outras erram:\n• “11%”: não considera os dois aumentos de 10%.\n• “10%”: é só um aumento.\n• “20%”: somou os aumentos; o 2º incide sobre 110."
     }
    ]
   },
   {
    "t": "Resolução de problemas e geometria básica",
    "r": [
+    "COMO RESOLVER (problemas e geometria):\n1. Desenhe a figura e anote as medidas.\n2. Escreva o que se pede: contorno (perímetro), superfície (área) ou uma incógnita.\n3. Escreva a fórmula ou a equação antes de colocar os números.\n4. Calcule e confira a unidade (m, m²), trocando o resultado de volta no enunciado.",
+    "EXEMPLO RESOLVIDO: um número mais o seu triplo dá 20.\n1. Número = x; triplo = 3x.\n2. x + 3x = 20, então 4x = 20.\n3. x = 20 ÷ 4 = 5.\n4. Confira: 5 + 15 = 20.",
     "Traduza o enunciado em equação: “um número mais seu dobro” → x + 2x. Resolva isolando a incógnita.",
     "Retângulo: área = base × altura; perímetro = 2 × (base + altura). Quadrado: área = lado². Triângulo: área = base × altura ÷ 2. Círculo: área = πr²; comprimento = 2πr.",
     "Soma dos ângulos internos: triângulo 180°; quadrilátero 360°.",
@@ -481,7 +489,7 @@
       "40 m."
      ],
      "c": 2,
-     "e": "2 × (8 + 5) = 26 m. O valor 40 é a área (m²)."
+     "e": "Perímetro é a volta na figura.\nPasso 1: os lados são 8, 5, 8, 5.\nPasso 2: 2 × (8 + 5) = 26 m.\nPor que as outras erram:\n• “13 m”: somou só dois lados.\n• “30 m”: não corresponde à soma dos quatro lados.\n• “40 m”: é 8 × 5, a área."
     },
     {
      "q": "Em um triângulo, dois ângulos medem 50° e 60°. O terceiro mede:",
@@ -492,7 +500,7 @@
       "60°."
      ],
      "c": 2,
-     "e": "A soma é 180°: 180 − 50 − 60 = 70°."
+     "e": "Os três ângulos somam 180°.\nPasso 1: 50 + 60 = 110.\nPasso 2: 180 − 110 = 70°.\nPor que as outras erram:\n• “110°”: é a soma dos dois dados.\n• “80°”: com 80, a soma daria 190°.\n• “60°”: com 60, a soma daria 170°."
     },
     {
      "q": "A soma de um número com o seu dobro é 36. Esse número é:",
@@ -503,7 +511,7 @@
       "9."
      ],
      "c": 1,
-     "e": "x + 2x = 36 → 3x = 36 → x = 12."
+     "e": "Passo 1: número = x; dobro = 2x.\nPasso 2: x + 2x = 36 → 3x = 36.\nPasso 3: x = 12.\nConfira: 12 + 24 = 36.\nPor que as outras erram:\n• “24”: é o dobro do número.\n• “18”: é 36 ÷ 2: esqueceu de somar o próprio número.\n• “9”: 9 + 18 = 27, não 36."
     },
     {
      "q": "Em um triângulo retângulo, os catetos medem 6 cm e 8 cm. A hipotenusa mede:",
@@ -514,7 +522,7 @@
       "9 cm."
      ],
      "c": 0,
-     "e": "6² + 8² = 36 + 64 = 100, e a raiz é 10."
+     "e": "Pitágoras: h² = 6² + 8².\n36 + 64 = 100.\nh = √100 = 10 cm.\nPor que as outras erram:\n• “14 cm”: somou os catetos sem elevar ao quadrado.\n• “12 cm”: não satisfaz: 12² = 144.\n• “9 cm”: não satisfaz: 9² = 81.\nMacete: 6, 8, 10 é o triângulo 3, 4, 5 dobrado."
     },
     {
      "q": "Na sequência 3, 6, 12, 24, …, o próximo termo é:",
@@ -525,7 +533,7 @@
       "48."
      ],
      "c": 3,
-     "e": "Cada termo é o dobro do anterior: 24 × 2 = 48."
+     "e": "Compare vizinhos: 3 → 6 → 12 → 24.\nCada um é o dobro do anterior.\n24 × 2 = 48.\nPor que as outras erram:\n• “27”: somou só 3, a primeira diferença; as diferenças dobram.\n• “30”: somou 6, a segunda diferença; a próxima é 24.\n• “36”: somou 12, a última diferença; a próxima é o dobro, 24."
     }
    ],
    "q2": [
@@ -538,7 +546,7 @@
       "13 m²."
      ],
      "c": 1,
-     "e": "8 × 5 = 40."
+     "e": "Área é a superfície.\nÁrea do retângulo = base × altura = 8 × 5 = 40 m².\nPor que as outras erram:\n• “80 m²”: dobrou a área.\n• “26 m²”: é o perímetro (em metros).\n• “13 m²”: é só 8 + 5."
     },
     {
      "q": "O perímetro do retângulo de 8 m por 5 m é:",
@@ -549,7 +557,7 @@
       "26 m."
      ],
      "c": 3,
-     "e": "2 × (8 + 5) = 26."
+     "e": "Perímetro = 2 × (8 + 5) = 2 × 13 = 26 m.\nPor que as outras erram:\n• “40 m”: é 8 × 5, a área.\n• “18 m”: não usa dois lados de cada medida.\n• “13 m”: somou só dois lados."
     },
     {
      "q": "Em um triângulo retângulo, os catetos medem 6 e 8. A hipotenusa mede:",
@@ -560,7 +568,7 @@
       "12."
      ],
      "c": 2,
-     "e": "6² + 8² = 100, logo 10."
+     "e": "h² = 36 + 64 = 100.\nh = 10.\nPor que as outras erram:\n• “14”: é 6 + 8, sem os quadrados.\n• “7”: a hipotenusa não pode ser menor que o cateto 8.\n• “12”: 12² = 144, não 100."
     },
     {
      "q": "Um triângulo de base 10 cm e altura 6 cm tem área de:",
@@ -571,7 +579,7 @@
       "16 cm²."
      ],
      "c": 0,
-     "e": "10 × 6 ÷ 2 = 30."
+     "e": "Passo 1: base × altura = 10 × 6 = 60.\nPasso 2: triângulo é a metade: 30 cm².\nPor que as outras erram:\n• “15 cm²”: dividiu duas vezes por 2.\n• “60 cm²”: esqueceu de dividir por 2.\n• “16 cm²”: somou base e altura.\nMacete: triângulo = meio retângulo."
     },
     {
      "q": "Um número somado ao seu dobro é 33. Esse número é:",
@@ -582,13 +590,15 @@
       "16,5."
      ],
      "c": 2,
-     "e": "x + 2x = 33, então x = 11."
+     "e": "x + 2x = 33.\n3x = 33.\nx = 11. Confira: 11 + 22 = 33.\nPor que as outras erram:\n• “22”: é o dobro do número.\n• “10”: 10 + 20 = 30.\n• “16,5”: é 33 ÷ 2: ignorou o dobro."
     }
    ]
   },
   {
    "t": "Sistema de medidas e sistema monetário brasileiro",
    "r": [
+    "COMO RESOLVER (medidas e dinheiro):\n1. Veja de qual unidade você parte e a qual quer chegar.\n2. De unidade maior para menor, multiplique; de menor para maior, divida.\n3. Tempo vai de 60 em 60; área, de 100 em 100; volume, de 1.000 em 1.000.\n4. Confira: a unidade menor precisa dar um número maior.",
+    "EXEMPLO RESOLVIDO: 1 h 20 min em minutos.\n1 h = 60 min.\n60 + 20 = 80 min.\nTroco: para pagar R$ 6,40 com R$ 10,00, conte para cima: 6,40 + 0,60 = 7,00; 7,00 + 3,00 = 10,00. Troco: R$ 3,60.",
     "Comprimento: 1 km = 1.000 m; 1 m = 100 cm. Massa: 1 kg = 1.000 g; 1 t = 1.000 kg. Tempo: 1 h = 60 min; 1 min = 60 s.",
     "Capacidade: 1 L = 1.000 mL. Volume: 1 m³ = 1.000 L; 1 dm³ = 1 L.",
     "Superfície: 1 m² = 10.000 cm²; 1 km² = 1.000.000 m².",
@@ -609,7 +619,7 @@
       "25.000 m."
      ],
      "c": 1,
-     "e": "2,5 × 1.000 = 2.500 m."
+     "e": "1 km = 1.000 m.\nUnidade maior para menor: multiplique.\n2,5 × 1.000 = 2.500 m.\nPor que as outras erram:\n• “250 m”: multiplicou por 100.\n• “25 m”: multiplicou por 10.\n• “25.000 m”: multiplicou por 10.000."
     },
     {
      "q": "3 horas e 45 minutos correspondem a:",
@@ -620,7 +630,7 @@
       "225 minutos."
      ],
      "c": 3,
-     "e": "3 × 60 = 180; 180 + 45 = 225 minutos."
+     "e": "Passo 1: 3 h = 3 × 60 = 180 min.\nPasso 2: 180 + 45 = 225 min.\nPor que as outras erram:\n• “205 minutos”: não usa 60 min por hora.\n• “345 minutos”: juntou os algarismos 3 e 45.\n• “185 minutos”: esqueceu parte da soma: 180 + 45 dá 225."
     },
     {
      "q": "Um reservatório de 2 m³ comporta:",
@@ -631,7 +641,7 @@
       "20.000 litros."
      ],
      "c": 0,
-     "e": "1 m³ = 1.000 L, logo 2 m³ = 2.000 L."
+     "e": "1 m³ = 1.000 L.\n2 m³ = 2.000 L.\nPor que as outras erram:\n• “20 litros”: usou 10 L por m³.\n• “200 litros”: usou 100 L por m³.\n• “20.000 litros”: usou 10.000 L por m³.\nMacete: 1 m³ é uma caixa d’água de 1.000 L."
     },
     {
      "q": "Uma compra de R$ 37,50 é paga com uma nota de R$ 50,00. O troco é:",
@@ -642,7 +652,7 @@
       "R$ 13,50."
      ],
      "c": 0,
-     "e": "50,00 − 37,50 = R$ 12,50."
+     "e": "Conte para cima a partir do preço:\n37,50 + 2,50 = 40,00.\n40,00 + 10,00 = 50,00.\nTroco: 12,50.\nPor que as outras erram:\n• “R$ 12,00”: perdeu os 50 centavos.\n• “R$ 17,50”: errou a dezena.\n• “R$ 13,50”: sobra R$ 1,00: 37,50 + 13,50 = 51,00."
     },
     {
      "q": "0,75 kg equivalem a:",
@@ -653,7 +663,7 @@
       "75 g."
      ],
      "c": 1,
-     "e": "0,75 × 1.000 = 750 g."
+     "e": "1 kg = 1.000 g.\n0,75 × 1.000 = 750 g (três quartos de quilo).\nPor que as outras erram:\n• “7,5 g”: multiplicou por 10.\n• “7.500 g”: multiplicou por 10.000.\n• “75 g”: multiplicou por 100."
     }
    ],
    "q2": [
@@ -666,7 +676,7 @@
       "35.000 m."
      ],
      "c": 2,
-     "e": "1 km = 1.000 m."
+     "e": "3,5 × 1.000 = 3.500 m.\nPor que as outras erram:\n• “350 m”: multiplicou por 100.\n• “35 m”: multiplicou por 10.\n• “35.000 m”: multiplicou por 10.000."
     },
     {
      "q": "2 h e 30 min equivalem a:",
@@ -677,7 +687,7 @@
       "150 minutos."
      ],
      "c": 3,
-     "e": "2 × 60 + 30 = 150."
+     "e": "2 h = 120 min.\n120 + 30 = 150 min.\nPor que as outras erram:\n• “230 minutos”: juntou os algarismos 2 e 30.\n• “180 minutos”: são 3 horas.\n• “120 minutos”: esqueceu os 30 minutos."
     },
     {
      "q": "1,5 L equivale a:",
@@ -688,7 +698,7 @@
       "150 mL."
      ],
      "c": 1,
-     "e": "1 L = 1.000 mL."
+     "e": "1 L = 1.000 mL.\n1,5 × 1.000 = 1.500 mL.\nPor que as outras erram:\n• “15.000 mL”: multiplicou por 10.000.\n• “15 mL”: multiplicou por 10.\n• “150 mL”: multiplicou por 100."
     },
     {
      "q": "Uma compra de R$ 37,50 é paga com R$ 50,00. O troco é:",
@@ -699,7 +709,7 @@
       "R$ 12,50"
      ],
      "c": 3,
-     "e": "50 − 37,50 = 12,50."
+     "e": "37,50 + 12,50 = 50,00.\nSempre confira somando o troco ao preço.\nPor que as outras erram:\n• “R$ 17,50”: daria 55,00.\n• “R$ 12,00”: daria 49,50.\n• “R$ 13,50”: daria 51,00.\nMacete: preço + troco = valor pago."
     },
     {
      "q": "Um real é dividido em:",
@@ -710,13 +720,15 @@
       "50 centavos."
      ],
      "c": 2,
-     "e": "Sistema monetário brasileiro."
+     "e": "O real se divide em 100 centavos.\nPor isso R$ 0,50 são 50 centavos.\nPor que as outras erram:\n• “1.000 centavos”: seriam 10 reais.\n• “10 centavos”: seriam 10 centavos de real.\n• “50 centavos”: 50 centavos são meio real."
     }
    ]
   },
   {
    "t": "Fundamentos de estatística",
    "r": [
+    "COMO RESOLVER (estatística):\n1. Coloque os dados em ordem crescente.\n2. Identifique a medida pedida: média (soma ÷ quantidade), mediana (o do meio), moda (o que mais repete) ou amplitude (maior − menor).\n3. Calcule.\n4. Confira: média e mediana ficam sempre entre o menor e o maior valor.",
+    "EXEMPLO RESOLVIDO: dados 8, 3, 5, 3, 6.\nOrdem: 3, 3, 5, 6, 8.\nMédia: 25 ÷ 5 = 5.\nMediana: o do meio, 5.\nModa: 3 (aparece 2 vezes).\nAmplitude: 8 − 3 = 5.",
     "Média aritmética: soma dos valores dividida pela quantidade. Média ponderada: cada valor multiplicado pelo seu peso, dividido pela soma dos pesos.",
     "Mediana: valor central dos dados ordenados; se a quantidade é par, é a média dos dois centrais. Moda: valor mais frequente.",
     "Amplitude: maior valor menos o menor valor.",
@@ -738,7 +750,7 @@
       "5."
      ],
      "c": 0,
-     "e": "Com cinco valores ordenados, a mediana é o terceiro: 4."
+     "e": "Passo 1: já em ordem: 2, 4, 4, 6, 9.\nPasso 2: são 5 valores; o do meio é o 3º.\nMediana = 4.\nPor que as outras erram:\n• “9”: é o maior valor.\n• “6”: é o 4º, não o do meio.\n• “5”: é a média (25 ÷ 5)."
     },
     {
      "q": "A mediana do conjunto 3, 5, 7, 9 é:",
@@ -749,7 +761,7 @@
       "5."
      ],
      "c": 0,
-     "e": "Com quantidade par, tira-se a média dos dois centrais: (5 + 7) ÷ 2 = 6."
+     "e": "Passo 1: 3, 5, 7, 9 tem quantidade par.\nPasso 2: pegue os dois do meio: 5 e 7.\nPasso 3: (5 + 7) ÷ 2 = 6.\nPor que as outras erram:\n• “8”: não é a média dos centrais.\n• “7”: é só um dos centrais.\n• “5”: é só um dos centrais."
     },
     {
      "q": "A moda do conjunto 1, 2, 2, 3, 3, 3, 4 é:",
@@ -760,7 +772,7 @@
       "2."
      ],
      "c": 1,
-     "e": "O 3 aparece três vezes, mais que qualquer outro valor."
+     "e": "Conte as repetições: 1 (1 vez), 2 (2), 3 (3), 4 (1).\nModa = o que mais aparece: 3.\nPor que as outras erram:\n• “4”: é o maior valor, não o mais repetido.\n• “2,5”: não é a moda; fica entre dois valores.\n• “2”: aparece 2 vezes, menos que o 3.\nMacete: MOda = o que está na MOda, o que mais aparece."
     },
     {
      "q": "A amplitude do conjunto 12, 5, 20, 9 é:",
@@ -771,7 +783,7 @@
       "15."
      ],
      "c": 3,
-     "e": "Maior valor menos menor valor: 20 − 5 = 15."
+     "e": "Passo 1: maior = 20; menor = 5.\nPasso 2: 20 − 5 = 15.\nPor que as outras erram:\n• “8”: é 20 − 12.\n• “11”: é 20 − 9.\n• “25”: é 20 + 5; amplitude é diferença."
     },
     {
      "q": "Em uma disciplina, a nota 6 tem peso 1 e a nota 9 tem peso 2. A média ponderada é:",
@@ -782,7 +794,7 @@
       "7,5."
      ],
      "c": 2,
-     "e": "(6 × 1 + 9 × 2) ÷ 3 = 24 ÷ 3 = 8."
+     "e": "Peso diz quantas vezes a nota conta.\nPasso 1: 6 × 1 = 6 e 9 × 2 = 18.\nPasso 2: 24 ÷ soma dos pesos (3) = 8.\nPor que as outras erram:\n• “8,5”: não usa a soma dos pesos 3.\n• “9”: é só a nota de maior peso.\n• “7,5”: é a média simples, sem os pesos.\nMacete: o resultado pende para a nota de maior peso."
     }
    ],
    "q2": [
@@ -795,7 +807,7 @@
       "6."
      ],
      "c": 0,
-     "e": "(4+6+8+10) ÷ 4 = 7."
+     "e": "Soma: 4 + 6 + 8 + 10 = 28.\nDivida pela quantidade: 28 ÷ 4 = 7.\nPor que as outras erram:\n• “28”: é a soma, faltou dividir.\n• “8”: não é o resultado de 28 ÷ 4.\n• “6”: é um dos valores, não a média."
     },
     {
      "q": "A mediana de 3, 7, 9, 12 e 15 é:",
@@ -806,7 +818,7 @@
       "12."
      ],
      "c": 1,
-     "e": "Valor central dos dados ordenados."
+     "e": "Já em ordem: 3, 7, 9, 12, 15.\nSão 5 valores; o do meio (3º) é 9.\nPor que as outras erram:\n• “7”: é o 2º valor.\n• “9,2”: é a média (46 ÷ 5).\n• “12”: é o 4º valor."
     },
     {
      "q": "A moda do conjunto 2, 3, 3, 5, 7, 3, 9 é:",
@@ -817,7 +829,7 @@
       "3."
      ],
      "c": 3,
-     "e": "Valor mais frequente."
+     "e": "Ordene: 2, 3, 3, 3, 5, 7, 9.\nO 3 aparece 3 vezes. Moda = 3.\nPor que as outras erram:\n• “2”: aparece 1 vez.\n• “4”: nem está nos dados.\n• “5”: aparece 1 vez."
     },
     {
      "q": "A amplitude do conjunto 4, 9, 15, 20 é:",
@@ -828,7 +840,7 @@
       "11."
      ],
      "c": 2,
-     "e": "Maior menos menor: 20 − 4."
+     "e": "Amplitude = maior − menor.\n20 − 4 = 16.\nPor que as outras erram:\n• “5”: é uma diferença entre vizinhos (9 − 4 ou 20 − 15).\n• “20”: é o maior valor, sem subtrair o menor.\n• “11”: é 15 − 4: usou o penúltimo."
     },
     {
      "q": "Para mostrar a evolução de uma grandeza ao longo do tempo, o gráfico mais adequado é o de:",
@@ -839,7 +851,7 @@
       "barras horizontais apenas."
      ],
      "c": 2,
-     "e": "Linhas mostram tendência temporal."
+     "e": "Tempo pede continuidade: a linha liga um período ao outro e mostra se subiu ou caiu.\nPor que as outras erram:\n• “pizza”: mostra partes de um todo.\n• “dispersão”: mostra relação entre duas variáveis.\n• “barras horizontais apenas”: servem para comparar categorias.\nMacete: evolução no tempo = linhas."
     }
    ]
   }

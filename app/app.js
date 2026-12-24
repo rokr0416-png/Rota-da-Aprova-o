@@ -420,7 +420,7 @@ function vTopic(key){
   var t=S.top[key]||{},ta=topicAns(o),du=isDue(key);
   if(!t.open){S.top[key]=Object.assign(t,{open:1});save()}
   var h='<a class="crumb" href="#matriz">← Matriz do edital</a><div class="kick">'+esc(o.d.nome)+' · tópico '+o.n+' de '+T.length+'</div><h1 class="ttl">'+esc(o.t.t)+'</h1>';
-  h+=drawer(key+'-r','Regras essenciais','<ul>'+o.t.r.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul><p class="note">Escrito por IA a partir do edital. Confira artigos, penas e prazos no texto oficial.</p>',true);
+  h+=drawer(key+'-r','Regras essenciais','<ul class="rules">'+o.t.r.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul><p class="note">Escrito por IA a partir do edital. Confira artigos, penas e prazos no texto oficial.</p>',true);
   h+=drawer(key+'-p','Pegadinhas · '+o.t.p.length,'<ul class="pit">'+o.t.p.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>',true);
   var qs='<p class="cuthint">Use ✂ ao lado de uma alternativa para riscar as que você eliminou. Isso só ajuda na leitura: não conta como resposta.</p>';curQ(o).forEach(function(q){var r=S.ans[q.id];qs+=qHTML(q,q.id,r&&r.ch!==undefined?r.ch:undefined,'ans')});
   if(ta.a&&ta.a>=curQ(o).length){
