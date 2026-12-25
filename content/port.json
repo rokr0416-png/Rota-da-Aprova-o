@@ -7,6 +7,8 @@
   {
    "t": "Compreensão e interpretação de textos",
    "r": [
+    "COMO RESOLVER:\n1. Leia o comando antes do texto.\n2. Ache no texto a frase que sustenta cada alternativa.\n3. Corte as que exageram ou acrescentam informação.",
+    "EXEMPLO RESOLVIDO: “Ele voltou a estudar.”\nMarca: “voltou a”.\nPressuposto: estudava antes e tinha parado.",
     "Informação expressa está escrita no texto; inferência é conclusão que o texto autoriza; opinião é julgamento. A resposta certa nunca vai além do que o texto sustenta.",
     "Pressuposto vem marcado na própria frase (verbos como “deixar de”, “voltar a”, “continuar”; palavras como “ainda”, “já”). Subentendido depende do contexto e pode ser negado pelo autor.",
     "Ambiguidade: a frase admite dois sentidos (referente de pronome, posição de adjunto). Polissemia: uma palavra com vários sentidos.",
@@ -28,7 +30,7 @@
       "Fumar é permitido."
      ],
      "c": 2,
-     "e": "O verbo “deixar de” pressupõe que a ação existia antes. Isso está marcado na própria frase, por isso é pressuposto."
+     "e": "Procure a marca: “deixou de”. Só se deixa de fazer o que se fazia, então Pedro fumava.\nPor que as outras erram:\n• “Pedro nunca fumou”: contradiz a marca “deixou de”.\n• “Pedro voltará a fumar”: a frase não fala do futuro.\n• “Fumar é permitido”: a frase não trata de permissão."
     },
     {
      "q": "Em “A mãe de Ana disse à filha que ela estava errada”, a ambiguidade decorre:",
@@ -39,7 +41,7 @@
       "do pronome “ela”, que pode se referir a duas pessoas."
      ],
      "c": 3,
-     "e": "O pronome “ela” pode retomar a mãe ou Ana. Dois referentes possíveis geram ambiguidade."
+     "e": "Pergunte: a quem “ela” se refere? Pode ser a mãe ou Ana. Dois referentes = ambiguidade.\nPor que as outras erram:\n• “da falta de verbo”: há verbos: “disse” e “estava”.\n• “do uso de gíria, que impede a compreensão do sentido da frase pelo leitor”: não há gíria.\n• “de erro de ortografia, que altera o significado das palavras empregadas”: não há erro de grafia."
     },
     {
      "q": "Após uma chuva que o deixou atrasado para uma entrevista, alguém diz: “Que ótimo! Perdi o ônibus justo hoje.” Trata-se de:",
@@ -50,7 +52,7 @@
       "elogio sincero."
      ],
      "c": 1,
-     "e": "O falante diz “ótimo” querendo dizer “péssimo”. O contexto (atraso) revela o sentido contrário: ironia."
+     "e": "Compare o dito com a situação: perdeu o ônibus e diz “ótimo”. O sentido é o contrário: ironia.\nPor que as outras erram:\n• “denotação”: denotação é o sentido literal, e aqui não é.\n• “comparação”: não há comparação.\n• “elogio sincero”: o contexto mostra que não é elogio."
     },
     {
      "q": "Um texto que retoma outro para transformá-lo com efeito crítico ou humorístico caracteriza:",
@@ -61,7 +63,7 @@
       "paródia."
      ],
      "c": 3,
-     "e": "A paródia retoma e subverte o original. A paráfrase também retoma, mas mantém o sentido com outras palavras."
+     "e": "Retomar um texto para subvertê-lo com humor ou crítica é paródia.\nPor que as outras erram:\n• “epígrafe”: epígrafe é a citação que abre uma obra.\n• “paráfrase”: paráfrase mantém o sentido.\n• “resumo”: resumo encurta, sem subverter."
     },
     {
      "q": "Texto: “Após a reforma, a praça passou a receber mais famílias aos domingos.” Qual conclusão é inferência legítima?",
@@ -72,7 +74,7 @@
       "A praça nunca teve problemas de conservação ou de segurança no passado."
      ],
      "c": 2,
-     "e": "“Passou a receber mais” autoriza concluir que antes recebia menos. As demais extrapolam o texto."
+     "e": "“Passou a receber mais” compara antes e depois: antes recebia menos.\nPor que as outras erram:\n• “A prefeitura gastou muito dinheiro público na obra da reforma da praça”: o texto não fala em gasto.\n• “Todos os moradores do bairro aprovaram a reforma realizada na praça”: o texto não diz que todos aprovaram.\n• “A praça nunca teve problemas de conservação ou de segurança no passado”: o texto não fala do passado de conservação.\nMacete: inferência boa tem uma palavra no texto que a sustenta."
     }
    ],
    "q2": [
@@ -85,7 +87,7 @@
       "ele fuma ocasionalmente."
      ],
      "c": 0,
-     "e": "“Deixar de” pressupõe que a ação ocorria antes: se ele deixou de fumar, é porque fumava. Pressuposto é a informação implícita, mas inegável, que decorre de uma marca linguística do enunciado."
+     "e": "A marca “deixou de” indica que a ação existia antes.\nPor que as outras erram:\n• “ele voltará a fumar”: não se afirma nada sobre o futuro.\n• “ele nunca fumou”: contradiz “deixou de”.\n• “ele fuma ocasionalmente”: quem deixou não fuma mais."
     },
     {
      "q": "Quando o autor diz o contrário do que pensa, e o contexto revela isso, há:",
@@ -96,7 +98,7 @@
       "polissemia."
      ],
      "c": 1,
-     "e": "Ironia é dizer o contrário do que se pensa, com o contexto revelando a intenção. O eufemismo suaviza a expressão e o paradoxo une ideias contraditórias."
+     "e": "Dizer o contrário do que se pensa, com o contexto revelando, é ironia.\nPor que as outras erram:\n• “pleonasmo”: pleonasmo repete a ideia.\n• “eufemismo”: eufemismo suaviza.\n• “polissemia”: polissemia é palavra com vários sentidos."
     },
     {
      "q": "Uma palavra com vários sentidos apresenta:",
@@ -107,7 +109,7 @@
       "paronímia."
      ],
      "c": 0,
-     "e": "Polissemia é a propriedade da palavra com vários sentidos (ex.: “manga”). Ambiguidade é da frase, que admite duas interpretações. Homonímia é a coincidência de forma entre palavras de origens diferentes."
+     "e": "Uma palavra, vários sentidos: polissemia (poli = muitos).\nPor que as outras erram:\n• “ambiguidade”: ambiguidade é da frase inteira.\n• “homonímia perfeita”: homonímia são palavras diferentes com a mesma forma.\n• “paronímia”: paronímia são palavras parecidas."
     },
     {
      "q": "Quando um texto dialoga com outro por citação, paródia ou alusão, há:",
@@ -118,7 +120,7 @@
       "coesão, que une as partes do texto por conectivos e retomadas."
      ],
      "c": 2,
-     "e": "Intertextualidade é o diálogo entre textos, por citação, paródia, paráfrase ou alusão. Coesão é a ligação entre partes do texto; tipologia classifica os textos; denotação é o sentido literal."
+     "e": "Texto que conversa com outro: intertextualidade (inter = entre).\nPor que as outras erram:\n• “tipologia, que classifica os textos em narrativos e descritivos”: tipologia classifica textos.\n• “denotação, que é o sentido literal e objetivo das palavras”: denotação é o sentido literal.\n• “coesão, que une as partes do texto por conectivos e retomadas”: coesão liga partes do mesmo texto."
     },
     {
      "q": "Em questões de interpretação, a resposta correta deve:",
@@ -129,13 +131,15 @@
       "ser sustentada pelo texto, sem ir além do que ele autoriza."
      ],
      "c": 3,
-     "e": "Em interpretação, a resposta correta deve estar sustentada no texto: o que está dito ou o que pode ser inferido com segurança. Opinião pessoal, conhecimento externo e extrapolação são os erros típicos das alternativas incorretas."
+     "e": "Toda resposta precisa de apoio no texto: o que está dito ou o que se infere com segurança.\nPor que as outras erram:\n• “extrapolar o que o autor disse”: é extrapolação.\n• “usar conhecimento externo ao texto para completar as ideias apresentadas”: conhecimento de fora não substitui o texto.\n• “trazer a opinião pessoal do leitor sobre o assunto tratado pelo autor”: sua opinião não é o que se pergunta.\nMacete: pergunte: “onde o texto autoriza isso?”"
     }
    ]
   },
   {
    "t": "Tipos e gêneros textuais; coesão e coerência",
    "r": [
+    "COMO RESOLVER:\n1. Pergunte: o texto narra, descreve, expõe, argumenta ou instrui? (tipo)\n2. Onde ele circula? Carta, receita, edital (gênero).\n3. No conectivo, troque por um sinônimo para ver a relação.",
+    "EXEMPLO RESOLVIDO: “Choveu, mas saímos.”\n“mas” = porém: oposição.",
     "Tipo textual é a estrutura predominante (narrativo, descritivo, expositivo, argumentativo, injuntivo). Gênero é a forma social concreta (editorial, ofício, receita, anúncio, artigo de opinião).",
     "Gêneros instrucionais (receita, manual) usam verbos no imperativo ou infinitivo e predominância injuntiva.",
     "Coesão: ligação entre as partes do texto por conectivos, pronomes, elipse e repetição. Coerência: sentido lógico do conjunto, sem contradição.",
@@ -157,7 +161,7 @@
       "narrativa."
      ],
      "c": 1,
-     "e": "O artigo de opinião defende um ponto de vista com argumentos. O gênero é o artigo de opinião; o tipo predominante é o argumentativo."
+     "e": "Artigo de opinião defende tese com argumentos: tipo argumentativo.\nPor que as outras erram:\n• “injuntiva”: injuntivo dá instruções.\n• “descritiva”: descritivo caracteriza.\n• “narrativa”: narrativo conta fatos."
     },
     {
      "q": "Em “Choveu muito; portanto, o jogo foi adiado”, o conectivo “portanto” expressa:",
@@ -168,7 +172,7 @@
       "alternância."
      ],
      "c": 0,
-     "e": "“Portanto” introduz a consequência do que foi dito antes. É conectivo conclusivo."
+     "e": "Teste: “portanto” = logo. O que vem depois é conclusão do que veio antes.\nPor que as outras erram:\n• “oposição”: oposição seria “mas”.\n• “comparação”: comparação seria “como”.\n• “alternância”: alternância seria “ou”."
     },
     {
      "q": "A frase “Ele é solteiro e casado com Maria” apresenta problema de:",
@@ -179,7 +183,7 @@
       "coerência, pela contradição de sentido."
      ],
      "c": 3,
-     "e": "Ser solteiro e casado ao mesmo tempo é uma contradição lógica. Isso afeta a coerência, não a gramática."
+     "e": "Solteiro e casado ao mesmo tempo se contradizem: falha de coerência (lógica).\nPor que as outras erram:\n• “pontuação, por ausência de vírgula separando as duas orações”: a pontuação não é o problema.\n• “regência verbal”: não há erro de regência.\n• “acentuação gráfica, por falta de acento em palavra oxítona do enunciado”: não há palavra sem acento."
     },
     {
      "q": "Em uma receita culinária, é característico o predomínio de:",
@@ -190,7 +194,7 @@
       "verbos no pretérito perfeito e linguagem poética e figurada."
      ],
      "c": 1,
-     "e": "Textos injuntivos orientam o leitor: usam imperativo/infinitivo e ordem de passos."
+     "e": "Receita manda fazer: “misture” ou “misturar”. É a sequência instrucional.\nPor que as outras erram:\n• “descrição de sentimentos e de impressões pessoais”: receita não descreve sentimentos.\n• “argumentos e opinião do autor sobre o assunto”: não defende opinião.\n• “verbos no pretérito perfeito e linguagem poética e figurada”: não narra no passado."
     },
     {
      "q": "Em “O prefeito chegou cedo. Ele abriu o evento.”, o pronome “Ele” realiza:",
@@ -201,7 +205,7 @@
       "quebra de coerência"
      ],
      "c": 2,
-     "e": "O pronome retoma um termo já citado. É um mecanismo de coesão referencial (anáfora)."
+     "e": "“Ele” aponta para “o prefeito”, já citado. Isso é coesão referencial.\nPor que as outras erram:\n• “mudança de tipo textual”: o tipo de texto não muda.\n• “ambiguidade intencional, recurso usado para gerar duplo sentido no texto”: só há um homem citado, sem duplo sentido.\n• “quebra de coerência”: o texto continua lógico."
     }
    ],
    "q2": [
@@ -214,7 +218,7 @@
       "narrativo."
      ],
      "c": 0,
-     "e": "Receitas e manuais têm tipo textual injuntivo (instrucional): orientam o leitor a fazer algo, geralmente com verbos no imperativo ou no infinitivo. O narrativo conta fatos, o descritivo caracteriza e o argumentativo defende uma ideia."
+     "e": "Instruir o leitor é próprio do tipo injuntivo.\nPor que as outras erram:\n• “dissertativo”: dissertativo expõe ou defende ideias.\n• “descritivo”: descritivo caracteriza.\n• “narrativo”: narrativo conta acontecimentos."
     },
     {
      "q": "A ligação entre partes do texto por conectivos, pronomes e elipses é:",
@@ -225,7 +229,7 @@
       "paráfrase."
      ],
      "c": 2,
-     "e": "Coesão é a ligação entre as partes do texto por conectivos, pronomes, elipses e repetições. Coerência é o sentido lógico do conjunto."
+     "e": "Conectivos, pronomes e elipses são a “costura” do texto: coesão.\nPor que as outras erram:\n• “ambiguidade”: ambiguidade é duplo sentido.\n• “coerência”: coerência é a lógica do conjunto.\n• “paráfrase”: paráfrase é reescrita."
     },
     {
      "q": "O sentido lógico do conjunto do texto, sem contradições, é:",
@@ -236,7 +240,7 @@
       "regência."
      ],
      "c": 1,
-     "e": "Coerência é o sentido lógico do conjunto do texto, sem contradições. Coesão é o encadeamento formal entre as partes (conectivos, pronomes, elipses)."
+     "e": "Sentido lógico, sem contradição: coerência.\nPor que as outras erram:\n• “pontuação”: pontuação organiza a escrita.\n• “coesão”: coesão é a ligação formal.\n• “regência”: regência é a relação entre termo e complemento.\nMacete: coESÃO = costura; coERÊNCIA = lógica."
     },
     {
      "q": "Editorial, ofício e receita são exemplos de:",
@@ -247,7 +251,7 @@
       "gêneros textuais."
      ],
      "c": 3,
-     "e": "Editorial, ofício e receita são gêneros textuais: formas sociais concretas de texto. Tipo textual é a estrutura predominante (narrativo, descritivo, expositivo, argumentativo, injuntivo)."
+     "e": "São textos concretos que circulam na sociedade: gêneros.\nPor que as outras erram:\n• “figuras de linguagem”: figuras são recursos de estilo.\n• “variantes linguísticas”: variantes são usos da língua.\n• “tipos textuais”: tipos são só cinco estruturas: narrar, descrever, expor, argumentar, instruir."
     },
     {
      "q": "A estrutura predominante narrativa, descritiva, expositiva, argumentativa ou injuntiva é o:",
@@ -258,13 +262,15 @@
       "tipo textual."
      ],
      "c": 3,
-     "e": "Tipo textual é a estrutura predominante do texto: narrativo, descritivo, expositivo, argumentativo ou injuntivo. Já o gênero é a forma social concreta (notícia, carta, receita)."
+     "e": "A estrutura predominante é o tipo textual.\nPor que as outras erram:\n• “dialeto”: dialeto é variedade regional ou social.\n• “gênero textual”: gênero é a forma social: carta, notícia.\n• “registro”: registro é o grau de formalidade."
     }
    ]
   },
   {
    "t": "Variedade linguística, semântica e figuras de linguagem",
    "r": [
+    "COMO RESOLVER:\n1. Veja se o sentido é literal ou figurado.\n2. Há “como”? Comparação. Sem “como”? Metáfora. Troca de autor pela obra? Metonímia.\n3. No tratamento: falo com (Vossa) ou de (Sua)?",
+    "EXEMPLO RESOLVIDO: “Bebi dois copos.”\nBebi o conteúdo, não o vidro: metonímia.",
     "Variação diatópica (regional), diastrática (grupo social), diafásica (situação/registro formal ou informal), diamésica (fala e escrita). Nenhuma é “erro”: depende da adequação à situação.",
     "Pronomes de tratamento: “Vossa Excelência” (autoridades) e “Vossa Senhoria” (demais autoridades e particulares). Usa-se “Vossa” ao falar COM a pessoa e “Sua” ao falar DELA; a concordância é na 3ª pessoa.",
     "Semântica: sinonímia, antonímia, homonímia, paronímia, polissemia, denotação (sentido literal) e conotação (figurado). Campo semântico reúne palavras de um mesmo assunto.",
@@ -285,7 +291,7 @@
       "diastrática."
      ],
      "c": 2,
-     "e": "Diatópica é a variação geográfica. Diastrática relaciona-se ao grupo social; diafásica, à situação de uso."
+     "e": "Região = geografia = variação diatópica.\nPor que as outras erram:\n• “diafásica”: diafásica é a da situação.\n• “diacrônica”: diacrônica é a do tempo.\n• “diastrática”: diastrática é a do grupo social.\nMacete: diaTÓPica lembra TOPografia: lugar."
     },
     {
      "q": "Em “Li Machado de Assis durante as férias”, ocorre:",
@@ -296,7 +302,7 @@
       "antítese."
      ],
      "c": 1,
-     "e": "O nome do autor foi usado no lugar de sua obra: é metonímia (relação autor-obra). Metáfora compara sem conectivo, hipérbole exagera e eufemismo suaviza."
+     "e": "Ninguém lê uma pessoa: lê a obra. Autor no lugar da obra é metonímia.\nPor que as outras erram:\n• “prosopopeia”: não há ser inanimado agindo.\n• “comparação”: não há “como”.\n• “antítese”: não há oposição."
     },
     {
      "q": "Em um ofício dirigido a um prefeito, o pronome de tratamento adequado é:",
@@ -307,7 +313,7 @@
       "Vossa Santidade."
      ],
      "c": 0,
-     "e": "Prefeitos e demais autoridades do Poder Executivo recebem “Vossa Excelência”. As demais formas têm destinatários específicos."
+     "e": "Prefeito é autoridade do Executivo: tradicionalmente, Vossa Excelência.\nPor que as outras erram:\n• “Vossa Magnificência”: é para reitores.\n• “Vossa Eminência”: é para cardeais.\n• “Vossa Santidade”: é para o Papa."
     },
     {
      "q": "“Ele partiu desta para melhor” é exemplo de:",
@@ -318,7 +324,7 @@
       "paradoxo."
      ],
      "c": 0,
-     "e": "O eufemismo suaviza uma ideia desagradável (morrer). A hipérbole exagera; a ironia diz o contrário."
+     "e": "A expressão suaviza “morreu”: eufemismo.\nPor que as outras erram:\n• “ironia”: não diz o contrário para criticar.\n• “hipérbole”: não exagera.\n• “paradoxo”: não une ideias contraditórias."
     },
     {
      "q": "“O vento sussurrava segredos pela rua.” A figura presente é:",
@@ -329,7 +335,7 @@
       "prosopopeia."
      ],
      "c": 3,
-     "e": "Atribuir ação humana (sussurrar segredos) ao vento é personificação, ou prosopopeia."
+     "e": "Vento não sussurra: ganhou ação humana. Prosopopeia.\nPor que as outras erram:\n• “eufemismo”: não suaviza nada.\n• “antítese”: não há opostos.\n• “metonímia”: não há troca por proximidade."
     }
    ],
    "q2": [
@@ -342,7 +348,7 @@
       "Vossa Senhoria apenas."
      ],
      "c": 1,
-     "e": "Ao falar com o Deputado, usa-se Vossa Excelência; ao falar dele, Sua Excelência. “Vossa” é para a pessoa com quem se fala e “Sua”, para a pessoa de quem se fala."
+     "e": "Falando COM a autoridade: Vossa. Deputado: Excelência.\nPor que as outras erram:\n• “Sua Senhoria”: “Sua” é para falar dele, e Senhoria não cabe.\n• “Sua Excelência”: é para falar dele, não com ele.\n• “Vossa Senhoria apenas”: Senhoria não é o tratamento de Deputado.\nMacete: Vossa = com; Sua = sobre."
     },
     {
      "q": "A variação linguística de grupo social é:",
@@ -353,7 +359,7 @@
       "diafásica."
      ],
      "c": 2,
-     "e": "Variação diastrática é a social (grupo, classe, escolaridade). Diatópica é a regional, diafásica é a de situação (formal ou informal) e diamésica é a do meio (fala ou escrita)."
+     "e": "Grupo social = diastrática.\nPor que as outras erram:\n• “diamésica”: é a da fala e escrita.\n• “diatópica”: é a regional.\n• “diafásica”: é a da situação.\nMacete: diaSTRÁTica lembra estrato social."
     },
     {
      "q": "Em “Você é uma luz na minha vida”, há:",
@@ -364,7 +370,7 @@
       "metáfora."
      ],
      "c": 3,
-     "e": "Comparação implícita, sem conectivo, é metáfora: “você é uma luz”. Se houvesse “como”, seria comparação."
+     "e": "Compara sem conectivo: metáfora.\nPor que as outras erram:\n• “comparação”: comparação teria “como”.\n• “antítese”: não há opostos.\n• “metonímia”: não há troca por proximidade."
     },
     {
      "q": "Em “Já te disse mil vezes para arrumar o quarto”, há:",
@@ -375,7 +381,7 @@
       "eufemismo."
      ],
      "c": 1,
-     "e": "“Mil vezes” é exagero expressivo, não número literal: hipérbole. Metonímia troca um termo por outro próximo, eufemismo suaviza e ironia diz o contrário."
+     "e": "Ninguém conta mil vezes: exagero proposital, hipérbole.\nPor que as outras erram:\n• “ironia”: não diz o contrário.\n• “metonímia”: não há troca de termos.\n• “eufemismo”: não suaviza."
     },
     {
      "q": "Atribuir ações humanas a seres inanimados é:",
@@ -386,13 +392,15 @@
       "paradoxo."
      ],
      "c": 0,
-     "e": "Atribuir ações ou sentimentos humanos a seres inanimados ou irracionais é prosopopeia (personificação). Antítese opõe ideias, paradoxo une ideias contraditórias e ironia diz o contrário."
+     "e": "Dar ação humana a coisa é personificar.\nPor que as outras erram:\n• “antítese”: antítese opõe ideias.\n• “ironia”: ironia diz o contrário.\n• “paradoxo”: paradoxo une contradições."
     }
    ]
   },
   {
    "t": "Fonologia, ortografia e acentuação",
    "r": [
+    "COMO RESOLVER:\n1. Separe as sílabas.\n2. Fale a palavra e marque a sílaba forte.\n3. Classifique (oxítona, paroxítona, proparoxítona) e aplique a regra.",
+    "EXEMPLO RESOLVIDO: “lâmpada”: LÂM-pa-da.\nForte na antepenúltima: proparoxítona, logo acentuada.",
     "Ditongo: vogal + semivogal na mesma sílaba (pai, céu). Hiato: duas vogais em sílabas diferentes (sa-í-da, po-e-ta). Tritongo: três sons vocálicos (Para-guai).",
     "Dígrafos: duas letras, um som (ch, lh, nh, rr, ss, sc, sç, xc, qu, gu). Não se separam ch, lh, nh nem ditongos; separam-se rr, ss, sc, sç, xc e hiatos.",
     "Oxítonas acentuam-se se terminadas em a, e, o, em (e plurais): café, cipó, também. Paroxítonas: acentuam-se as terminadas em l, n, r, x, ps, ã(s), ão(s), i(s), um, uns, us e ditongos (útil, hífen, tórax, órfã, táxi, álbum, vírus, jóquei). Proparoxítonas: todas são acentuadas (lâmpada).",
@@ -414,7 +422,7 @@
       "ditongo."
      ],
      "c": 2,
-     "e": "As vogais “a” e “í” ficam em sílabas diferentes: hiato. Como o “i” é tônico, recebe acento."
+     "e": "Separe: sa-í-da. “a” e “í” em sílabas diferentes: hiato.\nPor que as outras erram:\n• “dígrafo”: não há duas letras com um só som.\n• “tritongo”: tritongo são três sons na mesma sílaba.\n• “ditongo”: no ditongo as vogais ficam juntas."
     },
     {
      "q": "Assinale a palavra que NÃO é proparoxítona:",
@@ -425,7 +433,7 @@
       "médico."
      ],
      "c": 0,
-     "e": "“Café” (ca-FÉ) é oxítona. Médico, sábado e árvore têm a antepenúltima sílaba tônica."
+     "e": "Fale forte a sílaba tônica: ca-FÉ (última) é oxítona.\nPor que as outras erram:\n• “árvore”: ÁR-vo-re é proparoxítona.\n• “sábado”: SÁ-ba-do é proparoxítona.\n• “médico”: MÉ-di-co é proparoxítona."
     },
     {
      "q": "De acordo com o Acordo Ortográfico em vigor, a grafia correta é:",
@@ -436,7 +444,7 @@
       "idéia."
      ],
      "c": 2,
-     "e": "Os ditongos abertos éi e ói das paroxítonas perderam o acento (ideia, heroico), e “voo” perdeu o circunflexo."
+     "e": "Ditongo aberto “ei” em paroxítona perdeu o acento: ideia.\nPor que as outras erram:\n• “heróico”: “heroico” não tem acento.\n• “vôo”: “voo” não tem acento.\n• “idéia”: o acento caiu."
     },
     {
      "q": "Está INCORRETA a separação silábica de:",
@@ -447,7 +455,7 @@
       "a-ssim."
      ],
      "c": 3,
-     "e": "Os dígrafos “ss”, “rr” e “sc” se separam: as-sim, car-ro, cres-cer. “A-ssim” está errada."
+     "e": "O “ss” se separa: um s em cada sílaba. “a-ssim” é o erro pedido.\nPor que as outras erram:\n• “cres-cer”: está certa: sc se separa.\n• “car-ro”: está certa: rr se separa.\n• “as-sim”: está certa: ss se separa.\nMacete: a questão pede a INCORRETA."
     },
     {
      "q": "Completa-se corretamente “Ontem ele ___ sair mais cedo” com:",
@@ -458,7 +466,7 @@
       "pode."
      ],
      "c": 1,
-     "e": "O acento diferencial marca o pretérito perfeito (“pôde”). “Pode” é presente."
+     "e": "“Ontem” pede passado: pôde, com acento diferencial.\nPor que as outras erram:\n• “pódi”: essa forma não existe.\n• “podê”: essa forma não existe.\n• “pode”: “pode” é presente."
     }
    ],
    "q2": [
@@ -471,7 +479,7 @@
       "dígrafo vocálico."
      ],
      "c": 0,
-     "e": "Em “sa-í-da”, as vogais a e í ficam em sílabas diferentes: é hiato. Ditongo seria duas vogais na mesma sílaba."
+     "e": "sa-í-da: vogais separadas na divisão, logo hiato.\nPor que as outras erram:\n• “ditongo”: ditongo fica na mesma sílaba.\n• “tritongo”: não há três sons juntos.\n• “dígrafo vocálico”: dígrafo são duas letras com um som."
     },
     {
      "q": "A palavra “Paraguai” possui:",
@@ -482,7 +490,7 @@
       "tritongo."
      ],
      "c": 3,
-     "e": "Em “Pa-ra-guai”, a sílaba “guai” reúne três sons vocálicos (u-a-i): é tritongo (semivogal, vogal e semivogal)."
+     "e": "Pa-ra-guai: na sílaba “guai” soam u, a, i. Três sons: tritongo.\nPor que as outras erram:\n• “hiato”: as vogais não se separam.\n• “dígrafo”: aqui o “u” é pronunciado, então não é dígrafo.\n• “ditongo”: ditongo teria só dois sons."
     },
     {
      "q": "Todas as proparoxítonas são:",
@@ -493,7 +501,7 @@
       "sem acento."
      ],
      "c": 1,
-     "e": "Todas as proparoxítonas são acentuadas, sem exceção (ex.: lâmpada, médico, árvore). Paroxítonas e oxítonas só são acentuadas em casos específicos."
+     "e": "Regra sem exceção: toda proparoxítona é acentuada.\nPor que as outras erram:\n• “oxítonas”: oxítona é a tônica na última.\n• “terminadas em a”: há proparoxítonas com várias terminações.\n• “sem acento”: todas levam acento."
     },
     {
      "q": "Pelo Acordo Ortográfico, a palavra “ideia”:",
@@ -504,7 +512,7 @@
       "tem acento agudo."
      ],
      "c": 2,
-     "e": "Pelo Acordo Ortográfico, “ideia” perdeu o acento agudo, porque os ditongos abertos éi e ói das paroxítonas deixaram de ser acentuados. “Heroico” e “voo” também perderam o acento."
+     "e": "“ei” aberto em paroxítona não se acentua mais: ideia.\nPor que as outras erram:\n• “tem trema”: o trema caiu e nunca foi usado aqui.\n• “tem acento circunflexo”: não há circunflexo.\n• “tem acento agudo”: era assim antes do Acordo."
     },
     {
      "q": "O verbo “poder” no pretérito perfeito (3ª pessoa do singular) tem o acento diferencial em:",
@@ -515,13 +523,15 @@
       "pode."
      ],
      "c": 1,
-     "e": "“Pôde” (pretérito perfeito) leva circunflexo para se distinguir de “pode” (presente). Esse acento diferencial foi mantido pelo Acordo."
+     "e": "Passado: pôde. Presente: pode.\nPor que as outras erram:\n• “pôder”: não existe.\n• “pódê”: não existe.\n• “pode”: é o presente."
     }
    ]
   },
   {
    "t": "Crase e pontuação",
    "r": [
+    "COMO RESOLVER:\nCrase:\n1. O termo anterior pede “a”?\n2. A palavra seguinte aceita artigo “a”? Troque por masculino: se virar “ao”, há crase.\nVírgula: ache primeiro sujeito, verbo e complemento; não os separe.",
+    "EXEMPLO RESOLVIDO: “Fui ___ escola.”\nMasculino: “Fui ao colégio”. Virou “ao”, então “Fui à escola”.",
     "Crase é a fusão da preposição “a” com o artigo “a(s)” ou com pronomes (aquele, aquilo, a qual). Só ocorre antes de palavra feminina que admite artigo e quando o termo regente exige a preposição.",
     "Crase obrigatória: horas (às 8h), locuções adverbiais, prepositivas e conjuntivas femininas (à noite, às vezes, à medida que, à frente de) e antes de “aquele(s)/aquela(s)” (àquele).",
     "Crase proibida: antes de masculino, verbo, pronome pessoal, artigo indefinido, palavras repetidas (cara a cara) e expressões com “casa” e “terra” sem adjunto.",
@@ -543,7 +553,7 @@
       "Fui à pé para casa."
      ],
      "c": 0,
-     "e": "Horas levam crase. Nas demais não há: “pé” é masculino, “ela” é pronome pessoal e “chorar” é verbo."
+     "e": "Horas determinadas, no feminino, pedem crase: às duas.\nPor que as outras erram:\n• “Disse à ela a verdade”: não há crase antes de pronome pessoal.\n• “Começou à chorar”: não há crase antes de verbo.\n• “Fui à pé para casa”: “pé” é masculino."
     },
     {
      "q": "Completa-se corretamente “Viajamos ___ Roma no feriado” com:",
@@ -554,7 +564,7 @@
       "a."
      ],
      "c": 3,
-     "e": "Teste: “volto de Roma”, sem artigo. Portanto, só a preposição: “a Roma”."
+     "e": "Teste do “voltar”: volto DE Roma, então vou A Roma, sem crase.\nPor que as outras erram:\n• “á”: “á” com acento agudo não existe.\n• “à”: “Roma” aqui não admite artigo.\n• “às”: não há plural.\nMacete: volto da = crase há; volto de = crase pra quê?"
     },
     {
      "q": "A vírgula está indevidamente empregada em:",
@@ -565,7 +575,7 @@
       "O aluno, que estudou bastante, passou."
      ],
      "c": 2,
-     "e": "Não se separa o sujeito (“Os moradores da rua”) do verbo. As outras usam vocativo, oração explicativa e adjunto deslocado."
+     "e": "“Os moradores da rua” é o sujeito: não se separa do verbo por vírgula.\nPor que as outras erram:\n• “Amanhã, bem cedo, viajaremos juntos”: certa: isola adjunto deslocado.\n• “Maria, venha cá agora mesmo, por favor”: certa: isola o vocativo “Maria”.\n• “O aluno, que estudou bastante, passou”: certa: isola a oração explicativa."
     },
     {
      "q": "Em “Fortaleza, capital do Ceará, é litorânea”, o termo entre vírgulas é:",
@@ -576,7 +586,7 @@
       "vocativo."
      ],
      "c": 2,
-     "e": "“Capital do Ceará” explica o termo anterior: aposto explicativo, isolado por vírgulas."
+     "e": "Explica quem é Fortaleza: aposto explicativo.\nPor que as outras erram:\n• “adjunto adverbial”: não indica circunstância.\n• “sujeito”: o sujeito é “Fortaleza”.\n• “vocativo”: não se chama ninguém."
     },
     {
      "q": "Em “Comprei três itens: pão, leite e café”, os dois-pontos introduzem:",
@@ -587,7 +597,7 @@
       "um aposto circunstancial."
      ],
      "c": 0,
-     "e": "Os dois-pontos anunciam a lista dos itens (pão, leite e café): introduzem uma enumeração. Também podem introduzir citação, explicação ou fala."
+     "e": "Depois dos dois-pontos vem a lista dos três itens.\nPor que as outras erram:\n• “um vocativo”: não se chama ninguém.\n• “uma oração condicional”: não há condição.\n• “um aposto circunstancial”: não há circunstância."
     }
    ],
    "q2": [
@@ -600,7 +610,7 @@
       "Fui à Bahia."
      ],
      "c": 3,
-     "e": "Fui à Bahia: há crase porque o verbo ir pede “a” e o nome Bahia aceita artigo (“a Bahia”). Não há crase antes de masculino, de verbo ou de pronome pessoal."
+     "e": "Volto DA Bahia, então vou À Bahia.\nPor que as outras erram:\n• “Fui à pé”: “pé” é masculino.\n• “Vou à Roma”: volto de Roma: sem crase.\n• “Conheço à ela”: pronome pessoal não admite artigo."
     },
     {
      "q": "Em “Cheguei ___ 8 horas”, completa-se com:",
@@ -611,7 +621,7 @@
       "à"
      ],
      "c": 1,
-     "e": "Antes de horas determinadas usa-se crase (“às 8 horas”), porque há preposição “a” mais artigo “as” diante de “horas”."
+     "e": "Hora determinada: às 8 horas.\nPor que as outras erram:\n• “a”: falta o artigo plural.\n• “as”: falta a preposição fundida.\n• “à”: o singular não concorda com “8 horas”."
     },
     {
      "q": "Não ocorre crase antes de:",
@@ -622,7 +632,7 @@
       "“aquele”."
      ],
      "c": 0,
-     "e": "Não há crase antes de pronomes pessoais, pois eles não admitem artigo (“Entreguei a ela”). Também não há crase antes de masculino nem de verbo."
+     "e": "Pronome pessoal não aceita artigo; sem artigo não há fusão.\nPor que as outras erram:\n• “locuções adverbiais femininas”: nelas a crase ocorre (à noite).\n• “horas”: nelas ocorre (às 8h).\n• ““aquele””: ocorre: àquele."
     },
     {
      "q": "Em “Referi-me ___ aquela aluna”, a forma correta é:",
@@ -633,7 +643,7 @@
       "aquela"
      ],
      "c": 1,
-     "e": "“Referi-me a aquela aluna”: a preposição “a” se funde com o “a” inicial de “aquela”, formando “àquela”. A crase é obrigatória porque o verbo referir-se pede a preposição “a”."
+     "e": "“Referir-se a” + “aquela” = àquela.\nPor que as outras erram:\n• “à aquela”: duplica a preposição.\n• “a aquela”: falta fundir a + a.\n• “aquela”: falta a preposição exigida."
     },
     {
      "q": "A vírgula NÃO deve separar:",
@@ -644,13 +654,15 @@
       "o aposto explicativo."
      ],
      "c": 2,
-     "e": "Não se separa o sujeito do verbo por vírgula (“Os alunos chegaram”). A vírgula separa vocativo, aposto, adjunto deslocado e itens de enumeração."
+     "e": "Sujeito e verbo são inseparáveis.\nPor que as outras erram:\n• “o adjunto adverbial deslocado”: deslocado, pode e deve ser separado.\n• “o vocativo”: o vocativo é sempre isolado.\n• “o aposto explicativo”: o aposto explicativo é isolado."
     }
    ]
   },
   {
    "t": "Morfologia: classes de palavras, formação de palavras e verbos",
    "r": [
+    "COMO RESOLVER:\n1. Veja a função da palavra na frase, não ela sozinha.\n2. Formação: separe prefixo, raiz e sufixo.\n3. Verbo: pergunte se é fato, hipótese ou ordem.",
+    "EXEMPLO RESOLVIDO: “amanhecer”: não existe “amanhe” nem “manhecer”.\nPrefixo e sufixo juntos: parassíntese.",
     "Dez classes: substantivo, adjetivo, artigo, numeral, pronome, verbo, advérbio, preposição, conjunção e interjeição. A classe depende da função na frase.",
     "Derivação prefixal (desleal), sufixal (lealdade), parassintética (prefixo e sufixo ao mesmo tempo: entardecer), regressiva (ajuda, de ajudar) e imprópria (muda a classe: “o jantar”).",
     "Composição por justaposição (guarda-chuva, girassol) mantém as palavras; por aglutinação (planalto, aguardente) há perda de fonemas.",
@@ -672,7 +684,7 @@
       "derivação parassintética."
      ],
      "c": 3,
-     "e": "Prefixo en- e sufixo -ecer foram acrescentados juntos a “tarde”. Sem um deles, a palavra não existiria."
+     "e": "Tire as partes: não existe “entarde” nem “tardecer”. Prefixo e sufixo entraram juntos: parassíntese.\nPor que as outras erram:\n• “derivação prefixal”: há também sufixo.\n• “composição por aglutinação”: não há duas palavras perdendo sons.\n• “derivação sufixal”: há também prefixo."
     },
     {
      "q": "Exemplo de composição por aglutinação:",
@@ -683,7 +695,7 @@
       "planalto."
      ],
      "c": 3,
-     "e": "“Plano” + “alto” perdem fonemas e fundem-se (planalto). As outras mantêm as palavras intactas: justaposição."
+     "e": "plano + alto = planalto: perdeu som, é aglutinação.\nPor que as outras erram:\n• “passatempo”: mantém as duas palavras.\n• “girassol”: mantém as duas (dobra o s).\n• “guarda-chuva”: mantém as duas, com hífen."
     },
     {
      "q": "Em “Se eu fosse prefeito, mudaria tudo”, o verbo “fosse” está no:",
@@ -694,7 +706,7 @@
       "pretérito perfeito do indicativo."
      ],
      "c": 2,
-     "e": "“Fosse” expressa hipótese contrária à realidade no presente: pretérito imperfeito do subjuntivo. Em “se eu fosse prefeito”, a ação não é real."
+     "e": "“Se eu…” + “fosse”: hipótese no passado, pretérito imperfeito do subjuntivo.\nPor que as outras erram:\n• “futuro do presente”: futuro do presente seria “serei”.\n• “imperativo afirmativo”: imperativo seria ordem.\n• “pretérito perfeito do indicativo”: perfeito seria “fui”.\nMacete: -sse = imperfeito do subjuntivo."
     },
     {
      "q": "Em “O jantar foi servido às oito”, a palavra “jantar” é:",
@@ -705,7 +717,7 @@
       "verbo, flexionado no pretérito perfeito do modo indicativo."
      ],
      "c": 0,
-     "e": "O verbo foi usado como substantivo (precedido de artigo): derivação imprópria."
+     "e": "O artigo “O” transformou o verbo em nome: substantivo por derivação imprópria.\nPor que as outras erram:\n• “advérbio, que modifica o sentido do verbo e indica tempo”: não modifica verbo.\n• “adjetivo, que caracteriza o substantivo e concorda com ele”: não caracteriza outro nome.\n• “verbo, flexionado no pretérito perfeito do modo indicativo”: com artigo, deixou de ser verbo."
     },
     {
      "q": "Em “O livro que li é ótimo”, a palavra “que” é:",
@@ -716,7 +728,7 @@
       "advérbio de intensidade."
      ],
      "c": 1,
-     "e": "“Que” retoma o antecedente “livro” e liga a oração adjetiva “que li”: é pronome relativo. A conjunção integrante, por outro lado, introduz oração substantiva."
+     "e": "Troque por “o qual”: “o livro o qual li”. Funcionou, é pronome relativo.\nPor que as outras erram:\n• “conjunção integrante”: integrante se troca por “isso”.\n• “preposição”: “que” não liga como preposição aqui.\n• “advérbio de intensidade”: não intensifica nada."
     }
    ],
    "q2": [
@@ -729,7 +741,7 @@
       "prefixal."
      ],
      "c": 2,
-     "e": "“Entardecer” = prefixo en- + radical tarde + sufixo -ecer, agregados ao mesmo tempo: derivação parassintética. Se só um deles fosse retirado, a palavra deixaria de existir."
+     "e": "Sem o prefixo ou sem o sufixo a palavra não existe: parassintética.\nPor que as outras erram:\n• “regressiva”: regressiva encurta a palavra.\n• “sufixal”: só sufixo não explica o “en”.\n• “prefixal”: só prefixo não explica o “ecer”."
     },
     {
      "q": "“Planalto” é formada por:",
@@ -740,7 +752,7 @@
       "derivação regressiva."
      ],
      "c": 1,
-     "e": "“Planalto” vem de plano + alto, com perda de fonemas (o “o” de plano): aglutinação. Na justaposição, as palavras mantêm sua forma."
+     "e": "plano + alto perde o “o”: aglutinação.\nPor que as outras erram:\n• “justaposição”: justaposição não perde sons.\n• “derivação imprópria”: não houve só mudança de classe.\n• “derivação regressiva”: não houve redução de verbo."
     },
     {
      "q": "“Guarda-chuva” é formada por:",
@@ -751,7 +763,7 @@
       "parassíntese."
      ],
      "c": 0,
-     "e": "“Guarda-chuva” une guarda + chuva sem perder fonemas: composição por justaposição, com hífen. Na aglutinação há perda de fonemas (plano + alto = planalto)."
+     "e": "As duas palavras ficam inteiras: justaposição.\nPor que as outras erram:\n• “derivação sufixal”: não há sufixo.\n• “aglutinação”: não há perda de sons.\n• “parassíntese”: não há prefixo e sufixo."
     },
     {
      "q": "Em “o jantar”, a palavra “jantar” é formada por derivação:",
@@ -762,7 +774,7 @@
       "imprópria."
      ],
      "c": 3,
-     "e": "Em “o jantar”, o verbo (jantar) passou a substantivo por mudança de classe, sem alterar a forma: derivação imprópria."
+     "e": "Mudou a classe sem mudar a forma: imprópria.\nPor que as outras erram:\n• “prefixal”: não há prefixo.\n• “sufixal”: não há sufixo.\n• “regressiva”: não houve redução."
     },
     {
      "q": "O modo verbal usado para expressar dúvida ou hipótese é o:",
@@ -773,13 +785,15 @@
       "imperativo."
      ],
      "c": 1,
-     "e": "O subjuntivo expressa dúvida, hipótese, desejo ou possibilidade (“Talvez ele venha”). O indicativo expressa certeza e o imperativo expressa ordem."
+     "e": "Dúvida, hipótese, desejo: subjuntivo.\nPor que as outras erram:\n• “infinitivo”: é forma nominal, não modo.\n• “indicativo”: indicativo afirma fatos.\n• “imperativo”: imperativo ordena."
     }
    ]
   },
   {
    "t": "Sintaxe: termos da oração, coordenação e subordinação",
    "r": [
+    "COMO RESOLVER:\n1. Ache o verbo.\n2. Pergunte “quem?” ao verbo: é o sujeito.\n3. Veja o que o verbo pede.\n4. Em oração subordinada, troque por “isso”, um adjetivo ou um advérbio.",
+    "EXEMPLO RESOLVIDO: “Os alunos entregaram a prova.”\nQuem entregou? Os alunos (sujeito).\nEntregaram o quê? A prova (objeto direto).",
     "Termos essenciais: sujeito e predicado. Integrantes: objeto direto, objeto indireto, complemento nominal, agente da passiva. Acessórios: adjunto adnominal, adjunto adverbial, aposto, vocativo.",
     "Tipos de sujeito: simples, composto, desinencial (oculto), indeterminado. Oração sem sujeito: fenômeno da natureza (“Choveu”), haver no sentido de existir e fazer/haver indicando tempo.",
     "Predicado verbal (verbo de ação), nominal (verbo de ligação + predicativo) e verbo-nominal (ação e estado ao mesmo tempo).",
@@ -801,7 +815,7 @@
       "inexistente (oração sem sujeito)."
      ],
      "c": 3,
-     "e": "Verbos que indicam fenômenos da natureza (chover, ventar, nevar) formam oração sem sujeito: o sujeito é inexistente e o verbo fica na 3ª pessoa do singular."
+     "e": "“Chover” é fenômeno da natureza: não há quem pratique. Oração sem sujeito.\nPor que as outras erram:\n• “oculto, identificado pela desinência verbal do predicado”: não há “eu/nós” escondido.\n• “indeterminado”: indeterminado é quando há agente não identificado.\n• “simples, representado por um núcleo único na oração”: não há núcleo de sujeito."
     },
     {
      "q": "Em “A noite está calma”, o predicado é:",
@@ -812,7 +826,7 @@
       "inexistente."
      ],
      "c": 0,
-     "e": "“Está” é verbo de ligação e “calma” é predicativo do sujeito: predicado nominal."
+     "e": "“Está” é verbo de ligação; “calma” é o predicativo: predicado nominal.\nPor que as outras erram:\n• “verbal”: verbal tem verbo de ação.\n• “verbo-nominal”: só há estado, sem ação.\n• “inexistente”: toda oração tem predicado."
     },
     {
      "q": "Em “Estudou muito, mas não passou”, a oração iniciada por “mas” é coordenada:",
@@ -823,7 +837,7 @@
       "aditiva."
      ],
      "c": 2,
-     "e": "“Mas” introduz ideia de oposição: oração coordenada sindética adversativa. Outras conjunções adversativas são porém, contudo, todavia e entretanto."
+     "e": "“Mas” traz ideia contrária: adversativa.\nPor que as outras erram:\n• “explicativa”: explicativa seria “pois”.\n• “conclusiva”: conclusiva seria “logo”.\n• “aditiva”: aditiva seria “e”."
     },
     {
      "q": "Em “Espero que você venha”, a oração “que você venha” é subordinada:",
@@ -834,7 +848,7 @@
       "coordenada aditiva, ligada por conjunção de soma entre orações."
      ],
      "c": 1,
-     "e": "Funciona como objeto direto de “espero” (espero o quê?): subordinada substantiva objetiva direta."
+     "e": "Troque por “isso”: “Espero isso”. É objeto direto, então substantiva objetiva direta.\nPor que as outras erram:\n• “adverbial temporal”: não indica tempo.\n• “adjetiva restritiva”: não qualifica um nome.\n• “coordenada aditiva, ligada por conjunção de soma entre orações”: é subordinada, completa o verbo."
     },
     {
      "q": "Em “O projeto foi aprovado pelos vereadores”, “pelos vereadores” é:",
@@ -845,7 +859,7 @@
       "agente da passiva."
      ],
      "c": 3,
-     "e": "“Pelos vereadores” é o agente da passiva: quem pratica a ação numa oração na voz passiva analítica (verbo ser + particípio)."
+     "e": "Na voz passiva, quem pratica a ação é o agente da passiva. Teste: “Os vereadores aprovaram”.\nPor que as outras erram:\n• “sujeito”: o sujeito é “O projeto”.\n• “objeto direto”: não há objeto direto na passiva.\n• “adjunto adnominal”: não qualifica um substantivo."
     }
    ],
    "q2": [
@@ -858,7 +872,7 @@
       "de sujeito indeterminado."
      ],
      "c": 0,
-     "e": "Verbos de fenômeno da natureza, como chover, formam oração sem sujeito: o sujeito é inexistente."
+     "e": "Fenômeno natural: oração sem sujeito.\nPor que as outras erram:\n• “de sujeito simples”: não há sujeito.\n• “de sujeito composto”: não há sujeito.\n• “de sujeito indeterminado”: indeterminado supõe um agente."
     },
     {
      "q": "Um predicado formado por verbo de ligação e predicativo é:",
@@ -869,7 +883,7 @@
       "verbal."
      ],
      "c": 2,
-     "e": "Predicado nominal é formado por verbo de ligação (ser, estar, parecer, ficar) e predicativo do sujeito. O verbal tem verbo significativo e o verbo-nominal tem dois núcleos."
+     "e": "Ligação + predicativo = predicado nominal (o núcleo é um nome).\nPor que as outras erram:\n• “verbo-nominal”: pede também verbo de ação.\n• “complexo”: essa classificação não existe.\n• “verbal”: verbal tem núcleo no verbo."
     },
     {
      "q": "A conjunção “porém” inicia oração coordenada:",
@@ -880,7 +894,7 @@
       "alternativa."
      ],
      "c": 0,
-     "e": "“Porém” expressa oposição: introduz oração coordenada sindética adversativa, como “mas”, “contudo”, “todavia” e “entretanto”."
+     "e": "“Porém” = “mas”: oposição.\nPor que as outras erram:\n• “aditiva”: aditiva soma.\n• “explicativa”: explicativa justifica.\n• “alternativa”: alternativa oferece escolha."
     },
     {
      "q": "A conjunção “logo” (= portanto) inicia oração coordenada:",
@@ -891,7 +905,7 @@
       "adversativa."
      ],
      "c": 2,
-     "e": "“Logo”, com valor de “portanto”, introduz conclusão: oração coordenada sindética conclusiva, como “portanto”, “então” e “por isso”."
+     "e": "“Logo” = portanto: conclui.\nPor que as outras erram:\n• “aditiva”: aditiva soma.\n• “alternativa”: alternativa oferece escolha.\n• “adversativa”: adversativa opõe."
     },
     {
      "q": "As orações subordinadas que funcionam como advérbio são:",
@@ -902,13 +916,15 @@
       "coordenadas."
      ],
      "c": 1,
-     "e": "Orações subordinadas adverbiais funcionam como advérbio (adjunto adverbial) e expressam causa, tempo, condição, concessão, finalidade, comparação, consequência, conformidade e proporção."
+     "e": "Funciona como advérbio: adverbial.\nPor que as outras erram:\n• “adjetivas”: funcionam como adjetivo.\n• “substantivas”: funcionam como substantivo.\n• “coordenadas”: coordenadas não dependem uma da outra."
     }
    ]
   },
   {
    "t": "Concordância, regência e colocação pronominal",
    "r": [
+    "COMO RESOLVER:\n1. Ache o sujeito antes de flexionar o verbo.\n2. Verifique haver e fazer impessoais.\n3. Regência: que preposição o verbo pede?\n4. Pronome: há palavra que atrai?",
+    "EXEMPLO RESOLVIDO: “___ muitas dúvidas.” (haver)\nHaver = existir: “Há muitas dúvidas”, no singular.",
     "Haver no sentido de existir e fazer indicando tempo ficam no singular: “Houve problemas”, “Faz dois anos”. Mais de um + verbo no singular (“Mais de um candidato foi aprovado”).",
     "Sujeito composto anteposto ao verbo: plural. Sujeito coletivo no singular: verbo no singular.",
     "Concordância nominal: “É proibida a entrada” (com artigo, concorda); “meio” advérbio é invariável (“meio cansada”); “anexo” e “obrigado” concordam.",
@@ -930,7 +946,7 @@
       "Houve muitos problemas na prova."
      ],
      "c": 3,
-     "e": "Haver impessoal (sentido de ocorrer/existir) fica no singular. As outras flexionam indevidamente."
+     "e": "“Haver” = existir fica no singular: Houve muitos problemas.\nPor que as outras erram:\n• “Houveram vários problemas”: o certo é “Houve”.\n• “Haviam muitos candidatos na fila”: o certo é “Havia”.\n• “Fazem dois anos que não o vejo”: “fazer” de tempo: “Faz dois anos”.\nMacete: haver e fazer (tempo) não vão ao plural."
     },
     {
      "q": "Assinale a frase correta quanto à regência:",
@@ -941,7 +957,7 @@
       "Assisti o jogo ontem."
      ],
      "c": 0,
-     "e": "O verbo assistir, no sentido de ver, é transitivo indireto e pede a preposição “a”: “Assisti ao jogo”. Sem ela (“Assisti o jogo”), a regência fica incorreta."
+     "e": "Assistir = ver pede “a”: ao jogo.\nPor que as outras erram:\n• “Assisti no jogo ontem”: a preposição não é “em”.\n• “Assisti de jogo ontem”: a preposição não é “de”.\n• “Assisti o jogo ontem”: falta a preposição."
     },
     {
      "q": "Assinale a concordância nominal correta:",
@@ -952,7 +968,7 @@
       "Estão proibido a entrada de menores."
      ],
      "c": 1,
-     "e": "Com artigo antes do substantivo, o adjetivo concorda: “proibida a entrada”."
+     "e": "Com artigo “a”, o adjetivo concorda: É proibida a entrada.\nPor que as outras erram:\n• “É proibidas a entrada de menores”: “proibidas” não concorda com o singular.\n• “É proibido a entrada de menores”: há artigo, então deve concordar.\n• “Estão proibido a entrada de menores”: verbo e adjetivo não concordam com “a entrada”."
     },
     {
      "q": "A colocação pronominal está de acordo com a norma culta em:",
@@ -963,7 +979,7 @@
       "Nunca me esqueço disso."
      ],
      "c": 3,
-     "e": "O advérbio negativo “nunca” atrai o pronome (próclise). Não se começa frase com pronome oblíquo átono."
+     "e": "“Nunca” atrai o pronome: próclise.\nPor que as outras erram:\n• “Esqueço-me nunca disso”: “nunca” depois e ênclise deixam a frase fora do padrão.\n• “Não esqueço-me disso”: “não” exige próclise.\n• “Me avise quando chegar”: não se inicia frase com pronome átono."
     },
     {
      "q": "Assinale a correta quanto à concordância verbal:",
@@ -974,7 +990,7 @@
       "Fazem anos que não o vejo."
      ],
      "c": 2,
-     "e": "“Mais de um” leva o verbo ao singular. As outras trazem erros de concordância."
+     "e": "“Mais de um” leva o verbo ao singular.\nPor que as outras erram:\n• “Mais de um candidato foram aprovados”: o certo é “foi”.\n• “Existe muitos casos neste processo”: “existir” concorda: existem muitos casos.\n• “Fazem anos que não o vejo”: “fazer” de tempo fica no singular."
     }
    ],
    "q2": [
@@ -987,7 +1003,7 @@
       "Houve vários problemas."
      ],
      "c": 3,
-     "e": "“Houve” (ocorrer) e “faz” (tempo decorrido) são impessoais e ficam no singular. As demais flexionam indevidamente: o correto seria “Faz dois anos”, “Havia muitos candidatos” e “Existem dois problemas”."
+     "e": "Haver = existir: singular, “Houve vários problemas”.\nPor que as outras erram:\n• “Haviam muitos candidatos”: o certo é “Havia”.\n• “Fazem dois anos que ele saiu”: o certo é “Faz”.\n• “Existe dois problemas”: o certo é “Existem”.\nMacete: existir vai ao plural; haver (= existir), não."
     },
     {
      "q": "Em “Meio cansada, ela saiu”, “meio” é:",
@@ -998,7 +1014,7 @@
       "adjetivo, variável."
      ],
      "c": 2,
-     "e": "“Meio” é advérbio quando significa “um pouco” e, por isso, é invariável: “meio cansada”. Como numeral, “meio” varia: “meia hora”."
+     "e": "“Meio” = um pouco: advérbio, não muda (meio cansada).\nPor que as outras erram:\n• “pronome”: não substitui nome.\n• “substantivo”: não nomeia nada.\n• “adjetivo, variável”: adjetivo seria “meia taça”."
     },
     {
      "q": "O verbo “assistir”, no sentido de ver, pede a preposição:",
@@ -1009,7 +1025,7 @@
       "de."
      ],
      "c": 1,
-     "e": "O verbo assistir, no sentido de ver ou presenciar, é transitivo indireto e pede a preposição “a”: “Assistimos ao filme”."
+     "e": "Assistir (ver) pede “a”.\nPor que as outras erram:\n• “em”: não é a regência.\n• “com”: “assistir com” indica companhia, não o que se vê.\n• “de”: não é a regência."
     },
     {
      "q": "A ênclise é obrigatória:",
@@ -1020,7 +1036,7 @@
       "depois de pronome relativo, como “que” e “quem”"
      ],
      "c": 0,
-     "e": "Não se inicia frase com pronome oblíquo átono: com o verbo no início e sem palavra atrativa, usa-se ênclise (“Disse-me a verdade”). Havendo palavra atrativa (não, que, advérbio), usa-se próclise."
+     "e": "Sem palavra atrativa e com verbo abrindo a oração: ênclise (Disse-me).\nPor que as outras erram:\n• “depois de palavra negativa, como “não” e “nunca”, sempre que houver verbo”: negação pede próclise.\n• “depois de advérbio, como “já” e “também””: advérbio pede próclise.\n• “depois de pronome relativo, como “que” e “quem””: relativo pede próclise."
     },
     {
      "q": "Em “Não se esqueça”, ocorre:",
@@ -1031,13 +1047,15 @@
       "próclise facultativa"
      ],
      "c": 1,
-     "e": "A palavra negativa “não” atrai o pronome átono e leva à próclise: “Não se esqueça”. A ênclise ocorreria sem atrativo, e a mesóclise só em verbos no futuro."
+     "e": "“Não” puxa o pronome para antes do verbo: próclise.\nPor que as outras erram:\n• “ênclise, com o pronome depois do verbo”: o pronome está antes do verbo.\n• “mesóclise, com o pronome no meio do verbo no futuro do presente”: o verbo não está no futuro.\n• “próclise facultativa”: com negação ela não é facultativa."
     }
    ]
   },
   {
    "t": "Reescrita de frases: substituição, deslocamento e paralelismo",
    "r": [
+    "COMO RESOLVER:\n1. Identifique a relação do conectivo (causa, oposição, conclusão).\n2. Troque só por outro da mesma família.\n3. Releia: o sentido ficou igual?",
+    "EXEMPLO RESOLVIDO: “Estudou, logo passou.”\n“logo” conclui: “Estudou; portanto, passou”.",
     "Reescrever bem é manter o sentido ao trocar palavras, mudar a ordem ou a voz (ativa ↔ passiva).",
     "Conectivos equivalentes: embora = apesar de (que); porém = contudo = no entanto = entretanto; portanto = logo = por isso; porque = pois = visto que.",
     "Voz passiva analítica: objeto vira sujeito (“A prefeitura abriu o edital” → “O edital foi aberto pela prefeitura”).",
@@ -1059,7 +1077,7 @@
       "Porque estava cansado, continuou."
      ],
      "c": 0,
-     "e": "“Embora” expressa concessão, equivalente a “apesar de”. As demais alteram a relação lógica."
+     "e": "“Embora” é concessão; “apesar de” também.\nPor que as outras erram:\n• “Estava cansado, por isso continuou”: vira conclusão.\n• “Como estivesse cansado, parou”: vira causa e muda o desfecho.\n• “Porque estava cansado, continuou”: vira causa.\nMacete: embora = apesar de."
     },
     {
      "q": "A voz passiva de “A prefeitura abriu o edital” é:",
@@ -1070,7 +1088,7 @@
       "A prefeitura foi aberta pelo edital."
      ],
      "c": 2,
-     "e": "O objeto (“o edital”) vira sujeito, o verbo passa a “foi aberto” e o sujeito antigo vira agente da passiva."
+     "e": "O objeto “o edital” vira sujeito: foi aberto pela prefeitura (mesmo tempo, passado).\nPor que as outras erram:\n• “O edital abre-se a prefeitura”: mistura construções e troca o agente.\n• “O edital abriu a prefeitura”: inverte quem abre o quê.\n• “A prefeitura foi aberta pelo edital”: diz que a prefeitura foi aberta."
     },
     {
      "q": "Qual alternativa respeita o paralelismo?",
@@ -1081,7 +1099,7 @@
       "O curso exige dedicação, estudo e pontualidade."
      ],
      "c": 3,
-     "e": "Os três termos são substantivos (dedicação, estudo, pontualidade): estrutura paralela."
+     "e": "Três substantivos em série: dedicação, estudo, pontualidade.\nPor que as outras erram:\n• “O curso exige dedicação, estudar muito e ser pontual”: mistura substantivo e verbos.\n• “O curso exige que dedique, estudo e pontualidade”: mistura oração e substantivos.\n• “O curso exige dedicar-se, estudo e pontual”: mistura verbo, nome e adjetivo."
     },
     {
      "q": "Em “Fez tudo certo; contudo, não foi aprovado”, “contudo” pode ser trocado, sem alteração de sentido, por:",
@@ -1092,7 +1110,7 @@
       "assim que."
      ],
      "c": 1,
-     "e": "“Contudo” é conjunção adversativa, assim como “no entanto”, “porém”, “entretanto” e “todavia”; todas indicam oposição."
+     "e": "“Contudo” é adversativo, como “no entanto”.\nPor que as outras erram:\n• “porque”: indica causa.\n• “portanto”: indica conclusão.\n• “assim que”: indica tempo."
     },
     {
      "q": "A frase “O candidato só estudou ontem” tem sentido diferente de:",
@@ -1103,7 +1121,7 @@
       "O candidato estudou somente ontem."
      ],
      "c": 0,
-     "e": "“Só o candidato” significa que mais ninguém estudou. As demais mantêm “estudou apenas ontem”."
+     "e": "O “só” restringe o que vem ao lado: “Só o candidato” diz que ninguém mais estudou.\nPor que as outras erram:\n• “O candidato estudou apenas ontem”: mantém a restrição ao dia.\n• “Somente ontem o candidato estudou”: mantém a restrição ao dia.\n• “O candidato estudou somente ontem”: mantém a restrição ao dia.\nMacete: ache a quem o “só” se refere."
     }
    ],
    "q2": [
@@ -1116,7 +1134,7 @@
       "Apesar de estudar, não passou."
      ],
      "c": 3,
-     "e": "“Embora” introduz concessão: uma oposição que não impede a ação principal. “Apesar de estudar, não passou” mantém esse sentido."
+     "e": "Concessão: apesar de.\nPor que as outras erram:\n• “Se estudasse, não passaria”: vira condição.\n• “Estudou, logo não passou”: vira conclusão.\n• “Como estudou, não passou”: vira causa."
     },
     {
      "q": "Passando para a voz passiva “A prefeitura abriu o edital”:",
@@ -1127,7 +1145,7 @@
       "A prefeitura foi aberta pelo edital."
      ],
      "c": 2,
-     "e": "Na voz passiva, o objeto direto vira sujeito e o sujeito vira agente da passiva: “O edital foi aberto pela prefeitura”. O tempo verbal se mantém (pretérito perfeito)."
+     "e": "Objeto vira sujeito e o tempo passado se mantém: foi aberto.\nPor que as outras erram:\n• “O edital é aberto a prefeitura”: muda o tempo para o presente.\n• “O edital abriu a prefeitura”: inverte os papéis.\n• “A prefeitura foi aberta pelo edital”: troca quem sofre a ação."
     },
     {
      "q": "“Porém” pode ser substituído, sem alteração de sentido, por:",
@@ -1138,7 +1156,7 @@
       "portanto."
      ],
      "c": 1,
-     "e": "“Porém” e “contudo” são conjunções adversativas, com o mesmo sentido de oposição. “Portanto” e “logo” são conclusivas."
+     "e": "“Porém” e “contudo” são adversativos.\nPor que as outras erram:\n• “porque”: é causa.\n• “logo”: é conclusão.\n• “portanto”: é conclusão."
     },
     {
      "q": "Há paralelismo na frase:",
@@ -1149,7 +1167,7 @@
       "Ele gosta de correr, nadar e de pedalada."
      ],
      "c": 0,
-     "e": "Paralelismo é manter a mesma estrutura gramatical nos termos coordenados: “correr, nadar e pedalar” são todos infinitivos."
+     "e": "Três infinitivos: correr, nadar, pedalar.\nPor que as outras erram:\n• “Ele gosta de correr, natação e pedalar”: mistura verbo e nome.\n• “Ele gosta de corrida, nadar e pedalada”: mistura nomes e verbo.\n• “Ele gosta de correr, nadar e de pedalada”: a preposição “de” quebra a série."
     },
     {
      "q": "“Portanto” pode ser substituído por:",
@@ -1160,13 +1178,15 @@
       "porém."
      ],
      "c": 2,
-     "e": "“Portanto” é conjunção conclusiva e equivale a “por isso”, “logo” ou “assim”. Indica a consequência do que foi dito antes."
+     "e": "“Portanto” e “por isso” concluem.\nPor que as outras erram:\n• “embora”: é concessão.\n• “todavia”: é oposição.\n• “porém”: é oposição."
     }
    ]
   },
   {
    "t": "Situação comunicativa, pressuposição, inferência, ambiguidade, ironia, figurativização e intertextualidade",
    "r": [
+    "COMO RESOLVER:\n1. Há uma palavra que garante a informação? Pressuposto.\n2. É só insinuação? Subentendido.\n3. A frase permite duas leituras? Ambiguidade.",
+    "EXEMPLO RESOLVIDO: “Até Ana veio.”\n“Até” pressupõe que a vinda dela não era esperada.",
     "Situação comunicativa é o contexto em que o texto é produzido e lido: quem fala (emissor), a quem (receptor), sobre o quê (referente), por qual canal, em que código, com que finalidade e em que circunstâncias de tempo e lugar. Ela determina o registro, o gênero e a escolha das palavras (adequação comunicativa).",
     "Pressuposto é a informação implícita marcada por palavras do enunciado e que é tomada como verdadeira (ex.: 'Ele parou de fumar' pressupõe que ele fumava). Subentendido é a informação insinuada, cuja responsabilidade fica com o ouvinte e pode ser negada pelo falante. Inferência é a conclusão que o leitor tira a partir de pistas do texto e de seu conhecimento de mundo.",
     "Ambiguidade (anfibologia) é a possibilidade de duas leituras da mesma construção ('Vi o policial com o binóculo'); pode ser defeito (vício de linguagem) ou recurso de humor. Ironia é dizer o contrário do que se pensa, com intenção crítica ou humorística. Polissemia é a pluralidade de sentidos de uma mesma palavra, diferente da homonímia, em que palavras distintas têm a mesma forma (manga da camisa e manga fruta).",
@@ -1187,7 +1207,7 @@
       "pressuposto."
      ],
      "c": 3,
-     "e": "“Parar de fumar” pressupõe que a pessoa fumava antes. Pressuposto é a informação implícita que decorre de uma marca linguística do enunciado."
+     "e": "A marca “parou de” garante que ele fumava: pressuposto.\nPor que as outras erram:\n• “exemplo de eufemismo”: nada é suavizado.\n• “exemplo de ironia”: não se diz o contrário.\n• “subentendido”: subentendido é insinuação que se pode negar.\nMacete: se há palavra-marca, é pressuposto."
     },
     {
      "q": "A paráfrase é:",
@@ -1198,7 +1218,7 @@
       "a citação literal entre aspas, com indicação da fonte original."
      ],
      "c": 0,
-     "e": "Paráfrase é a reescrita do texto com outras palavras, preservando as ideias. É forma de intertextualidade, como a paródia, que subverte o sentido original."
+     "e": "Paráfrase: outras palavras, mesma ideia.\nPor que as outras erram:\n• “a releitura que subverte o texto original, com crítica ou humor”: é a paródia.\n• “a epígrafe de um capítulo, que antecipa o tema de maneira breve”: epígrafe abre o texto.\n• “a citação literal entre aspas, com indicação da fonte original”: é a citação."
     },
     {
      "q": "A paródia caracteriza-se por:",
@@ -1209,7 +1229,7 @@
       "repetir fielmente o texto, sem alterar nenhuma de suas ideias ou palavras."
      ],
      "c": 2,
-     "e": "Paródia retoma um texto de modo crítico ou humorístico, subvertendo o sentido original. A paráfrase preserva o sentido e a citação reproduz o texto literalmente."
+     "e": "Paródia retoma o original e vira o sentido, com humor ou crítica.\nPor que as outras erram:\n• “dispensar o texto original, criando uma obra inteiramente independente dele”: ela depende do original.\n• “apenas resumir o texto, reduzindo-o às ideias principais do autor original”: é o resumo.\n• “repetir fielmente o texto, sem alterar nenhuma de suas ideias ou palavras”: repetir é citar ou copiar."
     },
     {
      "q": "Quando uma mesma palavra apresenta vários sentidos relacionados, há:",
@@ -1220,7 +1240,7 @@
       "homonímia."
      ],
      "c": 1,
-     "e": "Polissemia é quando uma mesma palavra tem vários sentidos relacionados (ex.: “cabeça” do corpo e “cabeça” de uma empresa). É conceito da semântica."
+     "e": "Uma palavra, sentidos ligados: polissemia.\nPor que as outras erram:\n• “paronímia”: são palavras parecidas.\n• “antonímia”: são sentidos opostos.\n• “homonímia”: são palavras diferentes de mesma forma."
     },
     {
      "q": "A frase 'Vi o policial com o binóculo' apresenta:",
@@ -1231,13 +1251,15 @@
       "ambiguidade (anfibologia)."
      ],
      "c": 3,
-     "e": "A frase admite duas leituras (quem estava com o binóculo: quem viu ou o policial?): é ambiguidade (anfibologia). Pleonasmo é repetição, hipérbole é exagero e eufemismo suaviza."
+     "e": "Quem está com o binóculo: eu ou o policial? Duas leituras.\nPor que as outras erram:\n• “eufemismo, que suaviza expressões desagradáveis ou ofensivas”: nada é suavizado.\n• “hipérbole, que exagera a ideia com fins expressivos ou enfáticos”: não há exagero.\n• “pleonasmo, que repete desnecessariamente uma ideia já expressa”: não há repetição."
     }
    ]
   },
   {
    "t": "Estrutura textual: frase, oração, período, parágrafo, progressão temática e produção textual",
    "r": [
+    "COMO RESOLVER:\n1. Conte os verbos: cada um indica uma oração.\n2. Uma oração: período simples; duas ou mais: composto.\n3. No parágrafo, procure a ideia-núcleo.",
+    "EXEMPLO RESOLVIDO: “Cheguei e jantei.”\nDois verbos: duas orações, período composto.",
     "Frase é todo enunciado capaz de transmitir sentido completo, com ou sem verbo (frase nominal: 'Silêncio!'). Oração é o enunciado organizado em torno de um verbo ou locução verbal. Período é a frase organizada em oração: período simples tem uma só oração; período composto tem duas ou mais orações. Enunciado é a unidade real de comunicação, produzida em uma situação concreta.",
     "Parágrafo é a unidade de composição que desenvolve uma ideia central, geralmente com tópico frasal (a ideia-núcleo), desenvolvimento (argumentos, exemplos, dados) e conclusão ou fecho. A mudança de parágrafo sinaliza a mudança de subtema.",
     "Progressão temática é o avanço do texto pela articulação entre o que já é conhecido (tema) e a informação nova (rema), sem repetição circular nem salto abrupto. Depende de coesão (mecanismos linguísticos de ligação: referencial, por substituição, pronomes e elipse; sequencial, por conectivos) e de coerência (sentido global, lógica e não contradição, relação com o mundo).",
@@ -1258,7 +1280,7 @@
       "apenas um substantivo."
      ],
      "c": 2,
-     "e": "Período simples tem uma só oração; período composto tem duas ou mais orações."
+     "e": "Período simples = uma oração = um verbo ou locução.\nPor que as outras erram:\n• “três orações”: seria composto.\n• “duas orações coordenadas”: seria composto.\n• “apenas um substantivo”: sem verbo não há oração."
     },
     {
      "q": "Frase é todo enunciado que:",
@@ -1269,7 +1291,7 @@
       "tem no mínimo duas orações, ligadas por conjunção coordenativa."
      ],
      "c": 0,
-     "e": "Frase é qualquer enunciado com sentido completo, com ou sem verbo (“Silêncio!”). Oração é o enunciado que tem verbo, e período é a frase com uma ou mais orações."
+     "e": "Frase só precisa de sentido completo: “Fogo!” é frase.\nPor que as outras erram:\n• “tem sempre sujeito e predicado, ambos explícitos no enunciado”: há frases sem sujeito.\n• “tem sempre verbo”: há frases sem verbo.\n• “tem no mínimo duas orações, ligadas por conjunção coordenativa”: uma palavra pode ser frase."
     },
     {
      "q": "O tópico frasal do parágrafo é:",
@@ -1280,7 +1302,7 @@
       "a ideia-núcleo, geralmente apresentada logo no início."
      ],
      "c": 3,
-     "e": "O tópico frasal é a ideia-núcleo do parágrafo, normalmente apresentada logo no início. O restante do parágrafo a desenvolve ou comprova."
+     "e": "Tópico frasal é a ideia que o parágrafo vai desenvolver.\nPor que as outras erram:\n• “a assinatura do autor, que identifica quem escreveu o parágrafo”: assinatura não é parte do parágrafo.\n• “o título, que anuncia o assunto e antecede o primeiro parágrafo”: título é do texto.\n• “a conclusão do texto”: a conclusão fecha, não abre."
     },
     {
      "q": "A coerência de um texto relaciona-se principalmente:",
@@ -1291,7 +1313,7 @@
       "à extensão do texto"
      ],
      "c": 1,
-     "e": "A coerência liga-se ao sentido global do texto e à lógica entre as ideias. Conectivos ajudam na coesão, mas não garantem coerência."
+     "e": "Coerência é lógica do sentido.\nPor que as outras erram:\n• “à letra manuscrita”: a letra não interfere.\n• “ao uso exclusivo de conectivos, que garantem a ligação entre as frases”: conectivo é coesão, e não garante lógica.\n• “à extensão do texto”: o tamanho não define."
     },
     {
      "q": "Em 'infligir' e 'infringir', a escolha do termo exato é questão de:",
@@ -1302,13 +1324,15 @@
       "propriedade lexical."
      ],
      "c": 3,
-     "e": "“Infligir” significa aplicar (pena, castigo); “infringir” significa violar (lei, regra). A troca é questão de propriedade lexical, isto é, de escolher o termo exato."
+     "e": "infligir = aplicar pena; infringir = violar. Escolher certo é propriedade lexical.\nPor que as outras erram:\n• “pontuação, quanto ao uso correto das vírgulas na frase”: não envolve vírgula.\n• “crase, quanto à fusão da preposição com o artigo feminino”: não envolve crase.\n• “concordância”: não é concordância.\nMacete: infringir = infração."
     }
    ]
   },
   {
    "t": "Gêneros textuais: cartaz, anúncio, propaganda, editorial, artigo de opinião, artigo de divulgação científica, ofício e carta",
    "r": [
+    "COMO RESOLVER:\n1. Veja quem assina.\n2. Veja a finalidade: informar, opinar, vender, mobilizar ou instruir.\n3. Observe a linguagem e o suporte.",
+    "EXEMPLO RESOLVIDO: Texto sem assinatura, no jornal, defendendo uma posição: editorial.",
     "Editorial: texto de opinião do veículo de comunicação (jornal, revista), em geral não assinado, em linguagem formal e impessoal. Artigo de opinião: texto assinado em que o autor defende um ponto de vista, com argumentos; predomina a sequência argumentativa. Artigo de divulgação científica: texto informativo e explicativo que traduz conhecimento científico para o público não especializado, com linguagem acessível e termos técnicos explicados; predomina a função referencial.",
     "Cartaz: gênero que combina linguagem verbal e não verbal para informar, conscientizar ou mobilizar, com frases curtas e imperativas e função apelativa. Anúncio: gênero publicitário que divulga produto, serviço ou ideia, visando persuadir o consumidor. Propaganda difunde ideias, valores ou causas (campanhas de vacinação, por exemplo), enquanto a publicidade tem fim comercial. Textos instrucionais (receitas, manuais, regulamentos) orientam a execução de uma tarefa, usando verbos no imperativo ou infinitivo.",
     "Ofício: comunicação oficial, formal e impessoal, usada entre autoridades e para particulares. Estrutura: timbre, tipo e número, local e data, assunto, destinatário (nome e cargo), vocativo (ex.: Senhor Prefeito), texto, fecho e assinatura. O fecho 'Respeitosamente' é usado para autoridades superiores, e 'Atenciosamente' para as de mesma hierarquia ou inferiores.",
@@ -1329,7 +1353,7 @@
       "do anunciante, responsável pelo patrocínio do veículo de imprensa."
      ],
      "c": 0,
-     "e": "O editorial expressa a opinião do veículo de comunicação e, em regra, não é assinado. O artigo de opinião, ao contrário, é assinado e expressa a opinião do autor."
+     "e": "Editorial é a voz do veículo, em geral sem assinatura.\nPor que as outras erram:\n• “do governo, que redige o texto para divulgação oficial da imprensa”: não é texto oficial do governo.\n• “de um leitor anônimo”: leitor escreve carta ao jornal.\n• “do anunciante, responsável pelo patrocínio do veículo de imprensa”: o anunciante faz publicidade."
     },
     {
      "q": "O artigo de divulgação científica tem como característica:",
@@ -1340,7 +1364,7 @@
       "narrar fatos fictícios, com personagens, enredo e desfecho previamente imaginados."
      ],
      "c": 1,
-     "e": "O artigo de divulgação científica traduz o conhecimento científico em linguagem acessível ao público não especializado, com explicação dos termos técnicos."
+     "e": "Divulgar é levar a ciência a quem não é especialista.\nPor que as outras erram:\n• “usar apenas jargão técnico, incompreensível para quem não é especialista na área”: jargão afasta o público.\n• “defender opinião pessoal sem dados, evitando referências a pesquisas ou estudos”: apoia-se em dados e pesquisas.\n• “narrar fatos fictícios, com personagens, enredo e desfecho previamente imaginados”: não é ficção."
     },
     {
      "q": "No ofício, o fecho 'Respeitosamente' é usado para:",
@@ -1351,7 +1375,7 @@
       "qualquer destinatário indistintamente."
      ],
      "c": 2,
-     "e": "No ofício, “Respeitosamente” é o fecho para autoridades hierarquicamente superiores. “Atenciosamente” é usado para autoridades de mesma hierarquia ou inferiores (Manual de Redação da Presidência)."
+     "e": "Para quem está acima: Respeitosamente.\nPor que as outras erram:\n• “pessoas de hierarquia inferior”: usa-se Atenciosamente.\n• “particulares apenas”: não depende de ser particular.\n• “qualquer destinatário indistintamente”: há regra de hierarquia."
     },
     {
      "q": "O cartaz de campanha pública caracteriza-se por:",
@@ -1362,7 +1386,7 @@
       "extensão de várias páginas, com argumentação detalhada e referências bibliográficas."
      ],
      "c": 1,
-     "e": "O cartaz combina linguagem verbal e não verbal e tem função apelativa, buscando convencer o público (campanhas de saúde, de trânsito etc.)."
+     "e": "Cartaz une texto curto e imagem para mobilizar.\nPor que as outras erram:\n• “caráter sigiloso”: ele é feito para ser visto.\n• “linguagem exclusivamente técnica”: usa linguagem simples.\n• “extensão de várias páginas, com argumentação detalhada e referências bibliográficas”: é curto."
     },
     {
      "q": "Textos como receitas e manuais são classificados como:",
@@ -1373,13 +1397,15 @@
       "instrucionais, com verbos no imperativo ou infinitivo."
      ],
      "c": 3,
-     "e": "Receitas e manuais são textos instrucionais (injuntivos): orientam o leitor a executar uma tarefa, com verbos no imperativo ou no infinitivo e sequência de passos."
+     "e": "Ensinam a fazer: instrucionais.\nPor que as outras erram:\n• “editoriais, que expressam a opinião do veículo sobre temas do momento”: editorial opina.\n• “narrativos, que relatam fatos em sequência temporal com personagens”: narrativa conta história.\n• “descritivos, que apresentam características de seres”: descrição caracteriza."
     }
    ]
   },
   {
    "t": "Fonologia: classificação dos fonemas, encontros vocálicos e consonantais, dígrafos e divisão silábica",
    "r": [
+    "COMO RESOLVER:\n1. Fale a palavra devagar.\n2. Conte sons, não só letras.\n3. Separe as sílabas: cada uma tem uma vogal.",
+    "EXEMPLO RESOLVIDO: “chave”: 5 letras, 4 sons (ch é um som só).\nDivisão: cha-ve.",
     "Fonema é a menor unidade sonora distintiva da língua; letra é a representação gráfica. Fonemas: vogais (som livre, orais ou nasais, tônicas ou átonas), semivogais (i e u, apoiados em vogal na mesma sílaba) e consoantes (som com obstrução à passagem do ar). Classificação das consoantes quanto ao modo de articulação: oclusivas (p, b, t, d, k, g), fricativas (f, v, s, z, x, j), africadas, laterais (l, lh), vibrantes (r, rr) e nasais (m, n, nh); quanto ao ponto de articulação: bilabiais, labiodentais, linguodentais, alveolares, palatais e velares; quanto à vibração das cordas vocais: sonoras (b, d, g, v, z, j) e surdas (p, t, k, f, s, x).",
     "Encontro vocálico: ditongo (vogal + semivogal na mesma sílaba: pai, pau, rei; crescente quando a semivogal vem antes: quase, série), tritongo (semivogal + vogal + semivogal na mesma sílaba: Paraguai, Uruguai) e hiato (duas vogais em sílabas diferentes: sa-ú-de, po-e-ta). Encontro consonantal: duas consoantes seguidas na mesma palavra (pneu, prato, atleta). Dígrafo: duas letras para um único fonema (ch, lh, nh, rr, ss, sc, sç, xc, qu, gu e as vogais nasais am, an, em, en, im, in, om, on, um, un).",
     "Divisão silábica: separam-se as letras dos dígrafos rr, ss, sc, sç, xc (car-ro, pas-sa, nas-cer, cres-ço, ex-ce-ção) e dos encontros consonantais disjuntos (ap-to, ad-vo-ga-do, rit-mo); não se separam os dígrafos ch, lh, nh, qu, gu (cha-ve, ba-ta-lha, ba-nha) nem os encontros consonantais perfeitos em que a segunda consoante é l ou r (pla-ne-ta, a-pro-var). Os ditongos e tritongos permanecem na mesma sílaba, e os hiatos se separam (sa-í-da).",
@@ -1400,7 +1426,7 @@
       "um hiato."
      ],
      "c": 2,
-     "e": "Em “Uru-guai”, a sílaba “guai” tem três sons vocálicos (u-a-i): é tritongo. O ditongo teria só duas vogais na mesma sílaba."
+     "e": "U-ru-guai: u + a + i na mesma sílaba: tritongo.\nPor que as outras erram:\n• “um encontro consonantal”: não há duas consoantes juntas.\n• “um ditongo crescente”: crescente tem só semivogal + vogal.\n• “um hiato”: não há separação de vogais."
     },
     {
      "q": "Em 'sa-ú-de', o encontro 'aú' é um:",
@@ -1411,7 +1437,7 @@
       "ditongo."
      ],
      "c": 0,
-     "e": "Em “sa-ú-de”, as vogais a e ú ficam em sílabas diferentes: é hiato. Por isso o “ú” é acentuado."
+     "e": "Separados em sílabas: hiato.\nPor que as outras erram:\n• “dígrafo”: não são duas letras com um som.\n• “tritongo”: seriam três na mesma sílaba.\n• “ditongo”: ditongo fica junto."
     },
     {
      "q": "São dígrafos, entre outros:",
@@ -1422,7 +1448,7 @@
       "ai, ei, oi, que são ditongos formados por vogal e semivogal."
      ],
      "c": 1,
-     "e": "Dígrafos são duas letras que representam um só fonema: ch, lh, nh, rr, ss, sc, sç, xc, qu e gu. Encontros consonantais, como bl, br e pr, mantêm dois fonemas."
+     "e": "Dígrafo = duas letras, um som: ch, lh, nh, rr, ss.\nPor que as outras erram:\n• “bl, br, pr, que são encontros consonantais, não dígrafos”: ouvem-se os dois sons.\n• “ps, pn, gn, que são encontros consonantais e não dígrafos”: ouvem-se os dois sons.\n• “ai, ei, oi, que são ditongos formados por vogal e semivogal”: são dois sons vocálicos."
     },
     {
      "q": "A divisão silábica correta de 'nascer' é:",
@@ -1433,7 +1459,7 @@
       "n-as-cer."
      ],
      "c": 2,
-     "e": "“Nascer” tem o dígrafo sc, que se separa: nas-cer. Os dígrafos rr, ss, sc, sç e xc são separados; ch, lh e nh não se separam."
+     "e": "sc se separa: nas-cer.\nPor que as outras erram:\n• “nasc-er”: o s e o c ficam em sílabas diferentes.\n• “na-scer”: não se junta “sc”.\n• “n-as-cer”: não há sílaba sem vogal."
     },
     {
      "q": "A palavra 'carro' tem separação silábica:",
@@ -1444,13 +1470,15 @@
       "car-ro."
      ],
      "c": 3,
-     "e": "Em “carro”, o dígrafo rr se separa: car-ro. Os dígrafos rr, ss, sc, sç e xc se separam; ch, lh e nh não se separam."
+     "e": "rr se separa: car-ro.\nPor que as outras erram:\n• “c-ar-ro”: sílaba precisa de vogal.\n• “carr-o”: os dois r não ficam juntos.\n• “ca-rro”: os dois r não ficam juntos."
     }
    ]
   },
   {
    "t": "Emprego de tempos e modos verbais; transitividade e regência de verbos e nomes",
    "r": [
+    "COMO RESOLVER:\n1. Modo: fato, hipótese ou ordem?\n2. Pergunte ao verbo se pede complemento e com qual preposição.\n3. No nome, veja a preposição que ele exige.",
+    "EXEMPLO RESOLVIDO: “Aspiro o ar puro” (respiro): sem preposição.\n“Aspiro ao cargo” (desejo): com “a”.",
     "Modos verbais: indicativo (certeza, fato), subjuntivo (dúvida, hipótese, desejo) e imperativo (ordem, pedido, conselho). Tempos do indicativo: presente, pretérito perfeito, pretérito imperfeito, pretérito mais-que-perfeito, futuro do presente e futuro do pretérito. Subjuntivo: presente, pretérito imperfeito e futuro. Correlações: 'Se eu pudesse (pret. imperfeito do subjuntivo), viajaria (futuro do pretérito)'; 'Quando ele vier (futuro do subjuntivo), avisarei (futuro do presente)'. Formas nominais: infinitivo, gerúndio e particípio.",
     "Transitividade: verbo transitivo direto (VTD: complemento sem preposição obrigatória), transitivo indireto (VTI: complemento com preposição), transitivo direto e indireto (VTDI), intransitivo (VI: não exige complemento) e de ligação (VL: liga sujeito a predicativo).",
     "Regência verbal: assistir (ver, presenciar: VTI, com preposição 'a': 'assisti ao jogo'; ajudar: VTD), aspirar (respirar: VTD; almejar: VTI com 'a': 'aspiro a um cargo'), visar (mirar ou dar visto: VTD; ter por objetivo: VTI com 'a'), obedecer e desobedecer (VTI com 'a'), preferir (VTDI: 'prefiro café a chá', sem 'mais... do que'), implicar (acarretar: VTD; ter implicância: VTI com 'com'), informar (VTDI: informar alguém de/sobre algo), chegar e ir (com 'a': 'cheguei a Mucambo'), esquecer e lembrar (sem preposição quando não pronominais; com 'de' quando pronominais: 'esqueci o livro' e 'esqueci-me do livro').",
@@ -1471,7 +1499,7 @@
       "morar, sendo transitivo indireto."
      ],
      "c": 0,
-     "e": "“Assistir”, no sentido de ver ou presenciar, é transitivo indireto e pede a preposição “a” (“Assisti ao filme”). No sentido de ajudar, é transitivo direto."
+     "e": "Assisti AO filme: ver, com preposição “a”, transitivo indireto.\nPor que as outras erram:\n• “ajudar, sendo transitivo direto”: ajudar é sem preposição.\n• “estar presente sem complemento verbal”: há complemento: “ao filme”.\n• “morar, sendo transitivo indireto”: morar pede “em”."
     },
     {
      "q": "Está de acordo com a norma culta a construção:",
@@ -1482,7 +1510,7 @@
       "Prefiro estudar do que dormir."
      ],
      "c": 0,
-     "e": "O verbo preferir pede a preposição “a” no segundo termo: “Prefiro estudar a dormir”. Construções com “do que” ou “que” são consideradas inadequadas na norma culta."
+     "e": "Preferir A a B, sem “mais” e sem “do que”.\nPor que as outras erram:\n• “Prefiro mais estudar do que dormir”: “mais… do que” é desvio.\n• “Prefiro estudar que dormir”: “que” não é a regência.\n• “Prefiro estudar do que dormir”: “do que” é desvio.\nMacete: prefiro isto A aquilo."
     },
     {
      "q": "No período 'Quando ele vier, avisarei', os verbos estão, respectivamente, no:",
@@ -1493,7 +1521,7 @@
       "pretérito imperfeito e infinitivo pessoal."
      ],
      "c": 1,
-     "e": "“Vier” é futuro do subjuntivo (quando ele vier) e “avisarei” é futuro do presente do indicativo. A conjunção “quando”, com ideia de tempo futuro, pede o futuro do subjuntivo."
+     "e": "“Quando ele vier” = hipótese futura (subjuntivo); “avisarei” = futuro do presente.\nPor que as outras erram:\n• “presente do subjuntivo e pretérito perfeito do indicativo”: “vier” não é presente.\n• “futuro do indicativo e imperativo afirmativo”: “vier” não é indicativo.\n• “pretérito imperfeito e infinitivo pessoal”: não há imperfeito nem infinitivo."
     },
     {
      "q": "O verbo 'obedecer' é:",
@@ -1504,7 +1532,7 @@
       "transitivo indireto, com preposição 'a'."
      ],
      "c": 3,
-     "e": "“Obedecer” é transitivo indireto e pede a preposição “a”: “Obedeço à lei”. O pronome átono correspondente é “lhe”."
+     "e": "Obedecer A alguém ou algo: transitivo indireto.\nPor que as outras erram:\n• “intransitivo”: ele pede complemento.\n• “de ligação, que une o sujeito a um predicativo ou característica”: não liga sujeito a característica.\n• “transitivo direto”: exige preposição."
     },
     {
      "q": "Nas frases, a construção correta é:",
@@ -1515,13 +1543,15 @@
       "Cheguei em Mucambo cedo."
      ],
      "c": 2,
-     "e": "O verbo chegar pede a preposição “a” para indicar destino: “Cheguei a Mucambo”. O uso de “em” é comum na fala, mas a norma culta recomenda “a”."
+     "e": "Chegar pede “a” para o destino.\nPor que as outras erram:\n• “Cheguei de Mucambo cedo”: “de” indica origem, não destino.\n• “Cheguei para Mucambo cedo”: não é a regência padrão.\n• “Cheguei em Mucambo cedo”: “em” é uso informal."
     }
    ]
   },
   {
    "t": "Estilística: figuras de linguagem e vícios de linguagem",
    "r": [
+    "COMO RESOLVER:\n1. Há sentido figurado? Comparação, troca, exagero, suavização ou oposição?\n2. Se for defeito, é erro de palavra (barbarismo) ou de sintaxe (solecismo)?",
+    "EXEMPLO RESOLVIDO: “Chorou rios de lágrimas.”\nExagero proposital: hipérbole.",
     "Figuras de palavras (tropos): metáfora (comparação implícita: 'Ele é uma fera'), comparação (com conectivo: 'forte como um touro'), metonímia (troca por relação de proximidade: 'Li Machado de Assis', o autor pela obra), catacrese (metáfora já incorporada à língua: 'pé da mesa'), sinestesia (mistura de sensações: 'voz doce'), antonomásia (substituição do nome por característica: 'o Rei do Futebol') e perífrase.",
     "Figuras de sintaxe (construção): elipse (omissão de termo facilmente subentendido), zeugma (omissão de termo já citado), hipérbato (inversão da ordem direta), silepse (concordância com a ideia, e não com a palavra), anáfora (repetição de palavra no início de frases), pleonasmo (reforço da ideia), assíndeto (ausência de conectivos) e polissíndeto (excesso de conectivos).",
     "Figuras de pensamento: antítese (oposição de ideias), paradoxo (ideias contraditórias reunidas, 'fogo que arde sem se ver'), eufemismo (suavização, 'ele partiu' por 'morreu'), hipérbole (exagero), ironia, prosopopeia ou personificação (atribuição de ações humanas a seres inanimados), gradação (sequência ordenada de ideias), apóstrofe (invocação) e litotes (afirmar negando o contrário, 'não é ruim' por 'é bom').",
@@ -1542,7 +1572,7 @@
       "comparação."
      ],
      "c": 0,
-     "e": "“Ele é uma fera” identifica ele a uma fera sem conectivo: é metáfora. Se houvesse “como”, seria comparação."
+     "e": "Comparação sem “como”: metáfora.\nPor que as outras erram:\n• “catacrese”: catacrese é metáfora já gasta, como “pé da mesa”.\n• “metonímia”: não há troca por proximidade.\n• “comparação”: faltaria “como”."
     },
     {
      "q": "'Li Machado de Assis' (o autor pela obra) é exemplo de:",
@@ -1553,7 +1583,7 @@
       "metonímia."
      ],
      "c": 3,
-     "e": "Usar o nome do autor no lugar da obra é metonímia, figura em que um termo substitui outro por relação de proximidade (autor-obra, parte-todo, continente-conteúdo)."
+     "e": "Autor no lugar da obra: metonímia.\nPor que as outras erram:\n• “antítese”: não há opostos.\n• “hipérbole”: não há exagero.\n• “metáfora”: não é comparação."
     },
     {
      "q": "Dizer 'ele partiu' no lugar de 'ele morreu' é:",
@@ -1564,7 +1594,7 @@
       "ironia."
      ],
      "c": 2,
-     "e": "“Partiu” suaviza “morreu”: é eufemismo. Hipérbole exagera, ironia diz o contrário e antítese contrapõe ideias."
+     "e": "Suaviza a morte: eufemismo.\nPor que as outras erram:\n• “hipérbole”: não exagera.\n• “paradoxo”: não há contradição.\n• “ironia”: não há sentido invertido."
     },
     {
      "q": "'Subir para cima' é exemplo de:",
@@ -1575,7 +1605,7 @@
       "metáfora, que compara seres por semelhança sem conectivo explícito."
      ],
      "c": 1,
-     "e": "“Subir para cima” repete uma ideia já contida no verbo: pleonasmo vicioso (redundância). Outros exemplos: “entrar para dentro” e “descer para baixo”."
+     "e": "Só se sobe para cima: repetição inútil, pleonasmo vicioso.\nPor que as outras erram:\n• “elipse, que omite um termo facilmente subentendido pelo contexto”: nada foi omitido.\n• “antítese, que aproxima ideias de sentidos opostos na frase”: não há opostos.\n• “metáfora, que compara seres por semelhança sem conectivo explícito”: não há comparação."
     },
     {
      "q": "Atribuir ações humanas a seres inanimados caracteriza a:",
@@ -1586,7 +1616,7 @@
       "metonímia, que troca um termo por outro com relação de proximidade."
      ],
      "c": 0,
-     "e": "Atribuir ações humanas a seres inanimados é prosopopeia (personificação). Sinestesia mistura sensações, metonímia troca termos por proximidade e elipse omite termo subentendido."
+     "e": "Coisa agindo como gente: prosopopeia.\nPor que as outras erram:\n• “elipse, que omite um termo facilmente subentendido pelo contexto”: nada foi omitido.\n• “sinestesia, que mistura sensações de sentidos físicos diferentes”: não há mistura de sentidos.\n• “metonímia, que troca um termo por outro com relação de proximidade”: não há troca por proximidade."
     }
    ]
   }

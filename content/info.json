@@ -7,6 +7,8 @@
   {
    "t": "Sistemas operacionais: Windows 11, Ubuntu Linux, arquivos e backup",
    "r": [
+    "COMO RESOLVER:\n1. Identifique o assunto: atalho, comando, backup ou hardware.\n2. Ligue o atalho ou comando à palavra em inglês.\n3. Pratique no computador quando puder.",
+    "EXEMPLO: ls = list; cd = change directory; rm = remove; mv = move.",
     "Windows 11: Explorador de Arquivos (Win+E), bloquear tela (Win+L), mostrar a área de trabalho (Win+D), executar (Win+R), Gerenciador de Tarefas (Ctrl+Shift+Esc), alternar janelas (Alt+Tab), captura de tela (Win+Shift+S).",
     "Excluir: Delete envia à Lixeira; Shift+Delete exclui de forma permanente. Copiar Ctrl+C, recortar Ctrl+X, colar Ctrl+V, desfazer Ctrl+Z, refazer Ctrl+Y, renomear F2.",
     "Ubuntu é uma distribuição Linux (kernel Linux, base Debian). No terminal: ls (lista), cd (muda de pasta), pwd (mostra a pasta atual), mkdir (cria pasta), cp (copia), mv (move/renomeia), rm (remove), sudo (executa como administrador), apt (instala pacotes).",
@@ -30,7 +32,7 @@
       "Win + L."
      ],
      "c": 3,
-     "e": "Win+L bloqueia a tela. Win+D mostra a área de trabalho, Win+E abre o Explorador e Win+R abre “Executar”."
+     "e": "Win+L = Lock (bloquear).\nPor que as outras erram:\n• “Win + R”: abre o Executar (Run).\n• “Win + E”: abre o Explorador de Arquivos.\n• “Win + D”: mostra a área de trabalho (Desktop).\nMacete: a letra lembra o nome em inglês."
     },
     {
      "q": "No terminal do Ubuntu, o comando que exibe a pasta em que o usuário se encontra é:",
@@ -41,7 +43,7 @@
       "ls."
      ],
      "c": 2,
-     "e": "pwd mostra o diretório atual. ls lista arquivos, cd muda de pasta e mkdir cria pasta."
+     "e": "pwd = print working directory: mostra a pasta atual.\nPor que as outras erram:\n• “cd”: cd muda de pasta.\n• “mkdir”: mkdir cria pasta.\n• “ls”: ls lista o conteúdo."
     },
     {
      "q": "O backup que copia apenas os arquivos alterados desde o último backup, seja ele completo ou incremental, é o:",
@@ -52,7 +54,7 @@
       "espelhado."
      ],
      "c": 1,
-     "e": "Incremental parte do backup mais recente de qualquer tipo. O diferencial parte sempre do último completo."
+     "e": "Incremental: só o que mudou desde o último backup, de qualquer tipo.\nPor que as outras erram:\n• “completo”: copia tudo.\n• “diferencial”: olha sempre para o último COMPLETO.\n• “espelhado”: espelho replica o estado atual.\nMacete: incremental = desde o último; diferencial = desde o completo."
     },
     {
      "q": "Sobre a memória RAM, é correto afirmar que:",
@@ -63,7 +65,7 @@
       "é um dispositivo de entrada."
      ],
      "c": 0,
-     "e": "A RAM é volátil e serve ao processamento imediato. Armazenamento permanente é função de HD e SSD."
+     "e": "RAM é volátil: sem energia, o conteúdo se perde.\nPor que as outras erram:\n• “só funciona no Linux”: existe em qualquer sistema.\n• “armazena dados de forma permanente, mesmo sem energia”: isso é HD ou SSD.\n• “é um dispositivo de entrada”: é memória, não dispositivo de entrada."
     },
     {
      "q": "No Windows, a combinação Shift + Delete aplicada a um arquivo:",
@@ -74,7 +76,7 @@
       "exclui o arquivo permanentemente, sem passar pela Lixeira."
      ],
      "c": 3,
-     "e": "Com Shift pressionado, o Delete ignora a Lixeira e a exclusão é definitiva."
+     "e": "Shift+Del pula a Lixeira.\nPor que as outras erram:\n• “renomeia o arquivo”: renomear é F2.\n• “copia o arquivo para a área de transferência”: copiar é Ctrl+C.\n• “envia o arquivo para a Lixeira”: é o Delete sozinho."
     }
    ],
    "q2": [
@@ -87,7 +89,7 @@
       "Win+L."
      ],
      "c": 2,
-     "e": "Win+E abre o Explorador de Arquivos. Win+D mostra a área de trabalho, Win+L bloqueia o computador e Win+R abre o Executar."
+     "e": "Win+E = Explorer.\nPor que as outras erram:\n• “Win+R”: abre o Executar.\n• “Win+D”: mostra a área de trabalho.\n• “Win+L”: bloqueia a tela."
     },
     {
      "q": "Para excluir um arquivo permanentemente, sem enviar à Lixeira, usa-se:",
@@ -98,7 +100,7 @@
       "Ctrl+X, que recorta o arquivo para outra pasta."
      ],
      "c": 1,
-     "e": "Shift+Delete exclui o arquivo de forma definitiva, sem passar pela Lixeira. O Delete sozinho envia à Lixeira, Ctrl+Z desfaz a última ação e Ctrl+X recorta o arquivo."
+     "e": "Shift+Delete exclui sem passar pela Lixeira.\nPor que as outras erram:\n• “Ctrl+Z, que desfaz a última ação realizada no sistema”: desfaz, não exclui.\n• “Delete, que envia o arquivo à Lixeira do Windows”: só manda para a Lixeira.\n• “Ctrl+X, que recorta o arquivo para outra pasta”: recorta para colar depois."
     },
     {
      "q": "No terminal do Linux, o comando que mostra a pasta atual é:",
@@ -109,7 +111,7 @@
       "cd."
      ],
      "c": 0,
-     "e": "pwd (print working directory) mostra o diretório atual. ls lista arquivos, cd muda de pasta e mv move ou renomeia."
+     "e": "pwd mostra o caminho da pasta atual.\nPor que as outras erram:\n• “ls”: lista arquivos.\n• “mv”: move ou renomeia.\n• “cd”: muda de pasta."
     },
     {
      "q": "O backup que copia todos os arquivos selecionados, independentemente de terem sido alterados, é o:",
@@ -120,7 +122,7 @@
       "diferencial."
      ],
      "c": 2,
-     "e": "O backup completo copia tudo o que foi selecionado; é a base para os incrementais e diferenciais."
+     "e": "Completo (full): copia tudo, mudado ou não.\nPor que as outras erram:\n• “incremental”: só o que mudou desde o último.\n• “de snapshot parcial”: snapshot parcial não copia tudo.\n• “diferencial”: só o que mudou desde o completo."
     },
     {
      "q": "A memória RAM do computador é:",
@@ -131,13 +133,15 @@
       "somente de leitura"
      ],
      "c": 1,
-     "e": "A RAM é volátil: perde o conteúdo ao desligar o computador e guarda os dados dos programas em execução. HD e SSD guardam dados de forma permanente, e a ROM é a memória somente de leitura."
+     "e": "RAM é a memória de trabalho, volátil.\nPor que as outras erram:\n• “um dispositivo de armazenamento permanente, como o HD ou o SSD do computador”: HD e SSD é que são permanentes.\n• “um periférico de saída”: não é periférico.\n• “somente de leitura”: só leitura é a ROM."
     }
    ]
   },
   {
    "t": "Aplicativos de escritório e Google Workspace",
    "r": [
+    "COMO RESOLVER:\n1. Veja qual programa e qual idioma.\n2. Em fórmulas, calcule com números pequenos.\n3. Em atalhos do Word em português, lembre NIS (Ctrl+N, I, S).",
+    "EXEMPLO: =SOMA(A1:A3) com 2, 3 e 5 retorna 10.",
     "Word e Writer: editores de texto. Excel e Calc: planilhas. PowerPoint e Impress: apresentações. No Word em português: Ctrl+N negrito, Ctrl+I itálico, Ctrl+S sublinhado, Ctrl+B salvar, Ctrl+T selecionar tudo.",
     "Excel: toda fórmula começa com “=”. Funções: SOMA, MÉDIA, MÁXIMO, MÍNIMO, SE, CONT.SE, PROCV. Intervalo: A1:A10. Em português, os argumentos são separados por “;”.",
     "Referência relativa (A1) muda ao copiar; absoluta ($A$1) não muda; F4 alterna entre os tipos.",
@@ -160,7 +164,7 @@
       "6."
      ],
      "c": 3,
-     "e": "A média é a soma dividida pela quantidade de valores: (4 + 6 + 8) ÷ 3 = 18 ÷ 3 = 6. A função MÉDIA(A1:A3) faz exatamente esse cálculo sobre o intervalo."
+     "e": "Média = soma ÷ quantidade: (4 + 6 + 8) ÷ 3 = 6.\nPor que as outras erram:\n• “4”: é o menor valor.\n• “18”: é a soma.\n• “8”: é o maior valor."
     },
     {
      "q": "No Excel, a referência $A$1 é do tipo:",
@@ -171,7 +175,7 @@
       "mista."
      ],
      "c": 0,
-     "e": "O cifrão antes da coluna e da linha as fixa ao copiar a fórmula: referência absoluta."
+     "e": "O $ antes da coluna e da linha trava as duas: absoluta.\nPor que as outras erram:\n• “relativa”: relativa não tem $.\n• “circular”: circular é fórmula que chama a própria célula.\n• “mista”: mista tem só um $."
     },
     {
      "q": "No PowerPoint, a tecla F5 serve para:",
@@ -182,7 +186,7 @@
       "salvar a apresentação no formato padrão do programa na pasta atual."
      ],
      "c": 1,
-     "e": "F5 inicia a apresentação do começo. Shift+F5 inicia a partir do slide atual."
+     "e": "F5 começa do primeiro slide.\nPor que as outras erram:\n• “abrir o painel de comentários para revisar o conteúdo dos slides”: não abre comentários.\n• “inserir um novo slide logo após o slide atualmente selecionado”: novo slide é Ctrl+M.\n• “salvar a apresentação no formato padrão do programa na pasta atual”: salvar é Ctrl+B no PowerPoint em português.\nMacete: F5 do início; Shift+F5 do atual."
     },
     {
      "q": "Em um banco de dados, o campo que identifica cada registro de modo único é a:",
@@ -193,7 +197,7 @@
       "chave primária."
      ],
      "c": 3,
-     "e": "A chave primária identifica cada registro de modo único: não se repete e não pode ser nula. A chave estrangeira apenas referencia a chave primária de outra tabela."
+     "e": "Chave primária identifica cada registro sem repetição.\nPor que as outras erram:\n• “relação”: relação é a ligação entre tabelas.\n• “chave estrangeira”: estrangeira aponta para a chave de outra tabela.\n• “consulta”: consulta busca dados."
     },
     {
      "q": "O serviço do Google Workspace usado para armazenar arquivos na nuvem e compartilhá-los é o:",
@@ -204,7 +208,7 @@
       "Google Chat."
      ],
      "c": 2,
-     "e": "Drive armazena e compartilha arquivos. Meet faz videochamadas; Agenda organiza compromissos."
+     "e": "Drive guarda e compartilha arquivos.\nPor que as outras erram:\n• “Google Agenda”: Agenda marca compromissos.\n• “Google Meet”: Meet é videochamada.\n• “Google Chat”: Chat é mensagem."
     }
    ],
    "q2": [
@@ -217,7 +221,7 @@
       "o sinal de mais (+)."
      ],
      "c": 0,
-     "e": "No Excel, toda fórmula começa com o sinal de igual (=). Sem ele, o conteúdo é tratado como texto. Exemplo: =SOMA(A1:A3)."
+     "e": "Sem “=”, o Excel trata como texto.\nPor que as outras erram:\n• “aspas”: aspas delimitam texto.\n• “cifrão”: cifrão trava referência.\n• “o sinal de mais (+)”: o + é convertido, mas o padrão é o =."
     },
     {
      "q": "Em planilhas, a referência $A$1 é:",
@@ -228,7 +232,7 @@
       "inválida."
      ],
      "c": 2,
-     "e": "$A$1 é referência absoluta: coluna e linha ficam fixas ao copiar a fórmula. A1 é relativa (muda ao copiar) e A$1 ou $A1 são mistas (fixam só a linha ou só a coluna)."
+     "e": "Dois cifrões: coluna e linha travadas.\nPor que as outras erram:\n• “mista”: mista tem um só.\n• “relativa”: relativa não tem.\n• “inválida”: é válida."
     },
     {
      "q": "No PowerPoint, o atalho para iniciar a apresentação do primeiro slide é:",
@@ -239,7 +243,7 @@
       "F5."
      ],
      "c": 3,
-     "e": "F5 inicia a apresentação a partir do primeiro slide. Shift+F5 inicia a partir do slide atual."
+     "e": "F5: do primeiro slide.\nPor que as outras erram:\n• “F7”: F7 é verificação ortográfica.\n• “Ctrl+P”: Ctrl+P imprime.\n• “Shift+F5”: começa do slide atual."
     },
     {
      "q": "No Word em português, Ctrl+N aplica:",
@@ -250,7 +254,7 @@
       "itálico."
      ],
      "c": 0,
-     "e": "No Word em português, Ctrl+N aplica negrito, Ctrl+I aplica itálico e Ctrl+S aplica sublinhado. Atenção: as letras seguem os nomes em português."
+     "e": "No Word em português, N de Negrito.\nPor que as outras erram:\n• “sublinhado”: sublinhado é Ctrl+S.\n• “nova janela”: novo documento é Ctrl+O.\n• “itálico”: itálico é Ctrl+I.\nMacete: NIS: Negrito, Itálico, Sublinhado."
     },
     {
      "q": "Em um banco de dados, o campo que identifica cada registro de forma única é a:",
@@ -261,13 +265,15 @@
       "consulta."
      ],
      "c": 1,
-     "e": "A chave primária identifica cada registro de modo único: não se repete e não pode ser nula. A chave estrangeira apenas referencia a chave primária de outra tabela."
+     "e": "É a chave primária: não repete nem fica vazia.\nPor que as outras erram:\n• “chave estrangeira”: liga a outra tabela.\n• “tabela”: é o conjunto de registros.\n• “consulta”: é uma busca."
     }
    ]
   },
   {
    "t": "Redes de computadores e Internet",
    "r": [
+    "COMO RESOLVER:\n1. A questão fala de protocolo, tipo de rede ou navegação?\n2. Ligue a sigla à função.\n3. Desconfie de “totalmente seguro” e “invisível”.",
+    "EXEMPLO: Você digita um site: o DNS acha o IP, o HTTPS traz a página cifrada.",
     "LAN (rede local), MAN (metropolitana), WAN (longa distância). Intranet: rede interna que usa tecnologias da Internet. Extranet: acesso externo controlado a parte da intranet.",
     "Protocolos: HTTP (páginas), HTTPS (páginas com criptografia), FTP (transferência de arquivos), DNS (traduz nome em endereço IP), DHCP (atribui IP automaticamente), TCP/IP (base da Internet).",
     "IPv4 tem 32 bits (ex.: 192.168.0.1); IPv6 tem 128 bits.",
@@ -289,7 +295,7 @@
       "FTP."
      ],
      "c": 1,
-     "e": "O DNS é a “lista telefônica” da Internet: converte o nome do site em endereço IP."
+     "e": "DNS é a “agenda” da Internet: nome → IP.\nPor que as outras erram:\n• “DHCP”: DHCP distribui IPs.\n• “SMTP”: SMTP envia e-mail.\n• “FTP”: FTP transfere arquivos."
     },
     {
      "q": "O endereçamento IPv6 utiliza:",
@@ -300,7 +306,7 @@
       "64 bits."
      ],
      "c": 0,
-     "e": "O IPv6 usa 128 bits, o que permite um número gigantesco de endereços. O IPv4 usa 32 bits e já está praticamente esgotado."
+     "e": "IPv6: 128 bits.\nPor que as outras erram:\n• “32 bits”: é o IPv4.\n• “256 bits”: não é o tamanho.\n• “64 bits”: não é o tamanho.\nMacete: 4 → 32; 6 → 128."
     },
     {
      "q": "Uma rede interna de uma prefeitura, restrita aos servidores e que usa tecnologias da Internet, é uma:",
@@ -311,7 +317,7 @@
       "intranet."
      ],
      "c": 3,
-     "e": "Intranet é a rede privada de uma organização que usa as mesmas tecnologias da Internet."
+     "e": "Rede interna com tecnologia da Internet: intranet.\nPor que as outras erram:\n• “extranet pública”: extranet abre acesso a externos.\n• “rede social”: não é rede social.\n• “WAN aberta”: não é aberta nem de longa distância."
     },
     {
      "q": "O protocolo HTTPS se diferencia do HTTP por:",
@@ -322,7 +328,7 @@
       "permitir apenas imagens."
      ],
      "c": 2,
-     "e": "O HTTPS é o HTTP protegido por TLS/SSL: cifra a comunicação entre navegador e servidor, garantindo confidencialidade e autenticidade do site. Usa a porta 443, enquanto o HTTP usa a 80."
+     "e": "O S é de seguro: criptografia.\nPor que as outras erram:\n• “ser exclusivo para e-mail”: não é de e-mail.\n• “ser usado apenas em redes locais”: é usado na Internet.\n• “permitir apenas imagens”: serve a qualquer conteúdo."
     },
     {
      "q": "Em um buscador, colocar um termo entre aspas serve para:",
@@ -333,7 +339,7 @@
       "traduzir o termo."
      ],
      "c": 1,
-     "e": "As aspas pedem a correspondência exata. O sinal de menos exclui termos; “site:” limita o site."
+     "e": "Aspas = frase exata.\nPor que as outras erram:\n• “excluir o termo dos resultados”: excluir é o sinal de menos.\n• “limitar a busca a um site”: limitar a site é “site:”.\n• “traduzir o termo”: não traduz."
     }
    ],
    "q2": [
@@ -346,7 +352,7 @@
       "DNS."
      ],
      "c": 3,
-     "e": "O DNS (Domain Name System) traduz nomes de domínio, como www.site.com.br, em endereços IP. O DHCP, por sua vez, distribui endereços IP automaticamente na rede."
+     "e": "DNS converte nome em IP.\nPor que as outras erram:\n• “FTP”: transfere arquivos.\n• “DHCP”: atribui IP.\n• “HTTP”: transporta páginas."
     },
     {
      "q": "Um endereço IPv4 possui:",
@@ -357,7 +363,7 @@
       "64 bits."
      ],
      "c": 0,
-     "e": "O IPv4 tem endereços de 32 bits, escritos em quatro grupos de 0 a 255. O IPv6 tem 128 bits."
+     "e": "IPv4: 32 bits (4 blocos de 8).\nPor que as outras erram:\n• “16 bits”: é pouco.\n• “128 bits”: é o IPv6.\n• “64 bits”: não é o tamanho."
     },
     {
      "q": "O protocolo que atribui endereços IP automaticamente é o:",
@@ -368,7 +374,7 @@
       "HTTPS."
      ],
      "c": 2,
-     "e": "O DHCP atribui endereços IP automaticamente aos dispositivos da rede. O DNS traduz nomes em IPs, o HTTP transfere páginas e o FTP transfere arquivos."
+     "e": "DHCP atribui IP automaticamente.\nPor que as outras erram:\n• “DNS”: traduz nomes.\n• “SMTP”: envia e-mail.\n• “HTTPS”: é a web segura."
     },
     {
      "q": "Em buscadores, colocar uma frase entre aspas faz buscar:",
@@ -379,7 +385,7 @@
       "apenas sites oficiais."
      ],
      "c": 2,
-     "e": "Aspas pedem a expressão exata, na ordem digitada. O sinal de menos exclui um termo, site: limita a busca a um domínio e filetype: limita ao tipo de arquivo."
+     "e": "Aspas pedem as palavras juntas e na ordem.\nPor que as outras erram:\n• “qualquer palavra isolada”: sem aspas é que busca soltas.\n• “somente imagens”: não filtra imagens.\n• “apenas sites oficiais”: não filtra sites oficiais."
     },
     {
      "q": "Ctrl+Shift+T no navegador:",
@@ -390,16 +396,18 @@
       "abre nova guia em branco"
      ],
      "c": 0,
-     "e": "Ctrl+Shift+T reabre a última guia fechada. Ctrl+T abre nova guia, Ctrl+W fecha a guia atual e Ctrl+Shift+N abre janela anônima no Chrome."
+     "e": "Ctrl+Shift+T traz de volta a aba fechada.\nPor que as outras erram:\n• “abre janela anônima”: anônima é Ctrl+Shift+N.\n• “fecha a guia atual, enviando o conteúdo ao histórico do navegador”: fechar é Ctrl+W.\n• “abre nova guia em branco”: nova aba é Ctrl+T."
     }
    ]
   },
   {
    "t": "Correio eletrônico, mensageria e computação em nuvem",
    "r": [
-    "E-mail: Para (destinatários), Cc (cópia, visível a todos), Cco (cópia oculta, não aparece aos demais). Clientes: Thunderbird, Outlook, Email do Windows.",
+    "COMO RESOLVER:\n1. É envio, recebimento ou nuvem?\n2. Envio: SMTP. Recebimento: POP3 ou IMAP.\n3. Nuvem: o que o cliente recebe pronto?",
+    "EXEMPLO: Para avisar várias pessoas sem expor os endereços, use Cco.",
+    "E-mail: Para (destinatários), Cc (cópia, visível a todos), Cco (cópia oculta, não aparece aos demais). Clientes: Thunderbird e Outlook (o antigo Email do Windows foi descontinuado).",
     "SMTP envia e-mails. POP3 baixa as mensagens para o computador. IMAP mantém as mensagens no servidor e sincroniza entre dispositivos.",
-    "Mensageria: WhatsApp, Telegram, Skype, Discord. WhatsApp usa criptografia de ponta a ponta nas conversas; no Telegram, ela só vale nos “chats secretos”.",
+    "Mensageria: WhatsApp, Telegram, Discord e Teams (o Skype foi encerrado em 2025). WhatsApp usa criptografia de ponta a ponta nas conversas; no Telegram, ela só vale nos “chats secretos”.",
     "Nuvem: IaaS (infraestrutura: servidores virtuais, rede, armazenamento), PaaS (plataforma para desenvolver e executar aplicações) e SaaS (software pronto, acessado pelo navegador, como Gmail e Google Docs).",
     "Modelos de implementação: nuvem pública, privada, híbrida e comunitária. Características: elasticidade, acesso por rede, autosserviço e uso medido."
    ],
@@ -418,7 +426,7 @@
       "não recebem a mensagem."
      ],
      "c": 1,
-     "e": "Cco é cópia oculta: o destinatário recebe, mas os demais não veem seu endereço."
+     "e": "Cco = cópia oculta.\nPor que as outras erram:\n• “recebem apenas o anexo”: recebem a mensagem inteira.\n• “são visíveis para todos os demais destinatários”: isso é o Cc.\n• “não recebem a mensagem”: recebem normalmente."
     },
     {
      "q": "O protocolo que mantém as mensagens no servidor e permite sincronizá-las entre vários dispositivos é o:",
@@ -429,7 +437,7 @@
       "IMAP."
      ],
      "c": 3,
-     "e": "O IMAP mantém as mensagens no servidor e as sincroniza entre vários dispositivos. O POP3 baixa as mensagens para o computador (em regra retirando-as do servidor) e o SMTP serve apenas para enviar."
+     "e": "IMAP deixa no servidor e sincroniza.\nPor que as outras erram:\n• “SMTP”: SMTP envia.\n• “POP3”: POP3 baixa para o aparelho.\n• “FTP”: FTP é de arquivos."
     },
     {
      "q": "O Gmail, acessado pelo navegador sem instalação de servidores pelo usuário, é um exemplo de:",
@@ -440,7 +448,7 @@
       "SaaS."
      ],
      "c": 3,
-     "e": "O Gmail é software pronto, acessado pelo navegador e mantido pelo provedor: SaaS (Software as a Service). IaaS entrega infraestrutura e PaaS entrega plataforma de desenvolvimento."
+     "e": "Software pronto no navegador: SaaS.\nPor que as outras erram:\n• “PaaS”: é plataforma para desenvolver.\n• “IaaS”: é infraestrutura.\n• “hardware virtual”: não é equipamento."
     },
     {
      "q": "Na computação em nuvem, o modelo IaaS fornece ao cliente:",
@@ -451,7 +459,7 @@
       "apenas aplicativos de escritório prontos para uso pelo navegador."
      ],
      "c": 0,
-     "e": "IaaS entrega a infraestrutura (servidores virtuais, rede, armazenamento). PaaS entrega a plataforma para desenvolver aplicações e SaaS entrega o software pronto para uso."
+     "e": "IaaS: a “infra” (servidores, rede, disco).\nPor que as outras erram:\n• “somente um ambiente de desenvolvimento pronto para programadores”: isso é PaaS.\n• “um antivírus gerenciado, instalado nos computadores do cliente”: seria um software pronto.\n• “apenas aplicativos de escritório prontos para uso pelo navegador”: isso é SaaS."
     },
     {
      "q": "Uma nuvem que combina recursos de nuvem pública e privada é chamada de:",
@@ -462,7 +470,7 @@
       "pública."
      ],
      "c": 2,
-     "e": "Nuvem híbrida integra ambientes público e privado. A pública é oferecida a vários clientes pelo provedor; a privada é exclusiva de uma organização."
+     "e": "Mistura de pública e privada: híbrida.\nPor que as outras erram:\n• “comunitária”: é compartilhada por organizações com interesses comuns.\n• “privada”: é exclusiva de uma.\n• “pública”: é aberta a vários clientes."
     }
    ],
    "q2": [
@@ -475,7 +483,7 @@
       "são vistos por todos os demais destinatários."
      ],
      "c": 1,
-     "e": "Cco significa cópia oculta: os destinatários colocados nesse campo não aparecem para os demais. Nos campos Para e Cc, todos veem os endereços."
+     "e": "Quem está em Cco fica escondido dos demais.\nPor que as outras erram:\n• “não recebem a mensagem, que fica retida no servidor”: a mensagem é entregue.\n• “recebem só o anexo”: recebem tudo.\n• “são vistos por todos os demais destinatários”: isso é Para e Cc."
     },
     {
      "q": "O protocolo usado para ENVIAR e-mails é o:",
@@ -486,7 +494,7 @@
       "IMAP."
      ],
      "c": 0,
-     "e": "SMTP é o protocolo de envio de e-mails. Para receber, usam-se o POP3 (baixa as mensagens) ou o IMAP (sincroniza com o servidor)."
+     "e": "SMTP envia (S de “send”).\nPor que as outras erram:\n• “FTP”: é de arquivos.\n• “POP3”: recebe.\n• “IMAP”: recebe e sincroniza."
     },
     {
      "q": "O protocolo que mantém as mensagens no servidor e sincroniza entre dispositivos é o:",
@@ -497,7 +505,7 @@
       "SMTP."
      ],
      "c": 1,
-     "e": "O IMAP mantém as mensagens no servidor e as sincroniza entre dispositivos. O POP3 baixa e, em regra, retira do servidor; o SMTP apenas envia."
+     "e": "IMAP sincroniza com o servidor.\nPor que as outras erram:\n• “POP3”: POP3 baixa.\n• “HTTP”: é da web.\n• “SMTP”: envia."
     },
     {
      "q": "Gmail e Google Docs são exemplos de computação em nuvem do tipo:",
@@ -508,7 +516,7 @@
       "PaaS."
      ],
      "c": 2,
-     "e": "Gmail e Google Docs são softwares prontos usados pelo navegador, sem instalar nada: SaaS. IaaS é infraestrutura e PaaS é plataforma de desenvolvimento."
+     "e": "Aplicativo pronto = SaaS.\nPor que as outras erram:\n• “DaaS apenas”: DaaS é área de trabalho como serviço.\n• “IaaS”: entrega infraestrutura.\n• “PaaS”: entrega plataforma."
     },
     {
      "q": "O modelo de nuvem que combina nuvem pública e privada é:",
@@ -519,13 +527,15 @@
       "híbrida."
      ],
      "c": 3,
-     "e": "A nuvem híbrida combina nuvem pública e privada, permitindo, por exemplo, manter dados sensíveis no ambiente privado e usar a pública nos picos de demanda."
+     "e": "Híbrido = mistura.\nPor que as outras erram:\n• “local”: local não é modelo de nuvem.\n• “pública”: só provedor.\n• “comunitária”: organizações parceiras."
     }
    ]
   },
   {
    "t": "Segurança da informação",
    "r": [
+    "COMO RESOLVER:\n1. Ache a palavra-chave: resgate, teclas, disfarce, sozinho.\n2. Ligue ao malware.\n3. Para princípios, pergunte: foi visto, alterado ou ficou fora do ar?",
+    "EXEMPLO: Um “programa grátis” que abre uma porta ao invasor: trojan.",
     "Princípios: confidencialidade (só quem pode acessa), integridade (a informação não é alterada indevidamente), disponibilidade (acessível quando necessária); também autenticidade e não repúdio.",
     "Malware: vírus (precisa de hospedeiro), worm (se replica sozinho pela rede), trojan ou cavalo de troia (disfarçado de programa legítimo), ransomware (cifra dados e exige resgate), spyware, keylogger (registra teclas), rootkit, backdoor, botnet.",
     "Phishing: golpe que engana a vítima, com mensagens ou sites falsos, para roubar dados.",
@@ -547,7 +557,7 @@
       "keylogger."
      ],
      "c": 1,
-     "e": "O worm se propaga automaticamente. O vírus precisa infectar um arquivo ou programa."
+     "e": "Worm (verme) se espalha sozinho.\nPor que as outras erram:\n• “spyware”: spyware espiona.\n• “vírus de macro”: vírus precisa de arquivo hospedeiro.\n• “keylogger”: keylogger grava teclas."
     },
     {
      "q": "O código malicioso que cifra os arquivos da vítima e exige pagamento para liberá-los é o:",
@@ -558,7 +568,7 @@
       "rootkit."
      ],
      "c": 2,
-     "e": "Ransomware sequestra os dados por criptografia e cobra resgate. Adware exibe propaganda, rootkit esconde a presença do invasor e trojan (cavalo de Troia) se disfarça de programa legítimo."
+     "e": "Ransom = resgate.\nPor que as outras erram:\n• “adware”: adware exibe propaganda.\n• “trojan”: trojan se disfarça.\n• “rootkit”: rootkit esconde o invasor."
     },
     {
      "q": "A principal função de um firewall é:",
@@ -569,7 +579,7 @@
       "remover vírus de arquivos"
      ],
      "c": 0,
-     "e": "O firewall filtra o tráfego de rede, permitindo ou bloqueando conexões conforme regras de segurança. Não remove vírus (função do antivírus) nem faz backup."
+     "e": "Firewall é o porteiro da rede.\nPor que as outras erram:\n• “acelerar a Internet, otimizando a velocidade da conexão com o provedor”: não acelera.\n• “criar cópias de segurança dos arquivos, função própria dos programas de backup”: backup é outra ferramenta.\n• “remover vírus de arquivos”: isso é o antivírus."
     },
     {
      "q": "O golpe que usa mensagens ou sites falsos para induzir o usuário a informar dados pessoais é o:",
@@ -580,7 +590,7 @@
       "phishing."
      ],
      "c": 3,
-     "e": "Phishing usa mensagens ou sites falsos para enganar o usuário e obter dados pessoais ou financeiros. É um golpe de engenharia social."
+     "e": "Phishing “pesca” dados com isca falsa.\nPor que as outras erram:\n• “firewall”: é proteção.\n• “criptografia”: é proteção.\n• “backup”: é cópia de segurança."
     },
     {
      "q": "O princípio de segurança que garante que a informação não foi alterada de forma indevida é a:",
@@ -591,7 +601,7 @@
       "integridade."
      ],
      "c": 3,
-     "e": "Integridade garante que a informação não foi alterada indevidamente. Confidencialidade impede o acesso não autorizado e disponibilidade garante o acesso quando necessário."
+     "e": "Integridade = inteiro, sem alteração.\nPor que as outras erram:\n• “confidencialidade”: é sigilo.\n• “autenticidade”: é saber quem é o autor.\n• “disponibilidade”: é estar acessível.\nMacete: CID: confidencialidade, integridade, disponibilidade."
     }
    ],
    "q2": [
@@ -604,7 +614,7 @@
       "disponibilidade."
      ],
      "c": 0,
-     "e": "Integridade garante que a informação não foi alterada indevidamente. Confidencialidade impede o acesso não autorizado e disponibilidade garante o acesso quando necessário."
+     "e": "Não alterado = íntegro.\nPor que as outras erram:\n• “autenticidade”: confirma a autoria.\n• “confidencialidade”: é o sigilo.\n• “disponibilidade”: é o acesso quando preciso."
     },
     {
      "q": "O malware que cifra os dados e exige resgate é o:",
@@ -615,7 +625,7 @@
       "worm."
      ],
      "c": 2,
-     "e": "Ransomware cifra os arquivos da vítima e exige pagamento (resgate) para liberá-los. Worm se replica pela rede e spyware espiona a atividade do usuário."
+     "e": "Sequestra os dados: ransomware.\nPor que as outras erram:\n• “spyware”: espiona.\n• “keylogger”: registra teclas.\n• “worm”: se replica, sem cobrar resgate por definição."
     },
     {
      "q": "O programa que se replica sozinho pela rede, sem precisar de hospedeiro, é o:",
@@ -626,7 +636,7 @@
       "vírus."
      ],
      "c": 1,
-     "e": "O worm se propaga sozinho pela rede, sem precisar de hospedeiro nem de ação do usuário. O vírus precisa infectar um arquivo ou programa hospedeiro."
+     "e": "Worm age sozinho.\nPor que as outras erram:\n• “backdoor”: é uma porta de acesso escondida.\n• “trojan”: depende de o usuário executar.\n• “vírus”: precisa de hospedeiro."
     },
     {
      "q": "Golpe que usa mensagens ou sites falsos para roubar dados é o:",
@@ -637,7 +647,7 @@
       "phishing."
      ],
      "c": 3,
-     "e": "Phishing é o golpe que usa mensagens ou sites falsos para roubar dados do usuário, explorando a confiança da vítima."
+     "e": "Mensagem ou site falso para roubar dados: phishing.\nPor que as outras erram:\n• “firewall”: filtra a rede.\n• “backup”: é cópia.\n• “criptografia”: protege o conteúdo."
     },
     {
      "q": "A assinatura digital garante:",
@@ -648,13 +658,15 @@
       "apenas disponibilidade"
      ],
      "c": 0,
-     "e": "A assinatura digital garante autenticidade (quem assinou), integridade (o documento não foi alterado) e não repúdio (o autor não pode negar a autoria). Sigilo do conteúdo depende de criptografia, não da assinatura."
+     "e": "Assinatura digital: quem assinou, sem alteração e sem poder negar.\nPor que as outras erram:\n• “anonimato do signatário, ocultando a identidade de quem assinou o documento”: identifica, não esconde.\n• “somente confidencialidade”: sigilo é com criptografia do conteúdo.\n• “apenas disponibilidade”: não trata de acesso ao serviço."
     }
    ]
   },
   {
    "t": "Gerenciamento de arquivos e pastas, atalhos e recuperação contra desastres (Windows 11 e Ubuntu)",
    "r": [
+    "COMO RESOLVER:\n1. Atalho, comando Linux ou backup?\n2. Backup: pergunte “desde quando copia?”.\n3. RPO é dado perdido; RTO é tempo parado.",
+    "EXEMPLO: Completo no domingo. Na quarta, o diferencial leva o que mudou desde domingo; o incremental, desde terça.",
     "No Windows 11, o Explorador de Arquivos (Win+E) gerencia unidades, pastas e arquivos. Atalhos: Ctrl+C copiar, Ctrl+X recortar, Ctrl+V colar, Ctrl+Z desfazer, Ctrl+A selecionar tudo, F2 renomear, Del envia à Lixeira, Shift+Del exclui definitivamente (sem Lixeira), Ctrl+Shift+N cria nova pasta, Alt+Tab alterna janelas, Win+D mostra a área de trabalho, Win+L bloqueia a sessão e Ctrl+Shift+Esc abre o Gerenciador de Tarefas.",
     "No Ubuntu Linux, os arquivos estão em uma árvore com raiz '/'. Diretórios principais: /home (arquivos dos usuários), /etc (configurações), /bin (comandos essenciais), /usr (programas), /var (dados variáveis, como logs), /tmp (temporários) e /dev (dispositivos). Comandos: pwd (diretório atual), ls (lista), cd (muda de diretório), mkdir (cria diretório), rmdir (remove diretório vazio), cp (copia), mv (move ou renomeia), rm (remove), cat (exibe conteúdo), chmod (permissões), chown (dono) e sudo (executa com privilégios de administrador); o gerenciador de pacotes é o apt. O Linux diferencia maiúsculas de minúsculas.",
     "Backup (cópia de segurança): completo (cópia de todos os dados), incremental (copia apenas o que mudou desde o último backup de qualquer tipo; ocupa menos espaço, mas a restauração exige o último completo e todos os incrementais) e diferencial (copia o que mudou desde o último backup completo; restauração com o completo e o último diferencial). Regra 3-2-1: 3 cópias dos dados, em 2 tipos de mídia, com 1 cópia fora do local.",
@@ -675,7 +687,7 @@
       "Alt+F4, que fecha a janela ou o programa em execução."
      ],
      "c": 1,
-     "e": "Shift+Del exclui definitivamente, sem enviar à Lixeira. Ctrl+Z desfaz a última ação, Alt+F4 fecha a janela e Ctrl+X recorta."
+     "e": "Shift+Del não usa a Lixeira.\nPor que as outras erram:\n• “Ctrl+X, que recorta o arquivo para colá-lo em outra pasta”: recorta.\n• “Ctrl+Z, que desfaz a última ação realizada no sistema”: desfaz.\n• “Alt+F4, que fecha a janela ou o programa em execução”: fecha o programa."
     },
     {
      "q": "No Linux, o comando usado para mover ou renomear arquivos é:",
@@ -686,7 +698,7 @@
       "ls."
      ],
      "c": 2,
-     "e": "No Linux, mv move ou renomeia arquivos. cp copia, rm remove, ls lista e cd muda de diretório."
+     "e": "mv = move (e renomeia).\nPor que as outras erram:\n• “cp”: cp copia.\n• “rm”: rm remove.\n• “ls”: ls lista."
     },
     {
      "q": "No Linux, as configurações do sistema ficam, em regra, no diretório:",
@@ -697,7 +709,7 @@
       "/tmp."
      ],
      "c": 0,
-     "e": "No Linux, /etc guarda os arquivos de configuração do sistema. /home guarda as pastas dos usuários e /bin, os programas básicos."
+     "e": "/etc guarda as configurações.\nPor que as outras erram:\n• “/home”: arquivos dos usuários.\n• “/dev”: dispositivos.\n• “/tmp”: temporários."
     },
     {
      "q": "O backup que copia apenas o que mudou desde o último backup completo é o:",
@@ -708,7 +720,7 @@
       "incremental."
      ],
      "c": 1,
-     "e": "O backup diferencial copia o que mudou desde o último backup completo. O incremental copia o que mudou desde o último backup de qualquer tipo, e o completo copia tudo."
+     "e": "Diferencial: tudo desde o último completo.\nPor que as outras erram:\n• “simples”: não é um tipo da classificação.\n• “espelho”: espelho replica.\n• “incremental”: incremental olha o último de qualquer tipo."
     },
     {
      "q": "O RPO (Recovery Point Objective) indica:",
@@ -719,13 +731,15 @@
       "a quantidade máxima tolerável de perda de dados, medida em tempo."
      ],
      "c": 3,
-     "e": "O RPO indica a quantidade máxima tolerável de perda de dados, medida em tempo (por exemplo, 4 horas). O RTO é o tempo máximo tolerável para restabelecer o serviço."
+     "e": "RPO = quanto de dado posso perder (ponto no tempo).\nPor que as outras erram:\n• “o custo do backup, somando armazenamento”: não é custo.\n• “o número de servidores necessários para manter o serviço em funcionamento”: não é número de servidores.\n• “o tempo máximo de paralisação tolerável”: isso é o RTO.\nMacete: P de perda; T de tempo parado."
     }
    ]
   },
   {
    "t": "Internet: sites de busca, navegadores, grupos de discussão, redes sociais e protocolos",
    "r": [
+    "COMO RESOLVER:\n1. Operador de busca, atalho, protocolo ou porta?\n2. Teste o operador no buscador.\n3. Decore as portas em pares: 80 e 443.",
+    "EXEMPLO: concurso site:ce.gov.br filetype:pdf procura PDFs em sites do governo do Ceará.",
     "Sites de busca (Google, Bing, DuckDuckGo) indexam páginas e retornam resultados por relevância. Operadores do Google: aspas ('frase exata'), sinal de menos (exclui um termo), site: (limita a um domínio), filetype: (limita ao tipo de arquivo, como pdf), OR (qualquer um dos termos) e * (curinga).",
     "Navegadores: Microsoft Edge, Mozilla Firefox e Google Chrome. Atalhos comuns: Ctrl+T (nova aba), Ctrl+W (fechar aba), Ctrl+Shift+T (reabrir aba fechada), Ctrl+D (favoritar), Ctrl+H (histórico), Ctrl+J (downloads), Ctrl+Shift+Del (limpar dados de navegação), F5 (atualizar) e F11 (tela inteira). Janela anônima: Chrome 'Ctrl+Shift+N', Edge 'InPrivate' (Ctrl+Shift+N) e Firefox 'navegação privada' (Ctrl+Shift+P); não guarda histórico, cookies e dados de formulários ao fechar, mas não torna o usuário invisível ao provedor ou ao empregador.",
     "Grupos de discussão são espaços de troca de mensagens sobre um tema, como fóruns, listas de e-mail e o Google Groups; redes sociais (Facebook, Instagram, X, LinkedIn, TikTok) são plataformas de relacionamento e compartilhamento de conteúdo. Intranet é a rede interna de uma organização, que usa tecnologias da Internet; extranet permite acesso externo controlado a parte da intranet.",
@@ -746,7 +760,7 @@
       "palavras em outros idiomas."
      ],
      "c": 2,
-     "e": "Aspas buscam a frase exata. O sinal de menos exclui termos e site: restringe a busca a um domínio."
+     "e": "Aspas: frase exata.\nPor que as outras erram:\n• “apenas sites oficiais”: não filtra sites oficiais.\n• “apenas imagens”: não filtra imagens.\n• “palavras em outros idiomas”: não traduz."
     },
     {
      "q": "O operador 'filetype:pdf' no Google limita os resultados a:",
@@ -757,7 +771,7 @@
       "sites seguros"
      ],
      "c": 1,
-     "e": "O operador filetype:pdf limita os resultados a arquivos PDF. Outros operadores comuns são site:, intitle: e as aspas, para frase exata."
+     "e": "filetype: limita ao tipo de arquivo.\nPor que as outras erram:\n• “imagens em formatos JPG ou PNG, hospedadas em qualquer site”: o pedido foi pdf.\n• “vídeos publicados em plataformas de compartilhamento de conteúdo”: vídeo não é pdf.\n• “sites seguros”: não avalia segurança."
     },
     {
      "q": "O protocolo que sincroniza o e-mail mantendo as mensagens no servidor é o:",
@@ -768,7 +782,7 @@
       "FTP."
      ],
      "c": 0,
-     "e": "O IMAP mantém as mensagens no servidor e as sincroniza entre os dispositivos. O POP3 baixa as mensagens para o computador e o SMTP apenas envia."
+     "e": "IMAP mantém no servidor.\nPor que as outras erram:\n• “SMTP”: SMTP envia.\n• “DHCP”: DHCP dá IP.\n• “FTP”: FTP transfere arquivos."
     },
     {
      "q": "O HTTPS utiliza, por padrão, a porta:",
@@ -779,7 +793,7 @@
       "21."
      ],
      "c": 2,
-     "e": "O HTTPS usa por padrão a porta 443, e o HTTP usa a 80. A porta 21 é do FTP e a 25 é do SMTP."
+     "e": "HTTPS: porta 443.\nPor que as outras erram:\n• “25”: é do SMTP.\n• “80”: é do HTTP.\n• “21”: é do FTP."
     },
     {
      "q": "A navegação em janela anônima:",
@@ -790,13 +804,15 @@
       "não guarda histórico local, mas não oculta a navegação do provedor de internet."
      ],
      "c": 3,
-     "e": "A janela anônima não guarda histórico, cookies nem dados de formulários no computador, mas não oculta a navegação do provedor, do empregador nem dos sites visitados."
+     "e": "Só não grava histórico, cookies e formulários no aparelho.\nPor que as outras erram:\n• “torna o usuário invisível na internet, ocultando o endereço IP dos sites visitados”: não oculta o IP.\n• “dispensa antivírus, pois bloqueia o download de arquivos maliciosos”: não substitui antivírus.\n• “impede qualquer rastreamento, inclusive pelo provedor e pelos sites acessados”: provedor e sites continuam vendo."
     }
    ]
   },
   {
    "t": "Computação em nuvem: provedoras, modelos de serviço e de implementação",
    "r": [
+    "COMO RESOLVER:\n1. Pergunte: o que eu administro?\n2. Quase tudo: IaaS. Só meu aplicativo: PaaS. Só uso: SaaS.\n3. Implantação: quem pode usar aquela nuvem?",
+    "EXEMPLO: Alugar um servidor virtual e instalar o sistema: IaaS.",
     "Computação em nuvem é o fornecimento de recursos de computação (servidores, armazenamento, bancos de dados, redes, software) pela internet, sob demanda, com pagamento conforme o uso. Características essenciais (NIST): autoatendimento sob demanda, amplo acesso por rede, agrupamento (pooling) de recursos, elasticidade rápida e serviço mensurado.",
     "Modelos de serviço: IaaS (Infraestrutura como Serviço: máquinas virtuais, rede e armazenamento, em que o usuário gerencia o sistema operacional e aplicações; ex.: Amazon EC2); PaaS (Plataforma como Serviço: ambiente para desenvolver e executar aplicações sem gerenciar a infraestrutura; ex.: Google App Engine, Azure App Service); SaaS (Software como Serviço: aplicativo pronto, acessado pelo navegador; ex.: Gmail, Google Docs, Microsoft 365 online).",
     "Modelos de implementação: nuvem pública (oferecida por provedor a vários clientes), privada (de uso exclusivo de uma organização), híbrida (combinação de pública e privada) e comunitária (compartilhada por organizações com interesses comuns).",
@@ -817,7 +833,7 @@
       "DaaS apenas."
      ],
      "c": 2,
-     "e": "SaaS entrega aplicativo pronto, usado pelo navegador (como Gmail e Google Docs). IaaS entrega infraestrutura e PaaS entrega plataforma de desenvolvimento."
+     "e": "Usar o aplicativo pronto é SaaS.\nPor que as outras erram:\n• “PaaS”: plataforma para criar apps.\n• “IaaS”: infraestrutura.\n• “DaaS apenas”: há resposta mais específica: SaaS."
     },
     {
      "q": "O IaaS oferece ao usuário:",
@@ -828,7 +844,7 @@
       "infraestrutura, como máquinas virtuais, armazenamento e rede."
      ],
      "c": 3,
-     "e": "IaaS oferece infraestrutura (máquinas virtuais, armazenamento e rede) sob demanda. PaaS oferece a plataforma para desenvolver aplicações e SaaS, o software pronto."
+     "e": "I de infraestrutura.\nPor que as outras erram:\n• “somente suporte técnico”: é bem mais que suporte.\n• “apenas e-mail corporativo, com armazenamento e agenda hospedados na nuvem”: isso é SaaS.\n• “apenas software de escritório, acessado pelo navegador mediante assinatura”: isso é SaaS."
     },
     {
      "q": "A nuvem que combina recursos de nuvem pública e privada é denominada:",
@@ -839,7 +855,7 @@
       "particular."
      ],
      "c": 1,
-     "e": "Nuvem híbrida combina pública e privada. A pública pertence a um provedor e atende vários clientes; a privada é exclusiva de uma organização."
+     "e": "Pública + privada = híbrida.\nPor que as outras erram:\n• “exclusiva”: não é um modelo.\n• “comunitária”: é de um grupo com interesses comuns.\n• “particular”: é a privada."
     },
     {
      "q": "A Amazon Web Services, o Microsoft Azure e o Google Cloud são exemplos de:",
@@ -850,7 +866,7 @@
       "sistemas operacionais"
      ],
      "c": 0,
-     "e": "AWS, Microsoft Azure e Google Cloud são provedoras de computação em nuvem. Não são navegadores, sistemas operacionais nem antivírus."
+     "e": "São AWS, Azure e Google Cloud: provedoras de nuvem.\nPor que as outras erram:\n• “navegadores, usados para acessar páginas e serviços disponíveis na internet”: navegadores são Chrome, Edge, Firefox.\n• “antivírus, programas voltados à detecção e à remoção de códigos maliciosos”: não são antivírus.\n• “sistemas operacionais”: sistemas são Windows, Linux."
     },
     {
      "q": "Uma característica essencial da computação em nuvem é a elasticidade rápida, que significa:",
@@ -861,7 +877,7 @@
       "limitar o acesso a um só usuário"
      ],
      "c": 2,
-     "e": "Elasticidade rápida é a capacidade de ampliar ou reduzir recursos rapidamente conforme a demanda. É característica essencial da nuvem segundo o NIST, ao lado de autoatendimento, amplo acesso, pool de recursos e serviço mensurado."
+     "e": "Elástico: estica e encolhe com a demanda.\nPor que as outras erram:\n• “manter recursos fixos, independentemente da variação da demanda dos usuários”: é o oposto.\n• “funcionar sem internet”: a nuvem depende de rede.\n• “limitar o acesso a um só usuário”: atende muitos usuários."
     }
    ]
   }
