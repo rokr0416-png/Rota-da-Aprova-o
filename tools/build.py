@@ -52,6 +52,13 @@ def validate(D):
                 c = q.get('c')
                 if isinstance(c, int) and 0 <= c < 4: dist[c] += 1
                 else: errs.append(x + ' c invalido')
+    for d in D:
+        for i, t in enumerate(d['topicos']):
+            for b in t.get('nc', []):
+                if not b.get('t') or not b.get('k') or len(b.get('i', [])) < 2 or any(len(x) != 3 or not all(x) for x in b['i']):
+                    errs.append('%s#%d bloco "nao confunda" incompleto' % (d['id'], i))
+        if any(len(g) != 2 or not all(g) for g in d.get('g', [])):
+            errs.append(d['id'] + ' glossario invalido')
     return errs, nt, nq, dist
 
 

@@ -133,6 +133,56 @@
      "c": 3,
      "e": "Toda resposta precisa de apoio no texto: o que está dito ou o que se infere com segurança.\nPor que as outras erram:\n• “extrapolar o que o autor disse”: é extrapolação.\n• “usar conhecimento externo ao texto para completar as ideias apresentadas”: conhecimento de fora não substitui o texto.\n• “trazer a opinião pessoal do leitor sobre o assunto tratado pelo autor”: sua opinião não é o que se pergunta.\nMacete: pergunte: “onde o texto autoriza isso?”"
     }
+   ],
+   "nc": [
+    {
+     "t": "Pressuposto × Subentendido",
+     "i": [
+      [
+       "Pressuposto",
+       "Vem marcado numa palavra da frase e não dá para negar sem contradição.",
+       "“Ana voltou a correr.” (“voltou a” mostra que ela já corria)"
+      ],
+      [
+       "Subentendido",
+       "É insinuado pela situação; quem falou pode dizer que não quis dizer isso.",
+       "“Está abafado aqui.” (pode ser um pedido para abrir a janela)"
+      ]
+     ],
+     "k": "A informação está marcada por alguma palavra da própria frase? Sim: pressuposto. Depende da situação e o falante pode negar: subentendido."
+    },
+    {
+     "t": "Inferência × Extrapolação",
+     "i": [
+      [
+       "Inferência",
+       "Conclusão que o texto autoriza, a partir de uma pista.",
+       "“A loja passou a abrir aos sábados.” → antes não abria aos sábados."
+      ],
+      [
+       "Extrapolação",
+       "Vai além do texto, mesmo parecendo lógica.",
+       "“A loja passou a abrir aos sábados.” → as vendas cresceram. (o texto não diz)"
+      ]
+     ],
+     "k": "Dá para apontar no texto a pista que sustenta a conclusão? Sim: inferência. Não: extrapolação."
+    },
+    {
+     "t": "Ambiguidade × Polissemia",
+     "i": [
+      [
+       "Ambiguidade",
+       "A frase admite duas leituras.",
+       "“O guarda viu o rapaz com o binóculo.” (quem estava com ele?)"
+      ],
+      [
+       "Polissemia",
+       "Uma palavra tem vários sentidos relacionados; o contexto escolhe um.",
+       "“cabeça do prego”, “cabeça da equipe”"
+      ]
+     ],
+     "k": "O problema está na frase ou é uma palavra que simplesmente tem vários usos? Se a frase deixa você sem saber qual sentido vale, é ambiguidade."
+    }
    ]
   },
   {
@@ -264,6 +314,40 @@
      "c": 3,
      "e": "A estrutura predominante é o tipo textual.\nPor que as outras erram:\n• “dialeto”: dialeto é variedade regional ou social.\n• “gênero textual”: gênero é a forma social: carta, notícia.\n• “registro”: registro é o grau de formalidade."
     }
+   ],
+   "nc": [
+    {
+     "t": "Tipo textual × Gênero textual",
+     "i": [
+      [
+       "Tipo textual",
+       "Estrutura predominante. São poucos: narrativo, descritivo, expositivo, argumentativo, injuntivo.",
+       "injuntivo (dá instruções)"
+      ],
+      [
+       "Gênero textual",
+       "Texto concreto, com formato e finalidade. São muitos.",
+       "receita, ofício, editorial"
+      ]
+     ],
+     "k": "A palavra nomeia o modo de organizar as frases ou o texto que circula no dia a dia? Modo: tipo. Texto com nome social: gênero."
+    },
+    {
+     "t": "Coesão × Coerência",
+     "i": [
+      [
+       "Coesão",
+       "Ligação entre as partes por conectivos, pronomes e elipses.",
+       "“Ele nunca come carne; por isso, pediu um churrasco.” (tem ligação, mas não faz sentido)"
+      ],
+      [
+       "Coerência",
+       "Sentido lógico, sem contradição.",
+       "“Choveu. As ruas alagaram.” (faz sentido mesmo sem conectivo)"
+      ]
+     ],
+     "k": "As partes estão ligadas (forma) ou fazem sentido juntas (ideia)? Ligação: coesão. Sentido: coerência."
+    }
    ]
   },
   {
@@ -393,6 +477,87 @@
      ],
      "c": 0,
      "e": "Dar ação humana a coisa é personificar.\nPor que as outras erram:\n• “antítese”: antítese opõe ideias.\n• “ironia”: ironia diz o contrário.\n• “paradoxo”: paradoxo une contradições."
+    }
+   ],
+   "nc": [
+    {
+     "t": "Metáfora × Comparação × Metonímia",
+     "i": [
+      [
+       "Metáfora",
+       "Compara por semelhança, sem conectivo.",
+       "“Minha chefe é uma rocha.”"
+      ],
+      [
+       "Comparação",
+       "Compara com conectivo.",
+       "“Minha chefe é firme como uma rocha.”"
+      ],
+      [
+       "Metonímia",
+       "Troca um termo por outro ligado a ele, sem semelhança.",
+       "“Bebi um copo inteiro.” (o conteúdo, não o copo)"
+      ]
+     ],
+     "k": "Há “como”, “tal qual” ou outro conectivo? Comparação. Não há, mas existe semelhança: metáfora. Há troca por algo ligado (autor, recipiente, parte): metonímia."
+    },
+    {
+     "t": "Antítese × Paradoxo",
+     "i": [
+      [
+       "Antítese",
+       "Opostos lado a lado, cada um no seu lugar, sem contradição.",
+       "“Uns riem, outros choram.”"
+      ],
+      [
+       "Paradoxo",
+       "Opostos que se juntam na mesma coisa e parecem não poder ser verdade.",
+       "“Estou cercado de gente e completamente só.”"
+      ]
+     ],
+     "k": "As ideias opostas parecem impossíveis juntas? Sim: paradoxo. Só fazem contraste: antítese."
+    },
+    {
+     "t": "Diatópica × Diastrática × Diafásica × Diamésica",
+     "i": [
+      [
+       "Diatópica",
+       "Variação por região (topos = lugar).",
+       "“macaxeira”, “aipim”, “mandioca”"
+      ],
+      [
+       "Diastrática",
+       "Variação por grupo social, idade ou profissão.",
+       "gíria de adolescentes, jargão médico"
+      ],
+      [
+       "Diafásica",
+       "Variação pela situação: formal ou informal.",
+       "o mesmo falante no tribunal e no churrasco"
+      ],
+      [
+       "Diamésica",
+       "Variação pelo meio: fala ou escrita.",
+       "“tá” falado, “está” escrito"
+      ]
+     ],
+     "k": "O que muda? Região: diatópica. Grupo social: diastrática. Situação: diafásica. Fala ou escrita: diamésica."
+    },
+    {
+     "t": "Vossa Excelência × Sua Excelência",
+     "i": [
+      [
+       "Vossa Excelência",
+       "Falando com a pessoa. O verbo fica na 3ª pessoa.",
+       "“Vossa Excelência deseja café?”"
+      ],
+      [
+       "Sua Excelência",
+       "Falando da pessoa com outra.",
+       "“Sua Excelência já chegou.”"
+      ]
+     ],
+     "k": "Você está falando COM a autoridade ou SOBRE ela?"
     }
    ]
   },
@@ -525,6 +690,66 @@
      "c": 1,
      "e": "Passado: pôde. Presente: pode.\nPor que as outras erram:\n• “pôder”: não existe.\n• “pódê”: não existe.\n• “pode”: é o presente."
     }
+   ],
+   "nc": [
+    {
+     "t": "Ditongo × Hiato × Tritongo",
+     "i": [
+      [
+       "Ditongo",
+       "Vogal e semivogal na mesma sílaba.",
+       "“cai-xa”, “céu”"
+      ],
+      [
+       "Hiato",
+       "Duas vogais em sílabas separadas.",
+       "“sa-í-da”, “po-e-ta”"
+      ],
+      [
+       "Tritongo",
+       "Semivogal, vogal e semivogal na mesma sílaba.",
+       "“Pa-ra-guai”"
+      ]
+     ],
+     "k": "As vogais ficam na mesma sílaba? Não: hiato. Sim, com dois sons vocálicos: ditongo. Com três: tritongo."
+    },
+    {
+     "t": "Oxítona × Paroxítona × Proparoxítona",
+     "i": [
+      [
+       "Oxítona",
+       "Tônica na última sílaba.",
+       "“ca-FÉ”, “ci-PÓ”"
+      ],
+      [
+       "Paroxítona",
+       "Tônica na penúltima.",
+       "“FÁ-cil”, “i-DEI-a”"
+      ],
+      [
+       "Proparoxítona",
+       "Tônica na antepenúltima. Todas têm acento.",
+       "“LÂM-pa-da”, “MÉ-di-co”"
+      ]
+     ],
+     "k": "Conte da última sílaba para trás: a forte é a última, a penúltima ou a antepenúltima?"
+    },
+    {
+     "t": "Pôde × Pode",
+     "i": [
+      [
+       "Pôde",
+       "Passado.",
+       "“Ontem ela pôde descansar.”"
+      ],
+      [
+       "Pode",
+       "Presente.",
+       "“Hoje ela pode descansar.”"
+      ]
+     ],
+     "k": "A frase fala de ontem ou de hoje? Ontem: pôde. Hoje ou em geral: pode."
+    }
    ]
   },
   {
@@ -655,6 +880,56 @@
      ],
      "c": 2,
      "e": "Sujeito e verbo são inseparáveis.\nPor que as outras erram:\n• “o adjunto adverbial deslocado”: deslocado, pode e deve ser separado.\n• “o vocativo”: o vocativo é sempre isolado.\n• “o aposto explicativo”: o aposto explicativo é isolado."
+    }
+   ],
+   "nc": [
+    {
+     "t": "à (com crase) × a (sem crase)",
+     "i": [
+      [
+       "à (com crase)",
+       "Preposição “a” mais artigo “a”.",
+       "“Vou à Bahia.” (volto da Bahia)"
+      ],
+      [
+       "a (sem crase)",
+       "Só a preposição, sem artigo.",
+       "“Vou a Roma.” (volto de Roma)"
+      ]
+     ],
+     "k": "Troque “vou a” por “volto”: se sai “volto da”, há crase; se sai “volto de”, não há."
+    },
+    {
+     "t": "às duas horas × a duas horas",
+     "i": [
+      [
+       "às duas horas",
+       "Hora exata.",
+       "“A aula começa às duas horas.”"
+      ],
+      [
+       "a duas horas",
+       "Tempo ou distância que falta.",
+       "“A aula começa daqui a duas horas.”"
+      ]
+     ],
+     "k": "É hora marcada no relógio ou quantidade de tempo que falta? Hora marcada: crase."
+    },
+    {
+     "t": "Aposto × Vocativo",
+     "i": [
+      [
+       "Aposto",
+       "Explica um termo já citado.",
+       "“Ana, minha irmã, chegou.”"
+      ],
+      [
+       "Vocativo",
+       "Chama a pessoa com quem se fala.",
+       "“Ana, feche a porta.”"
+      ]
+     ],
+     "k": "O nome é chamado ou explicado? Chamado: vocativo. Explicado: aposto."
     }
    ]
   },
@@ -787,6 +1062,72 @@
      "c": 1,
      "e": "Dúvida, hipótese, desejo: subjuntivo.\nPor que as outras erram:\n• “infinitivo”: é forma nominal, não modo.\n• “indicativo”: indicativo afirma fatos.\n• “imperativo”: imperativo ordena."
     }
+   ],
+   "nc": [
+    {
+     "t": "Parassíntese × Prefixal e sufixal",
+     "i": [
+      [
+       "Parassíntese",
+       "Prefixo e sufixo entram ao mesmo tempo.",
+       "“entardecer” (não há “entarde” nem “tardecer”)"
+      ],
+      [
+       "Prefixal e sufixal",
+       "Os dois existem, mas um pode sair.",
+       "“infelizmente” (há “infeliz” e “felizmente”)"
+      ]
+     ],
+     "k": "Tire só o prefixo ou só o sufixo. Sobrou palavra que existe? Não: parassíntese. Sim: não é."
+    },
+    {
+     "t": "Justaposição × Aglutinação",
+     "i": [
+      [
+       "Justaposição",
+       "Junta sem perder nada.",
+       "“passatempo”, “guarda-chuva”"
+      ],
+      [
+       "Aglutinação",
+       "Junta com perda.",
+       "“planalto” (plano + alto)"
+      ]
+     ],
+     "k": "Alguma das palavras perdeu som ou letra? Sim: aglutinação. Não: justaposição."
+    },
+    {
+     "t": "Derivação imprópria × Derivação regressiva",
+     "i": [
+      [
+       "Derivação imprópria",
+       "Mesma forma, nova classe.",
+       "“o jantar” (verbo virou substantivo)"
+      ],
+      [
+       "Derivação regressiva",
+       "O verbo perde a terminação e vira substantivo.",
+       "“a ajuda” (de ajudar)"
+      ]
+     ],
+     "k": "Mudou a forma ou só a classe? Só a classe: imprópria. A palavra encurtou a partir do verbo: regressiva."
+    },
+    {
+     "t": "Pronome relativo × Conjunção integrante",
+     "i": [
+      [
+       "Pronome relativo",
+       "Retoma um nome anterior.",
+       "“O filme que vi é bom.” (o qual vi)"
+      ],
+      [
+       "Conjunção integrante",
+       "Só liga a oração, sem retomar nada.",
+       "“Espero que você venha.” (espero isso)"
+      ]
+     ],
+     "k": "Dá para trocar o “que” por “o qual”? Relativo. Dá para trocar a oração toda por “isso”? Integrante."
+    }
    ]
   },
   {
@@ -917,6 +1258,87 @@
      ],
      "c": 1,
      "e": "Funciona como advérbio: adverbial.\nPor que as outras erram:\n• “adjetivas”: funcionam como adjetivo.\n• “substantivas”: funcionam como substantivo.\n• “coordenadas”: coordenadas não dependem uma da outra."
+    }
+   ],
+   "nc": [
+    {
+     "t": "Sujeito oculto × Sujeito indeterminado × Oração sem sujeito",
+     "i": [
+      [
+       "Sujeito oculto",
+       "A terminação do verbo mostra quem é.",
+       "“Chegamos cedo.” (nós)"
+      ],
+      [
+       "Sujeito indeterminado",
+       "Há um agente, mas não identificado.",
+       "“Quebraram a janela.”"
+      ],
+      [
+       "Oração sem sujeito",
+       "Não há quem pratique.",
+       "“Choveu.” “Há vagas.”"
+      ]
+     ],
+     "k": "Há alguém que faz a ação? Sabe-se pelo verbo: oculto. Existe, mas não se diz quem: indeterminado. Não existe ninguém: oração sem sujeito."
+    },
+    {
+     "t": "Predicado verbal × Predicado nominal × Predicado verbo-nominal",
+     "i": [
+      [
+       "Predicado verbal",
+       "Informa uma ação.",
+       "“O aluno saiu.”"
+      ],
+      [
+       "Predicado nominal",
+       "Verbo de ligação mais característica.",
+       "“O aluno está cansado.”"
+      ],
+      [
+       "Predicado verbo-nominal",
+       "Ação e característica juntas.",
+       "“O aluno saiu cansado.”"
+      ]
+     ],
+     "k": "O núcleo é a ação, o estado, ou os dois?"
+    },
+    {
+     "t": "Adjunto adnominal × Complemento nominal",
+     "i": [
+      [
+       "Adjunto adnominal",
+       "Quem pratica ou possui.",
+       "“o amor da mãe” (a mãe ama)"
+      ],
+      [
+       "Complemento nominal",
+       "Quem recebe.",
+       "“o amor à mãe” (a mãe é amada)"
+      ]
+     ],
+     "k": "O termo com preposição pratica ou recebe a ideia do nome? Pratica: adjunto. Recebe: complemento."
+    },
+    {
+     "t": "Adversativa × Conclusiva × Explicativa",
+     "i": [
+      [
+       "Adversativa",
+       "Contraria: mas, porém.",
+       "“Estudou, mas não passou.”"
+      ],
+      [
+       "Conclusiva",
+       "Tira uma conclusão: logo, portanto.",
+       "“Estudou, logo passará.”"
+      ],
+      [
+       "Explicativa",
+       "Justifica o que se disse: pois, porque.",
+       "“Leve o casaco, porque vai esfriar.”"
+      ]
+     ],
+     "k": "A segunda oração contraria, conclui ou justifica a primeira?"
     }
    ]
   },
@@ -1049,6 +1471,61 @@
      "c": 1,
      "e": "“Não” puxa o pronome para antes do verbo: próclise.\nPor que as outras erram:\n• “ênclise, com o pronome depois do verbo”: o pronome está antes do verbo.\n• “mesóclise, com o pronome no meio do verbo no futuro do presente”: o verbo não está no futuro.\n• “próclise facultativa”: com negação ela não é facultativa."
     }
+   ],
+   "nc": [
+    {
+     "t": "Haver (= existir) × Existir",
+     "i": [
+      [
+       "Haver (= existir)",
+       "Não tem sujeito: sempre singular.",
+       "“Houve falhas.”"
+      ],
+      [
+       "Existir",
+       "Concorda com o sujeito.",
+       "“Existiram falhas.”"
+      ]
+     ],
+     "k": "O verbo é “haver” no sentido de existir? Fica no singular. “Existir” concorda normalmente."
+    },
+    {
+     "t": "Meio (advérbio) × Meio, meia (numeral)",
+     "i": [
+      [
+       "Meio (advérbio)",
+       "“Um pouco”. Não varia.",
+       "“Ela está meio cansada.”"
+      ],
+      [
+       "Meio, meia (numeral)",
+       "“Metade”. Concorda.",
+       "“Bebeu meia garrafa.”"
+      ]
+     ],
+     "k": "“Meio” quer dizer “um pouco” ou “metade”?"
+    },
+    {
+     "t": "Próclise × Ênclise × Mesóclise",
+     "i": [
+      [
+       "Próclise",
+       "Pronome antes do verbo.",
+       "“Não me diga.”"
+      ],
+      [
+       "Ênclise",
+       "Pronome depois do verbo.",
+       "“Diga-me a verdade.”"
+      ],
+      [
+       "Mesóclise",
+       "Pronome no meio do verbo no futuro.",
+       "“Dir-me-ão a verdade.”"
+      ]
+     ],
+     "k": "Há palavra que atrai o pronome (não, nunca, já, que, quando)? Próclise. Verbo abrindo a frase: ênclise, ou mesóclise se for futuro."
+    }
    ]
   },
   {
@@ -1180,6 +1657,56 @@
      "c": 2,
      "e": "“Portanto” e “por isso” concluem.\nPor que as outras erram:\n• “embora”: é concessão.\n• “todavia”: é oposição.\n• “porém”: é oposição."
     }
+   ],
+   "nc": [
+    {
+     "t": "Concessão (embora) × Causa (porque)",
+     "i": [
+      [
+       "Concessão (embora)",
+       "Obstáculo que não impede.",
+       "“Embora chovesse, saiu.”"
+      ],
+      [
+       "Causa (porque)",
+       "Motivo.",
+       "“Porque chovia, não saiu.”"
+      ]
+     ],
+     "k": "A ideia introduzida é um obstáculo que não impediu, ou o motivo do que aconteceu?"
+    },
+    {
+     "t": "Só o candidato estudou × O candidato só estudou",
+     "i": [
+      [
+       "Só o candidato estudou",
+       "Ninguém além dele estudou.",
+       "“Só Pedro estudou ontem.”"
+      ],
+      [
+       "O candidato só estudou",
+       "Ele não fez outra coisa.",
+       "“Pedro só estudou ontem.” (também pode restringir “ontem”)"
+      ]
+     ],
+     "k": "Em que palavra o “só” está encostado? É ela que ele restringe."
+    },
+    {
+     "t": "Com paralelismo × Sem paralelismo",
+     "i": [
+      [
+       "Com paralelismo",
+       "Mesma estrutura em todos.",
+       "“Gosto de ler, correr e nadar.”"
+      ],
+      [
+       "Sem paralelismo",
+       "Mistura estruturas.",
+       "“Gosto de ler, corrida e que eu nade.”"
+      ]
+     ],
+     "k": "Os itens da lista têm a mesma forma gramatical?"
+    }
    ]
   },
   {
@@ -1252,6 +1779,56 @@
      ],
      "c": 3,
      "e": "Quem está com o binóculo: eu ou o policial? Duas leituras.\nPor que as outras erram:\n• “eufemismo, que suaviza expressões desagradáveis ou ofensivas”: nada é suavizado.\n• “hipérbole, que exagera a ideia com fins expressivos ou enfáticos”: não há exagero.\n• “pleonasmo, que repete desnecessariamente uma ideia já expressa”: não há repetição."
+    }
+   ],
+   "nc": [
+    {
+     "t": "Paráfrase × Paródia",
+     "i": [
+      [
+       "Paráfrase",
+       "Diz o mesmo com outras palavras.",
+       "“Deus ajuda quem cedo madruga.” → “Quem acorda cedo recebe ajuda de Deus.”"
+      ],
+      [
+       "Paródia",
+       "Transforma com humor ou crítica.",
+       "“Deus ajuda quem cedo madruga.” → “Quem cedo madruga passa o dia com sono.”"
+      ]
+     ],
+     "k": "A nova versão respeita o sentido ou zomba dele?"
+    },
+    {
+     "t": "Polissemia × Homonímia",
+     "i": [
+      [
+       "Polissemia",
+       "Uma palavra, sentidos relacionados.",
+       "“pé” do corpo, “pé” da mesa"
+      ],
+      [
+       "Homonímia",
+       "Palavras diferentes, sem relação, com mesma grafia ou som.",
+       "“manga” (fruta) e “manga” (da camisa)"
+      ]
+     ],
+     "k": "São sentidos ligados de uma mesma palavra, ou palavras diferentes que ficaram iguais?"
+    },
+    {
+     "t": "Tema × Figura",
+     "i": [
+      [
+       "Tema",
+       "Ideia abstrata.",
+       "“liberdade”"
+      ],
+      [
+       "Figura",
+       "Elemento concreto que veste o tema.",
+       "“um pássaro fora da gaiola”"
+      ]
+     ],
+     "k": "É a ideia abstrata ou a imagem concreta que a representa?"
     }
    ]
   },
@@ -1326,6 +1903,45 @@
      "c": 3,
      "e": "infligir = aplicar pena; infringir = violar. Escolher certo é propriedade lexical.\nPor que as outras erram:\n• “pontuação, quanto ao uso correto das vírgulas na frase”: não envolve vírgula.\n• “crase, quanto à fusão da preposição com o artigo feminino”: não envolve crase.\n• “concordância”: não é concordância.\nMacete: infringir = infração."
     }
+   ],
+   "nc": [
+    {
+     "t": "Frase × Oração × Período",
+     "i": [
+      [
+       "Frase",
+       "Sentido completo, com ou sem verbo.",
+       "“Silêncio!”"
+      ],
+      [
+       "Oração",
+       "Organizada em torno de um verbo.",
+       "“que você venha”"
+      ],
+      [
+       "Período",
+       "Frase feita de uma ou mais orações.",
+       "“Saí.” (simples) “Saí e voltei.” (composto)"
+      ]
+     ],
+     "k": "Tem sentido completo? É frase. Tem verbo? É oração. Conte os verbos para saber o período."
+    },
+    {
+     "t": "Coesão referencial × Coesão sequencial",
+     "i": [
+      [
+       "Coesão referencial",
+       "Retoma um termo: pronome, sinônimo, elipse.",
+       "“Lia chegou. Ela sorriu.”"
+      ],
+      [
+       "Coesão sequencial",
+       "Faz o texto avançar com conectivos.",
+       "“Lia chegou; depois, sorriu.”"
+      ]
+     ],
+     "k": "O recurso retoma algo ou liga ideias em sequência?"
+    }
    ]
   },
   {
@@ -1398,6 +2014,56 @@
      ],
      "c": 3,
      "e": "Ensinam a fazer: instrucionais.\nPor que as outras erram:\n• “editoriais, que expressam a opinião do veículo sobre temas do momento”: editorial opina.\n• “narrativos, que relatam fatos em sequência temporal com personagens”: narrativa conta história.\n• “descritivos, que apresentam características de seres”: descrição caracteriza."
+    }
+   ],
+   "nc": [
+    {
+     "t": "Editorial × Artigo de opinião",
+     "i": [
+      [
+       "Editorial",
+       "Opinião do veículo.",
+       "“Este jornal defende mais creches.”"
+      ],
+      [
+       "Artigo de opinião",
+       "Opinião de quem assina.",
+       "coluna assinada por um professor"
+      ]
+     ],
+     "k": "O texto é assinado? Sem assinatura e em nome do jornal: editorial. Assinado: artigo de opinião."
+    },
+    {
+     "t": "Publicidade × Propaganda",
+     "i": [
+      [
+       "Publicidade",
+       "Finalidade comercial.",
+       "anúncio de um celular"
+      ],
+      [
+       "Propaganda",
+       "Difunde ideia, valor ou causa.",
+       "campanha de vacinação"
+      ]
+     ],
+     "k": "Quer vender algo ou difundir uma ideia?"
+    },
+    {
+     "t": "Respeitosamente × Atenciosamente",
+     "i": [
+      [
+       "Respeitosamente",
+       "Para autoridade superior.",
+       "do secretário para o prefeito"
+      ],
+      [
+       "Atenciosamente",
+       "Para igual ou inferior.",
+       "entre dois secretários"
+      ]
+     ],
+     "k": "O destinatário está acima de quem escreve? Sim: Respeitosamente."
     }
    ]
   },
@@ -1472,6 +2138,56 @@
      "c": 3,
      "e": "rr se separa: car-ro.\nPor que as outras erram:\n• “c-ar-ro”: sílaba precisa de vogal.\n• “carr-o”: os dois r não ficam juntos.\n• “ca-rro”: os dois r não ficam juntos."
     }
+   ],
+   "nc": [
+    {
+     "t": "Dígrafo × Encontro consonantal",
+     "i": [
+      [
+       "Dígrafo",
+       "Duas letras, um só som.",
+       "“chave”, “carro”, “queijo”"
+      ],
+      [
+       "Encontro consonantal",
+       "Duas consoantes, dois sons.",
+       "“prato”, “bloco”, “pneu”"
+      ]
+     ],
+     "k": "As duas letras fazem um som ou dois? Um: dígrafo. Dois: encontro consonantal."
+    },
+    {
+     "t": "Ditongo crescente × Ditongo decrescente",
+     "i": [
+      [
+       "Ditongo crescente",
+       "Semivogal, depois vogal.",
+       "“qua-se”, “sé-rie”"
+      ],
+      [
+       "Ditongo decrescente",
+       "Vogal, depois semivogal.",
+       "“pai”, “rei”"
+      ]
+     ],
+     "k": "A semivogal vem antes ou depois da vogal?"
+    },
+    {
+     "t": "Sonora × Surda",
+     "i": [
+      [
+       "Sonora",
+       "As cordas vocais vibram.",
+       "b, d, g, v, z"
+      ],
+      [
+       "Surda",
+       "Não vibram.",
+       "p, t, k, f, s"
+      ]
+     ],
+     "k": "Ponha a mão na garganta: vibrou? Sonora. Não vibrou: surda."
+    }
    ]
   },
   {
@@ -1544,6 +2260,61 @@
      ],
      "c": 2,
      "e": "Chegar pede “a” para o destino.\nPor que as outras erram:\n• “Cheguei de Mucambo cedo”: “de” indica origem, não destino.\n• “Cheguei para Mucambo cedo”: não é a regência padrão.\n• “Cheguei em Mucambo cedo”: “em” é uso informal."
+    }
+   ],
+   "nc": [
+    {
+     "t": "Assistir a (= ver) × Assistir (= ajudar)",
+     "i": [
+      [
+       "Assistir a (= ver)",
+       "Pede preposição “a”.",
+       "“Assisti ao filme.”"
+      ],
+      [
+       "Assistir (= ajudar)",
+       "Sem preposição.",
+       "“O médico assistiu o ferido.”"
+      ]
+     ],
+     "k": "“Assistir” quer dizer ver ou ajudar?"
+    },
+    {
+     "t": "Pretérito perfeito × Pretérito imperfeito × Mais-que-perfeito",
+     "i": [
+      [
+       "Pretérito perfeito",
+       "Ação concluída.",
+       "“estudei”"
+      ],
+      [
+       "Pretérito imperfeito",
+       "Ação habitual ou em andamento.",
+       "“estudava”"
+      ],
+      [
+       "Mais-que-perfeito",
+       "Passado anterior a outro passado.",
+       "“Quando cheguei, ele já saíra.”"
+      ]
+     ],
+     "k": "A ação terminou, repetia-se, ou aconteceu antes de outra já passada?"
+    },
+    {
+     "t": "Quando eu fizer × Para eu fazer",
+     "i": [
+      [
+       "Quando eu fizer",
+       "Futuro do subjuntivo.",
+       "“Quando eu fizer a prova, aviso.”"
+      ],
+      [
+       "Para eu fazer",
+       "Infinitivo.",
+       "“Trouxe a prova para eu fazer.”"
+      ]
+     ],
+     "k": "Vem depois de “quando” ou “se” falando do futuro? Futuro do subjuntivo."
     }
    ]
   },
@@ -1618,7 +2389,468 @@
      "c": 0,
      "e": "Coisa agindo como gente: prosopopeia.\nPor que as outras erram:\n• “elipse, que omite um termo facilmente subentendido pelo contexto”: nada foi omitido.\n• “sinestesia, que mistura sensações de sentidos físicos diferentes”: não há mistura de sentidos.\n• “metonímia, que troca um termo por outro com relação de proximidade”: não há troca por proximidade."
     }
+   ],
+   "nc": [
+    {
+     "t": "Antítese × Paradoxo",
+     "i": [
+      [
+       "Antítese",
+       "Opostos lado a lado, sem contradição.",
+       "“Ontem era festa, hoje é silêncio.”"
+      ],
+      [
+       "Paradoxo",
+       "Opostos reunidos de um jeito que parece impossível.",
+       "“Quanto mais explica, menos se entende.”"
+      ]
+     ],
+     "k": "As ideias opostas parecem impossíveis juntas? Sim: paradoxo. Só fazem contraste: antítese."
+    },
+    {
+     "t": "Elipse × Zeugma",
+     "i": [
+      [
+       "Elipse",
+       "Omite um termo que o contexto deixa claro.",
+       "“Na sala, só duas cadeiras.” (havia)"
+      ],
+      [
+       "Zeugma",
+       "Omite um termo já escrito.",
+       "“Eu pedi café; ela, suco.” (pediu)"
+      ]
+     ],
+     "k": "O termo que falta já apareceu na frase? Sim: zeugma. Não, mas se adivinha: elipse."
+    },
+    {
+     "t": "Eufemismo × Hipérbole × Litotes",
+     "i": [
+      [
+       "Eufemismo",
+       "Suaviza algo desagradável.",
+       "“Ele faltou com a verdade.” (mentiu)"
+      ],
+      [
+       "Hipérbole",
+       "Exagera.",
+       "“Chorei um rio.”"
+      ],
+      [
+       "Litotes",
+       "Afirma negando o contrário.",
+       "“Ela não é nada boba.” (é esperta)"
+      ]
+     ],
+     "k": "A expressão suaviza, exagera ou nega o contrário?"
+    },
+    {
+     "t": "Solecismo × Barbarismo",
+     "i": [
+      [
+       "Solecismo",
+       "Erro de sintaxe: concordância, regência, colocação.",
+       "“Fazem dois anos.”"
+      ],
+      [
+       "Barbarismo",
+       "Erro na palavra: grafia, pronúncia, flexão.",
+       "“rúbrica” em vez de “rubrica”"
+      ]
+     ],
+     "k": "O erro está na construção da frase ou na palavra?"
+    }
    ]
   }
+ ],
+ "g": [
+  [
+   "ambiguidade|anfibologia",
+   "A frase admite duas leituras."
+  ],
+  [
+   "ironia",
+   "Dizer o contrário do que se pensa; o contexto revela."
+  ],
+  [
+   "=comparação",
+   "Aproxima duas coisas com conectivo (“como”, “tal qual”)."
+  ],
+  [
+   "denotação",
+   "Sentido literal, de dicionário."
+  ],
+  [
+   "conotação",
+   "Sentido figurado."
+  ],
+  [
+   "paródia",
+   "Retoma um texto mudando o sentido, com humor ou crítica."
+  ],
+  [
+   "paráfrase",
+   "Reescreve com outras palavras, mantendo as ideias."
+  ],
+  [
+   "epígrafe",
+   "Citação curta no início de um texto ou capítulo, que antecipa o tema."
+  ],
+  [
+   "=resumo",
+   "Condensa as ideias principais, sem opinar."
+  ],
+  [
+   "intertextualidade",
+   "Diálogo de um texto com outro: citação, alusão, paráfrase, paródia."
+  ],
+  [
+   "polissemia",
+   "Uma palavra com vários sentidos relacionados."
+  ],
+  [
+   "homonímia",
+   "Palavras diferentes com a mesma grafia ou o mesmo som (cela e sela)."
+  ],
+  [
+   "paronímia",
+   "Palavras parecidas, mas diferentes (eminente e iminente)."
+  ],
+  [
+   "antonímia",
+   "Sentidos opostos (cedo e tarde)."
+  ],
+  [
+   "pleonasmo",
+   "Repetição de uma ideia; vicioso quando não acrescenta nada (“subir para cima”)."
+  ],
+  [
+   "eufemismo",
+   "Suaviza algo desagradável."
+  ],
+  [
+   "pressuposto",
+   "Informação marcada por uma palavra da frase."
+  ],
+  [
+   "=subentendido",
+   "Insinuação que depende da situação e pode ser negada."
+  ],
+  [
+   "hipérbole",
+   "Exagero intencional."
+  ],
+  [
+   "paradoxo",
+   "Ideias opostas juntas que parecem impossíveis."
+  ],
+  [
+   "antítese",
+   "Ideias opostas em contraste, sem contradição."
+  ],
+  [
+   "metonímia",
+   "Troca por algo ligado: autor pela obra, recipiente pelo conteúdo."
+  ],
+  [
+   "metáfora",
+   "Comparação por semelhança, sem conectivo."
+  ],
+  [
+   "prosopopeia|personificação",
+   "Dar ação ou sentimento humano a seres não humanos."
+  ],
+  [
+   "elipse",
+   "Omissão de um termo que o contexto deixa claro."
+  ],
+  [
+   "sinestesia",
+   "Mistura de sentidos do corpo (“voz doce”)."
+  ],
+  [
+   "catacrese",
+   "Metáfora já incorporada à língua (“pé da mesa”)."
+  ],
+  [
+   "injuntiva|injuntivo",
+   "Tipo que instrui ou ordena: “misture”, “desligar”."
+  ],
+  [
+   "argumentativa|argumentativo",
+   "Tipo que defende um ponto de vista."
+  ],
+  [
+   "dissertativo",
+   "Tipo que expõe ou discute ideias."
+  ],
+  [
+   "descritiva|descritivo",
+   "Tipo que mostra características."
+  ],
+  [
+   "narrativa|narrativo",
+   "Tipo que conta fatos com personagens e tempo."
+  ],
+  [
+   "=coesão",
+   "Ligação entre as partes do texto (conectivos, pronomes)."
+  ],
+  [
+   "=coerência",
+   "Sentido lógico, sem contradição."
+  ],
+  [
+   "gênero textual|gêneros textuais",
+   "Texto concreto com forma e finalidade: receita, ofício."
+  ],
+  [
+   "tipo textual|tipos textuais",
+   "Modo de organizar o texto: narrar, descrever, expor, argumentar, instruir."
+  ],
+  [
+   "figuras de linguagem",
+   "Recursos que dão efeito expressivo (metáfora, ironia)."
+  ],
+  [
+   "variantes linguísticas",
+   "Formas diferentes de falar a mesma língua."
+  ],
+  [
+   "dialeto",
+   "Variedade de uma região ou grupo."
+  ],
+  [
+   "=registro",
+   "Grau de formalidade escolhido para a situação."
+  ],
+  [
+   "=conclusão",
+   "Relação de consequência lógica (portanto, logo)."
+  ],
+  [
+   "=oposição",
+   "Relação de contraste (mas, porém)."
+  ],
+  [
+   "=alternância",
+   "Relação de escolha (ou, ora... ora)."
+  ],
+  [
+   "=pontuação",
+   "Uso de vírgula, ponto e outros sinais."
+  ],
+  [
+   "regência|regência verbal",
+   "Relação entre um verbo ou nome e a preposição que ele exige."
+  ],
+  [
+   "diatópica",
+   "Variação por região."
+  ],
+  [
+   "diastrática",
+   "Variação por grupo social."
+  ],
+  [
+   "diafásica",
+   "Variação por situação: formal ou informal."
+  ],
+  [
+   "diacrônica",
+   "Variação ao longo do tempo (vosmecê, você)."
+  ],
+  [
+   "vossa excelência|sua excelência",
+   "Para altas autoridades. “Vossa” fala com; “Sua” fala de."
+  ],
+  [
+   "vossa senhoria|sua senhoria",
+   "Para demais autoridades e particulares, em linguagem formal."
+  ],
+  [
+   "vossa magnificência",
+   "Para reitores de universidade."
+  ],
+  [
+   "vossa eminência",
+   "Para cardeais."
+  ],
+  [
+   "vossa santidade",
+   "Para o Papa."
+  ],
+  [
+   "ditongo",
+   "Vogal e semivogal na mesma sílaba."
+  ],
+  [
+   "hiato",
+   "Duas vogais em sílabas diferentes."
+  ],
+  [
+   "tritongo",
+   "Semivogal, vogal e semivogal na mesma sílaba."
+  ],
+  [
+   "dígrafo|dígrafos",
+   "Duas letras com um só som (ch, lh, rr)."
+  ],
+  [
+   "encontro consonantal|encontros consonantais",
+   "Duas consoantes com sons distintos (pr, bl)."
+  ],
+  [
+   "oxítona|oxítonas",
+   "Sílaba tônica na última."
+  ],
+  [
+   "proparoxítona|proparoxítonas",
+   "Sílaba tônica na antepenúltima; todas têm acento."
+  ],
+  [
+   "trema",
+   "Os dois pontos sobre o “u”, abolidos em palavras portuguesas."
+  ],
+  [
+   "vocativo",
+   "Termo que chama o interlocutor."
+  ],
+  [
+   "aposto",
+   "Termo que explica ou especifica outro."
+  ],
+  [
+   "adjunto adverbial",
+   "Indica circunstância do verbo: tempo, lugar, modo."
+  ],
+  [
+   "adjunto adnominal",
+   "Caracteriza ou delimita um nome."
+  ],
+  [
+   "objeto direto",
+   "Completa o verbo sem preposição obrigatória."
+  ],
+  [
+   "agente da passiva",
+   "Quem pratica a ação na voz passiva."
+  ],
+  [
+   "derivação prefixal|=prefixal",
+   "Acrescenta prefixo (desfazer)."
+  ],
+  [
+   "derivação sufixal|=sufixal",
+   "Acrescenta sufixo (lealdade)."
+  ],
+  [
+   "parassintética|parassíntese",
+   "Prefixo e sufixo ao mesmo tempo (entardecer)."
+  ],
+  [
+   "regressiva|derivação regressiva",
+   "A palavra encurta, em geral do verbo ao nome (ajuda)."
+  ],
+  [
+   "imprópria|derivação imprópria",
+   "Muda a classe sem mudar a forma (o jantar)."
+  ],
+  [
+   "aglutinação",
+   "Composição com perda de sons (planalto)."
+  ],
+  [
+   "justaposição",
+   "Composição sem perda (girassol)."
+  ],
+  [
+   "=subjuntivo",
+   "Modo da dúvida, hipótese ou desejo."
+  ],
+  [
+   "=indicativo",
+   "Modo do fato, da certeza."
+  ],
+  [
+   "=imperativo",
+   "Modo da ordem ou do pedido."
+  ],
+  [
+   "=infinitivo",
+   "Forma nominal terminada em -r."
+  ],
+  [
+   "pronome relativo",
+   "Retoma um nome e liga orações (“o livro que li”)."
+  ],
+  [
+   "conjunção integrante",
+   "Liga a oração que vale por “isso” (“espero que venha”)."
+  ],
+  [
+   "mesóclise",
+   "Pronome no meio do verbo (dir-lhe-ei)."
+  ],
+  [
+   "próclise",
+   "Pronome antes do verbo."
+  ],
+  [
+   "ênclise",
+   "Pronome depois do verbo."
+  ],
+  [
+   "=explicativa",
+   "Oração que justifica (pois, porque)."
+  ],
+  [
+   "=conclusiva",
+   "Oração que tira conclusão (logo, portanto)."
+  ],
+  [
+   "=adversativa",
+   "Oração que contraria (mas, porém)."
+  ],
+  [
+   "=aditiva",
+   "Oração que soma (e, nem)."
+  ],
+  [
+   "=nominal",
+   "Predicado com verbo de ligação e característica do sujeito."
+  ],
+  [
+   "=verbal",
+   "Predicado cujo núcleo é uma ação."
+  ],
+  [
+   "=verbo-nominal",
+   "Predicado com ação e característica juntas."
+  ],
+  [
+   "=adverbiais",
+   "Orações que funcionam como advérbio: causa, tempo, condição."
+  ],
+  [
+   "=substantivas",
+   "Orações que funcionam como substantivo (valem por “isso”)."
+  ],
+  [
+   "=adjetivas",
+   "Orações que caracterizam um nome."
+  ],
+  [
+   "intransitivo",
+   "Verbo que não pede complemento."
+  ],
+  [
+   "transitivo direto",
+   "Verbo com complemento sem preposição."
+  ],
+  [
+   "transitivo indireto",
+   "Verbo com complemento com preposição."
+  ]
  ]
 }

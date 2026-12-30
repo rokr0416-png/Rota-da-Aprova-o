@@ -194,7 +194,7 @@ function norm(x){return String(x).toLowerCase().normalize('NFD').replace(/[\u030
 function filtActive(){return !!(FILT.q.trim()||FILT.s!=='all')}
 function applyFilter(){
   var tiles=document.querySelectorAll('.tile');if(!tiles.length)return;
-  if(!IDX){IDX={};T.forEach(function(o){IDX[o.key]=norm(pad(o.n)+' '+o.t.t+' '+o.d.nome+' '+o.t.r.join(' ')+' '+o.t.p.join(' '))})}
+  if(!IDX){IDX={};T.forEach(function(o){IDX[o.key]=norm(pad(o.n)+' '+o.t.t+' '+o.d.nome+' '+o.t.r.join(' ')+' '+o.t.p.join(' ')+' '+(o.t.nc||[]).map(function(b){return b.t}).join(' '))})}
   var terms=norm(FILT.q.trim()).split(/\s+/).filter(Boolean),shown=0,st=FILT.s;
   tiles.forEach(function(t){
     var txt=IDX[t.getAttribute('data-k')]||'',ok=terms.every(function(w){return txt.indexOf(w)>=0}),sv=parseInt(t.getAttribute('data-s'),10);
@@ -257,6 +257,28 @@ function relBlock(rid,q,chosen,ctx){
   return '';
 }
 function fmtE(t){var ls=String(t).split('\n');return esc(ls[0])+ls.slice(1).map(function(l){return '<span class="el'+(l.charAt(0)==='•'?' bl':'')+'">'+esc(l)+'</span>'}).join('')}
+/* "O que é isso?": definições curtas dos conceitos citados nas alternativas (glossário d.g de cada disciplina) */
+function terms(qid){
+  var m=QMAP[qid];if(!m||!m.o.d.g)return [];
+  var alts=m.q.a.map(function(a){return String(a).toLowerCase().replace(/[.“”"']/g,'').trim()}),all=' '+alts.join(' | ')+' ';
+  return m.o.d.g.map(function(g){
+    var names=g[0].split('|'),hit=names.some(function(n){
+      if(n.charAt(0)==='=')return alts.indexOf(n.slice(1))>=0;
+      return new RegExp('[^a-zà-ÿ-]'+n+'[^a-zà-ÿ-]').test(all);
+    });
+    if(!hit)return null;
+    var t=names[0].replace('=','');return [t.charAt(0).toUpperCase()+t.slice(1),g[1]];
+  }).filter(Boolean);
+}
+function termBlock(qid,open){
+  var l=terms(qid);if(!l.length)return '';
+  return '<details class="rulebox terms"'+(open?' open':'')+'><summary>O que é isso? · '+l.length+(l.length===1?' termo':' termos')+'</summary><dl>'+l.map(function(x){return '<dt>'+esc(x[0])+'</dt><dd>'+esc(x[1])+'</dd>'}).join('')+'</dl></details>';
+}
+function ncBody(list){
+  return list.map(function(b){
+    return '<div class="nc"><h3>'+esc(b.t)+'</h3><dl>'+b.i.map(function(x){return '<dt>'+esc(x[0])+'</dt><dd>'+esc(x[1])+'<em>'+esc(x[2])+'</em></dd>'}).join('')+'</dl><p class="key"><b>Para decidir:</b> '+esc(b.k)+'</p></div>';
+  }).join('');
+}
 function qHTML(q,qid,chosen,ctx){
   var done=chosen!==undefined&&chosen!==null;
   var h='<article class="q" id="q-'+qid+'"><p class="qt">'+esc(q.q)+'</p><div class="opts" role="group" aria-label="Alternativas">';
@@ -271,7 +293,7 @@ function qHTML(q,qid,chosen,ctx){
   h+='</div>';
   if(ctx!=='noop'&&QMAP[qid]){var fl=!!S.flag[qid];h+='<button type="button" class="flagbtn" data-act="flag" data-qid="'+qid+'" aria-pressed="'+fl+'">'+(fl?'★ Marcada para rever':'☆ Marcar para rever')+'</button>'}
   if(done)h+='<div class="exp '+(chosen===q.c?'ok':'bad')+'" role="status" tabindex="-1"><b>'+(chosen===q.c?'Correto.':'Errado. Gabarito: '+L[q.c]+'.')+'</b> '+fmtE(q.e)+'</div>';
-  if(done){var rid=QMAP[qid]?qid:(q.id&&QMAP[q.id]?q.id:null);h+=relBlock(rid,q,chosen,ctx)}
+  if(done){var rid=QMAP[qid]?qid:(q.id&&QMAP[q.id]?q.id:null);if(rid)h+=termBlock(rid,chosen!==q.c&&ctx!=='noop');h+=relBlock(rid,q,chosen,ctx)}
   return h+'</article>';
 }
 
@@ -483,6 +505,7 @@ function vTopic(key){
   var h='<a class="crumb" href="#matriz">← Matriz do edital</a><div class="kick">'+esc(o.d.nome)+' · tópico '+o.n+' de '+T.length+'</div><h1 class="ttl">'+esc(o.t.t)+'</h1>';
   h+=drawer(key+'-r','Regras essenciais','<ul class="rules">'+o.t.r.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul><p class="note">Escrito por IA a partir do edital. Confira artigos, penas e prazos no texto oficial.</p>',true);
   h+=drawer(key+'-p','Pegadinhas · '+o.t.p.length,'<ul class="pit">'+o.t.p.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>',true);
+  if(o.t.nc)h+=drawer(key+'-n','Não confunda · '+o.t.nc.length,ncBody(o.t.nc),true);
   var qs='<p class="cuthint">Use ✂ ao lado de uma alternativa para riscar as que você eliminou. Isso só ajuda na leitura: não conta como resposta.</p>';curQ(o).forEach(function(q){var r=S.ans[q.id];qs+=qHTML(q,q.id,r&&r.ch!==undefined?r.ch:undefined,'ans')});
   if(ta.a&&ta.a>=curQ(o).length){
     var wr=[];curQ(o).forEach(function(q,j){var r=S.ans[q.id];if(r&&!r.ok)wr.push([q.id,j+1])});

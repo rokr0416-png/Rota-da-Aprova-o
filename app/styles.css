@@ -249,3 +249,11 @@ li.pday.late{border-left:4px solid var(--bad);padding-left:8px}
 .rulebox summary{cursor:pointer;font-weight:700;min-height:24px}
 .rulebox .more{margin:8px 0 0}
 .rulebox .more summary{font-weight:700;cursor:pointer;color:var(--muted)}
+
+/* Não confunda e O que é isso? */
+.nc{margin:0 0 18px}.nc h3{margin:0 0 8px;font-size:1rem}
+.nc dl,.terms dl{margin:0}
+.nc dt,.terms dt{font-weight:700;margin-top:10px}
+.nc dd,.terms dd{margin:2px 0 0}
+.nc dd em{display:block;margin-top:2px;opacity:.85}
+.nc .key{margin:12px 0 0;padding:10px 12px;border-left:4px solid currentColor;border-radius:4px}
