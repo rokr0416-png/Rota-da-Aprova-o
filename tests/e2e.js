@@ -2,9 +2,10 @@
 const {chromium}=require('playwright');const http=require('http');const fs=require('fs');const path=require('path');
 const DIST=path.join(__dirname,'..','dist','site');
 let fail=0;const ok=(c,m)=>{console.log((c?'  ok  ':' FALHA ')+m);if(!c)fail++};
-let versionOverride=null;
+let versionOverride=null,pageDown=false;
 const srv=http.createServer((q,r)=>{
   const u=q.url.split('?')[0];const f=u==='/'?'index.html':u.slice(1);const ct={'.json':'application/json','.webmanifest':'application/manifest+json','.js':'text/javascript','.png':'image/png'}[path.extname(f)]||'text/html; charset=utf-8';
+  if(pageDown&&f==='index.html'){r.writeHead(503,{'content-type':'text/html; charset=utf-8'});return r.end('<h1>fora do ar</h1>')}
   if(f==='version.json'&&versionOverride){r.writeHead(200,{'content-type':'application/json'});return r.end(versionOverride)}
   try{const b=fs.readFileSync(path.join(DIST,f));r.writeHead(200,{'content-type':ct});r.end(b)}catch(e){r.writeHead(404);r.end()}
 });
@@ -31,11 +32,12 @@ const srv=http.createServer((q,r)=>{
   console.log('Data da prova (digitação)');
   [c,p]=await mk({viewport:{width:1000,height:800},locale:'pt-BR'});
   await p.goto(base+'#plano');await p.waitForTimeout(400);
-  await p.click('#planDate',{position:{x:12,y:10}});await p.keyboard.type('02212027',{delay:120});await p.waitForTimeout(250);
+  const prox=new Date().getFullYear()+1;
+  await p.click('#planDate',{position:{x:12,y:10}});await p.keyboard.type('0221'+prox,{delay:120});await p.waitForTimeout(250);
   const stored=()=>p.evaluate(()=>{try{return JSON.parse(localStorage.getItem('matriz-mucambo-v1')).plan}catch(e){return null}});
   ok(!(await stored())||!(await stored()).date,'nada gravado enquanto digita');
   await p.waitForTimeout(1600);
-  ok((await stored()||{}).date==='2027-02-21','grava 21/02/2027 ao terminar');
+  ok((await stored()||{}).date===prox+'-02-21','grava 21/02 do ano que vem ao terminar');
   ok(await p.evaluate(()=>document.activeElement.id)==='planDate','mantém o foco no campo');
   console.log('Tema');
   await p.click('#themeBtn');
@@ -288,6 +290,119 @@ const srv=http.createServer((q,r)=>{
     ok(await pF.evaluate(()=>!document.getElementById('savewarn')),'aviso some quando volta a salvar');
     ok(pF.errs.length===0,'sem erros de JS ('+pF.errs.join(';')+')');
     await cF.close();
+  }
+
+  console.log('Dados de fora: arquivo adulterado não executa código');
+  const X='<img src=x onerror="window.__xss=(window.__xss||0)+1">';
+  const hostil=()=>({v:1,
+    top:{'port-0':{rev:1,open:1,first:'2026-01-01',last:'a-b-'+X,due:'a-b-'+X},'port-1':{rev:1,open:1,last:'2026-01-01',due:'a-b-'+X}},
+    ans:{'port-0-0':{ok:false,ch:1,t:1}},err:{'port-0-0':1},fix:{'port-0-0':'a-b-'+X},flag:{},
+    sims:[{date:'2026-01-01',total:10,ok:X},{date:'a-b-'+X,total:10,ok:5},{date:'2026-01-02',total:X,ok:1},{date:'2026-01-03',total:10,ok:7}],
+    plan:{asg:{'port-0':'2999-01-01'},start:'2026-01-01',gu:X,nd:X,days:[1,2,3],date:'2999-01-01'},
+    theme:'constructor',run:null,at:1});
+  const semImg=(pg)=>pg.evaluate(()=>!window.__xss&&!document.querySelector('#app img'));
+  const telas=async(pg)=>{let limpo=true;for(const h of ['simulado','plano','dados','t-port-0','t-port-1','erros','matriz']){await pg.goto(base+'#'+h);await pg.waitForTimeout(200);if(!(await semImg(pg))){limpo=false;console.log('       código injetado na tela '+h);await pg.evaluate(()=>{window.__xss=0})}}return limpo};
+  {
+    const [cx,pg]=await mk({viewport:{width:900,height:800}});
+    await pg.goto(base+'#dados');await pg.waitForTimeout(300);
+    await pg.setInputFiles('#impFile',{name:'h.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(hostil()))});await pg.waitForTimeout(300);
+    ok((await pg.textContent('#main')).includes('inválidos'),'a confirmação avisa que há itens inválidos');
+    await pg.click('[data-act="import2"]').catch(()=>{});await pg.waitForTimeout(300);
+    ok(await telas(pg),'nenhuma tela executa o conteúdo do arquivo');
+    await pg.goto(base+'#simulado');await pg.waitForTimeout(200);
+    ok((await pg.textContent('#main')).includes('7 de 10'),'o simulado válido do mesmo arquivo é mantido');
+    ok(pg.errs.length===0,'sem erros de JS ('+pg.errs.join(';').slice(0,200)+')');
+    await cx.close();
+  }
+  console.log('Dados de fora: arquivo ou gravação danificados não travam o app');
+  for(const [nome,dados] of [['campos vazios',{v:1,top:{},ans:null,err:null}],['entradas nulas',{v:1,top:{'port-0':null},ans:{'port-0-0':null},err:{constructor:1},fix:null,flag:[],sims:{},run:{i:0,qs:[{id:'port-0-0'}]},at:'x',plan:7}],['listas no lugar de objetos',{v:1,top:{'port-0':{rev:1,set:'constructor'}},ans:[],err:[],sims:[null],plan:{asg:{'port-0':5},start:3,days:'seg'}}]]){
+    const [cx,pg]=await mk({viewport:{width:390,height:800}});
+    await pg.goto(base+'#dados');await pg.waitForTimeout(300);
+    await pg.setInputFiles('#impFile',{name:'d.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(dados))});await pg.waitForTimeout(300);
+    await pg.click('[data-act="import2"]').catch(()=>{});await pg.waitForTimeout(300);
+    await pg.goto(base+'#matriz');await pg.reload();await pg.waitForTimeout(400);
+    let inteiro=(await pg.textContent('#app')).length>200;
+    for(const h of ['t-port-0','simulado','plano','erros','dados']){await pg.goto(base+'#'+h);await pg.waitForTimeout(150);if((await pg.textContent('#app')).length<40)inteiro=false}
+    ok(inteiro&&pg.errs.length===0,'importar '+nome+': o app continua abrindo ('+pg.errs.join(';').slice(0,120)+')');
+    await cx.close();
+  }
+  for(const [nome,bruto] of [['com campos nulos','{"v":1,"top":{"port-0":{"rev":1,"last":"2026-01-01","due":"2099-01-01"}},"ans":null,"err":null}'],['com texto cortado','{"v":1,"top":{"port-0":{"rev":1']]){
+    const [cx,pg]=await mk({viewport:{width:390,height:800}});
+    await pg.goto(base);await pg.waitForTimeout(300);
+    await pg.evaluate(r=>localStorage.setItem('matriz-mucambo-v1',r),bruto);
+    await pg.goto(base+'#dados');await pg.reload();await pg.waitForTimeout(400);
+    const t=await pg.textContent('#app');
+    ok(t.length>200&&pg.errs.length===0,'gravação '+nome+': o app abre ('+pg.errs.join(';').slice(0,120)+')');
+    ok(await pg.evaluate(()=>localStorage.getItem('matriz-mucambo-v1-invalido'))===bruto,'gravação '+nome+': o original fica guardado sem alteração');
+    ok(t.includes('danificada'),'gravação '+nome+': a tela Dados avisa');
+    await cx.close();
+  }
+  console.log('Dados de fora: nuvem adulterada não é aplicada nem sobrescrita');
+  {
+    for(const k in gists)delete gists[k];
+    gists.gx={id:'gx',description:'Rota da Aprovação — progresso',files:{'progresso.json':{content:JSON.stringify(hostil())}}};
+    const conteudo=gists.gx.files['progresso.json'].content;
+    const [cx,pg]=await dev();
+    await pg.fill('#syncTok',TOKEN);await pg.click('[data-act="sync-connect"]');await pg.waitForTimeout(900);
+    ok((await pg.textContent('#main')).includes('dados inválidos'),'ao conectar, recusa a nuvem com dados inválidos e explica');
+    ok(await telas(pg),'nada da nuvem adulterada é executado');
+    ok(gists.gx.files['progresso.json'].content===conteudo,'a nuvem não é sobrescrita');
+    await cx.close();
+  }
+  {
+    for(const k in gists)delete gists[k];
+    const [cx,pg]=await dev();
+    await pg.fill('#syncTok',TOKEN);await pg.click('[data-act="sync-connect"]');await pg.waitForTimeout(800);
+    const g=Object.values(gists)[0];
+    const ruim=JSON.stringify(Object.assign(hostil(),{at:Date.now()+100000}));g.files['progresso.json'].content=ruim;
+    await pg.click('[data-act="sync-now"]');await pg.waitForTimeout(900);
+    ok((await pg.textContent('#main')).includes('dados inválidos'),'aparelho já conectado recusa e explica');
+    ok(await pg.evaluate(()=>!(localStorage.getItem('matriz-mucambo-v1')||'').includes('onerror')),'o progresso local não recebe o conteúdo adulterado');
+    await pg.goto(base+'#t-port-3');await pg.waitForTimeout(3500);
+    ok(g.files['progresso.json'].content===ruim,'estudar depois não sobrescreve a nuvem recusada');
+    ok(pg.errs.length===0,'sem erros de JS ('+pg.errs.join(';').slice(0,200)+')');
+    await cx.close();
+  }
+  console.log('Dados de fora: progresso legítimo passa sem perder nada');
+  {
+    const [cx,pg]=await mk({viewport:{width:900,height:900}});
+    await pg.goto(base+'#t-port-0');await pg.waitForTimeout(400);
+    for(let j=0;j<5;j++){await pg.click('#q-port-0-'+j+' .opt[data-i="0"]');await pg.waitForTimeout(80)}
+    await pg.click('.flagbtn[data-qid="port-0-1"]');await pg.click('.dock [data-act="rev"]');await pg.waitForTimeout(150);
+    await pg.click('[data-act="redo"]');await pg.waitForTimeout(150);
+    await pg.click('#themeBtn');
+    await pg.goto(base+'#plano');await pg.waitForTimeout(200);await pg.click('[data-act="pday"][data-key="0"]');await pg.waitForTimeout(200);
+    await pg.goto(base+'#simulado');await pg.waitForTimeout(200);await pg.selectOption('#cfgN','5');await pg.click('[data-act="simstart"]');await pg.waitForTimeout(150);
+    for(let j=0;j<5;j++){await pg.click('.opt[data-i="1"]');await pg.waitForTimeout(60);await pg.click('[data-act="simnext"]');await pg.waitForTimeout(80)}
+    await pg.click('[data-act="simagain"]');await pg.waitForTimeout(150);
+    await pg.selectOption('#cfgN','5');await pg.click('[data-act="simstart"]');await pg.waitForTimeout(150);await pg.click('.opt[data-i="2"]');await pg.waitForTimeout(150);
+    const ler=()=>pg.evaluate(()=>JSON.parse(localStorage.getItem('matriz-mucambo-v1')));
+    const antes=await ler();
+    await pg.evaluate(()=>localStorage.removeItem('matriz-mucambo-v1'));
+    await pg.goto(base+'#dados');await pg.reload();await pg.waitForTimeout(400);
+    await pg.setInputFiles('#impFile',{name:'ok.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(antes))});await pg.waitForTimeout(300);
+    ok(!(await pg.textContent('#main')).includes('inválid'),'arquivo legítimo não gera aviso');
+    await pg.click('[data-act="import2"]');await pg.waitForTimeout(300);
+    const canon=o=>JSON.stringify(o,(k,v)=>k==='at'?undefined:(v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.keys(v).sort().map(x=>[x,v[x]])):v));
+    const depois=await ler();
+    ok(canon(depois)===canon(antes),'todos os campos voltam iguais (respostas, revisões, erros, plano, simulados, prova em andamento, tema)');
+    ok(antes.sims.length===1&&!!antes.run&&Object.keys(antes.err).length>0&&antes.top['port-0'].set===1,'o cenário cobre simulado, prova em andamento, erros e troca de questões');
+    ok(pg.errs.length===0,'sem erros de JS ('+pg.errs.join(';').slice(0,200)+')');
+    await cx.close();
+  }
+  console.log('Offline: erro do servidor não substitui o app guardado');
+  {
+    const [cx,pg]=await mk({viewport:{width:390,height:800}});
+    await pg.goto(base);await pg.waitForTimeout(500);await pg.evaluate(()=>navigator.serviceWorker.ready);
+    await pg.reload();await pg.waitForTimeout(500);
+    pageDown=true;
+    await pg.reload();await pg.waitForTimeout(600);
+    ok((await pg.textContent('body')).includes('Matriz do edital'),'com o site respondendo erro, abre a cópia guardada');
+    pageDown=false;
+    await cx.setOffline(true);await pg.reload();await pg.waitForTimeout(600);
+    ok((await pg.textContent('body')).includes('Matriz do edital'),'depois do erro, continua abrindo sem internet');
+    await cx.setOffline(false);
+    await cx.close();
   }
   await b.close();srv.close();
   console.log(fail?'\n'+fail+' falha(s)':'\nTudo certo');process.exit(fail?1:0);

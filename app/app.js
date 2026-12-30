@@ -15,15 +15,75 @@ var TBY={};T.forEach(function(o){TBY[o.key]=o});
 var IV=[1,3,7,14,30];
 var KEY='matriz-mucambo-v1';
 function blank(){return {v:1,top:{},ans:{},err:{},fix:{},flag:{},sims:[],run:null,at:0}}
-var S=blank(),storeMode='local',dbDoc=null,DL=null;var READY=!(window.claude&&window.claude.use);
-try{var raw=localStorage.getItem(KEY);if(raw){S=Object.assign(blank(),JSON.parse(raw))}}catch(e){}
+/* ---------- Dados de fora ----------
+   A gravação do navegador, o arquivo importado, a nuvem e as cópias de segurança passam por aqui antes de virar progresso.
+   O que não tem o formato esperado é descartado e contado. Campos que esta versão não conhece são mantidos. */
+function isObj(x){return !!x&&typeof x==='object'&&!Array.isArray(x)}
+function isKey(k){return typeof k==='string'&&/^[\w.-]{1,60}$/.test(k)&&!(k in {})}
+function isInt(x){return typeof x==='number'&&x>=0&&x%1===0}
+function isNum(x){return typeof x==='number'&&isFinite(x)}
+function isDate(x){return typeof x==='string'&&/^\d{4}-\d\d-\d\d$/.test(x)}
+function isMark(x){return x===true||x===false||x===0||x===1}
+function isChoice(x){return x===0||x===1||x===2||x===3}
+function isRun(x){
+  return isObj(x)&&isInt(x.i)&&(x.t0===undefined||isNum(x.t0))&&Array.isArray(x.qs)&&x.i<x.qs.length&&x.qs.every(function(q){
+    return isObj(q)&&isKey(q.id)&&Array.isArray(q.ord)&&q.ord.length===4&&[0,1,2,3].every(function(n){return q.ord.indexOf(n)>=0})&&(q.ch===undefined||q.ch===null||isChoice(q.ch))});
+}
+function cleanState(o){
+  var bad=0,r=blank();
+  if(!isObj(o))return {s:r,bad:1};
+  /* registro: mantém as chaves seguras; um campo conhecido com tipo errado sai */
+  function rec(v,rules){
+    var out={};
+    Object.keys(v).forEach(function(k){if(isKey(k)&&(!rules[k]||rules[k](v[k])))out[k]=v[k];else bad++});
+    return out;
+  }
+  /* dicionário chave -> valor: entrada inválida sai inteira */
+  function map(v,one){
+    var out={};
+    if(v===undefined)return out;
+    if(!isObj(v)){bad++;return out}
+    Object.keys(v).forEach(function(k){var x=isKey(k)?one(v[k]):undefined;if(x===undefined)bad++;else out[k]=x});
+    return out;
+  }
+  function only(test){return function(x){return test(x)?x:undefined}}
+  var rest=rec(o,{top:isAny,ans:isAny,err:isAny,fix:isAny,flag:isAny,sims:isAny,run:isAny,plan:isAny,
+    v:isInt,at:isNum,bk:isNum,theme:function(x){return x==='auto'||x==='dark'||x==='light'}});
+  Object.keys(rest).forEach(function(k){r[k]=rest[k]});
+  r.top=map(o.top,function(t){return isObj(t)?rec(t,{open:isMark,rev:isInt,fast:isMark,set:function(x){return isInt(x)&&x<10},first:isDate,last:isDate,due:isDate}):undefined});
+  r.ans=map(o.ans,function(a){if(!isObj(a)||typeof a.ok!=='boolean')return undefined;return rec(a,{ch:isChoice,t:isNum})});
+  r.err=map(o.err,only(isInt));
+  r.fix=map(o.fix,only(isDate));
+  r.flag=map(o.flag,only(isMark));
+  r.sims=[];
+  if(Array.isArray(o.sims))o.sims.forEach(function(s){
+    if(isObj(s)&&isDate(s.date)&&isInt(s.total)&&isInt(s.ok)&&s.ok<=s.total)r.sims.push(rec(s,{ms:isNum,by:isObj}));else bad++});
+  else if(o.sims!==undefined)bad++;
+  r.run=null;
+  if(isRun(o.run))r.run=o.run;else if(o.run!==undefined&&o.run!==null)bad++;
+  if(o.plan!==undefined){
+    if(isObj(o.plan)){
+      r.plan=rec(o.plan,{date:function(x){return x===''||isDate(x)},days:function(x){return Array.isArray(x)&&x.every(function(d){return isInt(d)&&d<7})},
+        goal:isInt,gu:isInt,nd:isInt,warn:function(x){return x===''||x==='short'||x==='fast'},start:isDate,asg:isObj});
+      if(r.plan.asg)r.plan.asg=map(r.plan.asg,only(isDate));
+    }else{delete r.plan;bad++}
+  }
+  return {s:r,bad:bad};
+}
+function isAny(){return true}
+/* o original de uma gravação com problema fica guardado antes de qualquer nova gravação */
+var BADKEY='matriz-mucambo-v1-invalido';
+function keepOriginal(raw){try{localStorage.setItem(BADKEY,raw)}catch(e){}}
+function badOriginal(){try{return localStorage.getItem(BADKEY)}catch(e){return null}}
+var S=blank(),storeMode='local',dbDoc=null,DL=null,CLOUDBAD=false;var READY=!(window.claude&&window.claude.use);
+try{var raw=localStorage.getItem(KEY);if(raw){var loaded=null;try{loaded=cleanState(JSON.parse(raw))}catch(e){}if(!loaded||loaded.bad)keepOriginal(raw);if(loaded)S=loaded.s}}catch(e){}
 var HOSTTHEME=document.documentElement.getAttribute('data-theme'),TKEY='matriz-mucambo-theme',LSTHEME=null;
 try{LSTHEME=localStorage.getItem(TKEY)}catch(e){}
 var TICON={auto:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17" /><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>',
 dark:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>',
 light:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>'};
 var TNAME={auto:'automático (segue o aparelho)',dark:'escuro',light:'claro'},TNEXT={auto:'dark',dark:'light',light:'auto'};
-function themePref(){var t=S.theme||LSTHEME||'auto';return TNAME[t]?t:'auto'}
+function themePref(){var t=S.theme||LSTHEME||'auto';return Object.prototype.hasOwnProperty.call(TNAME,t)?t:'auto'}
 function applyTheme(){
   var t=themePref(),el=document.documentElement;
   if(t==='auto'){if(HOSTTHEME)el.setAttribute('data-theme',HOSTTHEME);else el.removeAttribute('data-theme')}
@@ -64,8 +124,9 @@ function initStore(){
       var id=await lim(user.id());if(!id){ready();return}
       var ref=db.doc('data/users/'+id+'/state');
       var snap=await lim(ref.get());if(!snap){ready();return}
+      var rem=null;if(snap.exists&&snap.data()){rem=cleanState(JSON.parse(JSON.stringify(snap.data())));if(rem.bad){CLOUDBAD=true;ready();return}}
       dbDoc=ref;storeMode='cloud';
-      if(snap.exists){var r=snap.data();if(r&&(r.at||0)>S.at){S=Object.assign(blank(),JSON.parse(JSON.stringify(r)));try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}else{save()}}
+      if(snap.exists){if(rem&&(rem.s.at||0)>S.at){S=rem.s;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}else{save()}}
       else{save()}
       ready();
     }catch(e){ready()}
@@ -76,7 +137,7 @@ function pad(n){return n<10?'0'+n:''+n}
 function iso(d){return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())}
 function today(){return iso(new Date())}
 function addDays(n){var d=new Date();d.setDate(d.getDate()+n);return iso(d)}
-function br(s){var p=s.split('-');return p[2]+'/'+p[1]}
+function br(s){if(!isDate(s))return '—';var p=s.split('-');return p[2]+'/'+p[1]}
 function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var x=a[i];a[i]=a[j];a[j]=x}return a}
 function pct(a,b){return b?Math.round(100*a/b):0}
 /* intervalo de Wilson (95%) para a taxa de acerto; as respostas não são totalmente independentes, então vale como faixa aproximada */
@@ -521,7 +582,7 @@ function vErros(){
   }
   return h;
 }
-var IMP=null,IMPMSG='';
+var IMP=null,IMPBAD=0,IMPMSG='';
 var BUILD=window.__BUILD||{id:'local',at:'—'};
 var CANUPD=!(window.claude&&window.claude.use)&&/^https?:$/.test(location.protocol),UPDMSG='',UPDNEW=null,UPDLAST=0;
 function dlFile(name,text){
@@ -597,17 +658,21 @@ function gh(path,opt){
 }
 function parseRemote(g){
   var f=g&&g.files&&g.files[GFILE];if(!f||!f.content)return null;
-  try{var o=JSON.parse(f.content);return(o&&typeof o==='object'&&o.top&&typeof o.top==='object')?o:null}catch(e){return null}
+  var o=null,c=null;try{o=JSON.parse(f.content);c=cleanState(o)}catch(e){}
+  /* dado inválido na nuvem: nem aplica nem sobrescreve */
+  if(!c||c.bad||!isObj(o.top)){var er=new Error('invalid');er.invalid=true;throw er}
+  return c.s;
 }
 function syncMsg(m){SYNCMSG=m;if(route().v==='dados')render()}
 function syncErr(e){
+  if(e&&e.invalid)return 'O progresso guardado na nuvem está com dados inválidos. Não apliquei nem sobrescrevi nada. Para voltar a sincronizar, apague em gist.github.com o arquivo “'+GDESC+'” e conecte de novo.';
   if(e&&(e.status===401||e.status===403)){return 'A chave não funcionou. Confira se ela tem a permissão "gist" e não expirou.'}
   if(e&&e.status===404)return 'O arquivo de sincronização não foi encontrado. Desconecte e conecte de novo.';
   return 'Sem conexão com o GitHub agora. O progresso continua salvo neste aparelho e sincroniza depois.';
 }
 function adopt(rem,nosnap){
   if(!nosnap)snap('antes de receber da nuvem',true);
-  var th=S.theme;S=Object.assign(blank(),rem);if(th)S.theme=th;else delete S.theme;
+  var th=S.theme;S=cleanState(rem).s;if(th)S.theme=th;else delete S.theme;
   try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
   SYNC.last=Date.now();syncStore();render();
 }
@@ -703,9 +768,12 @@ function vDados(){
   var dl=T.filter(function(o){return S.top[o.key]&&S.top[o.key].due}).sort(function(x,y){return S.top[x.key].due<S.top[y.key].due?-1:1}).slice(0,10);
   if(!dl.length)h+='<p class="muted">Nada agendado. Marque tópicos como revisados para criar a agenda (1, 3, 7, 14 e 30 dias).</p>';
   else{h+='<div class="tw"><table><thead><tr><th>Quando</th><th>Tópico</th></tr></thead><tbody>';dl.forEach(function(o){h+='<tr><td>'+br(S.top[o.key].due)+(isDue(o.key)?' (vencida)':'')+'</td><td><a href="#t-'+o.key+'">'+pad(o.n)+' · '+esc(o.t.t)+'</a></td></tr>'});h+='</tbody></table></div>'}
-  h+='</section><section class="panel"><h2>Seu progresso</h2><p class="muted">'+(storeMode==='cloud'?'Salvo na sua conta do Claude, disponível em qualquer dispositivo.':'Salvo neste navegador. Se abrir em outro dispositivo, o progresso não acompanha.')+'</p><div class="row">';
+  h+='</section><section class="panel"><h2>Seu progresso</h2><p class="muted">'+(storeMode==='cloud'?'Salvo na sua conta do Claude, disponível em qualquer dispositivo.':'Salvo neste navegador. Se abrir em outro dispositivo, o progresso não acompanha.')+'</p>';
+  if(CLOUDBAD)h+='<p class="muted" role="alert">A cópia salva na sua conta do Claude está com dados inválidos. Ela não foi aplicada nem sobrescrita.</p>';
+  if(badOriginal()!==null)h+='<p class="muted" role="alert">Parte do progresso salvo neste aparelho estava danificada e foi ignorada. O original ficou guardado.</p><div class="row" style="margin-bottom:16px"><button class="btn" data-act="bad-export">Baixar o original</button><button class="btn flat" data-act="bad-drop">Apagar o original</button></div>';
+  h+='<div class="row">';
   h+='<button class="btn" data-act="export">Baixar progresso (JSON)</button><button class="btn" data-act="import">Importar progresso</button><input type="file" id="impFile" accept="application/json,.json" hidden>';
-  if(IMP){var ik=Object.keys(IMP.top||{}).filter(function(k){return IMP.top[k]&&IMP.top[k].rev}).length;h+='</div><div class="row"><p class="muted" role="status" style="margin:6px 0 0">Arquivo lido: '+ik+' tópicos revisados. Isso substitui o progresso atual.</p></div><div class="row"><button class="btn pri" data-act="import2">Substituir pelo arquivo</button><button class="btn flat" data-act="importno">Cancelar</button>'}
+  if(IMP){var ik=Object.keys(IMP.top||{}).filter(function(k){return IMP.top[k]&&IMP.top[k].rev}).length;h+='</div><div class="row"><p class="muted" role="status" style="margin:6px 0 0">Arquivo lido: '+ik+' tópicos revisados. Isso substitui o progresso atual.'+(IMPBAD?' O arquivo tem itens inválidos ('+IMPBAD+'), que serão ignorados.':'')+'</p></div><div class="row"><button class="btn pri" data-act="import2">Substituir pelo arquivo</button><button class="btn flat" data-act="importno">Cancelar</button>'}
   else if(IMPMSG)h+='</div><div class="row"><p class="muted" role="status" style="margin:6px 0 0">'+esc(IMPMSG)+'</p>';
   if(!CONFIRM)h+='<button class="btn flat" data-act="reset">Zerar progresso</button>';
   else h+='<button class="btn" style="border-color:var(--bad);color:var(--bad)" data-act="reset2">Confirmar: apagar tudo</button><button class="btn flat" data-act="resetno">Cancelar</button>';
@@ -752,7 +820,7 @@ document.addEventListener('change',function(e){
   if(e.target.id==='impFile'){
     var f=e.target.files&&e.target.files[0];if(!f)return;
     var rd=new FileReader();
-    rd.onload=function(){try{var o=JSON.parse(rd.result);if(!o||typeof o!=='object'||typeof o.top!=='object'||o.top===null)throw 0;IMP=o;IMPMSG=''}catch(err){IMP=null;IMPMSG='Esse arquivo não é um progresso válido do Matriz Mucambo.'}render()};
+    rd.onload=function(){try{var o=JSON.parse(rd.result);if(!isObj(o)||!isObj(o.top))throw 0;var cl=cleanState(o);IMP=cl.s;IMPBAD=cl.bad;IMPMSG=''}catch(err){IMP=null;IMPMSG='Esse arquivo não é um progresso válido do Matriz Mucambo.'}render()};
     rd.onerror=function(){IMP=null;IMPMSG='Não consegui ler o arquivo.';render()};
     rd.readAsText(f);return;
   }
@@ -854,9 +922,11 @@ document.addEventListener('click',function(e){
   }else if(a==='simquit'||a==='simagain'){SIM=null;S.run=null;save();render();window.scrollTo(0,0)}
   else if(a==='export'){dlFile('progresso-matriz-mucambo.json',JSON.stringify(S,null,2));S.bk=Date.now();save();render()}
   else if(a==='import'){var fi=document.getElementById('impFile');if(fi){fi.value='';fi.click()}}
-  else if(a==='snaprest'){var sl=snapList(),sn=sl[parseInt(key,10)];if(sn){snap('antes de restaurar uma cópia');var thr=S.theme;S=Object.assign(blank(),sn.s);if(thr)S.theme=thr;IMPMSG='Cópia restaurada. O progresso que existia antes ficou guardado na lista.';save();render()}}
-  else if(a==='import2'&&IMP){snap('antes de importar um arquivo');S=Object.assign(blank(),IMP);IMP=null;IMPMSG='Progresso importado.';save();render()}
+  else if(a==='snaprest'){var sl=snapList(),sn=sl[parseInt(key,10)];if(sn){snap('antes de restaurar uma cópia');var thr=S.theme;S=cleanState(sn.s).s;if(thr)S.theme=thr;IMPMSG='Cópia restaurada. O progresso que existia antes ficou guardado na lista.';save();render()}}
+  else if(a==='import2'&&IMP){snap('antes de importar um arquivo');S=IMP;IMP=null;IMPMSG='Progresso importado.';save();render()}
   else if(a==='importno'){IMP=null;IMPMSG='';render()}
+  else if(a==='bad-export'){var bo=badOriginal();if(bo!==null)dlFile('progresso-original-com-problema.json',bo)}
+  else if(a==='bad-drop'){try{localStorage.removeItem(BADKEY)}catch(err){}render()}
   else if(a==='sync-connect'){var te=document.getElementById('syncTok');syncConnect(te?te.value:'')}
   else if(a==='sync-now'){syncPull(true)}
   else if(a==='sync-off'){syncOff()}

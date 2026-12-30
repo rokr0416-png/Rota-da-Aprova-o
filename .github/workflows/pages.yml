@@ -18,7 +18,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python3 tools/build.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      # gera o site e roda os testes; se algum falhar, nada é publicado
+      - run: npm test
+        timeout-minutes: 10
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist/site
