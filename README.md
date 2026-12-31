@@ -39,6 +39,10 @@ node tests/e2e.js             # roda os testes
 
 Quem já abriu o app recebe um aviso "Há uma versão nova do app" (compara `version.json`) e atualiza com um toque. A tela **Dados > Versão do app** tem o botão "Verificar atualização".
 
+### Firebase Hosting (em migração)
+
+Com o segredo `FIREBASE_SERVICE_ACCOUNT` em **Settings > Secrets and variables > Actions**, cada push na `main` também publica em `https://rotadb-eb676.web.app/`. A conta de serviço precisa de **Firebase Hosting Admin** e **API Keys Viewer**. O endereço novo não enxerga o progresso salvo no endereço antigo: sincronize ou baixe o arquivo antes.
+
 ## Progresso e sincronização entre aparelhos
 
 O progresso fica no **IndexedDB** do navegador. Cada ação é um evento num registro só de acréscimo (`app/core.js`, `app/store.js`); o estado da tela é calculado a partir dele. O progresso da versão anterior (localStorage) é migrado na primeira abertura e o original é preservado; ele não entra nas métricas novas.
