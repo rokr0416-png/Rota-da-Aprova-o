@@ -73,7 +73,7 @@ def main():
     data = json.dumps(D, ensure_ascii=False, separators=(',', ':'))
     tpl = read(os.path.join(APP, 'index.html'))
     css = read(os.path.join(APP, 'styles.css'))
-    js = read(os.path.join(APP, 'app.js'))
+    js = '\n'.join(read(os.path.join(APP, n)) for n in ('core.js', 'store.js', 'sync.js', 'app.js'))
 
     h = hashlib.sha1()
     for part in (data, tpl, css, js, read(os.path.join(APP, 'sw.js'))):

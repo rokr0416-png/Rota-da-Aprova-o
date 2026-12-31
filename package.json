@@ -3,7 +3,7 @@
   "private": true,
   "scripts": {
     "build": "python3 tools/build.py",
-    "test": "python3 tools/build.py && node tests/e2e.js"
+    "test": "python3 tools/build.py && node tests/core.js && node tests/e2e.js && node tests/v2.js"
   },
   "devDependencies": { "playwright": "1.63.0" }
 }

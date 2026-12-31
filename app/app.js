@@ -14,115 +14,14 @@ function allQ(o){return [].concat.apply([],o.sets)}
 var TBY={};T.forEach(function(o){TBY[o.key]=o});
 var IV=[1,3,7,14,30];
 var KEY='matriz-mucambo-v1';
-function blank(){return {v:1,top:{},ans:{},err:{},fix:{},flag:{},sims:[],run:null,at:0}}
-/* ---------- Dados de fora ----------
-   A gravação do navegador, o arquivo importado, a nuvem e as cópias de segurança passam por aqui antes de virar progresso.
-   O que não tem o formato esperado é descartado e contado. Campos que esta versão não conhece são mantidos. */
-function isObj(x){return !!x&&typeof x==='object'&&!Array.isArray(x)}
-function isKey(k){return typeof k==='string'&&/^[\w.-]{1,60}$/.test(k)&&!(k in {})}
-function isInt(x){return typeof x==='number'&&x>=0&&x%1===0}
-function isNum(x){return typeof x==='number'&&isFinite(x)}
-function isDate(x){return typeof x==='string'&&/^\d{4}-\d\d-\d\d$/.test(x)}
-function isMark(x){return x===true||x===false||x===0||x===1}
-function isChoice(x){return x===0||x===1||x===2||x===3}
-function isRun(x){
-  return isObj(x)&&isInt(x.i)&&(x.t0===undefined||isNum(x.t0))&&Array.isArray(x.qs)&&x.i<x.qs.length&&x.qs.every(function(q){
-    return isObj(q)&&isKey(q.id)&&Array.isArray(q.ord)&&q.ord.length===4&&[0,1,2,3].every(function(n){return q.ord.indexOf(n)>=0})&&(q.ch===undefined||q.ch===null||isChoice(q.ch))});
-}
-function cleanState(o){
-  var bad=0,r=blank();
-  if(!isObj(o))return {s:r,bad:1};
-  /* registro: mantém as chaves seguras; um campo conhecido com tipo errado sai */
-  function rec(v,rules){
-    var out={};
-    Object.keys(v).forEach(function(k){if(isKey(k)&&(!rules[k]||rules[k](v[k])))out[k]=v[k];else bad++});
-    return out;
-  }
-  /* dicionário chave -> valor: entrada inválida sai inteira */
-  function map(v,one){
-    var out={};
-    if(v===undefined)return out;
-    if(!isObj(v)){bad++;return out}
-    Object.keys(v).forEach(function(k){var x=isKey(k)?one(v[k]):undefined;if(x===undefined)bad++;else out[k]=x});
-    return out;
-  }
-  function only(test){return function(x){return test(x)?x:undefined}}
-  var rest=rec(o,{top:isAny,ans:isAny,err:isAny,fix:isAny,flag:isAny,sims:isAny,run:isAny,plan:isAny,
-    v:isInt,at:isNum,bk:isNum,theme:function(x){return x==='auto'||x==='dark'||x==='light'}});
-  Object.keys(rest).forEach(function(k){r[k]=rest[k]});
-  r.top=map(o.top,function(t){return isObj(t)?rec(t,{open:isMark,rev:isInt,fast:isMark,set:function(x){return isInt(x)&&x<10},dom:isMark,first:isDate,last:isDate,due:isDate}):undefined});
-  r.ans=map(o.ans,function(a){if(!isObj(a)||typeof a.ok!=='boolean')return undefined;return rec(a,{ch:isChoice,t:isNum})});
-  r.err=map(o.err,only(isInt));
-  r.fix=map(o.fix,only(isDate));
-  r.flag=map(o.flag,only(isMark));
-  r.sims=[];
-  if(Array.isArray(o.sims))o.sims.forEach(function(s){
-    if(isObj(s)&&isDate(s.date)&&isInt(s.total)&&isInt(s.ok)&&s.ok<=s.total)r.sims.push(rec(s,{ms:isNum,by:isObj}));else bad++});
-  else if(o.sims!==undefined)bad++;
-  r.run=null;
-  if(isRun(o.run))r.run=o.run;else if(o.run!==undefined&&o.run!==null)bad++;
-  if(o.plan!==undefined){
-    if(isObj(o.plan)){
-      r.plan=rec(o.plan,{date:function(x){return x===''||isDate(x)},days:function(x){return Array.isArray(x)&&x.every(function(d){return isInt(d)&&d<7})},
-        goal:isInt,gu:isInt,nd:isInt,warn:function(x){return x===''||x==='short'||x==='fast'},start:isDate,asg:isObj});
-      if(r.plan.asg)r.plan.asg=map(r.plan.asg,only(isDate));
-    }else{delete r.plan;bad++}
-  }
-  return {s:r,bad:bad};
-}
-function isAny(){return true}
-/* ---------- Junção com a nuvem ----------
-   "base" é o progresso como estava na última vez em que este aparelho e a nuvem ficaram iguais. Comparando os dois lados com ela,
-   dá para saber quem mudou cada item, em vez de o aparelho que salvou por último apagar o outro. Sem base, soma os dois. */
-var BASEKEY='matriz-mucambo-v1-base';
-function canon(x){return JSON.stringify(x,function(k,v){return isObj(v)?Object.keys(v).sort().reduce(function(o,n){o[n]=v[n];return o},{}):v})}
-function same(a,b){
-  function core(o){var c=Object.assign({},o);delete c.at;delete c.theme;return canon(c)}
-  return core(a)===core(b);
-}
-function copy(o){return JSON.parse(JSON.stringify(o))}
-function readBase(id){try{var b=JSON.parse(localStorage.getItem(BASEKEY));if(b&&b.id===id)return cleanState(b.s).s}catch(e){}return null}
-function writeBase(id,s){try{localStorage.setItem(BASEKEY,JSON.stringify({id:id,s:s}))}catch(e){dropBase()}}
-function dropBase(){try{localStorage.removeItem(BASEKEY)}catch(e){}}
-function m3(b,l,r,both){
-  if(canon(l)===canon(r))return l;
-  if(canon(l)===canon(b))return r;
-  if(canon(r)===canon(b))return l;
-  /* os dois mudaram: o que um apagou e o outro alterou fica */
-  if(l===undefined||l===null)return r;
-  if(r===undefined||r===null)return l;
-  return both(l,r);
-}
-function mergeState(base,loc,rem){
-  var b=base||{},out=Object.assign({},rem,loc);
-  function mine(l){return l}
-  function theirs(l,r){return r}
-  var BOTH={
-    top:function(l,r){var w=(r.rev||0)>(l.rev||0)||(r.rev||0)===(l.rev||0)&&(r.last||'')>(l.last||'')?r:l,o=Object.assign({},w);if(l.dom||r.dom)o.dom=1;return o},
-    ans:function(l,r){return (r.t||0)>(l.t||0)?r:l},
-    err:function(l,r){return Math.max(l,r)},
-    fix:function(l,r){return r>l?r:l},
-    flag:mine};
-  Object.keys(BOTH).forEach(function(n){
-    var o={},B=b[n]||{},L=loc[n]||{},R=rem[n]||{};
-    Object.keys(Object.assign({},L,R)).forEach(function(k){var v=m3(B[k],L[k],R[k],BOTH[n]);if(v!==undefined)o[k]=v});
-    out[n]=o;
-  });
-  ['v','bk','theme','plan','run'].forEach(function(n){var v=m3(b[n],loc[n],rem[n],base?mine:theirs);if(v===undefined)delete out[n];else out[n]=v});
-  if(out.run===undefined)out.run=null;
-  function keys(a){var o={};(a||[]).forEach(function(x){o[canon(x)]=x});return o}
-  var SB=keys(b.sims),SL=keys(loc.sims),SR=keys(rem.sims),all=Object.assign({},SR,SL);
-  out.sims=Object.keys(all).filter(function(k){return !(SB[k]&&(!SL[k]||!SR[k]))}).map(function(k){return all[k]})
-    .sort(function(x,y){return x.date<y.date?-1:x.date>y.date?1:0}).slice(-60);
-  out.at=Math.max(loc.at||0,rem.at||0);
-  return out;
-}
+/* validação, eventos e projeção ficam em core.js; o banco em store.js; a rede em sync.js */
+var C=window.RotaCore,Store=window.RotaStore,Sync=window.RotaSync;
+var cleanState=C.cleanState,blank=C.blank,isObj=C.isObj,isDate=C.isDate;
 /* o original de uma gravação com problema fica guardado antes de qualquer nova gravação */
 var BADKEY='matriz-mucambo-v1-invalido';
 function keepOriginal(raw){try{localStorage.setItem(BADKEY,raw)}catch(e){}}
 function badOriginal(){try{return localStorage.getItem(BADKEY)}catch(e){return null}}
 var S=blank(),storeMode='local',dbDoc=null,DL=null,CLOUDBAD=false;var READY=!(window.claude&&window.claude.use);
-try{var raw=localStorage.getItem(KEY);if(raw){var loaded=null;try{loaded=cleanState(JSON.parse(raw))}catch(e){}if(!loaded||loaded.bad)keepOriginal(raw);if(loaded)S=loaded.s}}catch(e){}
 var HOSTTHEME=document.documentElement.getAttribute('data-theme'),TKEY='matriz-mucambo-theme',LSTHEME=null;
 try{LSTHEME=localStorage.getItem(TKEY)}catch(e){}
 var TICON={auto:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17" /><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>',
@@ -151,12 +50,76 @@ function askPersist(){
   if(PERSISTED)return;PERSISTED=true;
   try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(function(){})}catch(e){}
 }
-function save(){
-  S.at=Date.now();
-  try{localStorage.setItem(KEY,JSON.stringify(S));if(SAVEFAIL){SAVEFAIL=false;warnBar()}}catch(e){if(!SAVEFAIL){SAVEFAIL=true;warnBar()}}
+/* ---------- Gravação: cada ação vira um evento ----------
+   O evento muda a tela na hora, entra num diário e é gravado no IndexedDB junto com a projeção.
+   Só sai do diário depois que a transação é confirmada. */
+var QUEUE=[],EPOCH='0',FLUSHING=false,LOADED=false,CH=null;
+try{CH=new BroadcastChannel('rota-v2')}catch(e){}
+function setFail(v){if(SAVEFAIL!==v){SAVEFAIL=v;warnBar()}}
+function local(s){
+  if(LSTHEME)s.theme=LSTHEME;
+  try{var bk=+localStorage.getItem('rota-v2-bk');if(bk)s.bk=bk}catch(e){}
+  return s;
+}
+function copy(o){return JSON.parse(JSON.stringify(o))}
+function emit(type,entityId,payload){
+  var e={schemaVersion:C.SCHEMA,eventId:Store.uid(),deviceId:'pendente',deviceSeq:1,lamport:0,occurredAt:Date.now(),type:type,entityId:entityId,epoch:EPOCH,payload:copy(payload)};
+  if(C.classify(e)!=='ok'){if(window.console)console.error('evento inválido',type);return}
+  S=local(C.apply(S,e));
+  if(C.isEpochType(type))EPOCH=e.eventId;
+  QUEUE.push(e);
+  try{Store.journalSet(Store.journal().concat([e]))}catch(x){}
+  flush();
   if(!PERSISTED&&hasData(S))askPersist();
-  if(syncOn())schedulePush();
-  if(dbDoc){clearTimeout(saveTimer);saveTimer=setTimeout(function(){try{var sent=copy(S);Promise.resolve(dbDoc.set(sent)).then(function(){writeBase('claude',sent)}).catch(function(){})}catch(e){}},900)}
+}
+function flush(){
+  if(FLUSHING||!QUEUE.length)return Promise.resolve();
+  FLUSHING=true;var batch=QUEUE.slice();
+  return Store.commit(batch).then(function(r){
+    var ids={};batch.forEach(function(e){ids[e.eventId]=1});
+    QUEUE=QUEUE.filter(function(e){return !ids[e.eventId]});
+    try{Store.journalSet(Store.journal().filter(function(e){return !ids[e.eventId]}))}catch(x){}
+    FLUSHING=false;setFail(false);
+    if(QUEUE.length)return flush();
+    refresh(r);
+    if(CH)try{CH.postMessage('mudou')}catch(x){}
+    mirror();schedulePush();
+  }).catch(function(err){FLUSHING=false;setFail(true)});
+}
+/* troca o estado em memória pelo reconstruído do banco; redesenha só se mudou algo (outra aba, nuvem, backup) */
+function refresh(r){
+  var next=local(r.state),mudou=C.canon(core(next))!==C.canon(core(S));
+  S=next;EPOCH=r.epoch;
+  if(mudou&&LOADED)render();
+}
+function core(o){var c=Object.assign({},o);delete c.at;delete c.theme;delete c.bk;return c}
+function reload(){
+  if(QUEUE.length)return Promise.resolve();
+  return Store.verify(false).then(function(v){if(!QUEUE.length)refresh({state:v.state,epoch:C.currentEpoch(v.events)})}).catch(function(){});
+}
+if(CH)CH.onmessage=function(){reload()};
+/* primeira abertura migra a v1; as próximas reconstroem o estado a partir dos eventos */
+function boot(){
+  var raw=null,v1=null;
+  try{raw=localStorage.getItem(KEY)}catch(e){}
+  if(raw){var loaded=null;try{loaded=cleanState(JSON.parse(raw))}catch(e){}if(!loaded||loaded.bad)keepOriginal(raw);if(loaded)v1=loaded.s}
+  if(v1&&v1.theme&&!LSTHEME){LSTHEME=v1.theme;try{localStorage.setItem(TKEY,LSTHEME)}catch(e){}}
+  try{if(v1&&v1.bk&&!localStorage.getItem('rota-v2-bk'))localStorage.setItem('rota-v2-bk',String(v1.bk))}catch(e){}
+  dropStoredToken();
+  QUEUE=Store.journal().filter(function(e){return C.classify(e)==='ok'});
+  if(v1)S=local(copy(v1));
+  return Store.open().then(function(){return Store.migrate(raw,v1,Date.now())}).then(flush)
+    .then(function(){return Store.verify(true)})
+    .then(function(v){S=local(v.state);EPOCH=C.currentEpoch(v.events);QUEUE.forEach(function(e){S=local(C.apply(S,e))})})
+    .catch(function(){QUEUE.forEach(function(e){S=local(C.apply(S,e))});setFail(true)});
+}
+/* modo artefato do Claude: a conta guarda uma cópia; o que vier de outro aparelho entra como legado (só soma) */
+function mirror(){
+  if(!dbDoc)return;
+  clearTimeout(saveTimer);saveTimer=setTimeout(function(){
+    var sent=copy(S);
+    try{Promise.resolve(dbDoc.set(sent)).then(function(){return Store.put('sync',{k:'claude',hash:C.checksum(C.canon(core(sent)))})}).catch(function(){})}catch(e){}
+  },900);
 }
 function lim(p){return Promise.race([Promise.resolve(p),new Promise(function(r){setTimeout(function(){r(null)},10000)})])}
 function ready(){READY=true;render()}
@@ -172,11 +135,14 @@ function initStore(){
       var snap=await lim(ref.get());if(!snap){ready();return}
       var rem=null;if(snap.exists&&snap.data()){rem=cleanState(JSON.parse(JSON.stringify(snap.data())));if(rem.bad){CLOUDBAD=true;ready();return}}
       dbDoc=ref;storeMode='cloud';
-      if(rem){
-        var m=mergeState(readBase('claude'),S,rem.s),mudou=!same(m,rem.s);
-        if(!same(m,S)||m.at!==S.at){S=cleanState(m).s;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
-        if(mudou)save();else writeBase('claude',rem.s);
-      }else{save()}
+      if(rem&&hasData(rem.s)){
+        var last=null;try{last=await Store.get('sync','claude')}catch(e){}
+        var h=C.checksum(C.canon(core(rem.s)));
+        if((!last||last.hash!==h)&&C.canon(core(rem.s))!==C.canon(core(S))){
+          emit('legacy.snapshot.imported','progress',{state:rem.s,source:'claude',prefer:false});
+          try{await Store.put('sync',{k:'claude',hash:h})}catch(e){}
+        }else mirror();
+      }else mirror();
       ready();
     }catch(e){ready()}
   })();
@@ -389,10 +355,16 @@ function planBuild(){
   days.forEach(function(dd){if(!pq.length)return;var k=iso(dd);pq.splice(0,goal).forEach(function(o){asg[o.key]=k});nd++});
   S.plan=Object.assign({},S.plan,{asg:asg,start:iso(t0),gu:goal,warn:warn,nd:nd});
 }
-function replan(msg){planBuild();save();PLANMSG=msg||'';ADJ=false;render()}
+/* muda o plano e registra o resultado como um evento */
+function planSet(patch,auto){
+  var before=S.plan;S.plan=Object.assign({},S.plan,patch);planBuild();
+  var p=S.plan;delete p.auto;S.plan=before;
+  emit('plan.updated','plan',{plan:p,auto:!!auto});
+}
+function replan(patch,msg){planSet(patch,false);PLANMSG=msg||'';ADJ=false;render()}
 function ensurePlan(){
   if(S.plan&&S.plan.asg&&S.plan.start)return;
-  planBuild();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+  planSet({},true);
 }
 function planCalc(){
   var p=PL(),t0=tdate(),td=iso(t0),sp=S.plan||{},asg=sp.asg||{};
@@ -551,7 +523,7 @@ function drawer(id,title,body,def){
 function vTopic(key){
   var o=TBY[key];if(!o)return vMatriz();
   var t=S.top[key]||{},ta=topicAns(o),du=isDue(key);
-  if(!t.open){S.top[key]=Object.assign(t,{open:1});save()}
+  if(!t.open){emit('topic.opened',key,{});t=S.top[key]||{}}
   var h='<a class="crumb" href="#matriz">← Matriz do edital</a><div class="kick">'+esc(o.d.nome)+' · tópico '+o.n+' de '+T.length+'</div><h1 class="ttl">'+esc(o.t.t)+'</h1>';
   h+=drawer(key+'-r','Regras essenciais','<ul class="rules">'+o.t.r.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul><p class="note">Escrito por IA a partir do edital. Confira artigos, penas e prazos no texto oficial.</p>',true);
   h+=drawer(key+'-p','Pegadinhas · '+o.t.p.length,'<ul class="pit">'+o.t.p.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>',true);
@@ -591,10 +563,7 @@ function restoreRun(){
   var r=S.run;if(!r||!r.qs||!r.qs.length)return false;
   var qs=[];for(var k=0;k<r.qs.length;k++){var it=r.qs[k],m=QMAP[it.id];if(!m)return false;
     var q=m.q;qs.push({q:{id:q.id,q:q.q,e:q.e,a:it.ord.map(function(x){return q.a[x]}),c:it.ord.indexOf(q.c)},o:m.o,ord:it.ord,ch:it.ch===null||it.ch===undefined?undefined:it.ch})}
-  SIM={i:r.i,done:false,qs:qs,t0:r.t0};return true}
-function saveRun(){
-  if(!SIM||SIM.done){S.run=null;return}
-  S.run={i:SIM.i,t0:SIM.t0,qs:SIM.qs.map(function(c){return {id:c.q.id,ord:c.ord,ch:c.ch===undefined?null:c.ch}})};save()}
+  SIM={sid:r.sid||'legacy-'+(r.t0||0),i:r.i,done:false,qs:qs,t0:r.t0};return true}
 function fmtT(ms){var s=Math.round(ms/1000),m=Math.floor(s/60);return m+'min '+pad(s%60)+'s'}
 function vSim(){
   if(SIM&&SIM.done)return vSimResult();
@@ -656,6 +625,33 @@ function vErros(){
   return h;
 }
 var IMP=null,IMPBAD=0,IMPMSG='';
+/* ---------- Backup v2 e substituição ---------- */
+function exportData(){
+  var at=Date.now();
+  Promise.all([Store.all('events'),Store.all('legacy'),Store.get('meta','device')]).then(function(r){return r}).catch(function(){return [QUEUE,[],null]}).then(function(r){
+    var body={state:S,events:r[0],legacy:r[1]};
+    body=copy(body);
+    dlFile('progresso-matriz-mucambo.json',JSON.stringify({backupVersion:2,deviceId:r[2]?r[2].deviceId:null,exportedAt:at,state:body.state,events:body.events,legacy:body.legacy,checksum:C.checksum(C.canon(body))},null,1));
+    try{localStorage.setItem('rota-v2-bk',String(at))}catch(e){}
+    S.bk=at;render();
+  });
+}
+/* lança erro se qualquer parte estiver inválida: um arquivo ruim nunca é aplicado pela metade */
+function readBackup(o){
+  if(o.backupVersion!==2||!Array.isArray(o.events)||!Array.isArray(o.legacy))throw 0;
+  if(C.checksum(C.canon({state:o.state,events:o.events,legacy:o.legacy}))!==o.checksum)throw 0;
+  var st=cleanState(o.state);if(st.bad)throw 0;
+  o.events.forEach(function(e){if(C.classify(e)==='invalid')throw 0});
+  return {state:st.s,events:o.events};
+}
+function mergeEvents(events){
+  return flush().then(function(){return Store.addRemote(events)}).then(function(r){return Store.verify(false).then(function(v){
+    refresh({state:v.state,epoch:C.currentEpoch(v.events)});
+    if(CH)try{CH.postMessage('mudou')}catch(x){}
+    mirror();schedulePush();
+  })});
+}
+function replaceState(st){var p=copy(st);delete p.theme;delete p.bk;emit('progress.imported','progress',{state:p})}
 var BUILD=window.__BUILD||{id:'local',at:'—'};
 var CANUPD=!(window.claude&&window.claude.use)&&/^https?:$/.test(location.protocol),UPDMSG='',UPDNEW=null,UPDLAST=0;
 function dlFile(name,text){
@@ -678,9 +674,8 @@ function checkUpdate(manual){
   }).catch(function(){if(manual){UPDMSG='Não consegui verificar agora. Confira a conexão.';var m=document.getElementById('updmsg');if(m)m.textContent=UPDMSG}});
 }
 function applyUpdate(){
-  save();
   var u=location.pathname+'?v='+encodeURIComponent((UPDNEW&&UPDNEW.id)||Date.now())+(location.hash||'');
-  location.replace(u);
+  flush().then(function(){location.replace(u)});
 }
 
 /* ---------- Cópias de segurança automáticas ----------
@@ -714,126 +709,115 @@ function bkNote(){
   return '<p class="muted" style="margin:10px 0 0">Último arquivo baixado em '+new Date(S.bk).toLocaleDateString('pt-BR')+(d>=14?' (há '+d+' dias). Vale baixar outro.':'.')+'</p>';
 }
 
-/* ---------- Sincronização entre aparelhos (Gist secreto do GitHub) ---------- */
-var SKEY='matriz-mucambo-sync',SYNC={token:'',gist:'',last:0},SYNCMSG='',SYNCASK=null,SYNCBUSY=false,SYNCDIRTY=false,SPT=null,SYNCPULL=0;
+/* ---------- Sincronização entre aparelhos ----------
+   Arquivos JSONL por aparelho num repositório privado. A chave fica só na memória desta aba. */
+var SKEY='matriz-mucambo-sync',GH={repo:'',branch:'',token:'',last:0},OLD={gist:'',removed:false},SYNCMSG='',SYNCBUSY=false,SYNCDIRTY=false,SPT=null,SYNCPULL=0,GIST=null;
 var GDESC='Rota da Aprovação — progresso',GFILE='progresso.json';
-try{var sraw=localStorage.getItem(SKEY);if(sraw)SYNC=Object.assign(SYNC,JSON.parse(sraw))}catch(e){}
 var CANSYNC=CANUPD;
-function syncStore(){try{localStorage.setItem(SKEY,JSON.stringify(SYNC))}catch(e){}}
-function syncOn(){return !!(CANSYNC&&SYNC.token&&SYNC.gist&&!SYNCASK)}
+/* a versão anterior guardava a chave no navegador: sai na primeira abertura */
+function dropStoredToken(){
+  try{var r=localStorage.getItem(SKEY);if(!r)return;var o=JSON.parse(r)||{};
+    OLD.gist=typeof o.gist==='string'?o.gist:'';OLD.removed=!!(o.token||o.removed);
+    localStorage.setItem(SKEY,JSON.stringify({gist:OLD.gist,removed:OLD.removed}));
+  }catch(e){try{localStorage.removeItem(SKEY)}catch(x){}}
+}
 function hasData(o){return !!(o&&(Object.keys(o.top||{}).length||Object.keys(o.ans||{}).length))}
 function nRev(o){return Object.keys((o&&o.top)||{}).filter(function(k){return o.top[k]&&o.top[k].rev}).length}
-function gh(path,opt){
-  opt=opt||{};var h={'Accept':'application/vnd.github+json','Authorization':'Bearer '+(opt.token||SYNC.token)};
-  if(opt.body)h['Content-Type']='application/json';
-  return fetch('https://api.github.com'+path,{method:opt.method||'GET',headers:h,body:opt.body,cache:'no-store',keepalive:!!opt.keep}).then(function(r){
-    if(!r.ok){var e=new Error('http');e.status=r.status;throw e}return r.json()});
-}
-function parseRemote(g){
-  var f=g&&g.files&&g.files[GFILE];if(!f||!f.content)return null;
-  var o=null,c=null;try{o=JSON.parse(f.content);c=cleanState(o)}catch(e){}
-  /* dado inválido na nuvem: nem aplica nem sobrescreve */
-  if(!c||c.bad||!isObj(o.top)){var er=new Error('invalid');er.invalid=true;throw er}
-  return c.s;
-}
 function syncMsg(m){SYNCMSG=m;if(route().v==='dados')render()}
 function syncErr(e){
-  if(e&&e.invalid)return 'O progresso guardado na nuvem está com dados inválidos. Não apliquei nem sobrescrevi nada. Para voltar a sincronizar, apague em gist.github.com o arquivo “'+GDESC+'” e conecte de novo.';
-  if(e&&(e.status===401||e.status===403)){return 'A chave não funcionou. Confira se ela tem a permissão "gist" e não expirou.'}
-  if(e&&e.status===404)return 'O arquivo de sincronização não foi encontrado. Desconecte e conecte de novo.';
+  var c=e&&(e.code||''),st=e&&e.status;
+  if(c==='public')return 'Esse repositório é público. Use um repositório privado.';
+  if(st===401||st===403)return 'A chave não funcionou. Confira se ela dá acesso de leitura e escrita a Contents desse repositório e não expirou.';
+  if(st===404||st===409)return 'Não encontrei o repositório ou a branch. Ele precisa existir, ser privado e ter pelo menos um arquivo (marque “Add a README” ao criar).';
+  if(st===422)return 'O GitHub recusou a gravação várias vezes. Os registros continuam guardados aqui; tente de novo daqui a pouco.';
   return 'Sem conexão com o GitHub agora. O progresso continua salvo neste aparelho e sincroniza depois.';
 }
-function adopt(rem,nosnap){
-  if(!nosnap)snap('antes de receber da nuvem',true);
-  var th=S.theme;S=cleanState(rem).s;if(th)S.theme=th;else delete S.theme;
-  try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
-  SYNC.last=Date.now();syncStore();render();
-}
-function findGist(tok,page){
-  return gh('/gists?per_page=100&page='+page,{token:tok}).then(function(list){
-    for(var i=0;i<list.length;i++){if(list[i].description===GDESC&&list[i].files&&list[i].files[GFILE])return list[i]}
-    if(list.length===100&&page<5)return findGist(tok,page+1);
-    return null;
-  });
-}
-function syncConnect(tok){
-  tok=(tok||'').trim();
-  if(!tok){syncMsg('Cole a chave primeiro.');return}
-  if(SYNCBUSY)return;SYNCBUSY=true;syncMsg('Conectando…');
-  findGist(tok,1).then(function(g){
-    if(!g){
-      return gh('/gists',{token:tok,method:'POST',body:JSON.stringify({description:GDESC,public:false,files:{'progresso.json':{content:JSON.stringify(S)}}})}).then(function(c){
-        SYNC={token:tok,gist:c.id,last:Date.now()};syncStore();writeBase(c.id,copy(S));SYNCMSG='Conectado. Este aparelho enviou o progresso para a nuvem.';
-      });
-    }
-    return gh('/gists/'+g.id,{token:tok}).then(function(full){
-      var rem=parseRemote(full);
-      if(rem&&hasData(rem)&&hasData(S)&&rem.at!==S.at){SYNCASK={rem:rem,gid:g.id,tok:tok};SYNCMSG='';return}
-      SYNC={token:tok,gist:g.id,last:Date.now()};syncStore();dropBase();
-      if(rem&&hasData(rem)&&!hasData(S)){adopt(rem);writeBase(g.id,rem);SYNCMSG='Conectado. O progresso da nuvem foi carregado.'}
-      else{SYNCMSG='Conectado.';SYNCBUSY=false;return syncPush(true)}
-    });
-  }).catch(function(e){SYNC.token='';SYNC.gist='';SYNCMSG=syncErr(e)}).then(function(){SYNCBUSY=false;if(route().v==='dados')render()});
-}
-function syncAsk(use){
-  var a=SYNCASK;if(!a)return;SYNCASK=null;
-  SYNC={token:a.tok,gist:a.gid,last:Date.now()};syncStore();
-  writeBase(a.gid,a.rem);
-  if(use==='cloud'){snap('antes de usar o progresso da nuvem');adopt(a.rem,true);SYNCMSG='Pronto. Este aparelho agora usa o progresso da nuvem.'}
-  else{S.at=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}SYNCMSG='Pronto. A nuvem agora usa o progresso deste aparelho.';syncPush(true)}
-  if(route().v==='dados')render();
-}
-function schedulePush(){clearTimeout(SPT);SPT=setTimeout(function(){syncPush(false)},2500)}
-/* uma rodada: lê a nuvem, junta com o que há aqui e envia só se a nuvem precisar */
-function syncRound(manual){
-  var id=SYNC.gist;
-  return gh('/gists/'+id).then(function(full){
-    var rem=parseRemote(full),m=rem?mergeState(readBase(id),S,rem):S,got=false;
-    if(!same(m,S)){adopt(m);got=true}
-    if(rem&&same(S,rem)){
-      writeBase(id,rem);SYNC.last=Date.now();syncStore();
-      if(manual)SYNCMSG=got?'Sincronizado. Carreguei o progresso mais novo da nuvem.':'Sincronizado. Tudo igual na nuvem.';
-      return;
-    }
-    S.at=Math.max(Date.now(),(rem&&rem.at||0)+1);
-    try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
-    var sent=copy(S);
-    return gh('/gists/'+id,{method:'PATCH',keep:true,body:JSON.stringify({files:{'progresso.json':{content:JSON.stringify(sent)}}})}).then(function(){writeBase(id,sent);SYNC.last=Date.now();syncStore();if(manual)SYNCMSG='Sincronizado.'});
-  });
-}
-function syncPush(manual){
+function connected(){return !!(CANSYNC&&GH.token&&GH.repo&&GH.branch)}
+function schedulePush(){if(!connected())return;clearTimeout(SPT);SPT=setTimeout(function(){syncNow(false)},2500)}
+function syncNow(manual){
   clearTimeout(SPT);SPT=null;
-  if(!syncOn())return Promise.resolve();
+  if(!connected())return Promise.resolve();
   if(SYNCBUSY){SYNCDIRTY=true;return Promise.resolve()}
-  SYNCBUSY=true;
-  return syncRound(manual).catch(function(e){SYNCMSG=syncErr(e);if(e&&e.status===404){SYNC.gist='';syncStore()}}).then(function(){
+  SYNCBUSY=true;SYNCPULL=Date.now();if(manual)syncMsg('Sincronizando…');
+  var cfg={repo:GH.repo,branch:GH.branch,token:GH.token};
+  return flush().then(function(){
+    if(QUEUE.length)throw new Error('pendente');
+    return Sync.round(cfg);
+  }).then(function(r){
+    return Store.verify(false).then(function(v){
+      if(!QUEUE.length)refresh({state:v.state,epoch:C.currentEpoch(v.events)});
+      if(CH&&r.received)try{CH.postMessage('mudou')}catch(x){}
+      if(r.received)mirror();
+      GH.last=Date.now();
+      SYNCMSG='Sincronizado: '+r.sent+' registro(s) enviado(s), '+r.received+' recebido(s).'+(r.bad?' Ignorei '+r.bad+' linha(s) inválida(s) na nuvem.':'')+(r.unknown?' Há registros de uma versão mais nova do app: atualize este aparelho.':'');
+    });
+  }).catch(function(e){SYNCMSG=syncErr(e)}).then(function(){
     SYNCBUSY=false;
     if(SYNCDIRTY){SYNCDIRTY=false;schedulePush()}
     if(route().v==='dados')render();
   });
 }
-function syncPull(manual){
-  if(!syncOn())return;
-  var now=Date.now();if(!manual&&now-SYNCPULL<30000)return;SYNCPULL=now;
-  if(SPT){return syncPush(manual)}
-  if(SYNCBUSY)return;SYNCBUSY=true;if(manual)syncMsg('Sincronizando…');
-  syncRound(manual).catch(function(e){SYNCMSG=syncErr(e);if(e&&e.status===404){SYNC.gist='';syncStore()}}).then(function(){SYNCBUSY=false;if(route().v==='dados')render()});
+function syncPull(){if(connected()&&Date.now()-SYNCPULL>30000)syncNow(false)}
+function syncConnect(repo,tok){
+  repo=(repo||'').trim().replace(/^https:\/\/github\.com\//,'').replace(/\.git$|\/$/g,'');tok=(tok||'').trim();
+  if(!/^[\w.-]+\/[\w.-]+$/.test(repo)){syncMsg('Escreva o repositório no formato usuario/nome.');return}
+  if(!tok){syncMsg('Cole a chave primeiro.');return}
+  if(SYNCBUSY)return;SYNCBUSY=true;syncMsg('Conectando…');
+  Sync.check({repo:repo,token:tok}).then(function(branch){
+    GH={repo:repo,branch:branch,token:tok,last:0};
+    return Store.put('sync',{k:'repo',repo:repo}).catch(function(){}).then(function(){SYNCBUSY=false;return syncNow(true)});
+  }).catch(function(e){SYNCBUSY=false;syncMsg(syncErr(e))});
 }
-function syncOff(){clearTimeout(SPT);SPT=null;SYNC={token:'',gist:'',last:0};SYNCASK=null;dropBase();syncStore();SYNCMSG='Desconectado. O progresso continua salvo neste aparelho.';render()}
+function syncOff(){clearTimeout(SPT);SPT=null;GH={repo:GH.repo,branch:'',token:'',last:0};SYNCMSG='Desconectado. A chave foi apagada da memória; o progresso continua salvo neste aparelho.';render()}
+/* importação do Gist antigo: só leitura */
+function gistApi(path,tok){return fetch('https://api.github.com'+path,{headers:{'Accept':'application/vnd.github+json','Authorization':'Bearer '+tok},cache:'no-store'}).then(function(r){if(!r.ok){var e=new Error('http');e.status=r.status;throw e}return r.json()})}
+function findGist(tok,page){
+  return gistApi('/gists?per_page=100&page='+page,tok).then(function(list){
+    for(var i=0;i<list.length;i++){if(list[i].description===GDESC&&list[i].files&&list[i].files[GFILE])return list[i]}
+    if(list.length===100&&page<5)return findGist(tok,page+1);
+    return null;
+  });
+}
+function parseRemote(g){
+  var f=g&&g.files&&g.files[GFILE];if(!f||!f.content)return null;
+  var o=null,c=null;try{o=JSON.parse(f.content);c=cleanState(o)}catch(e){}
+  if(!c||c.bad||!isObj(o.top)){var er=new Error('invalid');er.invalid=true;throw er}
+  return c.s;
+}
+function gistRead(tok){
+  tok=(tok||'').trim();if(!tok){syncMsg('Cole a chave do Gist primeiro.');return}
+  syncMsg('Lendo o Gist antigo…');
+  findGist(tok,1).then(function(g){return g?gistApi('/gists/'+g.id,tok):null}).then(function(full){
+    var rem=full&&parseRemote(full);
+    if(!rem){syncMsg('Não encontrei progresso no Gist antigo.');return}
+    GIST={state:rem,n:C.conflicts(S,rem)};SYNCMSG='';render();
+  }).catch(function(e){syncMsg(e&&e.invalid?'O progresso no Gist está com dados inválidos. Não apliquei nada.':syncErr(e))});
+}
+function gistApply(theirs){
+  if(!GIST)return;var g=GIST;GIST=null;snap('antes de importar o Gist antigo');
+  if(EPOCH==='0')emit('legacy.snapshot.imported','progress',{state:g.state,source:'gist',prefer:theirs});
+  else replaceState(g.state);
+  SYNCMSG='Progresso do Gist importado. O Gist não foi alterado.';render();
+}
 function syncPanel(){
   if(!CANSYNC)return '';
   var h='<section class="panel"><h2>Estudar em vários aparelhos</h2>';
-  if(SYNCASK){
-    h+='<p class="muted" role="status">Este aparelho e a nuvem têm progresso diferente. Qual deles você quer manter?</p><div class="row"><button class="btn pri" data-act="sync-cloud">Usar o da nuvem ('+nRev(SYNCASK.rem)+' tópicos revisados)</button><button class="btn" data-act="sync-local">Usar o deste aparelho ('+nRev(S)+')</button></div>';
-  }else if(SYNC.token&&SYNC.gist){
-    h+='<p class="muted">Conectado. O progresso sobe sozinho depois de cada resposta e desce quando você abre o app em outro aparelho.'+(SYNC.last?' Última sincronização: '+new Date(SYNC.last).toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})+'.':'')+'</p>';
+  if(connected()){
+    h+='<p class="muted">Conectado a <b>'+esc(GH.repo)+'</b>. Os registros sobem sozinhos enquanto esta aba estiver aberta.'+(GH.last?' Última sincronização: '+new Date(GH.last).toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})+'.':'')+'</p>';
     h+='<div class="row"><button class="btn" data-act="sync-now">Sincronizar agora</button><button class="btn flat" data-act="sync-off">Desconectar</button></div>';
-    h+='<p class="muted" style="margin:10px 0 0">Zerar o progresso em um aparelho zera nos outros.</p>';
+    h+='<p class="muted" style="margin:10px 0 0">Zerar ou substituir o progresso vale para todos os aparelhos.</p>';
   }else{
-    h+='<p class="muted">Para o progresso acompanhar você no celular e no computador, conecte este aparelho ao seu GitHub. É uma vez em cada aparelho.</p>';
-    h+='<ol class="muted" style="margin:0 0 12px;padding-left:20px"><li><a class="lnk" href="https://github.com/settings/tokens/new?scopes=gist&description=Rota%20da%20Aprova%C3%A7%C3%A3o" target="_blank" rel="noopener">Criar a chave no GitHub</a> (só a permissão <b>gist</b> fica marcada; em validade, escolha <b>No expiration</b>).</li><li>Toque em <b>Generate token</b> e copie a chave (começa com <b>ghp_</b>).</li><li>Cole abaixo e toque em Conectar. Nos outros aparelhos, use a mesma chave.</li></ol>';
-    h+='<label class="f" for="syncTok">Chave do GitHub<input type="password" id="syncTok" class="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="ghp_…"></label>';
+    if(OLD.removed)h+='<p class="muted" role="alert">A sincronização mudou. A chave antiga foi removida deste navegador; apague-a também no GitHub.</p>';
+    h+='<p class="muted">Use um repositório <b>privado</b> só para isso (crie com “Add a README”) e uma chave <b>fine-grained</b> limitada a ele, com a permissão <b>Contents: Read and write</b>. A chave não é guardada: cole de novo sempre que abrir o app.</p>';
+    h+='<p class="muted"><a class="lnk" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Criar a chave no GitHub</a></p>';
+    h+='<label class="f" for="syncRepo">Repositório<input type="text" id="syncRepo" class="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="usuario/rota-progresso" value="'+esc(GH.repo)+'"></label>';
+    h+='<label class="f" for="syncTok">Chave do GitHub<input type="password" id="syncTok" class="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…"></label>';
     h+='<div class="row"><button class="btn pri" data-act="sync-connect">Conectar</button></div>';
+  }
+  if(GIST){
+    h+='<p class="muted" role="status">Gist antigo: '+nRev(GIST.state)+' tópicos revisados; '+GIST.n+' item(ns) diferente(s) deste aparelho.'+(EPOCH!=='0'?' Como o progresso já foi zerado ou substituído, importar agora substitui o atual.':' Nada é descartado; onde os dois diferem, vale o mais recente, e em plano e prova em andamento vale o que você priorizar.')+'</p><div class="row">'+(EPOCH==='0'?'<button class="btn pri" data-act="gist-mine">Juntar, priorizando este aparelho</button>':'')+'<button class="btn" data-act="gist-theirs">'+(EPOCH==='0'?'Juntar, priorizando o Gist':'Substituir pelo Gist')+'</button><button class="btn flat" data-act="gist-no">Cancelar</button></div>';
+  }else{
+    h+='<details class="prev"'+(OLD.gist?' open':'')+'><summary>Importar da sincronização antiga (Gist)</summary><label class="f" for="gistTok">Chave antiga, com permissão gist (usada só nesta leitura)<input type="password" id="gistTok" class="search" autocomplete="off"></label><div class="row"><button class="btn" data-act="gist-read">Ler o Gist</button></div></details>';
   }
   if(SYNCMSG)h+='<p class="muted" id="syncmsg" role="status" style="margin:10px 0 0">'+esc(SYNCMSG)+'</p>';
   return h+'</section>';
@@ -855,7 +839,7 @@ function vDados(){
   if(badOriginal()!==null)h+='<p class="muted" role="alert">Parte do progresso salvo neste aparelho estava danificada e foi ignorada. O original ficou guardado.</p><div class="row" style="margin-bottom:16px"><button class="btn" data-act="bad-export">Baixar o original</button><button class="btn flat" data-act="bad-drop">Apagar o original</button></div>';
   h+='<div class="row">';
   h+='<button class="btn" data-act="export">Baixar progresso (JSON)</button><button class="btn" data-act="import">Importar progresso</button><input type="file" id="impFile" accept="application/json,.json" hidden>';
-  if(IMP){var ik=Object.keys(IMP.top||{}).filter(function(k){return IMP.top[k]&&IMP.top[k].rev}).length;h+='</div><div class="row"><p class="muted" role="status" style="margin:6px 0 0">Arquivo lido: '+ik+' tópicos revisados. Isso substitui o progresso atual.'+(IMPBAD?' O arquivo tem itens inválidos ('+IMPBAD+'), que serão ignorados.':'')+'</p></div><div class="row"><button class="btn pri" data-act="import2">Substituir pelo arquivo</button><button class="btn flat" data-act="importno">Cancelar</button>'}
+  if(IMP){var ik=nRev(IMP.state);h+='</div><div class="row"><p class="muted" role="status" style="margin:6px 0 0">Arquivo lido: '+ik+' tópicos revisados. Isso substitui o progresso atual.'+(IMP.events?' Ou junte, para somar o que o arquivo tem sem apagar nada.':'')+(IMPBAD?' O arquivo tem itens inválidos ('+IMPBAD+'), que serão ignorados.':'')+'</p></div><div class="row">'+(IMP.events?'<button class="btn pri" data-act="import-merge">Juntar ao atual</button>':'')+'<button class="btn'+(IMP.events?'':' pri')+'" data-act="import2">Substituir pelo arquivo</button><button class="btn flat" data-act="importno">Cancelar</button>'}
   else if(IMPMSG)h+='</div><div class="row"><p class="muted" role="status" style="margin:6px 0 0">'+esc(IMPMSG)+'</p>';
   if(!CONFIRM)h+='<button class="btn flat" data-act="reset">Zerar progresso</button>';
   else h+='<button class="btn" style="border-color:var(--bad);color:var(--bad)" data-act="reset2">Confirmar: apagar tudo</button><button class="btn flat" data-act="resetno">Cancelar</button>';
@@ -870,6 +854,7 @@ function vDados(){
 var CURR=null,ROUTES=/^#(matriz|plano|simulado|erros|dados|t-.+)$/;
 function route(){var r=(CURR!==null?CURR:(location.hash||'#matriz')).slice(1)||'matriz';if(r.indexOf('t-')===0)return {v:'topic',k:r.slice(2)};return {v:r}}
 function render(){
+  if(!LOADED)return;
   applyTheme();if(READY)ensurePlan();
   var r=route(),v=r.v,h;
   if(v==='topic')h=vTopic(r.k);else if(v==='simulado')h=vSim();else if(v==='erros')h=vErros();else if(v==='dados')h=vDados();else if(v==='plano')h=vPlano();else{v='matriz';h=vMatriz()}
@@ -902,14 +887,14 @@ document.addEventListener('change',function(e){
   if(e.target.id==='impFile'){
     var f=e.target.files&&e.target.files[0];if(!f)return;
     var rd=new FileReader();
-    rd.onload=function(){try{var o=JSON.parse(rd.result);if(!isObj(o)||!isObj(o.top))throw 0;var cl=cleanState(o);IMP=cl.s;IMPBAD=cl.bad;IMPMSG=''}catch(err){IMP=null;IMPMSG='Esse arquivo não é um progresso válido do Matriz Mucambo.'}render()};
+    rd.onload=function(){try{var o=JSON.parse(rd.result);if(isObj(o)&&o.backupVersion!==undefined){IMP=readBackup(o);IMPBAD=0}else{if(!isObj(o)||!isObj(o.top))throw 0;var cl=cleanState(o);IMP={state:cl.s};IMPBAD=cl.bad}IMPMSG=''}catch(err){IMP=null;IMPMSG='Esse arquivo não é um progresso válido do Matriz Mucambo.'}render()};
     rd.onerror=function(){IMP=null;IMPMSG='Não consegui ler o arquivo.';render()};
     rd.readAsText(f);return;
   }
   if(e.target.id==='cfgScope'){CFG.scope=e.target.value;render()}
   if(e.target.id==='cfgN'){CFG.n=parseInt(e.target.value,10)}
   if(e.target.id==='planDate')planDateCommit(e.target.value,true);
-  if(e.target.id==='planGoal'){S.plan=Object.assign({},S.plan,{goal:parseInt(e.target.value,10)});planBuild();save();render();var pg0=document.getElementById('planGoal');if(pg0)pg0.focus({preventScroll:true})}
+  if(e.target.id==='planGoal'){planSet({goal:parseInt(e.target.value,10)},false);render();var pg0=document.getElementById('planGoal');if(pg0)pg0.focus({preventScroll:true})}
 });
 var PDT=null;
 function planDateCommit(v,now){
@@ -920,7 +905,7 @@ function planDateCommit(v,now){
   if((v||'')===(S.plan&&S.plan.date||''))return;
   var run=function(){
     var cur=document.getElementById('planDate'),had=cur&&document.activeElement===cur;
-    S.plan=Object.assign({},S.plan,{date:v||''});planBuild();save();render();
+    planSet({date:v||''},false);render();
     if(had){var n=document.getElementById('planDate');if(n)try{n.focus({preventScroll:true})}catch(err){}}
   };
   if(now&&el&&document.activeElement!==el)run();else PDT=setTimeout(run,now?900:1100);
@@ -935,23 +920,22 @@ document.addEventListener('keydown',function(e){
   var b=document.querySelector('.opt[data-i="'+i+'"]');if(b&&b.getAttribute('aria-disabled')!=='true'){e.preventDefault();b.click()}
 });
 function focusExp(id){var e=document.querySelector('#q-'+id+' .exp');if(e)e.focus({preventScroll:true})}
-function recordWrong(id){S.err[id]=(S.err[id]||0)+1;delete S.fix[id]} /* errar de novo zera o acerto confirmado */
 document.addEventListener('click',function(e){
   var an=e.target.closest&&e.target.closest('a[href^="#"]');
   if(an&&!an.hasAttribute('data-act')&&e.button===0&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey&&ROUTES.test(an.getAttribute('href'))){e.preventDefault();go(an.getAttribute('href'));return}
   var b=e.target.closest('[data-act]');if(!b)return;
   var a=b.getAttribute('data-act'),id=b.getAttribute('data-qid'),i=parseInt(b.getAttribute('data-i'),10),key=b.getAttribute('data-key');
-  if(a==='theme'){var nt=TNEXT[themePref()];S.theme=nt;LSTHEME=nt;try{localStorage.setItem(TKEY,nt)}catch(err){}save();applyTheme();return}
+  if(a==='theme'){var nt=TNEXT[themePref()];S.theme=nt;LSTHEME=nt;try{localStorage.setItem(TKEY,nt)}catch(err){}applyTheme();return}
   if(a==='plan-adjust'){ADJ=true;ADJMSG='';PLANMSG='';if(route().v!=='plano'){go('#plano')}else{render();window.scrollTo(0,0)}return}
   if(a==='adj-close'){ADJ=false;render();return}
-  if(a==='adj-redo'){replan('Plano refeito a partir de hoje. Os tópicos que faltam foram redistribuídos.');return}
+  if(a==='adj-redo'){replan({},'Plano refeito a partir de hoje. Os tópicos que faltam foram redistribuídos.');return}
   if(a==='adj-date'){var ad=document.getElementById('adjDate'),av=ad&&ad.value,am=/^(\d{4})-(\d\d)-(\d\d)$/.exec(av||'');
     if(!am||+am[1]>2100||pdate(av)<=tdate()){ADJMSG='Escolha uma data de prova depois de hoje.';render();return}
-    S.plan=Object.assign({},S.plan,{date:av});replan('Plano refeito para a prova em '+pbr(pdate(av))+', a partir de hoje.');return}
-  if(a==='adj-nodate'){var ag=document.getElementById('adjGoal');S.plan=Object.assign({},S.plan,{date:'',goal:parseInt(ag&&ag.value,10)||3});replan('Plano refeito sem data da prova, com ritmo fixo, a partir de hoje.');return}
-  if(a==='pday'){var w=parseInt(key,10),dl=PL().days.slice(),ix=dl.indexOf(w);if(ix>=0){if(dl.length>1)dl.splice(ix,1)}else dl.push(w);S.plan=Object.assign({},S.plan,{days:dl});planBuild();save();var y1=window.scrollY;render();window.scrollTo(0,y1);var pb=document.querySelector('[data-act=pday][data-key="'+w+'"]');if(pb)pb.focus({preventScroll:true});return}
+    replan({date:av},'Plano refeito para a prova em '+pbr(pdate(av))+', a partir de hoje.');return}
+  if(a==='adj-nodate'){var ag=document.getElementById('adjGoal');replan({date:'',goal:parseInt(ag&&ag.value,10)||3},'Plano refeito sem data da prova, com ritmo fixo, a partir de hoje.');return}
+  if(a==='pday'){var w=parseInt(key,10),dl=PL().days.slice(),ix=dl.indexOf(w);if(ix>=0){if(dl.length>1)dl.splice(ix,1)}else dl.push(w);planSet({days:dl},false);var y1=window.scrollY;render();window.scrollTo(0,y1);var pb=document.querySelector('[data-act=pday][data-key="'+w+'"]');if(pb)pb.focus({preventScroll:true});return}
   if(a==='fchip'){FILT.s=key;render();return}
-  if(a==='flag'){S.flag=S.flag||{};if(S.flag[id])delete S.flag[id];else S.flag[id]=1;save();var y0=window.scrollY;render();window.scrollTo(0,y0);var nb2=document.querySelector('.flagbtn[data-qid="'+id+'"]');if(nb2)nb2.focus({preventScroll:true});return}
+  if(a==='flag'){emit('question.flag_changed',id,{on:!S.flag[id]});var y0=window.scrollY;render();window.scrollTo(0,y0);var nb2=document.querySelector('.flagbtn[data-qid="'+id+'"]');if(nb2)nb2.focus({preventScroll:true});return}
   if(a==='cut'){
     var insim=route().v==='simulado'&&SIM&&!SIM.done&&SIM.qs[SIM.i]&&SIM.qs[SIM.i].q.id===id,mq=insim?SIM.qs[SIM.i].q:(QMAP[id]?QMAP[id].q:null);if(!mq)return;
     var tx=(route().v==='erros'&&SHUF[id])?mq.a[SHUF[id][i]]:mq.a[i],eo=ELIM[id]||(ELIM[id]={}),row=b.closest('.orow');
@@ -962,72 +946,72 @@ document.addEventListener('click',function(e){
   if(a==='goq'){var qe=document.getElementById('q-'+id);if(qe){qe.scrollIntoView({block:'center'});qe.setAttribute('tabindex','-1');qe.focus({preventScroll:true})}return}
   if(a==='ans'){
     var m=QMAP[id];if(!m||(S.ans[id]&&S.ans[id].ch!==undefined))return;
-    var ok=i===m.q.c;S.ans[id]={ok:ok,ch:i,t:Date.now()};if(!ok)recordWrong(id);save();render();focusExp(id);
+    emit('question.answered',id,{ok:i===m.q.c,ch:i,mode:'topic',day:today()});render();focusExp(id);
   }else if(a==='eans'){
     var m2=QMAP[id];if(!m2||TMP[id]!==undefined)return;
-    var oi2=origI(id,i);TMP[id]=i;var ok2=oi2===m2.q.c;S.ans[id]={ok:ok2,ch:oi2,t:Date.now()};
-    if(ok2){var f=S.fix[id];if(f&&f<today()){delete S.err[id];delete S.fix[id]}else S.fix[id]=f||today()}else recordWrong(id);
-    save();render();focusExp(id);
+    var oi2=origI(id,i);TMP[id]=i;
+    emit('question.answered',id,{ok:oi2===m2.q.c,ch:oi2,mode:'errbook',day:today()});render();focusExp(id);
   }else if(a==='fans'){
     var m3=QMAP[id];if(!m3||TMP[id]!==undefined)return;
-    var oi4=origI(id,i);TMP[id]=i;var ok4=oi4===m3.q.c;S.ans[id]={ok:ok4,ch:oi4,t:Date.now()};if(!ok4)recordWrong(id);
-    save();render();focusExp(id);
+    var oi4=origI(id,i);TMP[id]=i;
+    emit('question.answered',id,{ok:oi4===m3.q.c,ch:oi4,mode:'flag',day:today()});render();focusExp(id);
   }else if(a==='redo'){
-    var ob=TBY[key],tt=S.top[key]||(S.top[key]={});
-    if(status(ob)===3)tt.dom=1;else delete tt.dom;
-    if(ob.sets.length>1)tt.set=((tt.set||0)+1)%ob.sets.length;
-    curQ(ob).forEach(function(q){delete S.ans[q.id];delete ELIM[q.id]});
-    save();render();
+    var ob=TBY[key],cur=(S.top[key]||{}).set||0,nset=ob.sets.length>1?(cur+1)%ob.sets.length:cur,ids=(ob.sets[nset]||ob.sets[0]).map(function(q){return q.id});
+    ids.forEach(function(x){delete ELIM[x]});
+    emit('topic.question_set_changed',key,{set:nset,dom:status(ob)===3,clear:ids});render();
   }else if(a==='rev'){
-    var t=S.top[key]||{};t.rev=(t.rev||0)+1;t.last=today();var iv=IV[Math.min(t.rev-1,IV.length-1)],tq=topicAns(TBY[key]);
-    if(t.rev===1)t.first=today();t.fast=0;if(tq.a>=3&&tq.c/tq.a<0.6){iv=1;t.fast=1}
-    t.due=addDays(iv);t.open=1;S.top[key]=t;save();render();
+    var tq=topicAns(TBY[key]);
+    emit('topic.reviewed',key,{day:today(),fast:tq.a>=3&&tq.c/tq.a<0.6});render();
   }else if(a==='unrev'){
-    S.top[key]={open:1,rev:0};save();render();
+    emit('topic.unreviewed',key,{});render();
   }else if(a==='simstart'){
     ELIM={};var pool=shuffle(poolFor(CFG.scope)).slice(0,CFG.n);
     SIM={i:0,done:false,t0:Date.now(),qs:pool.map(function(p){
       var ord=shuffle([0,1,2,3]);
       var q={id:p.q.id,q:p.q.q,e:p.q.e,a:ord.map(function(k){return p.q.a[k]}),c:ord.indexOf(p.q.c)};
       return {q:q,o:p.o,ord:ord}})};
-    saveRun();render();window.scrollTo(0,0);
+    SIM.sid=Store.uid();emit('simulation.started',SIM.sid,{sid:SIM.sid,t0:SIM.t0,qs:SIM.qs.map(function(c){return {id:c.q.id,ord:c.ord}})});render();window.scrollTo(0,0);
   }else if(a==='sans'){
     var c=SIM.qs[SIM.i];if(c.ch!==undefined)return;
-    c.ch=i;saveRun();render();var nb=document.querySelector('[data-act=simnext]');if(nb)nb.focus({preventScroll:true});
+    c.ch=i;emit('simulation.question_answered',SIM.sid,{sid:SIM.sid,i:SIM.i,ch:i});render();var nb=document.querySelector('[data-act=simnext]');if(nb)nb.focus({preventScroll:true});
   }else if(a==='simnext'){
     SIM.ask=false;
-    if(SIM.i+1<SIM.qs.length){SIM.i++;saveRun()}else{
-      var by={},ok3=0;
-      SIM.qs.forEach(function(c){var good=c.ch===c.q.c;if(good)ok3++;S.ans[c.q.id]={ok:good,t:Date.now()};if(!good)recordWrong(c.q.id);var d=c.o.d.id;by[d]=by[d]||[0,0];by[d][1]++;if(good)by[d][0]++});
-      SIM.ms=Date.now()-(SIM.t0||Date.now());S.run=null;S.sims.push({date:today(),total:SIM.qs.length,ok:ok3,by:by,ms:SIM.ms});if(S.sims.length>60)S.sims.shift();
-      SIM.done=true;save();
+    if(SIM.i+1<SIM.qs.length){SIM.i++;emit('simulation.advanced',SIM.sid,{sid:SIM.sid,i:SIM.i})}else{
+      SIM.ms=Date.now()-(SIM.t0||Date.now());SIM.done=true;
+      emit('simulation.completed',SIM.sid,{sid:SIM.sid,day:today(),ms:SIM.ms,results:SIM.qs.map(function(c){return {id:c.q.id,ok:c.ch===c.q.c,d:c.o.d.id}})});
     }
     render();window.scrollTo(0,0);
   }else if(a==='simkeep'){SIM.ask=false;render()}
   else if(a==='simquit'&&SIM&&!SIM.done&&SIM.qs.some(function(c){return c.ch!==undefined})){SIM.ask=true;render();var sk=document.querySelector('[data-act=simkeep]');if(sk)sk.focus()}
-  else if(a==='simquit'||a==='simdrop'||a==='simagain'){SIM=null;S.run=null;save();render();window.scrollTo(0,0)}
-  else if(a==='export'){dlFile('progresso-matriz-mucambo.json',JSON.stringify(S,null,2));S.bk=Date.now();save();render()}
+  else if(a==='simquit'||a==='simdrop'||a==='simagain'){if(SIM&&!SIM.done)emit('simulation.abandoned',SIM.sid,{sid:SIM.sid});SIM=null;render();window.scrollTo(0,0)}
+  else if(a==='export'){exportData()}
   else if(a==='import'){var fi=document.getElementById('impFile');if(fi){fi.value='';fi.click()}}
-  else if(a==='snaprest'){var sl=snapList(),sn=sl[parseInt(key,10)];if(sn){snap('antes de restaurar uma cópia');var thr=S.theme;S=cleanState(sn.s).s;if(thr)S.theme=thr;IMPMSG='Cópia restaurada. O progresso que existia antes ficou guardado na lista.';save();render()}}
-  else if(a==='import2'&&IMP){snap('antes de importar um arquivo');S=IMP;IMP=null;IMPMSG='Progresso importado.';save();render()}
+  else if(a==='snaprest'){var sl=snapList(),sn=sl[parseInt(key,10)];if(sn){snap('antes de restaurar uma cópia');IMPMSG='Cópia restaurada. O progresso que existia antes ficou guardado na lista.';replaceState(cleanState(sn.s).s);render()}}
+  else if(a==='import2'&&IMP){snap('antes de importar um arquivo');var im=IMP;IMP=null;IMPMSG='Progresso importado.';
+    (im.events?mergeEvents(im.events):Promise.resolve()).then(function(){replaceState(im.state);render()}).catch(function(){IMPMSG='Não consegui gravar o arquivo neste navegador.';render()})}
+  else if(a==='import-merge'&&IMP&&IMP.events){snap('antes de juntar um backup');var ev=IMP.events;IMP=null;mergeEvents(ev).then(function(){IMPMSG='Backup juntado ao progresso atual.';render()}).catch(function(){IMPMSG='Não consegui gravar o arquivo neste navegador.';render()})}
   else if(a==='importno'){IMP=null;IMPMSG='';render()}
   else if(a==='bad-export'){var bo=badOriginal();if(bo!==null)dlFile('progresso-original-com-problema.json',bo)}
   else if(a==='bad-drop'){try{localStorage.removeItem(BADKEY)}catch(err){}render()}
-  else if(a==='sync-connect'){var te=document.getElementById('syncTok');syncConnect(te?te.value:'')}
-  else if(a==='sync-now'){syncPull(true)}
+  else if(a==='sync-connect'){var te=document.getElementById('syncTok'),rp=document.getElementById('syncRepo');syncConnect(rp?rp.value:'',te?te.value:'')}
+  else if(a==='sync-now'){syncNow(true)}
   else if(a==='sync-off'){syncOff()}
-  else if(a==='sync-cloud'){syncAsk('cloud')}
-  else if(a==='sync-local'){syncAsk('local')}
+  else if(a==='gist-read'){var gt=document.getElementById('gistTok');gistRead(gt?gt.value:'')}
+  else if(a==='gist-mine'){gistApply(false)}
+  else if(a==='gist-theirs'){gistApply(true)}
+  else if(a==='gist-no'){GIST=null;SYNCMSG='';render()}
   else if(a==='upd-go'){applyUpdate()}
   else if(a==='upd-check'){checkUpdate(true)}else if(a==='reset'){CONFIRM=true;render()}
   else if(a==='resetno'){CONFIRM=false;render()}
-  else if(a==='reset2'){snap('antes de zerar o progresso');var th=S.theme,pln=S.plan;S=blank();if(th)S.theme=th;if(pln){S.plan=pln;planBuild()}CONFIRM=false;save();render()}
+  else if(a==='reset2'){snap('antes de zerar o progresso');var pln=S.plan;CONFIRM=false;emit('progress.reset','progress',{});if(pln){var keep=Object.assign({},pln),au=!!keep.auto;delete keep.asg;delete keep.start;delete keep.auto;planSet(keep,au)}render()}
 });
-onRoute();
-initStore();
-checkUpdate(false);syncPull(false);
+boot().then(function(){
+  LOADED=true;
+  return Store.get('sync','repo').then(function(r){if(r&&typeof r.repo==='string')GH.repo=r.repo}).catch(function(){});
+}).then(function(){onRoute();initStore()});
+checkUpdate(false);
 if(CANUPD&&'serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(function(){})}catch(e){}}
-document.addEventListener('visibilitychange',function(){if(!document.hidden){checkUpdate(false);syncPull(false)}else if(SPT){syncPush(false)}});
-window.addEventListener('focus',function(){checkUpdate(false);syncPull(false)});
-window.addEventListener('pagehide',function(){if(SPT)syncPush(false)});
+document.addEventListener('visibilitychange',function(){if(!document.hidden){checkUpdate(false);flush();syncPull()}else if(SPT){syncNow(false)}});
+window.addEventListener('focus',function(){checkUpdate(false);syncPull()});
+window.addEventListener('online',function(){syncNow(false)});
 })();
