@@ -43,15 +43,23 @@ node tests/e2e.js             # roda os testes
 
 Quem já abriu o app recebe um aviso "Há uma versão nova do app" (compara `version.json`) e atualiza com um toque. A tela **Dados > Versão do app** tem o botão "Verificar atualização".
 
+### Firebase Hosting (em migração)
+
+Com o segredo `FIREBASE_SERVICE_ACCOUNT` em **Settings > Secrets and variables > Actions**, cada push na `main` também publica em `https://rotadb-eb676.web.app/`. A conta de serviço precisa de **Firebase Hosting Admin** e **API Keys Viewer**. O endereço novo não enxerga o progresso salvo no endereço antigo: sincronize ou baixe o arquivo antes.
+
 ## Progresso e sincronização entre aparelhos
 
 O progresso fica no **IndexedDB** do navegador. Cada ação é um evento num registro só de acréscimo (`app/core.js`, `app/store.js`); o estado da tela é calculado a partir dele. O progresso da versão anterior (localStorage) é migrado na primeira abertura e o original é preservado; ele não entra nas métricas novas.
 
-Para estudar em vários aparelhos, entre com a conta Google em **Dados** (ver abaixo). Revisões, respostas e erros dos aparelhos se somam; plano e marcações seguem a ordem lógica dos eventos; zerar, importar ou restaurar abre uma nova "época", e o que outro aparelho fez sem saber disso não volta.
+Para estudar em vários aparelhos, entre com a **conta Google** em **Dados** (ver a seção abaixo sobre o Firebase).
+
+Regras: revisões, respostas e erros dos aparelhos se somam; plano e marcações seguem a ordem lógica dos eventos; zerar, importar ou restaurar abre uma nova "época", e o que outro aparelho fez sem saber disso não volta.
 
 **Recuperação:** baixe o arquivo em **Dados** (contém estado, eventos e legado). Ao importar, escolha juntar ou substituir. O app também guarda cópias antes de ações destrutivas.
 
-O GitHub Pages gratuito exige repositório público. Isso torna público o conteúdo (questões e textos), mas não o progresso, que fica protegido pela sua conta.
+**Limites:** a sessão do login fica salva no aparelho. Todos os sites em `usuario.github.io` compartilham a mesma origem e o mesmo armazenamento.
+
+O GitHub Pages gratuito exige repositório público. Isso torna público o conteúdo (questões e textos), mas não o progresso, que fica no seu aparelho e, com o login, na sua conta.
 
 ## Sincronizar pela conta Google (Firebase)
 

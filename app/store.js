@@ -3,7 +3,7 @@
    events      registro só de acréscimo (chave: eventId; nunca há put nem delete aqui)
    projections estado derivado, regenerável a qualquer momento
    legacy      cópias originais da v1
-   sync        repositório escolhido, arquivos remotos já lidos (nunca o token)
+   sync        o que já foi visto na nuvem (nunca o token)
    O diário em localStorage cobre o intervalo entre o toque e o fim da transação, ou um IndexedDB indisponível. */
 (function(root){
 'use strict';

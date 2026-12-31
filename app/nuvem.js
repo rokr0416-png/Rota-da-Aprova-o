@@ -1,6 +1,5 @@
 /* Sincronização pela conta Google: login com o SDK de autenticação do Firebase (copiado para vendor/)
-   e Firestore pela API REST. Cada lote é um documento imutável em users/<uid>/lotes, com os eventos
-   em JSONL. As permissões estão em firestore.rules. */
+   e Firestore pela API REST. Cada lote é um documento imutável em users/<uid>/lotes, com eventos em JSONL. As permissões estão em firestore.rules. */
 (function(root){
 'use strict';
 var C=root.RotaCore,Store=root.RotaStore;
@@ -32,7 +31,7 @@ function call(token,path,body){
   });
 }
 function pad(n){return ('0000000'+n).slice(-8)}
-/* blocos por aparelho e faixa de sequência; o resumo no nome garante que um lote gravado nunca muda */
+/* blocos JSONL por aparelho, em sequência */
 function chunks(events){
   var byDev={},out=[];
   events.slice().sort(function(a,b){return a.deviceId<b.deviceId?-1:a.deviceId>b.deviceId?1:a.deviceSeq-b.deviceSeq}).forEach(function(e){(byDev[e.deviceId]=byDev[e.deviceId]||[]).push(e)});
@@ -44,7 +43,8 @@ function chunks(events){
     });
     if(cur.length)out.push(cur);
   });
-  return out.map(function(c){var t=C.toJSONL(c);return {path:'devices/'+c[0].deviceId+'/events/'+pad(c[0].deviceSeq)+'-'+pad(c[c.length-1].deviceSeq)+'-'+C.checksum(t)+'.jsonl',content:t}});
+  /* o resumo no nome garante que um arquivo publicado nunca é substituído por outro conteúdo */
+  return out.map(function(c){var t=C.toJSONL(c);return {path:'devices/'+c[0].deviceId+'/events/'+pad(c[0].deviceSeq)+'-'+pad(c[c.length-1].deviceSeq)+'-'+C.checksum(t)+'.jsonl',mode:'100644',type:'blob',content:t}});
 }
 /* divididos também por tamanho (um documento aceita até 1 MB) */
 function lotes(events){

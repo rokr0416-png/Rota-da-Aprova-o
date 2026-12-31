@@ -13,6 +13,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      FIREBASE_SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -34,6 +36,14 @@ jobs:
       # login e regras do Firestore nos emuladores; monta em pasta temporária, sem tocar em dist/
       - run: npm run test:nuvem
         timeout-minutes: 10
+      # Firebase Hosting: só roda depois que o segredo FIREBASE_SERVICE_ACCOUNT existir
+      - name: Publicar no Firebase Hosting
+        if: ${{ env.FIREBASE_SA != '' }}
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          firebaseServiceAccount: ${{ env.FIREBASE_SA }}
+          projectId: rotadb-eb676
+          channelId: live
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist/site

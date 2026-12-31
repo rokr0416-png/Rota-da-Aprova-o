@@ -3,7 +3,7 @@
   "private": true,
   "scripts": {
     "build": "python3 tools/build.py",
-    "test": "python3 tools/build.py && node tests/core.js && node tests/e2e.js && node tests/v2.js && node tests/fracos.js",
+    "test": "python3 tools/build.py && node tests/core.js && node tests/e2e.js && node tests/v2.js && node tests/conta.js && node tests/fracos.js",
     "test:nuvem": "npx --yes firebase-tools@15 emulators:exec --project demo-rota --only auth,firestore \"node tests/nuvem.js\""
   },
   "devDependencies": {

@@ -1,4 +1,4 @@
-// IndexedDB real no Chromium: migração, gravação, reconstrução e backup.
+// IndexedDB real no Chromium (migração, banco e backup; a nuvem é testada em fb.js).
 const {chromium}=require('playwright');const http=require('http');const fs=require('fs');const path=require('path');
 const C=require('../app/core.js');
 const DIST=path.join(__dirname,'..','dist','site');
@@ -6,7 +6,6 @@ let fail=0;const ok=(c,m)=>{console.log((c?'  ok  ':' FALHA ')+m);if(!c)fail++};
 const srv=http.createServer((q,r)=>{const u=q.url.split('?')[0];const f=u==='/'?'index.html':u.slice(1);
   const ct={'.json':'application/json','.js':'text/javascript','.png':'image/png'}[path.extname(f)]||'text/html; charset=utf-8';
   try{const b=fs.readFileSync(path.join(DIST,f));r.writeHead(200,{'content-type':ct});r.end(b)}catch(e){r.writeHead(404);r.end()}});
-const sha=s=>crypto.createHash('sha1').update(s).digest('hex');
 const HELPERS=()=>{
   const abre=()=>new Promise((res,rej)=>{const r=indexedDB.open('rota-v2');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});
   const todos=async s=>{const d=await abre();try{return await new Promise(res=>{const g=d.transaction(s).objectStore(s).getAll();g.onsuccess=()=>res(g.result)})}finally{d.close()}};
@@ -17,7 +16,7 @@ const HELPERS=()=>{
 (async()=>{
   await new Promise(r=>srv.listen(0,r));const base='http://localhost:'+srv.address().port+'/';
   const b=await chromium.launch();
-  const device=async(opt={})=>{
+  const device=async(R,opt={})=>{
     const c=await b.newContext(Object.assign({acceptDownloads:true,viewport:{width:390,height:800},serviceWorkers:'block'},opt));
     await c.addInitScript(HELPERS);
     const p=await c.newPage();await p.route(/fonts\.(googleapis|gstatic)/,r=>r.abort());
@@ -107,15 +106,6 @@ const HELPERS=()=>{
     ok(!!s.ans['port-1-0']&&!s.ans['port-2-0'],'substituir deixa igual ao arquivo');
     ok(p.errs.length+p2.errs.length===0,'sem erros de JS ('+[...p.errs,...p2.errs].join(';').slice(0,200)+')');
     await c.close();await c2.close();
-  }
-  console.log('Sincronização antiga removida');
-  {
-    const [c,p]=await device();
-    await p.evaluate(()=>localStorage.setItem('matriz-mucambo-sync',JSON.stringify({token:'ghp_antiga',gist:'g1'})));
-    await p.reload();await p.waitForSelector('#app h1');await p.waitForTimeout(300);
-    ok(await p.evaluate(()=>localStorage.getItem('matriz-mucambo-sync'))===null,'a chave antiga sai do navegador');
-    ok(!(await p.$('#syncTok'))&&!(await p.$('#gistTok')),'sem os painéis de repositório e Gist');
-    await c.close();
   }
   await b.close();srv.close();
   console.log(fail?'\n'+fail+' falha(s)':'\nTudo certo');process.exit(fail?1:0);
