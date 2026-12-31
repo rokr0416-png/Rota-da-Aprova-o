@@ -390,6 +390,73 @@ const srv=http.createServer((q,r)=>{
     ok(pg.errs.length===0,'sem erros de JS ('+pg.errs.join(';').slice(0,200)+')');
     await cx.close();
   }
+  console.log('Sincronização: aparelho atrasado não apaga o mais novo');
+  {
+    for(const k in gists)delete gists[k];
+    let atraso=0;
+    const lento=async(route)=>{if(atraso&&route.request().method()==='GET')await new Promise(r=>setTimeout(r,atraso));return mockGh(route)};
+    const [cA,pA]=await dev();const [cB,pB]=await mk({viewport:{width:900,height:800}});await cB.route('https://api.github.com/**',lento);
+    const nuvem=()=>JSON.parse(Object.values(gists)[0].files['progresso.json'].content);
+    const ligar=async pg=>{await pg.fill('#syncTok',TOKEN);await pg.click('[data-act="sync-connect"]');await pg.waitForTimeout(900)};
+    const mexer=async(pg,fn)=>{await pg.evaluate(fn)};
+    await ligar(pA);await importar(pA,['port-0'],Date.now());await pA.waitForTimeout(3500);
+    await pB.goto(base+'#dados');await pB.waitForTimeout(300);await ligar(pB);
+    await importar(pA,['port-0','port-1','port-2'],Date.now());await pA.waitForTimeout(3500);
+    atraso=1500;
+    await pB.goto(base+'#t-port-5');await pB.reload();await pB.waitForTimeout(7000);
+    ok(['port-0','port-1','port-2','port-5'].every(k=>nuvem().top[k]),'abrir um tópico antes de a nuvem carregar soma, não apaga ('+Object.keys(nuvem().top)+')');
+    ok((await lsTop(pB)).includes('port-2'),'o aparelho atrasado recebe o que faltava');
+    await pB.evaluate(()=>localStorage.removeItem('matriz-mucambo-v1-base'));
+    await importar(pA,['port-0','port-1','port-2','port-5','port-6'],Date.now());await pA.waitForTimeout(3500);
+    await pB.goto(base+'#t-port-7');await pB.reload();await pB.waitForTimeout(7000);
+    ok(['port-6','port-7','port-1'].every(k=>nuvem().top[k]),'sem base guardada (conectado antes desta versão) também não apaga');
+    atraso=0;
+    await pA.click('[data-act="sync-now"]');await pA.waitForTimeout(900);
+    await importar(pA,['port-0'],Date.now());await pA.waitForTimeout(3500);
+    await pB.goto(base+'#dados');await pB.reload();await pB.waitForTimeout(1500);
+    ok((await lsTop(pB)).join()==='port-0'&&Object.keys(nuvem().top).join()==='port-0','o que foi apagado de propósito continua apagado nos outros aparelhos');
+    ok(pA.errs.length+pB.errs.length===0,'sem erros de JS ('+[...pA.errs,...pB.errs].join(';').slice(0,200)+')');
+    await cA.close();await cB.close();
+  }
+  console.log('Modo Claude: nuvem carregando depois do estudo');
+  {
+    const [cx,pg]=await mk({viewport:{width:900,height:800}});
+    const remoto={v:1,top:{'port-1':{rev:2,open:true}},ans:{},err:{},fix:{},flag:{},sims:[],run:null,at:5};
+    await cx.addInitScript(r=>{window.__doc=r;window.claude={use:async n=>n==='db'?{doc:()=>({get:async()=>{await new Promise(z=>setTimeout(z,1200));return {exists:true,data:()=>window.__doc}},set:async v=>{window.__doc=v}})}:n==='user'?{id:async()=>'u1'}:null}},remoto);
+    await pg.goto(base+'#t-port-3');await pg.waitForTimeout(3500);
+    const d=await pg.evaluate(()=>window.__doc);
+    ok(d.top['port-1']&&d.top['port-1'].rev===2&&!!d.top['port-3'],'junta a nuvem com o tópico aberto antes de ela chegar');
+    await cx.close();
+  }
+  console.log('Coerência do estudo');
+  {
+    const [cx,pg]=await mk({viewport:{width:390,height:800}});
+    const ler=()=>pg.evaluate(()=>JSON.parse(localStorage.getItem('matriz-mucambo-v1')));
+    const por=async(fn)=>{await pg.evaluate(fn);await pg.reload();await pg.waitForTimeout(400)};
+    await pg.goto(base+'#simulado');await pg.waitForTimeout(400);
+    await por(()=>{const s=JSON.parse(localStorage.getItem('matriz-mucambo-v1'));const ids=[0,1,2,3,4].map(i=>'port-0-'+i);ids.forEach(i=>{s.err[i]=1;s.fix[i]='2020-01-01'});localStorage.setItem('matriz-mucambo-v1',JSON.stringify(s))});
+    await pg.selectOption('#cfgScope','err');await pg.selectOption('#cfgN','5');await pg.click('[data-act="simstart"]');await pg.waitForTimeout(150);
+    await pg.click('.opt[data-i="0"]');await pg.click('[data-act="simquit"]');await pg.waitForTimeout(150);
+    ok((await pg.textContent('#main')).includes('serão descartadas'),'abandonar com respostas pede confirmação');
+    await pg.click('[data-act="simkeep"]');await pg.waitForTimeout(150);
+    ok(!!(await ler()).run&&!(await pg.textContent('#main')).includes('serão descartadas'),'continuar mantém a prova');
+    await pg.click('[data-act="simnext"]');
+    for(let j=1;j<5;j++){await pg.click('.opt[data-i="0"]');await pg.click('[data-act="simnext"]');await pg.waitForTimeout(80)}
+    let s=await ler();const errou=Object.keys(s.ans).filter(k=>!s.ans[k].ok);
+    ok(errou.every(k=>!s.fix[k]),'errar no simulado zera o acerto anterior ('+errou.length+' erradas)');
+    await pg.click('[data-act="simagain"]');await pg.waitForTimeout(150);
+    await pg.click('[data-act="simstart"]');await pg.click('.opt[data-i="0"]');await pg.click('[data-act="simquit"]');await pg.click('[data-act="simdrop"]');await pg.waitForTimeout(150);
+    ok(!(await ler()).run,'confirmar o abandono descarta a prova');
+    await pg.click('[data-act="simstart"]');await pg.click('[data-act="simquit"]');await pg.waitForTimeout(150);
+    ok(!(await ler()).run,'sem nenhuma resposta, abandona direto');
+    await pg.goto(base+'#t-port-0');await pg.waitForTimeout(200);
+    await por(()=>{const s=JSON.parse(localStorage.getItem('matriz-mucambo-v1'));s.top['port-0']={rev:3,open:true,due:'2099-01-01'};s.ans={};for(let i=0;i<5;i++)s.ans['port-0-'+i]={ok:true,ch:0,t:1};localStorage.setItem('matriz-mucambo-v1',JSON.stringify(s))});
+    await pg.click('[data-act="redo"]');await pg.waitForTimeout(200);await pg.reload();await pg.waitForTimeout(400);
+    await pg.goto(base+'#matriz');await pg.waitForTimeout(300);
+    ok((await ler()).top['port-0'].dom===1&&await pg.evaluate(()=>!!document.querySelector('a.tile.s3[data-k="port-0"]')),'trocar questões mantém o Dominado');
+    ok(pg.errs.length===0,'sem erros de JS ('+pg.errs.join(';').slice(0,200)+')');
+    await cx.close();
+  }
   console.log('Offline: erro do servidor não substitui o app guardado');
   {
     const [cx,pg]=await mk({viewport:{width:390,height:800}});

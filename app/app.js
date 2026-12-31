@@ -50,7 +50,7 @@ function cleanState(o){
   var rest=rec(o,{top:isAny,ans:isAny,err:isAny,fix:isAny,flag:isAny,sims:isAny,run:isAny,plan:isAny,
     v:isInt,at:isNum,bk:isNum,theme:function(x){return x==='auto'||x==='dark'||x==='light'}});
   Object.keys(rest).forEach(function(k){r[k]=rest[k]});
-  r.top=map(o.top,function(t){return isObj(t)?rec(t,{open:isMark,rev:isInt,fast:isMark,set:function(x){return isInt(x)&&x<10},first:isDate,last:isDate,due:isDate}):undefined});
+  r.top=map(o.top,function(t){return isObj(t)?rec(t,{open:isMark,rev:isInt,fast:isMark,set:function(x){return isInt(x)&&x<10},dom:isMark,first:isDate,last:isDate,due:isDate}):undefined});
   r.ans=map(o.ans,function(a){if(!isObj(a)||typeof a.ok!=='boolean')return undefined;return rec(a,{ch:isChoice,t:isNum})});
   r.err=map(o.err,only(isInt));
   r.fix=map(o.fix,only(isDate));
@@ -71,6 +71,52 @@ function cleanState(o){
   return {s:r,bad:bad};
 }
 function isAny(){return true}
+/* ---------- Junção com a nuvem ----------
+   "base" é o progresso como estava na última vez em que este aparelho e a nuvem ficaram iguais. Comparando os dois lados com ela,
+   dá para saber quem mudou cada item, em vez de o aparelho que salvou por último apagar o outro. Sem base, soma os dois. */
+var BASEKEY='matriz-mucambo-v1-base';
+function canon(x){return JSON.stringify(x,function(k,v){return isObj(v)?Object.keys(v).sort().reduce(function(o,n){o[n]=v[n];return o},{}):v})}
+function same(a,b){
+  function core(o){var c=Object.assign({},o);delete c.at;delete c.theme;return canon(c)}
+  return core(a)===core(b);
+}
+function copy(o){return JSON.parse(JSON.stringify(o))}
+function readBase(id){try{var b=JSON.parse(localStorage.getItem(BASEKEY));if(b&&b.id===id)return cleanState(b.s).s}catch(e){}return null}
+function writeBase(id,s){try{localStorage.setItem(BASEKEY,JSON.stringify({id:id,s:s}))}catch(e){dropBase()}}
+function dropBase(){try{localStorage.removeItem(BASEKEY)}catch(e){}}
+function m3(b,l,r,both){
+  if(canon(l)===canon(r))return l;
+  if(canon(l)===canon(b))return r;
+  if(canon(r)===canon(b))return l;
+  /* os dois mudaram: o que um apagou e o outro alterou fica */
+  if(l===undefined||l===null)return r;
+  if(r===undefined||r===null)return l;
+  return both(l,r);
+}
+function mergeState(base,loc,rem){
+  var b=base||{},out=Object.assign({},rem,loc);
+  function mine(l){return l}
+  function theirs(l,r){return r}
+  var BOTH={
+    top:function(l,r){var w=(r.rev||0)>(l.rev||0)||(r.rev||0)===(l.rev||0)&&(r.last||'')>(l.last||'')?r:l,o=Object.assign({},w);if(l.dom||r.dom)o.dom=1;return o},
+    ans:function(l,r){return (r.t||0)>(l.t||0)?r:l},
+    err:function(l,r){return Math.max(l,r)},
+    fix:function(l,r){return r>l?r:l},
+    flag:mine};
+  Object.keys(BOTH).forEach(function(n){
+    var o={},B=b[n]||{},L=loc[n]||{},R=rem[n]||{};
+    Object.keys(Object.assign({},L,R)).forEach(function(k){var v=m3(B[k],L[k],R[k],BOTH[n]);if(v!==undefined)o[k]=v});
+    out[n]=o;
+  });
+  ['v','bk','theme','plan','run'].forEach(function(n){var v=m3(b[n],loc[n],rem[n],base?mine:theirs);if(v===undefined)delete out[n];else out[n]=v});
+  if(out.run===undefined)out.run=null;
+  function keys(a){var o={};(a||[]).forEach(function(x){o[canon(x)]=x});return o}
+  var SB=keys(b.sims),SL=keys(loc.sims),SR=keys(rem.sims),all=Object.assign({},SR,SL);
+  out.sims=Object.keys(all).filter(function(k){return !(SB[k]&&(!SL[k]||!SR[k]))}).map(function(k){return all[k]})
+    .sort(function(x,y){return x.date<y.date?-1:x.date>y.date?1:0}).slice(-60);
+  out.at=Math.max(loc.at||0,rem.at||0);
+  return out;
+}
 /* o original de uma gravação com problema fica guardado antes de qualquer nova gravação */
 var BADKEY='matriz-mucambo-v1-invalido';
 function keepOriginal(raw){try{localStorage.setItem(BADKEY,raw)}catch(e){}}
@@ -110,7 +156,7 @@ function save(){
   try{localStorage.setItem(KEY,JSON.stringify(S));if(SAVEFAIL){SAVEFAIL=false;warnBar()}}catch(e){if(!SAVEFAIL){SAVEFAIL=true;warnBar()}}
   if(!PERSISTED&&hasData(S))askPersist();
   if(syncOn())schedulePush();
-  if(dbDoc){clearTimeout(saveTimer);saveTimer=setTimeout(function(){try{dbDoc.set(JSON.parse(JSON.stringify(S))).catch(function(){})}catch(e){}},900)}
+  if(dbDoc){clearTimeout(saveTimer);saveTimer=setTimeout(function(){try{var sent=copy(S);Promise.resolve(dbDoc.set(sent)).then(function(){writeBase('claude',sent)}).catch(function(){})}catch(e){}},900)}
 }
 function lim(p){return Promise.race([Promise.resolve(p),new Promise(function(r){setTimeout(function(){r(null)},10000)})])}
 function ready(){READY=true;render()}
@@ -126,8 +172,11 @@ function initStore(){
       var snap=await lim(ref.get());if(!snap){ready();return}
       var rem=null;if(snap.exists&&snap.data()){rem=cleanState(JSON.parse(JSON.stringify(snap.data())));if(rem.bad){CLOUDBAD=true;ready();return}}
       dbDoc=ref;storeMode='cloud';
-      if(snap.exists){if(rem&&(rem.s.at||0)>S.at){S=rem.s;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}else{save()}}
-      else{save()}
+      if(rem){
+        var m=mergeState(readBase('claude'),S,rem.s),mudou=!same(m,rem.s);
+        if(!same(m,S)||m.at!==S.at){S=cleanState(m).s;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+        if(mudou)save();else writeBase('claude',rem.s);
+      }else{save()}
       ready();
     }catch(e){ready()}
   })();
@@ -153,7 +202,8 @@ function topicErr(o){return allQ(o).some(function(q){return S.err[q.id]})}
 function isDue(k){var t=S.top[k];return !!(t&&t.due&&t.due<=today())}
 function status(o){
   var t=S.top[o.key]||{},rev=t.rev||0,ta=topicAns(o);
-  if(rev>=3&&ta.a>=5&&ta.c>=4)return 3;
+  /* com 5 respostas no conjunto atual, elas decidem; antes disso, vale o domínio conquistado antes de trocar as questões */
+  if(rev>=3&&(ta.a>=5?ta.c>=4:t.dom))return 3;
   if(rev>=1)return 2;
   if(t.open||ta.a>0)return 1;
   return 0;
@@ -575,7 +625,7 @@ function vSimRun(){
   var c=SIM.qs[SIM.i],n=SIM.qs.length;
   var h='<div class="kick">Simulado · '+esc(c.o.d.nome)+'</div><h1 class="ttl">Questão '+(SIM.i+1)+' de '+n+'</h1><div class="prog" aria-hidden="true"><i style="width:'+Math.round(100*(SIM.i+(c.ch!==undefined?1:0))/n)+'%"></i></div>';
   h+=qHTML(c.q,c.q.id,c.ch,'sans');
-  h+='<div class="row">'+(c.ch!==undefined?'<button class="btn pri" data-act="simnext">'+(SIM.i+1===n?'Ver resultado':'Próxima questão')+'</button>':'')+'<button class="btn flat" data-act="simquit">Abandonar</button></div>'+(c.ch===undefined?'<p class="cuthint">Use ✂ para riscar as alternativas eliminadas.</p><p class="kbd">Atalho: tecle A, B, C ou D para responder; Shift + letra corta a alternativa.</p>':'');
+  h+='<div class="row">'+(c.ch!==undefined?'<button class="btn pri" data-act="simnext">'+(SIM.i+1===n?'Ver resultado':'Próxima questão')+'</button>':'')+'<button class="btn flat" data-act="simquit">Abandonar</button></div>'+(SIM.ask?'<div class="panel" role="alert" style="margin-top:16px"><p>Abandonar o simulado? As respostas desta prova serão descartadas.</p><div class="row"><button class="btn" data-act="simdrop">Sim, abandonar</button><button class="btn pri" data-act="simkeep">Continuar a prova</button></div></div>':'')+(c.ch===undefined?'<p class="cuthint">Use ✂ para riscar as alternativas eliminadas.</p><p class="kbd">Atalho: tecle A, B, C ou D para responder; Shift + letra corta a alternativa.</p>':'');
   return h;
 }
 function vSimResult(){
@@ -713,14 +763,14 @@ function syncConnect(tok){
   findGist(tok,1).then(function(g){
     if(!g){
       return gh('/gists',{token:tok,method:'POST',body:JSON.stringify({description:GDESC,public:false,files:{'progresso.json':{content:JSON.stringify(S)}}})}).then(function(c){
-        SYNC={token:tok,gist:c.id,last:Date.now()};syncStore();SYNCMSG='Conectado. Este aparelho enviou o progresso para a nuvem.';
+        SYNC={token:tok,gist:c.id,last:Date.now()};syncStore();writeBase(c.id,copy(S));SYNCMSG='Conectado. Este aparelho enviou o progresso para a nuvem.';
       });
     }
     return gh('/gists/'+g.id,{token:tok}).then(function(full){
       var rem=parseRemote(full);
       if(rem&&hasData(rem)&&hasData(S)&&rem.at!==S.at){SYNCASK={rem:rem,gid:g.id,tok:tok};SYNCMSG='';return}
-      SYNC={token:tok,gist:g.id,last:Date.now()};syncStore();
-      if(rem&&rem.at>(S.at||0)){adopt(rem);SYNCMSG='Conectado. O progresso da nuvem foi carregado.'}
+      SYNC={token:tok,gist:g.id,last:Date.now()};syncStore();dropBase();
+      if(rem&&hasData(rem)&&!hasData(S)){adopt(rem);writeBase(g.id,rem);SYNCMSG='Conectado. O progresso da nuvem foi carregado.'}
       else{SYNCMSG='Conectado.';SYNCBUSY=false;return syncPush(true)}
     });
   }).catch(function(e){SYNC.token='';SYNC.gist='';SYNCMSG=syncErr(e)}).then(function(){SYNCBUSY=false;if(route().v==='dados')render()});
@@ -728,21 +778,35 @@ function syncConnect(tok){
 function syncAsk(use){
   var a=SYNCASK;if(!a)return;SYNCASK=null;
   SYNC={token:a.tok,gist:a.gid,last:Date.now()};syncStore();
+  writeBase(a.gid,a.rem);
   if(use==='cloud'){snap('antes de usar o progresso da nuvem');adopt(a.rem,true);SYNCMSG='Pronto. Este aparelho agora usa o progresso da nuvem.'}
   else{S.at=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}SYNCMSG='Pronto. A nuvem agora usa o progresso deste aparelho.';syncPush(true)}
   if(route().v==='dados')render();
 }
 function schedulePush(){clearTimeout(SPT);SPT=setTimeout(function(){syncPush(false)},2500)}
+/* uma rodada: lê a nuvem, junta com o que há aqui e envia só se a nuvem precisar */
+function syncRound(manual){
+  var id=SYNC.gist;
+  return gh('/gists/'+id).then(function(full){
+    var rem=parseRemote(full),m=rem?mergeState(readBase(id),S,rem):S,got=false;
+    if(!same(m,S)){adopt(m);got=true}
+    if(rem&&same(S,rem)){
+      writeBase(id,rem);SYNC.last=Date.now();syncStore();
+      if(manual)SYNCMSG=got?'Sincronizado. Carreguei o progresso mais novo da nuvem.':'Sincronizado. Tudo igual na nuvem.';
+      return;
+    }
+    S.at=Math.max(Date.now(),(rem&&rem.at||0)+1);
+    try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+    var sent=copy(S);
+    return gh('/gists/'+id,{method:'PATCH',keep:true,body:JSON.stringify({files:{'progresso.json':{content:JSON.stringify(sent)}}})}).then(function(){writeBase(id,sent);SYNC.last=Date.now();syncStore();if(manual)SYNCMSG='Sincronizado.'});
+  });
+}
 function syncPush(manual){
   clearTimeout(SPT);SPT=null;
   if(!syncOn())return Promise.resolve();
   if(SYNCBUSY){SYNCDIRTY=true;return Promise.resolve()}
   SYNCBUSY=true;
-  return gh('/gists/'+SYNC.gist).then(function(full){
-    var rem=parseRemote(full);
-    if(rem&&rem.at>(S.at||0)){adopt(rem);return}
-    return gh('/gists/'+SYNC.gist,{method:'PATCH',keep:true,body:JSON.stringify({files:{'progresso.json':{content:JSON.stringify(S)}}})}).then(function(){SYNC.last=Date.now();syncStore();if(manual)SYNCMSG='Sincronizado.'});
-  }).catch(function(e){SYNCMSG=syncErr(e);if(e&&e.status===404){SYNC.gist='';syncStore()}}).then(function(){
+  return syncRound(manual).catch(function(e){SYNCMSG=syncErr(e);if(e&&e.status===404){SYNC.gist='';syncStore()}}).then(function(){
     SYNCBUSY=false;
     if(SYNCDIRTY){SYNCDIRTY=false;schedulePush()}
     if(route().v==='dados')render();
@@ -753,14 +817,9 @@ function syncPull(manual){
   var now=Date.now();if(!manual&&now-SYNCPULL<30000)return;SYNCPULL=now;
   if(SPT){return syncPush(manual)}
   if(SYNCBUSY)return;SYNCBUSY=true;if(manual)syncMsg('Sincronizando…');
-  gh('/gists/'+SYNC.gist).then(function(full){
-    var rem=parseRemote(full);
-    if(rem&&rem.at>(S.at||0)){adopt(rem);if(manual)SYNCMSG='Sincronizado. Carreguei o progresso mais novo da nuvem.'}
-    else if(!rem||(S.at||0)>rem.at){SYNCBUSY=false;return syncPush(manual)}
-    else{SYNC.last=Date.now();syncStore();if(manual)SYNCMSG='Sincronizado. Tudo igual na nuvem.'}
-  }).catch(function(e){SYNCMSG=syncErr(e);if(e&&e.status===404){SYNC.gist='';syncStore()}}).then(function(){SYNCBUSY=false;if(route().v==='dados')render()});
+  syncRound(manual).catch(function(e){SYNCMSG=syncErr(e);if(e&&e.status===404){SYNC.gist='';syncStore()}}).then(function(){SYNCBUSY=false;if(route().v==='dados')render()});
 }
-function syncOff(){clearTimeout(SPT);SPT=null;SYNC={token:'',gist:'',last:0};SYNCASK=null;syncStore();SYNCMSG='Desconectado. O progresso continua salvo neste aparelho.';render()}
+function syncOff(){clearTimeout(SPT);SPT=null;SYNC={token:'',gist:'',last:0};SYNCASK=null;dropBase();syncStore();SYNCMSG='Desconectado. O progresso continua salvo neste aparelho.';render()}
 function syncPanel(){
   if(!CANSYNC)return '';
   var h='<section class="panel"><h2>Estudar em vários aparelhos</h2>';
@@ -876,7 +935,7 @@ document.addEventListener('keydown',function(e){
   var b=document.querySelector('.opt[data-i="'+i+'"]');if(b&&b.getAttribute('aria-disabled')!=='true'){e.preventDefault();b.click()}
 });
 function focusExp(id){var e=document.querySelector('#q-'+id+' .exp');if(e)e.focus({preventScroll:true})}
-function recordWrong(id){S.err[id]=(S.err[id]||0)+1}
+function recordWrong(id){S.err[id]=(S.err[id]||0)+1;delete S.fix[id]} /* errar de novo zera o acerto confirmado */
 document.addEventListener('click',function(e){
   var an=e.target.closest&&e.target.closest('a[href^="#"]');
   if(an&&!an.hasAttribute('data-act')&&e.button===0&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey&&ROUTES.test(an.getAttribute('href'))){e.preventDefault();go(an.getAttribute('href'));return}
@@ -907,7 +966,7 @@ document.addEventListener('click',function(e){
   }else if(a==='eans'){
     var m2=QMAP[id];if(!m2||TMP[id]!==undefined)return;
     var oi2=origI(id,i);TMP[id]=i;var ok2=oi2===m2.q.c;S.ans[id]={ok:ok2,ch:oi2,t:Date.now()};
-    if(ok2){var f=S.fix[id];if(f&&f<today()){delete S.err[id];delete S.fix[id]}else S.fix[id]=f||today()}else{recordWrong(id);delete S.fix[id]}
+    if(ok2){var f=S.fix[id];if(f&&f<today()){delete S.err[id];delete S.fix[id]}else S.fix[id]=f||today()}else recordWrong(id);
     save();render();focusExp(id);
   }else if(a==='fans'){
     var m3=QMAP[id];if(!m3||TMP[id]!==undefined)return;
@@ -915,6 +974,7 @@ document.addEventListener('click',function(e){
     save();render();focusExp(id);
   }else if(a==='redo'){
     var ob=TBY[key],tt=S.top[key]||(S.top[key]={});
+    if(status(ob)===3)tt.dom=1;else delete tt.dom;
     if(ob.sets.length>1)tt.set=((tt.set||0)+1)%ob.sets.length;
     curQ(ob).forEach(function(q){delete S.ans[q.id];delete ELIM[q.id]});
     save();render();
@@ -935,6 +995,7 @@ document.addEventListener('click',function(e){
     var c=SIM.qs[SIM.i];if(c.ch!==undefined)return;
     c.ch=i;saveRun();render();var nb=document.querySelector('[data-act=simnext]');if(nb)nb.focus({preventScroll:true});
   }else if(a==='simnext'){
+    SIM.ask=false;
     if(SIM.i+1<SIM.qs.length){SIM.i++;saveRun()}else{
       var by={},ok3=0;
       SIM.qs.forEach(function(c){var good=c.ch===c.q.c;if(good)ok3++;S.ans[c.q.id]={ok:good,t:Date.now()};if(!good)recordWrong(c.q.id);var d=c.o.d.id;by[d]=by[d]||[0,0];by[d][1]++;if(good)by[d][0]++});
@@ -942,7 +1003,9 @@ document.addEventListener('click',function(e){
       SIM.done=true;save();
     }
     render();window.scrollTo(0,0);
-  }else if(a==='simquit'||a==='simagain'){SIM=null;S.run=null;save();render();window.scrollTo(0,0)}
+  }else if(a==='simkeep'){SIM.ask=false;render()}
+  else if(a==='simquit'&&SIM&&!SIM.done&&SIM.qs.some(function(c){return c.ch!==undefined})){SIM.ask=true;render();var sk=document.querySelector('[data-act=simkeep]');if(sk)sk.focus()}
+  else if(a==='simquit'||a==='simdrop'||a==='simagain'){SIM=null;S.run=null;save();render();window.scrollTo(0,0)}
   else if(a==='export'){dlFile('progresso-matriz-mucambo.json',JSON.stringify(S,null,2));S.bk=Date.now();save();render()}
   else if(a==='import'){var fi=document.getElementById('impFile');if(fi){fi.value='';fi.click()}}
   else if(a==='snaprest'){var sl=snapList(),sn=sl[parseInt(key,10)];if(sn){snap('antes de restaurar uma cópia');var thr=S.theme;S=cleanState(sn.s).s;if(thr)S.theme=thr;IMPMSG='Cópia restaurada. O progresso que existia antes ficou guardado na lista.';save();render()}}
