@@ -45,7 +45,7 @@ function flush(){
     if(QUEUE.length)return flush();
     refresh(r);
     if(CH)try{CH.postMessage('mudou')}catch(x){}
-    mirror();SyncRepo.agendar();SyncGoogle.agendar();
+    mirror();SyncGoogle.agendar();
   }).catch(function(err){FLUSHING=false;setFail(true)});
 }
 /* troca o estado em memória pelo reconstruído do banco; redesenha só se mudou algo (outra aba, nuvem, backup) */
@@ -67,7 +67,7 @@ function boot(){
   if(raw){var loaded=null;try{loaded=cleanState(JSON.parse(raw))}catch(e){}if(!loaded||loaded.bad)keepOriginal(raw);if(loaded)v1=loaded.s}
   if(v1&&v1.theme&&!LSTHEME){LSTHEME=v1.theme;try{localStorage.setItem(TKEY,LSTHEME)}catch(e){}}
   try{if(v1&&v1.bk&&!localStorage.getItem('rota-v2-bk'))localStorage.setItem('rota-v2-bk',String(v1.bk))}catch(e){}
-  SyncRepo.apagarChaveAntiga();
+  apagarChaveAntiga();
   QUEUE=Store.journal().filter(function(e){return C.classify(e)==='ok'});
   if(v1)S=local(copy(v1));
   return Store.open().then(function(){return Store.migrate(raw,v1,Date.now())}).then(flush)

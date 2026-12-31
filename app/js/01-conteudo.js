@@ -13,8 +13,8 @@ function allQ(o){return [].concat.apply([],o.sets)}
 var TBY={};T.forEach(function(o){TBY[o.key]=o});
 var IV=[1,3,7,14,30];
 var KEY='matriz-mucambo-v1';
-/* validação, eventos e projeção ficam em core.js; o banco em store.js; a rede em sync.js */
-var C=window.RotaCore,Store=window.RotaStore,Sync=window.RotaSync,Nuvem=window.RotaNuvem;
+/* validação, eventos e projeção ficam em core.js; o banco em store.js; a rede em nuvem.js */
+var C=window.RotaCore,Store=window.RotaStore,Nuvem=window.RotaNuvem;
 var cleanState=C.cleanState,blank=C.blank,isObj=C.isObj,isDate=C.isDate;
 /* o original de uma gravação com problema fica guardado antes de qualquer nova gravação */
 var BADKEY='matriz-mucambo-v1-invalido';

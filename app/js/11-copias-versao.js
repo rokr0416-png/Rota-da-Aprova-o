@@ -22,7 +22,7 @@ function mergeEvents(events){
   return flush().then(function(){return Store.addRemote(events)}).then(function(r){return Store.verify(false).then(function(v){
     refresh({state:v.state,epoch:C.currentEpoch(v.events)});
     if(CH)try{CH.postMessage('mudou')}catch(x){}
-    mirror();SyncRepo.agendar();SyncGoogle.agendar();
+    mirror();SyncGoogle.agendar();
   })});
 }
 function replaceState(st){var p=copy(st);delete p.theme;delete p.bk;emit('progress.imported','progress',{state:p})}

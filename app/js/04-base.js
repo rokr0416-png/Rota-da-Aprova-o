@@ -27,6 +27,11 @@ function status(o){
   if(t.open||ta.a>0)return 1;
   return 0;
 }
+/* pontos fracos: tópicos com pelo menos 3 questões respondidas e menos de 70% de acerto na última resposta de cada uma */
+function fracos(){
+  return T.map(function(o){var a=0,c=0;allQ(o).forEach(function(q){var r=S.ans[q.id];if(r){a++;if(r.ok)c++}});return {o:o,a:a,c:c}})
+    .filter(function(x){return x.a>=3&&x.c/x.a<0.7}).sort(function(x,y){return x.c/x.a-y.c/y.a||y.a-x.a}).slice(0,8);
+}
 var SN=['Novo','Em andamento','Revisado','Dominado'];
 function totals(){
   var rev=0,due=0,a=0,c=0,dom=0;

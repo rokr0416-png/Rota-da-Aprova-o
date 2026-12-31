@@ -20,7 +20,7 @@ function vDados(){
   if(!CONFIRM)h+='<button class="btn flat" data-act="reset">Zerar progresso</button>';
   else h+='<button class="btn" style="border-color:var(--bad);color:var(--bad)" data-act="reset2">Confirmar: apagar tudo</button><button class="btn flat" data-act="resetno">Cancelar</button>';
   h+='</div>'+bkNote()+'</section>'+snapPanel();
-  h+=SyncGoogle.painel()+SyncRepo.painel();
+  h+=SyncGoogle.painel();
   h+='<section class="panel"><h2>Versão do app</h2><p class="muted">Versão '+esc(BUILD.id)+' de '+esc(BUILD.at)+'.'+(CANUPD?'':' A atualização automática vale quando o app é aberto pelo link do repositório.')+'</p>';
   if(CANUPD)h+='<div class="row"><button class="btn" data-act="upd-check">Verificar atualização</button></div><p class="muted" id="updmsg" role="status" style="margin:8px 0 0">'+esc(UPDMSG)+'</p>';
   h+='</section>';

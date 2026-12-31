@@ -1,10 +1,10 @@
 /* Sincronização pela conta Google: login com o SDK de autenticação do Firebase (copiado para vendor/)
-   e Firestore pela API REST. Cada lote é um documento imutável em users/<uid>/lotes, com o mesmo JSONL
-   de eventos da sincronização por repositório. As permissões estão em firestore.rules. */
+   e Firestore pela API REST. Cada lote é um documento imutável em users/<uid>/lotes, com os eventos
+   em JSONL. As permissões estão em firestore.rules. */
 (function(root){
 'use strict';
-var C=root.RotaCore,Store=root.RotaStore,Sync=root.RotaSync;
-var MAXB=300000,PAGE=100,FOLGA=120000;
+var C=root.RotaCore,Store=root.RotaStore;
+var CHUNK=200,MAXB=300000,PAGE=100,FOLGA=120000;
 var cfg=root.__NUVEM||null,auth=null,loading=null,enc=new TextEncoder();
 function fail(code,status){var e=new Error(code);e.code=code;e.status=status;return e}
 function script(src){return new Promise(function(res,rej){var s=document.createElement('script');s.src=src;s.onload=res;s.onerror=function(){s.remove();rej(fail('sdk'))};document.head.appendChild(s)})}
@@ -31,12 +31,27 @@ function call(token,path,body){
     return r.json();
   });
 }
-/* os mesmos blocos do repositório, divididos também por tamanho (um documento aceita até 1 MB) */
+function pad(n){return ('0000000'+n).slice(-8)}
+/* blocos por aparelho e faixa de sequência; o resumo no nome garante que um lote gravado nunca muda */
+function chunks(events){
+  var byDev={},out=[];
+  events.slice().sort(function(a,b){return a.deviceId<b.deviceId?-1:a.deviceId>b.deviceId?1:a.deviceSeq-b.deviceSeq}).forEach(function(e){(byDev[e.deviceId]=byDev[e.deviceId]||[]).push(e)});
+  Object.keys(byDev).forEach(function(d){
+    var cur=[];
+    byDev[d].forEach(function(e){
+      if(cur.length&&(cur.length>=CHUNK||e.deviceSeq!==cur[cur.length-1].deviceSeq+1)){out.push(cur);cur=[]}
+      cur.push(e);
+    });
+    if(cur.length)out.push(cur);
+  });
+  return out.map(function(c){var t=C.toJSONL(c);return {path:'devices/'+c[0].deviceId+'/events/'+pad(c[0].deviceSeq)+'-'+pad(c[c.length-1].deviceSeq)+'-'+C.checksum(t)+'.jsonl',content:t}});
+}
+/* divididos também por tamanho (um documento aceita até 1 MB) */
 function lotes(events){
   var out=[];
-  Sync.chunks(events).forEach(function(f){
+  chunks(events).forEach(function(f){
     var parte=[],tam=0;
-    function fecha(){if(parte.length){Sync.chunks(parte).forEach(function(x){out.push({id:x.path.replace(/\//g,'_'),dados:x.content,events:parte})});parte=[];tam=0}}
+    function fecha(){if(parte.length){chunks(parte).forEach(function(x){out.push({id:x.path.replace(/\//g,'_'),dados:x.content,events:parte})});parte=[];tam=0}}
     C.fromJSONL(f.content).events.forEach(function(e){
       var n=enc.encode(JSON.stringify(e)).length+1;
       if(tam+n>MAXB)fecha();

@@ -2,9 +2,9 @@
 var Simulado=(function(){
 var SIM=null,CFG={scope:'all',n:20};
 function poolFor(scope){
-  var qs=[];
+  var qs=[],fr=scope==='fracos'?fracos().map(function(x){return x.o.key}):[];
   T.forEach(function(o){
-    var okScope=scope==='all'||scope==='due'&&isDue(o.key)||scope==='t:'+o.key||scope==='g1'&&o.d.grupo==='Conhecimentos gerais'||scope==='g2'&&o.d.grupo==='Conhecimentos específicos'||scope===o.d.id;
+    var okScope=scope==='all'||fr.indexOf(o.key)>=0||scope==='due'&&isDue(o.key)||scope==='t:'+o.key||scope==='g1'&&o.d.grupo==='Conhecimentos gerais'||scope==='g2'&&o.d.grupo==='Conhecimentos específicos'||scope===o.d.id;
     allQ(o).forEach(function(q){if(scope==='err'){if(S.err[q.id])qs.push({q:q,o:o})}else if(scope==='flag'){if(S.flag[q.id])qs.push({q:q,o:o})}else if(okScope)qs.push({q:q,o:o})});
   });
   return qs;
@@ -23,6 +23,8 @@ function vSim(){
   var h='<h1 class="ttl">Simulado</h1><section class="panel"><h2>Montar prova</h2>';
   h+='<label class="f">Conteúdo<select id="cfgScope">';
   var opts=[['all','Todas as disciplinas'],['g1','Conhecimentos gerais'],['g2','Conhecimentos específicos']].concat(DISC.map(function(d){return [d.id,d.nome]}));
+  var nfr=fracos().length;
+  if(nfr)opts.push(['fracos','Só os meus pontos fracos ('+nfr+(nfr===1?' tópico':' tópicos')+')']);
   if(tt.err)opts.push(['err','Só o meu caderno de erros ('+tt.err+')']);
   var nflag=Object.keys(S.flag||{}).filter(function(k){return QMAP[k]&&S.flag[k]}).length;
   if(nflag)opts.push(['flag','Só as questões marcadas para rever ('+nflag+')']);
@@ -58,7 +60,8 @@ function vSimResult(){
   return h;
 }
 function clique(a,i){
-  if(a==='simstart'){
+  if(a==='treinar-fracos'){CFG.scope='fracos';go('#simulado')}
+  else if(a==='simstart'){
     ELIM={};var pool=shuffle(poolFor(CFG.scope)).slice(0,CFG.n);
     SIM={i:0,done:false,t0:Date.now(),qs:pool.map(function(p){
       var ord=shuffle([0,1,2,3]);

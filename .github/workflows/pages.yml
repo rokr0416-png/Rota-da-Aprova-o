@@ -22,10 +22,17 @@ jobs:
         with:
           node-version: '22'
           cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
       - run: npm ci
       - run: npx playwright install --with-deps chromium
       # gera o site e roda os testes; se algum falhar, nada é publicado
       - run: npm test
+        timeout-minutes: 10
+      # login e regras do Firestore nos emuladores; monta em pasta temporária, sem tocar em dist/
+      - run: npm run test:nuvem
         timeout-minutes: 10
       - uses: actions/upload-pages-artifact@v3
         with:

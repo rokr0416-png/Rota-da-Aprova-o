@@ -10,9 +10,9 @@ Plataforma de estudo para o concurso da GCM de Mucambo/CE (edital 002/2026): 123
 content/    um JSON por disciplina (adm, const, info, mat, gcm, extra, dh, penal, port)
             _ordem.json define a ordem em que são carregadas
 app/        index.html (esqueleto), styles.css, sw.js (funcionar sem internet), icons/
-            core.js (eventos), store.js (IndexedDB), sync.js (GitHub), nuvem.js (Google)
+            core.js (eventos), store.js (IndexedDB), nuvem.js (Google)
             js/ (interface, por assunto; o build junta na ordem do número, num só escopo)
-                Plano, Simulado, SyncRepo e SyncGoogle são módulos: o estado fica
+                Plano, Simulado e SyncGoogle são módulos: o estado fica
                 dentro deles e o resto do app só usa o que o `return` de cada um expõe
 tools/      build.py  (valida o conteúdo e monta dist/), make_icons.py (gera os ícones)
 tests/      e2e.js    (testes de ponta a ponta com Playwright)
@@ -47,23 +47,11 @@ Quem já abriu o app recebe um aviso "Há uma versão nova do app" (compara `ver
 
 O progresso fica no **IndexedDB** do navegador. Cada ação é um evento num registro só de acréscimo (`app/core.js`, `app/store.js`); o estado da tela é calculado a partir dele. O progresso da versão anterior (localStorage) é migrado na primeira abertura e o original é preservado; ele não entra nas métricas novas.
 
-Para estudar em vários aparelhos, use **Dados > Estudar em vários aparelhos**:
-
-1. Crie um repositório **privado** com um README.
-2. Crie uma chave **fine-grained** limitada a esse repositório, com **Contents: Read and write**.
-3. Informe `usuario/repositorio` e a chave. A chave fica só na memória: é preciso colar de novo ao reabrir o app.
-
-Cada aparelho publica arquivos imutáveis em `devices/<aparelho>/events/*.jsonl`. A branch é atualizada sem força; se outro aparelho gravou antes, a rodada é repetida.
-
-Regras: revisões, respostas e erros dos aparelhos se somam; plano e marcações seguem a ordem lógica dos eventos; zerar, importar ou restaurar abre uma nova "época", e o que outro aparelho fez sem saber disso não volta.
-
-**Sincronização antiga (Gist):** o app não grava mais nele. Há um botão para importar o que está lá.
+Para estudar em vários aparelhos, entre com a conta Google em **Dados** (ver abaixo). Revisões, respostas e erros dos aparelhos se somam; plano e marcações seguem a ordem lógica dos eventos; zerar, importar ou restaurar abre uma nova "época", e o que outro aparelho fez sem saber disso não volta.
 
 **Recuperação:** baixe o arquivo em **Dados** (contém estado, eventos e legado). Ao importar, escolha juntar ou substituir. O app também guarda cópias antes de ações destrutivas.
 
-**Limites:** uma chave acessível ao JavaScript da página ainda pode ser lida por código malicioso nela (XSS) enquanto a aba estiver conectada. Todos os sites em `usuario.github.io` compartilham a mesma origem e o mesmo armazenamento.
-
-O GitHub Pages gratuito exige repositório público. Isso torna público o conteúdo (questões e textos), mas não o progresso, que fica no seu repositório privado.
+O GitHub Pages gratuito exige repositório público. Isso torna público o conteúdo (questões e textos), mas não o progresso, que fica protegido pela sua conta.
 
 ## Sincronizar pela conta Google (Firebase)
 
@@ -77,7 +65,7 @@ Fica **desligado** enquanto `app/nuvem.json` for `null`. Para ligar, em console.
 
 Depois do login, o progresso sobe e desce sozinho em **Dados**. O login fica salvo no aparelho; em aparelho que não é seu, toque em Sair (o progresso local continua lá). Os eventos ficam em `users/<uid>/lotes`, em documentos que o app não altera nem apaga.
 
-Testes, nos emuladores oficiais (precisa de Java 21): `npm run test:nuvem`. Eles não fazem parte do `npm test` nem da publicação, e não cobrem a janela de login do Google nem o projeto real.
+Testes, nos emuladores oficiais (precisa de Java 21): `npm run test:nuvem`. Rodam também na publicação. Não cobrem a janela de login do Google nem o projeto real.
 
 **Limite:** todos os sites em `rokr0416-png.github.io` dividem a mesma origem, então também alcançam o login salvo.
 

@@ -1,12 +1,12 @@
 // Login e sincronização nos emuladores oficiais do Firebase, com as regras de firestore.rules.
 // Rodar com: npm run test:nuvem (precisa de Java; baixa o emulador na primeira vez).
 const {chromium}=require('playwright');const http=require('http');const fs=require('fs');const os=require('os');const path=require('path');const {execFileSync}=require('child_process');
-const ROOT=path.join(__dirname,'..'),DIST=path.join(ROOT,'dist','site');
+const ROOT=path.join(__dirname,'..'),TMP=fs.mkdtempSync(path.join(os.tmpdir(),'nuvem-')),DIST=path.join(TMP,'site');
 const PROJ='demo-rota',AUTH='http://127.0.0.1:9099',FS='http://127.0.0.1:8080';
 let fail=0;const ok=(c,m)=>{console.log((c?'  ok  ':' FALHA ')+m);if(!c)fail++};
-const conf=path.join(fs.mkdtempSync(path.join(os.tmpdir(),'nuvem-')),'nuvem.json');
+const conf=path.join(TMP,'nuvem.json');
 fs.writeFileSync(conf,JSON.stringify({apiKey:'chave-de-teste',authDomain:PROJ+'.firebaseapp.com',projectId:PROJ,appId:'1:1:web:1',emulador:{auth:AUTH,firestore:FS}}));
-execFileSync('python3',[path.join(ROOT,'tools','build.py')],{env:Object.assign({},process.env,{ROTA_NUVEM:conf})});
+execFileSync('python3',[path.join(ROOT,'tools','build.py')],{env:Object.assign({},process.env,{ROTA_NUVEM:conf,ROTA_DIST:TMP})});
 const srv=http.createServer((q,r)=>{const u=q.url.split('?')[0];const f=u==='/'?'index.html':u.slice(1);
   const ct={'.json':'application/json','.js':'text/javascript','.png':'image/png'}[path.extname(f)]||'text/html; charset=utf-8';
   try{const b=fs.readFileSync(path.join(DIST,f));r.writeHead(200,{'content-type':ct});r.end(b)}catch(e){r.writeHead(404);r.end()}});
@@ -87,6 +87,25 @@ const todos=p=>p.evaluate(async s=>{const d=await new Promise(res=>{const r=inde
   ok(await na3()===0,'e não envia nada antes da resposta');
   await z.click('[data-act="nv-join"]');await esperar(z);
   ok(await na3()>0,'depois de confirmar, envia');
+  console.log('Falhas e casos de borda');
+  {
+    const [c1,p1]=await aparelho(),[c2,p2]=await aparelho();await entrar(p1,'dois');await entrar(p2,'dois');
+    const vivos=async p=>Object.keys(await p.evaluate(async()=>{const d=await new Promise(res=>{const r=indexedDB.open('rota-v2');r.onsuccess=()=>res(r.result)});return new Promise(res=>{const g=d.transaction('projections').objectStore('projections').get('state');g.onsuccess=()=>{d.close();res(g.result.state.ans)}})}));
+    await abrir(p1,'t-port-0');await abrir(p2,'t-port-0');
+    await Promise.all([p1.click('#q-port-0-1 .opt[data-i="0"]'),p2.click('#q-port-0-2 .opt[data-i="0"]')]);await p1.waitForTimeout(3500);await sinc(p1);await sinc(p2);await sinc(p1);
+    ok(await ids(p1)===await ids(p2)&&(await vivos(p1)).length===2,'dois aparelhos gravando juntos: nada se perde');
+    await c1.setOffline(true);await p1.evaluate(()=>{location.hash='#t-port-1'});await p1.waitForSelector('#q-port-1-0');await p1.click('#q-port-1-0 .opt[data-i="0"]');await p1.waitForTimeout(3500);
+    await c1.setOffline(false);await p1.evaluate(()=>dispatchEvent(new Event('online')));await p1.waitForTimeout(3000);await sinc(p2);
+    ok((await vivos(p2)).includes('port-1-0'),'estudo offline sobe quando a conexão volta');
+    await c2.setOffline(true);await p2.evaluate(()=>{location.hash='#dados'});await p2.waitForSelector('[data-act="reset"]');await c2.setOffline(false);
+    await abrir(p1,'dados');await p1.click('[data-act="reset"]');await p1.click('[data-act="reset2"]');await p1.waitForTimeout(3500);await sinc(p2);
+    ok((await vivos(p2)).length===0&&(await todos(p2)).some(e=>e.entityId==='port-1-0'),'zerar vale para os dois e nada é apagado do registro');
+    await p1.evaluate(async([u,pj])=>{const t=await firebase.auth().currentUser.getIdToken(),raiz='projects/'+pj+'/databases/(default)/documents';
+      await fetch(u+'/v1/'+raiz+':commit',{method:'POST',headers:{Authorization:'Bearer '+t,'Content-Type':'application/json'},body:JSON.stringify({writes:[{update:{name:raiz+'/users/'+firebase.auth().currentUser.uid+'/lotes/ruim',fields:{dados:{stringValue:'{"schemaVersion":1,"eventId":"x","type":"<img src=x onerror=alert(1)>"}\n{cortado'}}},updateTransforms:[{fieldPath:'criado',setToServerValue:'REQUEST_TIME'}]}]})})},[FS,PROJ]);
+    await sinc(p2);
+    ok((await p2.textContent('#nvmsg')).includes('inválida')&&!(await p2.$('#app img')),'linhas inválidas são ignoradas e nada é executado');
+    ok(!p1.errs.length&&!p2.errs.length,'sem erros de JS');await c1.close();await c2.close();
+  }
   console.log('Volume');
   const lotes=await a.evaluate(()=>{const ev=[];for(let i=1;i<=450;i++)ev.push({schemaVersion:1,eventId:'e'+i,deviceId:'d',deviceSeq:i,lamport:i,occurredAt:1,type:'topic.opened',entityId:'x',epoch:'0',payload:{enche:'é'.repeat(2000)}});
     return RotaNuvem.lotes(ev).map(l=>({n:l.events.length,b:new TextEncoder().encode(l.dados).length}))});

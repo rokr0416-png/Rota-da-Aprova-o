@@ -13,7 +13,7 @@ import hashlib, json, os, shutil, sys, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, 'content')
 APP = os.path.join(ROOT, 'app')
-DIST = os.path.join(ROOT, 'dist')
+DIST = os.environ.get('ROTA_DIST') or os.path.join(ROOT, 'dist')
 
 
 def read(p):
@@ -79,7 +79,7 @@ def main():
     data = json.dumps(D, ensure_ascii=False, separators=(',', ':'))
     tpl = read(os.path.join(APP, 'index.html'))
     css = read(os.path.join(APP, 'styles.css'))
-    js = '\n'.join([read(os.path.join(APP, n)) for n in ('core.js', 'store.js', 'sync.js', 'nuvem.js')] + [read_app()])
+    js = '\n'.join([read(os.path.join(APP, n)) for n in ('core.js', 'store.js', 'nuvem.js')] + [read_app()])
 
     # firebaseConfig do projeto; null = login Google desligado. ROTA_NUVEM troca o arquivo (testes).
     nuvem = json.loads(read(os.environ.get('ROTA_NUVEM') or os.path.join(APP, 'nuvem.json')))
