@@ -21,6 +21,12 @@ def read(p):
         return f.read()
 
 
+def read_app():
+    """A interface é um só escopo, dividida por assunto em app/js/ e montada na ordem do número do arquivo."""
+    d = os.path.join(APP, 'js')
+    return '(function(){\n' + ''.join(read(os.path.join(d, n)) for n in sorted(os.listdir(d)) if n.endswith('.js')) + '})();\n'
+
+
 def load_content():
     ordem = json.load(open(os.path.join(CONTENT, '_ordem.json'), encoding='utf-8'))['ordem']
     return [json.load(open(os.path.join(CONTENT, i + '.json'), encoding='utf-8')) for i in ordem]
@@ -73,7 +79,7 @@ def main():
     data = json.dumps(D, ensure_ascii=False, separators=(',', ':'))
     tpl = read(os.path.join(APP, 'index.html'))
     css = read(os.path.join(APP, 'styles.css'))
-    js = '\n'.join(read(os.path.join(APP, n)) for n in ('core.js', 'store.js', 'sync.js', 'nuvem.js', 'app.js'))
+    js = '\n'.join([read(os.path.join(APP, n)) for n in ('core.js', 'store.js', 'sync.js', 'nuvem.js')] + [read_app()])
 
     # firebaseConfig do projeto; null = login Google desligado. ROTA_NUVEM troca o arquivo (testes).
     nuvem = json.loads(read(os.environ.get('ROTA_NUVEM') or os.path.join(APP, 'nuvem.json')))
