@@ -61,6 +61,22 @@ Regras: revisões, respostas e erros dos aparelhos se somam; plano e marcações
 
 O GitHub Pages gratuito exige repositório público. Isso torna público o conteúdo (questões e textos), mas não o progresso, que fica no seu repositório privado.
 
+## Sincronizar pela conta Google (Firebase)
+
+Fica **desligado** enquanto `app/nuvem.json` for `null`. Para ligar, em console.firebase.google.com:
+
+1. Crie um projeto no plano Spark.
+2. Em **Authentication**, ative o provedor Google e autorize o domínio `rokr0416-png.github.io`.
+3. Crie o **Firestore** em modo de produção (região `southamerica-east1`).
+4. Em **Rules**, cole o conteúdo de `firestore.rules` e publique.
+5. Adicione um app Web e copie o `firebaseConfig` para `app/nuvem.json`, como JSON (nomes entre aspas). A chave de API do Firebase identifica o projeto e não é segredo; quem protege os dados são as regras. Nunca coloque ali chave de conta de serviço.
+
+Depois do login, o progresso sobe e desce sozinho em **Dados**. O login fica salvo no aparelho; em aparelho que não é seu, toque em Sair (o progresso local continua lá). Os eventos ficam em `users/<uid>/lotes`, em documentos que o app não altera nem apaga.
+
+Testes, nos emuladores oficiais (precisa de Java 21): `npm run test:nuvem`. Eles não fazem parte do `npm test` nem da publicação, e não cobrem a janela de login do Google nem o projeto real.
+
+**Limite:** todos os sites em `rokr0416-png.github.io` dividem a mesma origem, então também alcançam o login salvo.
+
 ## Plano de estudos fixo
 
 Ao abrir o app pela primeira vez (ou ao reajustar), cada tópico que falta recebe um dia (`plan.asg` no estado). O plano **não muda sozinho**: o tópico fica no dia marcado até ser revisado. Se o dia passa, ele vira **atrasado**: aparece em vermelho em "Plano de hoje", no cronograma (⚠ dia não cumprido), com um número na aba Plano, no título da página e no ícone do app instalado. "Reajustar plano" redistribui o que falta a partir de hoje. Depois da data da prova o plano para.

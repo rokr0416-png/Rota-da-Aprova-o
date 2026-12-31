@@ -15,7 +15,7 @@ var TBY={};T.forEach(function(o){TBY[o.key]=o});
 var IV=[1,3,7,14,30];
 var KEY='matriz-mucambo-v1';
 /* validação, eventos e projeção ficam em core.js; o banco em store.js; a rede em sync.js */
-var C=window.RotaCore,Store=window.RotaStore,Sync=window.RotaSync;
+var C=window.RotaCore,Store=window.RotaStore,Sync=window.RotaSync,Nuvem=window.RotaNuvem;
 var cleanState=C.cleanState,blank=C.blank,isObj=C.isObj,isDate=C.isDate;
 /* o original de uma gravação com problema fica guardado antes de qualquer nova gravação */
 var BADKEY='matriz-mucambo-v1-invalido';
@@ -83,7 +83,7 @@ function flush(){
     if(QUEUE.length)return flush();
     refresh(r);
     if(CH)try{CH.postMessage('mudou')}catch(x){}
-    mirror();schedulePush();
+    mirror();schedulePush();nuvemPush();
   }).catch(function(err){FLUSHING=false;setFail(true)});
 }
 /* troca o estado em memória pelo reconstruído do banco; redesenha só se mudou algo (outra aba, nuvem, backup) */
@@ -648,7 +648,7 @@ function mergeEvents(events){
   return flush().then(function(){return Store.addRemote(events)}).then(function(r){return Store.verify(false).then(function(v){
     refresh({state:v.state,epoch:C.currentEpoch(v.events)});
     if(CH)try{CH.postMessage('mudou')}catch(x){}
-    mirror();schedulePush();
+    mirror();schedulePush();nuvemPush();
   })});
 }
 function replaceState(st){var p=copy(st);delete p.theme;delete p.bk;emit('progress.imported','progress',{state:p})}
@@ -747,7 +747,7 @@ function syncNow(manual){
     return Store.verify(false).then(function(v){
       if(!QUEUE.length)refresh({state:v.state,epoch:C.currentEpoch(v.events)});
       if(CH&&r.received)try{CH.postMessage('mudou')}catch(x){}
-      if(r.received)mirror();
+      if(r.received){mirror();nuvemPush()}
       GH.last=Date.now();
       SYNCMSG='Sincronizado: '+r.sent+' registro(s) enviado(s), '+r.received+' recebido(s).'+(r.bad?' Ignorei '+r.bad+' linha(s) inválida(s) na nuvem.':'')+(r.unknown?' Há registros de uma versão mais nova do app: atualize este aparelho.':'');
     });
@@ -799,6 +799,67 @@ function gistApply(theirs){
   else replaceState(g.state);
   SYNCMSG='Progresso do Gist importado. O Gist não foi alterado.';render();
 }
+/* ---------- Sincronização pela conta Google (nuvem.js) ---------- */
+var NV={user:null,pronto:false,outra:false,busy:false,dirty:false,timer:null,pull:0,last:0,msg:''};
+var CANNUVEM=CANSYNC&&Nuvem.ativa;
+function nvRender(){if(LOADED&&route().v==='dados')render()}
+function nvErr(e){
+  var st=e&&e.status,c=String((e&&e.code)||'');
+  if(c==='auth/popup-closed-by-user'||c==='auth/cancelled-popup-request')return 'Login cancelado.';
+  if(c==='auth/popup-blocked')return 'O navegador bloqueou a janela do Google. Permita pop-ups para este site e tente de novo.';
+  if(c==='auth/unauthorized-domain')return 'Este endereço não está autorizado no projeto Firebase.';
+  if(st===401||st===403)return 'O servidor recusou o acesso. Saia e entre de novo.';
+  if(st===429)return 'O limite diário gratuito do servidor acabou. O progresso continua neste aparelho e sincroniza depois.';
+  return 'Sem conexão agora. O progresso continua salvo neste aparelho e sincroniza depois.';
+}
+function nvOn(){return !!(CANNUVEM&&NV.user&&!NV.outra)}
+function nvUser(u){
+  NV.user=u;NV.pronto=true;NV.outra=false;NV.msg='';
+  if(!u){clearTimeout(NV.timer);NV.timer=null;nvRender();return}
+  NV.outra=true;
+  Nuvem.outraConta().then(function(o){NV.outra=o;nvRender();if(!o)nvSync(false)}).catch(function(e){NV.msg=nvErr(e);nvRender()});
+}
+function nvStart(){if(CANNUVEM)Nuvem.init(nvUser).catch(function(){NV.msg='Não consegui carregar o login. Verifique a internet.';nvRender()})}
+function nuvemPush(){if(!nvOn())return;clearTimeout(NV.timer);NV.timer=setTimeout(function(){nvSync(false)},2500)}
+function nvSync(manual){
+  clearTimeout(NV.timer);NV.timer=null;
+  if(!nvOn())return;
+  if(NV.busy){NV.dirty=true;return}
+  NV.busy=true;NV.pull=Date.now();if(manual){NV.msg='Sincronizando…';nvRender()}
+  flush().then(function(){
+    if(QUEUE.length)throw new Error('pendente');
+    return Nuvem.round();
+  }).then(function(r){
+    return Store.verify(false).then(function(v){
+      if(!QUEUE.length)refresh({state:v.state,epoch:C.currentEpoch(v.events)});
+      if(r.received){if(CH)try{CH.postMessage('mudou')}catch(x){}mirror();schedulePush()}
+      NV.last=Date.now();
+      NV.msg='Sincronizado: '+r.sent+' registro(s) enviado(s), '+r.received+' recebido(s).'+(r.bad?' Ignorei '+r.bad+' linha(s) inválida(s) na nuvem.':'')+(r.unknown?' Há registros de uma versão mais nova do app: atualize este aparelho.':'');
+    });
+  }).catch(function(e){NV.msg=nvErr(e)}).then(function(){
+    NV.busy=false;
+    if(NV.dirty){NV.dirty=false;nuvemPush()}
+    nvRender();
+  });
+}
+function nvPull(){if(nvOn()&&Date.now()-NV.pull>30000)nvSync(false)}
+function nvPanel(){
+  if(!CANNUVEM)return '';
+  var h='<section class="panel" id="nuvem"><h2>Sincronizar com sua conta Google</h2>';
+  if(!NV.user){
+    h+='<p class="muted">Entre uma vez em cada aparelho e o progresso passa a ir e voltar sozinho. O login fica salvo: em aparelho que não é seu, toque em Sair.</p>';
+    h+='<div class="row"><button class="btn pri" data-act="nv-in"'+(NV.pronto?'':' disabled')+'>Entrar com Google</button></div>';
+  }else if(NV.outra){
+    h+='<p class="muted" role="alert">Este aparelho já sincronizou com outra conta. Juntar o progresso daqui à conta <b>'+esc(NV.user.email||'')+'</b>?</p>';
+    h+='<div class="row"><button class="btn" data-act="nv-join">Juntar e sincronizar</button><button class="btn flat" data-act="nv-out">Sair</button></div>';
+  }else{
+    h+='<p class="muted">Conectado como <b>'+esc(NV.user.email||'')+'</b>.'+(NV.last?' Última sincronização: '+new Date(NV.last).toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})+'.':'')+'</p>';
+    h+='<div class="row"><button class="btn" data-act="nv-now">Sincronizar agora</button><button class="btn flat" data-act="nv-out">Sair</button></div>';
+    h+='<p class="muted" style="margin:10px 0 0">Zerar ou substituir o progresso vale para todos os aparelhos. Sair não apaga o progresso deste aparelho.</p>';
+  }
+  if(NV.msg)h+='<p class="muted" id="nvmsg" role="status" style="margin:10px 0 0">'+esc(NV.msg)+'</p>';
+  return h+'</section>';
+}
 function syncPanel(){
   if(!CANSYNC)return '';
   var h='<section class="panel"><h2>Estudar em vários aparelhos</h2>';
@@ -834,7 +895,7 @@ function vDados(){
   var dl=T.filter(function(o){return S.top[o.key]&&S.top[o.key].due}).sort(function(x,y){return S.top[x.key].due<S.top[y.key].due?-1:1}).slice(0,10);
   if(!dl.length)h+='<p class="muted">Nada agendado. Marque tópicos como revisados para criar a agenda (1, 3, 7, 14 e 30 dias).</p>';
   else{h+='<div class="tw"><table><thead><tr><th>Quando</th><th>Tópico</th></tr></thead><tbody>';dl.forEach(function(o){h+='<tr><td>'+br(S.top[o.key].due)+(isDue(o.key)?' (vencida)':'')+'</td><td><a href="#t-'+o.key+'">'+pad(o.n)+' · '+esc(o.t.t)+'</a></td></tr>'});h+='</tbody></table></div>'}
-  h+='</section><section class="panel"><h2>Seu progresso</h2><p class="muted">'+(storeMode==='cloud'?'Salvo na sua conta do Claude, disponível em qualquer dispositivo.':'Salvo neste navegador. Se abrir em outro dispositivo, o progresso não acompanha.')+'</p>';
+  h+='</section><section class="panel"><h2>Seu progresso</h2><p class="muted">'+(storeMode==='cloud'?'Salvo na sua conta do Claude, disponível em qualquer dispositivo.':nvOn()?'Salvo neste navegador e sincronizado com sua conta Google.':'Salvo neste navegador. Se abrir em outro dispositivo, o progresso não acompanha.')+'</p>';
   if(CLOUDBAD)h+='<p class="muted" role="alert">A cópia salva na sua conta do Claude está com dados inválidos. Ela não foi aplicada nem sobrescrita.</p>';
   if(badOriginal()!==null)h+='<p class="muted" role="alert">Parte do progresso salvo neste aparelho estava danificada e foi ignorada. O original ficou guardado.</p><div class="row" style="margin-bottom:16px"><button class="btn" data-act="bad-export">Baixar o original</button><button class="btn flat" data-act="bad-drop">Apagar o original</button></div>';
   h+='<div class="row">';
@@ -844,7 +905,7 @@ function vDados(){
   if(!CONFIRM)h+='<button class="btn flat" data-act="reset">Zerar progresso</button>';
   else h+='<button class="btn" style="border-color:var(--bad);color:var(--bad)" data-act="reset2">Confirmar: apagar tudo</button><button class="btn flat" data-act="resetno">Cancelar</button>';
   h+='</div>'+bkNote()+'</section>'+snapPanel();
-  h+=syncPanel();
+  h+=nvPanel()+syncPanel();
   h+='<section class="panel"><h2>Versão do app</h2><p class="muted">Versão '+esc(BUILD.id)+' de '+esc(BUILD.at)+'.'+(CANUPD?'':' A atualização automática vale quando o app é aberto pelo link do repositório.')+'</p>';
   if(CANUPD)h+='<div class="row"><button class="btn" data-act="upd-check">Verificar atualização</button></div><p class="muted" id="updmsg" role="status" style="margin:8px 0 0">'+esc(UPDMSG)+'</p>';
   h+='</section>';
@@ -993,6 +1054,10 @@ document.addEventListener('click',function(e){
   else if(a==='importno'){IMP=null;IMPMSG='';render()}
   else if(a==='bad-export'){var bo=badOriginal();if(bo!==null)dlFile('progresso-original-com-problema.json',bo)}
   else if(a==='bad-drop'){try{localStorage.removeItem(BADKEY)}catch(err){}render()}
+  else if(a==='nv-in'){NV.msg='';Nuvem.signIn().catch(function(err){NV.msg=nvErr(err);nvRender()})}
+  else if(a==='nv-out'){Nuvem.signOut()}
+  else if(a==='nv-join'){NV.outra=false;nvSync(true)}
+  else if(a==='nv-now'){nvSync(true)}
   else if(a==='sync-connect'){var te=document.getElementById('syncTok'),rp=document.getElementById('syncRepo');syncConnect(rp?rp.value:'',te?te.value:'')}
   else if(a==='sync-now'){syncNow(true)}
   else if(a==='sync-off'){syncOff()}
@@ -1008,10 +1073,10 @@ document.addEventListener('click',function(e){
 boot().then(function(){
   LOADED=true;
   return Store.get('sync','repo').then(function(r){if(r&&typeof r.repo==='string')GH.repo=r.repo}).catch(function(){});
-}).then(function(){onRoute();initStore()});
+}).then(function(){onRoute();initStore();nvStart()});
 checkUpdate(false);
 if(CANUPD&&'serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(function(){})}catch(e){}}
-document.addEventListener('visibilitychange',function(){if(!document.hidden){checkUpdate(false);flush();syncPull()}else if(SPT){syncNow(false)}});
-window.addEventListener('focus',function(){checkUpdate(false);syncPull()});
-window.addEventListener('online',function(){syncNow(false)});
+document.addEventListener('visibilitychange',function(){if(!document.hidden){checkUpdate(false);flush();syncPull();nvPull()}else{if(SPT)syncNow(false);if(NV.timer)nvSync(false)}});
+window.addEventListener('focus',function(){checkUpdate(false);syncPull();nvPull()});
+window.addEventListener('online',function(){syncNow(false);if(CANNUVEM&&!NV.pronto)nvStart();else nvSync(false)});
 })();

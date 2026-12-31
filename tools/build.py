@@ -73,17 +73,22 @@ def main():
     data = json.dumps(D, ensure_ascii=False, separators=(',', ':'))
     tpl = read(os.path.join(APP, 'index.html'))
     css = read(os.path.join(APP, 'styles.css'))
-    js = '\n'.join(read(os.path.join(APP, n)) for n in ('core.js', 'store.js', 'sync.js', 'app.js'))
+    js = '\n'.join(read(os.path.join(APP, n)) for n in ('core.js', 'store.js', 'sync.js', 'nuvem.js', 'app.js'))
+
+    # firebaseConfig do projeto; null = login Google desligado. ROTA_NUVEM troca o arquivo (testes).
+    nuvem = json.loads(read(os.environ.get('ROTA_NUVEM') or os.path.join(APP, 'nuvem.json')))
+    vendor = ['firebase-app-compat.js', 'firebase-auth-compat.js'] if nuvem else []
+    sdk = [read(os.path.join(ROOT, 'node_modules', 'firebase', n)) for n in vendor]
 
     h = hashlib.sha1()
-    for part in (data, tpl, css, js, read(os.path.join(APP, 'sw.js'))):
+    for part in [data, tpl, css, js, read(os.path.join(APP, 'sw.js')), json.dumps(nuvem)] + sdk:
         h.update(part.encode('utf-8'))
     bid = h.hexdigest()[:8]
     tz = datetime.timezone(datetime.timedelta(hours=-3))
     at = datetime.datetime.now(tz).strftime('%d/%m/%Y %H:%M')
     build = {'id': bid, 'at': at}
 
-    inject = '<script>window.__D=' + data.replace('<', '\\u003c') + ';window.__BUILD=' + json.dumps(build) + ';</script>'
+    inject = '<script>window.__D=' + data.replace('<', '\\u003c') + ';window.__BUILD=' + json.dumps(build) + ';window.__NUVEM=' + json.dumps(nuvem).replace('<', '\\u003c') + ';</script>'
     frag = tpl.replace('/*STYLES*/', css).replace('/*SCRIPT*/', js).replace('<!--DATA-->', inject)
 
     head_extra = ('<link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" href="icons/icon-192.png">'
@@ -109,6 +114,7 @@ def main():
         ],
     }
     sw = read(os.path.join(APP, 'sw.js')).replace('/*BUILD*/', bid)
+    sw = sw.replace('/*VENDOR*/', ''.join(", 'vendor/%s'" % n for n in vendor))
 
     # dist/site = exatamente o que vai para o GitHub Pages
     site = os.path.join(DIST, 'site')
@@ -122,6 +128,11 @@ def main():
     open(os.path.join(site, '.nojekyll'), 'w').write('')
     for f in os.listdir(os.path.join(APP, 'icons')):
         shutil.copy(os.path.join(APP, 'icons', f), os.path.join(site, 'icons', f))
+
+    if vendor:
+        os.makedirs(os.path.join(site, 'vendor'))
+        for n, code in zip(vendor, sdk):
+            open(os.path.join(site, 'vendor', n), 'w', encoding='utf-8').write(code)
 
     os.makedirs(DIST, exist_ok=True)
     open(os.path.join(DIST, 'artifact.html'), 'w', encoding='utf-8').write(frag)
