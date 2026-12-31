@@ -1,4 +1,5 @@
 /* ---------- Sincronização pela conta Google (nuvem.js) ---------- */
+var SyncGoogle=(function(){
 var NV={user:null,pronto:false,outra:false,busy:false,dirty:false,timer:null,pull:0,last:0,msg:''};
 var CANNUVEM=CANSYNC&&Nuvem.ativa;
 function nvRender(){if(LOADED&&route().v==='dados')render()}
@@ -31,7 +32,7 @@ function nvSync(manual){
   }).then(function(r){
     return Store.verify(false).then(function(v){
       if(!QUEUE.length)refresh({state:v.state,epoch:C.currentEpoch(v.events)});
-      if(r.received){if(CH)try{CH.postMessage('mudou')}catch(x){}mirror();schedulePush()}
+      if(r.received){if(CH)try{CH.postMessage('mudou')}catch(x){}mirror();SyncRepo.agendar()}
       NV.last=Date.now();
       NV.msg='Sincronizado: '+r.sent+' registro(s) enviado(s), '+r.received+' recebido(s).'+(r.bad?' Ignorei '+r.bad+' linha(s) inválida(s) na nuvem.':'')+(r.unknown?' Há registros de uma versão mais nova do app: atualize este aparelho.':'');
     });
@@ -59,3 +60,17 @@ function nvPanel(){
   if(NV.msg)h+='<p class="muted" id="nvmsg" role="status" style="margin:10px 0 0">'+esc(NV.msg)+'</p>';
   return h+'</section>';
 }
+function clique(a){
+  if(a==='nv-in'){NV.msg='';Nuvem.signIn().catch(function(err){NV.msg=nvErr(err);nvRender()})}
+  else if(a==='nv-out'){Nuvem.signOut()}
+  else if(a==='nv-join'){NV.outra=false;nvSync(true)}
+  else if(a==='nv-now'){nvSync(true)}
+  else return false;
+  return true;
+}
+return {
+  painel:nvPanel,clique:clique,ligada:nvOn,iniciar:nvStart,agendar:nuvemPush,puxar:nvPull,
+  aoOcultar:function(){if(NV.timer)nvSync(false)},
+  aoVoltarRede:function(){if(CANNUVEM&&!NV.pronto)nvStart();else nvSync(false)}
+};
+})();

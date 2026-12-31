@@ -12,6 +12,8 @@ function wilson(c,n){
   return [Math.max(0,Math.round(100*(m-h))),Math.min(100,Math.round(100*(m+h)))];
 }
 var L='ABCD';
+function hasData(o){return !!(o&&(Object.keys(o.top||{}).length||Object.keys(o.ans||{}).length))}
+function nRev(o){return Object.keys((o&&o.top)||{}).filter(function(k){return o.top[k]&&o.top[k].rev}).length}
 
 /* estado derivado */
 function topicAns(o){var a=0,c=0;curQ(o).forEach(function(q){var r=S.ans[q.id];if(r){a++;if(r.ok)c++}});return {a:a,c:c}}
@@ -37,8 +39,8 @@ function nextTopic(){
   if(dues.length)return {o:dues[0],why:'revisão vencida'};
   var n0=T.find(function(o){return status(o)===1});
   if(n0)return {o:n0,why:'em andamento'};
-  var pc0=planCalc();if(pc0.phase!=='past'){if(pc0.late[0])return {o:pc0.late[0],why:'atrasado no plano'};var td0=pc0.tod.find(function(o){return !doneT(o)});if(td0)return {o:td0,why:'plano de hoje'}}
-  var nn=PLANORD.find(function(o){return status(o)===0});
+  var pc0=Plano.calc();if(pc0.phase!=='past'){if(pc0.late[0])return {o:pc0.late[0],why:'atrasado no plano'};var td0=pc0.tod.find(function(o){return !Plano.feito(o)});if(td0)return {o:td0,why:'plano de hoje'}}
+  var nn=Plano.ordem.find(function(o){return status(o)===0});
   if(nn)return {o:nn,why:'novo'};
   return null;
 }

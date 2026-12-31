@@ -1,11 +1,10 @@
-var PEND=null;
 function vMatriz(){
   var tt=totals(),nx=nextTopic();
   var h='<section class="hero"><h1>Matriz do edital</h1><p>O conteúdo programático do Anexo III em '+DISC.length+' disciplinas e '+T.length+' tópicos. Cada tópico traz as regras essenciais, as pegadinhas e 5 questões comentadas.</p>';
   h+='<div class="stats"><div class="stat"><b>'+tt.rev+'/'+T.length+'</b><span>tópicos revisados</span></div><div class="stat"><b>'+(tt.a>=10?pct(tt.c,tt.a)+'%':'—')+'</b><span>de acerto</span></div><div class="stat"><b>'+tt.due+'</b><span>revisões vencidas</span></div></div><p class="hnote">'+tt.a+' de '+TOTALQ+' questões respondidas'+(tt.a<10?' · o % de acerto aparece depois de 10 respostas':(function(){var w=wilson(tt.c,tt.a);return ' · faixa provável do acerto: '+w[0]+'% a '+w[1]+'% (aproximada)'})())+'.</p>';
   if(nx)h+='<div class="next"><span class="nk">Próximo passo · '+nx.why+'</span><a class="btn pri" href="#t-'+nx.o.key+'">Continuar: '+esc(nx.o.t.t.length>70?nx.o.t.t.slice(0,68)+'…':nx.o.t.t)+' →</a></div>';
   h+='</section>';
-  h+=planCard();
+  h+=Plano.cartao();
   var dues=T.filter(function(o){return isDue(o.key)});
   if(dues.length){h+='<section class="due-box" aria-labelledby="dh1"><h2 id="dh1">Revisar hoje ('+dues.length+')</h2><ul class="due-list">';
     dues.forEach(function(o){h+='<li><a href="#t-'+o.key+'">'+pad(o.n)+' · '+esc(o.t.t.length>40?o.t.t.slice(0,38)+'…':o.t.t)+'</a></li>'});

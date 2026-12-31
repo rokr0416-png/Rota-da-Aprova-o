@@ -1,9 +1,9 @@
 boot().then(function(){
   LOADED=true;
-  return Store.get('sync','repo').then(function(r){if(r&&typeof r.repo==='string')GH.repo=r.repo}).catch(function(){});
-}).then(function(){onRoute();initStore();nvStart()});
+  return SyncRepo.lembrar();
+}).then(function(){onRoute();initStore();SyncGoogle.iniciar()});
 checkUpdate(false);
 if(CANUPD&&'serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(function(){})}catch(e){}}
-document.addEventListener('visibilitychange',function(){if(!document.hidden){checkUpdate(false);flush();syncPull();nvPull()}else{if(SPT)syncNow(false);if(NV.timer)nvSync(false)}});
-window.addEventListener('focus',function(){checkUpdate(false);syncPull();nvPull()});
-window.addEventListener('online',function(){syncNow(false);if(CANNUVEM&&!NV.pronto)nvStart();else nvSync(false)});
+document.addEventListener('visibilitychange',function(){if(!document.hidden){checkUpdate(false);flush();SyncRepo.puxar();SyncGoogle.puxar()}else{SyncRepo.aoOcultar();SyncGoogle.aoOcultar()}});
+window.addEventListener('focus',function(){checkUpdate(false);SyncRepo.puxar();SyncGoogle.puxar()});
+window.addEventListener('online',function(){SyncRepo.aoVoltarRede();SyncGoogle.aoVoltarRede()});

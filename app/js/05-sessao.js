@@ -1,5 +1,5 @@
 /* sessão (não persistida) */
-var OPEN={},TMP={},ELIM={},ERRLIST=[],FLAGLIST=[],SIM=null,CFG={scope:'all',n:20},CONFIRM=false,FILT={q:'',s:'all'},IDX=null;
+var OPEN={},TMP={},ELIM={},ERRLIST=[],FLAGLIST=[],CONFIRM=false,FILT={q:'',s:'all'},IDX=null;
 function isMob(){return !!(window.matchMedia&&window.matchMedia('(max-width:520px)').matches)}
 function norm(x){return String(x).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
 function filtActive(){return !!(FILT.q.trim()||FILT.s!=='all')}

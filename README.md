@@ -12,6 +12,8 @@ content/    um JSON por disciplina (adm, const, info, mat, gcm, extra, dh, penal
 app/        index.html (esqueleto), styles.css, sw.js (funcionar sem internet), icons/
             core.js (eventos), store.js (IndexedDB), sync.js (GitHub), nuvem.js (Google)
             js/ (interface, por assunto; o build junta na ordem do número, num só escopo)
+                Plano, Simulado, SyncRepo e SyncGoogle são módulos: o estado fica
+                dentro deles e o resto do app só usa o que o `return` de cada um expõe
 tools/      build.py  (valida o conteúdo e monta dist/), make_icons.py (gera os ícones)
 tests/      e2e.js    (testes de ponta a ponta com Playwright)
 .github/    pages.yml (publica no GitHub Pages a cada push na main)

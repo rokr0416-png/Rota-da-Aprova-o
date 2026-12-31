@@ -1,3 +1,6 @@
+/* ---------- Simulado ---------- */
+var Simulado=(function(){
+var SIM=null,CFG={scope:'all',n:20};
 function poolFor(scope){
   var qs=[];
   T.forEach(function(o){
@@ -54,3 +57,36 @@ function vSimResult(){
   h+='<div style="margin-top:22px">'+drawer('simrev','Revisar as '+n+' questões',rv,false)+'</div>';
   return h;
 }
+function clique(a,i){
+  if(a==='simstart'){
+    ELIM={};var pool=shuffle(poolFor(CFG.scope)).slice(0,CFG.n);
+    SIM={i:0,done:false,t0:Date.now(),qs:pool.map(function(p){
+      var ord=shuffle([0,1,2,3]);
+      var q={id:p.q.id,q:p.q.q,e:p.q.e,a:ord.map(function(k){return p.q.a[k]}),c:ord.indexOf(p.q.c)};
+      return {q:q,o:p.o,ord:ord}})};
+    SIM.sid=Store.uid();emit('simulation.started',SIM.sid,{sid:SIM.sid,t0:SIM.t0,qs:SIM.qs.map(function(c){return {id:c.q.id,ord:c.ord}})});render();window.scrollTo(0,0);
+  }else if(a==='sans'){
+    var c=SIM.qs[SIM.i];if(c.ch!==undefined)return;
+    c.ch=i;emit('simulation.question_answered',SIM.sid,{sid:SIM.sid,i:SIM.i,ch:i});render();var nb=document.querySelector('[data-act=simnext]');if(nb)nb.focus({preventScroll:true});
+  }else if(a==='simnext'){
+    SIM.ask=false;
+    if(SIM.i+1<SIM.qs.length){SIM.i++;emit('simulation.advanced',SIM.sid,{sid:SIM.sid,i:SIM.i})}else{
+      SIM.ms=Date.now()-(SIM.t0||Date.now());SIM.done=true;
+      emit('simulation.completed',SIM.sid,{sid:SIM.sid,day:today(),ms:SIM.ms,results:SIM.qs.map(function(c){return {id:c.q.id,ok:c.ch===c.q.c,d:c.o.d.id}})});
+    }
+    render();window.scrollTo(0,0);
+  }else if(a==='simkeep'){SIM.ask=false;render()}
+  else if(a==='simquit'&&SIM&&!SIM.done&&SIM.qs.some(function(c){return c.ch!==undefined})){SIM.ask=true;render();var sk=document.querySelector('[data-act=simkeep]');if(sk)sk.focus()}
+  else if(a==='simquit'||a==='simdrop'||a==='simagain'){if(SIM&&!SIM.done)emit('simulation.abandoned',SIM.sid,{sid:SIM.sid});SIM=null;render();window.scrollTo(0,0)}
+  else return false;
+  return true;
+}
+function emProva(){return !!SIM&&!SIM.done}
+return {
+  tela:vSim,clique:clique,emProva:emProva,
+  /* a questão na tela durante a prova, com as alternativas na ordem embaralhada */
+  questao:function(id){var x=emProva()&&SIM.qs[SIM.i];return x&&x.q.id===id?x.q:null},
+  mudou:function(t){if(t.id==='cfgScope'){CFG.scope=t.value;render()}if(t.id==='cfgN')CFG.n=parseInt(t.value,10)},
+  aoNavegar:function(v){if(v!=='simulado'&&SIM&&SIM.done)SIM=null}
+};
+})();

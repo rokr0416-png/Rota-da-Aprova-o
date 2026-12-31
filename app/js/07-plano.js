@@ -1,4 +1,5 @@
-/* views */
+/* ---------- Plano de estudos e cronograma ---------- */
+var Plano=(function(){
 /* plano e cronograma */
 var WD=['dom','seg','ter','qua','qui','sex','sáb'],WDL=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'],FINAL=14;
 var PLANORD=(function(){
@@ -171,3 +172,41 @@ function vPlano(){
   PEND=c.end;
   return h;
 }
+var PEND=null;
+var PDT=null;
+function planDateCommit(v,now){
+  clearTimeout(PDT);
+  var el=document.getElementById('planDate');
+  var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(v||'');
+  if(v&&(!m||+m[1]<new Date().getFullYear()||+m[1]>2100))return; /* data incompleta ou ano ainda sendo digitado */
+  if((v||'')===(S.plan&&S.plan.date||''))return;
+  var run=function(){
+    var cur=document.getElementById('planDate'),had=cur&&document.activeElement===cur;
+    planSet({date:v||''},false);render();
+    if(had){var n=document.getElementById('planDate');if(n)try{n.focus({preventScroll:true})}catch(err){}}
+  };
+  if(now&&el&&document.activeElement!==el)run();else PDT=setTimeout(run,now?900:1100);
+}
+function clique(a,key){
+  if(a==='plan-adjust'){ADJ=true;ADJMSG='';PLANMSG='';if(route().v!=='plano'){go('#plano')}else{render();window.scrollTo(0,0)}return true}
+  if(a==='adj-close'){ADJ=false;render();return true}
+  if(a==='adj-redo'){replan({},'Plano refeito a partir de hoje. Os tópicos que faltam foram redistribuídos.');return true}
+  if(a==='adj-date'){var ad=document.getElementById('adjDate'),av=ad&&ad.value,am=/^(\d{4})-(\d\d)-(\d\d)$/.exec(av||'');
+    if(!am||+am[1]>2100||pdate(av)<=tdate()){ADJMSG='Escolha uma data de prova depois de hoje.';render();return true}
+    replan({date:av},'Plano refeito para a prova em '+pbr(pdate(av))+', a partir de hoje.');return true}
+  if(a==='adj-nodate'){var ag=document.getElementById('adjGoal');replan({date:'',goal:parseInt(ag&&ag.value,10)||3},'Plano refeito sem data da prova, com ritmo fixo, a partir de hoje.');return true}
+  if(a==='pday'){var w=parseInt(key,10),dl=PL().days.slice(),ix=dl.indexOf(w);if(ix>=0){if(dl.length>1)dl.splice(ix,1)}else dl.push(w);planSet({days:dl},false);var y1=window.scrollY;render();window.scrollTo(0,y1);var pb=document.querySelector('[data-act=pday][data-key="'+w+'"]');if(pb)pb.focus({preventScroll:true});return true}
+  return false;
+}
+return {
+  ordem:PLANORD,feito:doneT,calc:planCalc,cartao:planCard,tela:vPlano,garantir:ensurePlan,salvar:planSet,clique:clique,
+  aoNavegar:function(v){PLANMSG='';if(v!=='plano')ADJ=false},
+  depoisDeDesenhar:function(){var pe=document.getElementById('pend');if(pe)pe.textContent=PEND?dshort(PEND):'—'},
+  mudou:function(t){
+    if(t.id==='planDate')planDateCommit(t.value,true);
+    if(t.id==='planGoal'){planSet({goal:parseInt(t.value,10)},false);render();var pg0=document.getElementById('planGoal');if(pg0)pg0.focus({preventScroll:true})}
+  },
+  digitou:function(t){if(t.id==='planDate')planDateCommit(t.value,false)},
+  saiu:function(t){if(t.id==='planDate'){clearTimeout(PDT);planDateCommit(t.value,true)}}
+};
+})();

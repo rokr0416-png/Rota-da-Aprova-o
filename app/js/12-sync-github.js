@@ -1,8 +1,9 @@
-/* ---------- Sincronização entre aparelhos ----------
+/* ---------- Sincronização por repositório privado ----------
    Arquivos JSONL por aparelho num repositório privado. A chave fica só na memória desta aba. */
+var CANSYNC=CANUPD;
+var SyncRepo=(function(){
 var SKEY='matriz-mucambo-sync',GH={repo:'',branch:'',token:'',last:0},OLD={gist:'',removed:false},SYNCMSG='',SYNCBUSY=false,SYNCDIRTY=false,SPT=null,SYNCPULL=0,GIST=null;
 var GDESC='Rota da Aprovação — progresso',GFILE='progresso.json';
-var CANSYNC=CANUPD;
 /* a versão anterior guardava a chave no navegador: sai na primeira abertura */
 function dropStoredToken(){
   try{var r=localStorage.getItem(SKEY);if(!r)return;var o=JSON.parse(r)||{};
@@ -10,8 +11,6 @@ function dropStoredToken(){
     localStorage.setItem(SKEY,JSON.stringify({gist:OLD.gist,removed:OLD.removed}));
   }catch(e){try{localStorage.removeItem(SKEY)}catch(x){}}
 }
-function hasData(o){return !!(o&&(Object.keys(o.top||{}).length||Object.keys(o.ans||{}).length))}
-function nRev(o){return Object.keys((o&&o.top)||{}).filter(function(k){return o.top[k]&&o.top[k].rev}).length}
 function syncMsg(m){SYNCMSG=m;if(route().v==='dados')render()}
 function syncErr(e){
   var c=e&&(e.code||''),st=e&&e.status;
@@ -36,7 +35,7 @@ function syncNow(manual){
     return Store.verify(false).then(function(v){
       if(!QUEUE.length)refresh({state:v.state,epoch:C.currentEpoch(v.events)});
       if(CH&&r.received)try{CH.postMessage('mudou')}catch(x){}
-      if(r.received){mirror();nuvemPush()}
+      if(r.received){mirror();SyncGoogle.agendar()}
       GH.last=Date.now();
       SYNCMSG='Sincronizado: '+r.sent+' registro(s) enviado(s), '+r.received+' recebido(s).'+(r.bad?' Ignorei '+r.bad+' linha(s) inválida(s) na nuvem.':'')+(r.unknown?' Há registros de uma versão mais nova do app: atualize este aparelho.':'');
     });
@@ -88,3 +87,44 @@ function gistApply(theirs){
   else replaceState(g.state);
   SYNCMSG='Progresso do Gist importado. O Gist não foi alterado.';render();
 }
+function syncPanel(){
+  if(!CANSYNC)return '';
+  var h='<section class="panel"><h2>Estudar em vários aparelhos</h2>';
+  if(connected()){
+    h+='<p class="muted">Conectado a <b>'+esc(GH.repo)+'</b>. Os registros sobem sozinhos enquanto esta aba estiver aberta.'+(GH.last?' Última sincronização: '+new Date(GH.last).toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})+'.':'')+'</p>';
+    h+='<div class="row"><button class="btn" data-act="sync-now">Sincronizar agora</button><button class="btn flat" data-act="sync-off">Desconectar</button></div>';
+    h+='<p class="muted" style="margin:10px 0 0">Zerar ou substituir o progresso vale para todos os aparelhos.</p>';
+  }else{
+    if(OLD.removed)h+='<p class="muted" role="alert">A sincronização mudou. A chave antiga foi removida deste navegador; apague-a também no GitHub.</p>';
+    h+='<p class="muted">Use um repositório <b>privado</b> só para isso (crie com “Add a README”) e uma chave <b>fine-grained</b> limitada a ele, com a permissão <b>Contents: Read and write</b>. A chave não é guardada: cole de novo sempre que abrir o app.</p>';
+    h+='<p class="muted"><a class="lnk" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Criar a chave no GitHub</a></p>';
+    h+='<label class="f" for="syncRepo">Repositório<input type="text" id="syncRepo" class="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="usuario/rota-progresso" value="'+esc(GH.repo)+'"></label>';
+    h+='<label class="f" for="syncTok">Chave do GitHub<input type="password" id="syncTok" class="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…"></label>';
+    h+='<div class="row"><button class="btn pri" data-act="sync-connect">Conectar</button></div>';
+  }
+  if(GIST){
+    h+='<p class="muted" role="status">Gist antigo: '+nRev(GIST.state)+' tópicos revisados; '+GIST.n+' item(ns) diferente(s) deste aparelho.'+(EPOCH!=='0'?' Como o progresso já foi zerado ou substituído, importar agora substitui o atual.':' Nada é descartado; onde os dois diferem, vale o mais recente, e em plano e prova em andamento vale o que você priorizar.')+'</p><div class="row">'+(EPOCH==='0'?'<button class="btn pri" data-act="gist-mine">Juntar, priorizando este aparelho</button>':'')+'<button class="btn" data-act="gist-theirs">'+(EPOCH==='0'?'Juntar, priorizando o Gist':'Substituir pelo Gist')+'</button><button class="btn flat" data-act="gist-no">Cancelar</button></div>';
+  }else{
+    h+='<details class="prev"'+(OLD.gist?' open':'')+'><summary>Importar da sincronização antiga (Gist)</summary><label class="f" for="gistTok">Chave antiga, com permissão gist (usada só nesta leitura)<input type="password" id="gistTok" class="search" autocomplete="off"></label><div class="row"><button class="btn" data-act="gist-read">Ler o Gist</button></div></details>';
+  }
+  if(SYNCMSG)h+='<p class="muted" id="syncmsg" role="status" style="margin:10px 0 0">'+esc(SYNCMSG)+'</p>';
+  return h+'</section>';
+}
+function clique(a){
+  if(a==='sync-connect'){var te=document.getElementById('syncTok'),rp=document.getElementById('syncRepo');syncConnect(rp?rp.value:'',te?te.value:'')}
+  else if(a==='sync-now'){syncNow(true)}
+  else if(a==='sync-off'){syncOff()}
+  else if(a==='gist-read'){var gt=document.getElementById('gistTok');gistRead(gt?gt.value:'')}
+  else if(a==='gist-mine'){gistApply(false)}
+  else if(a==='gist-theirs'){gistApply(true)}
+  else if(a==='gist-no'){GIST=null;SYNCMSG='';render()}
+  else return false;
+  return true;
+}
+return {
+  painel:syncPanel,clique:clique,apagarChaveAntiga:dropStoredToken,agendar:schedulePush,puxar:syncPull,
+  lembrar:function(){return Store.get('sync','repo').then(function(r){if(r&&typeof r.repo==='string')GH.repo=r.repo}).catch(function(){})},
+  aoOcultar:function(){if(SPT)syncNow(false)},
+  aoVoltarRede:function(){syncNow(false)}
+};
+})();
