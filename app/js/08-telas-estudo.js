@@ -48,8 +48,11 @@ function vTopic(key){
   qs+='<div class="row"><span class="score">'+(ta.a?ta.c+' de '+ta.a+' certa'+(ta.a===1?'':'s'):'Nenhuma respondida')+'</span>'+(ta.a?'<button class="btn flat" data-act="redo" data-key="'+key+'">'+(o.sets.length>1?'Trocar por outras 5 questões':'Refazer as questões')+'</button>':'')+'</div>';
   h+=drawer(key+'-q','Fixação · '+ta.a+' de '+curQ(o).length+' respondidas',qs,true);
   var rev=t.rev||0;
+  /* revisões vencidas que ainda faltam, a mais antiga primeiro */
+  var fila=T.filter(function(x){return x.key!==key&&isDue(x.key)}).sort(function(x,y){return S.top[x.key].due<S.top[y.key].due?-1:S.top[x.key].due>S.top[y.key].due?1:0});
+  var acabou=REVFEITA===key&&!fila.length;
   h+='<div class="rev">';
-  if(rev&&!du)h+='<p><b>Revisado em '+br(t.last)+'.</b> Próxima revisão em '+br(t.due)+(t.fast?', antecipada porque o acerto nas questões ficou abaixo de 60%':'')+'.</p><button class="btn flat" data-act="unrev" data-key="'+key+'">Desmarcar</button>';
+  if(rev&&!du)h+='<p><b>Revisado em '+br(t.last)+'.</b> Próxima revisão em '+br(t.due)+(t.fast?', antecipada porque o acerto nas questões ficou abaixo de 60%':'')+'.</p><button class="btn flat" data-act="unrev" data-key="'+key+'">Desmarcar</button>'+(fila.length?'<p>'+(fila.length===1?'Falta 1 revisão':'Faltam '+fila.length+' revisões')+' para hoje.</p>':acabou?'<p role="status"><b>Você concluiu as revisões de hoje.</b></p>':'');
   else if(rev&&du)h+='<p><b>Revisão vencida desde '+br(t.due)+'.</b> Releia as regras, refaça as questões e conclua a revisão na barra abaixo.</p>';
   else h+='<p>Terminou de estudar este tópico? Marcar como revisado (na barra abaixo) agenda a próxima revisão para amanhã.</p>';
   h+='</div>';
@@ -57,7 +60,7 @@ function vTopic(key){
   h+='<div class="pager">'+(pv?'<a class="btn flat" href="#t-'+pv.key+'">← '+pad(pv.n)+'</a>':'<span></span>')+(nx&&!(rev&&!du)?'<a class="btn" href="#t-'+nx.key+'">Próximo tópico '+pad(nx.n)+' →</a>':'')+'</div><div class="spacer"></div>';
   var tot=curQ(o).length;
   h+='<div class="dock" role="region" aria-label="Progresso do tópico"><div class="dk"><div class="dkt"><b>'+ta.a+'/'+tot+'</b> respondidas'+(ta.a?' · '+ta.c+' certa'+(ta.c===1?'':'s'):'')+'<div class="prog" aria-hidden="true"><i style="width:'+pct(ta.a,tot)+'%"></i></div></div>';
-  if(rev&&!du)h+=(nx?'<a class="btn pri" href="#t-'+nx.key+'">Próximo tópico →</a>':'<a class="btn pri" href="#matriz">Voltar à Matriz</a>');
+  if(rev&&!du)h+=fila.length?'<a class="btn pri" href="#t-'+fila[0].key+'">Próxima revisão →</a>':acabou?'<a class="btn pri" href="#matriz">Voltar à Matriz</a>':(nx?'<a class="btn pri" href="#t-'+nx.key+'">Próximo tópico →</a>':'<a class="btn pri" href="#matriz">Voltar à Matriz</a>');
   else h+='<button class="btn pri" data-act="rev" data-key="'+key+'">'+(du?'Concluir revisão':'Marcar revisado')+'</button>';
   h+='</div></div>';
   return h;

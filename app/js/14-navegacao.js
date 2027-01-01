@@ -85,6 +85,7 @@ document.addEventListener('click',function(e){
     emit('topic.question_set_changed',key,{set:nset,dom:status(ob)===3,clear:ids});render();
   }else if(a==='rev'){
     var tq=topicAns(TBY[key]);
+    REVFEITA=isDue(key)?key:null;
     emit('topic.reviewed',key,{day:today(),fast:tq.a>=3&&tq.c/tq.a<0.6});render();
   }else if(a==='unrev'){
     emit('topic.unreviewed',key,{});render();
