@@ -132,7 +132,46 @@
     }
    ],
    "k": "leg-0",
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Competência geral × Princípios de atuação",
+     "i": [
+      [
+       "Competência geral (art. 4º)",
+       "O que proteger: bens, serviços, logradouros e instalações do Município.",
+       "Vigiar uma praça e uma escola municipal."
+      ],
+      [
+       "Princípios (art. 3º)",
+       "Como agir: direitos humanos, preservação da vida, patrulhamento preventivo, evolução social e uso progressivo da força.",
+       "Conversar antes de usar a força."
+      ]
+     ],
+     "k": "A pergunta é o que a guarda protege ou como ela deve agir?"
+    },
+    {
+     "t": "Bens de uso comum × especial × dominiais",
+     "i": [
+      [
+       "Uso comum",
+       "Abertos a todos.",
+       "Praça."
+      ],
+      [
+       "Uso especial",
+       "Usados no serviço público.",
+       "Prédio de um posto de saúde."
+      ],
+      [
+       "Dominiais",
+       "Patrimônio do Município sem destinação pública específica.",
+       "Terreno municipal sem uso."
+      ]
+     ],
+     "k": "Todos usam, o serviço público usa ou o Município só guarda como patrimônio?"
+    }
+   ]
   },
   {
    "t": "Competências específicas (art. 5º)",
@@ -264,7 +303,41 @@
     }
    ],
    "k": "leg-6",
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Apoio em flagrante × Polícia judiciária",
+     "i": [
+      [
+       "Guarda (art. 5º, XIV)",
+       "Encaminha o autor do flagrante ao delegado e preserva o local, quando possível.",
+       "Detém o autor de um furto e o leva à delegacia."
+      ],
+      [
+       "Polícia judiciária",
+       "Investiga o crime; não é função da guarda.",
+       "Polícia Civil conduz o inquérito."
+      ]
+     ],
+     "k": "A guarda entrega o caso ou investiga?"
+    },
+    {
+     "t": "Consórcio ou convênio (art. 5º, X) × Consórcio do art. 8º",
+     "i": [
+      [
+       "Art. 5º, X",
+       "Parcerias com órgãos estaduais, da União ou Municípios vizinhos para ações preventivas integradas.",
+       "Convênio com o Estado para uma operação preventiva."
+      ],
+      [
+       "Art. 8º",
+       "Municípios limítrofes usam reciprocamente os serviços da guarda, por consórcio público.",
+       "Dois Municípios vizinhos compartilham a guarda."
+      ]
+     ],
+     "k": "É parceria para ações preventivas ou uso recíproco da guarda entre vizinhos?"
+    }
+   ]
   },
   {
    "t": "Criação, efetivo e carreira (arts. 6º a 9º, 15 e 22)",
@@ -396,7 +469,46 @@
     }
    ],
    "k": "leg-7",
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Efetivo: 0,4% × 0,3% × 0,2%",
+     "i": [
+      [
+       "0,4%",
+       "Até 50 mil habitantes.",
+       "20 mil habitantes: até 80 guardas."
+      ],
+      [
+       "0,3%",
+       "Mais de 50 mil e menos de 500 mil, sem ficar abaixo do limite da faixa anterior.",
+       "100 mil habitantes: até 300."
+      ],
+      [
+       "0,2%",
+       "Mais de 500 mil, sem ficar abaixo do limite da faixa anterior.",
+       "1 milhão: até 2.000."
+      ]
+     ],
+     "k": "Quanto maior a população, menor o percentual."
+    },
+    {
+     "t": "Direção nos primeiros 4 anos × depois",
+     "i": [
+      [
+       "Primeiros 4 anos",
+       "A direção pode ser de profissional de fora, de preferência com experiência em segurança.",
+       "Guarda recém-criada com diretor externo."
+      ],
+      [
+       "Depois",
+       "Cargos em comissão, inclusive a direção, são de membros efetivos.",
+       "Guarda antiga dirigida por um guarda de carreira."
+      ]
+     ],
+     "k": "A guarda já passou de 4 anos de funcionamento?"
+    }
+   ]
   },
   {
    "t": "Ingresso, formação e controle (arts. 10 a 14)",
@@ -527,7 +639,41 @@
     }
    ],
    "k": "leg-8",
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Corregedoria × Ouvidoria",
+     "i": [
+      [
+       "Corregedoria",
+       "Controle interno; obrigatória com mais de 50 servidores ou uso de arma de fogo.",
+       "Apura falta de um guarda."
+      ],
+      [
+       "Ouvidoria",
+       "Controle externo, independente da direção; obrigatória em qualquer tamanho.",
+       "Recebe a reclamação de um cidadão."
+      ]
+     ],
+     "k": "Apura por dentro ou recebe de fora, com independência?"
+    },
+    {
+     "t": "Requisito da lei × requisito municipal",
+     "i": [
+      [
+       "Lei 13.022 (art. 10)",
+       "Nacionalidade brasileira, direitos políticos, quitações, ensino médio, 18 anos, aptidão e idoneidade.",
+       "Exigir ensino médio completo."
+      ],
+      [
+       "Lei municipal",
+       "Pode criar outros requisitos.",
+       "Exigir carteira de habilitação."
+      ]
+     ],
+     "k": "A Lei 13.022 fixa o mínimo; o Município pode acrescentar."
+    }
+   ]
   },
   {
    "t": "Porte de arma, prerrogativas e disposições finais (arts. 16 a 21)",
@@ -658,7 +804,79 @@
     }
    ],
    "k": "leg-9",
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Porte: autorização × suspensão",
+     "i": [
+      [
+       "Autorização (art. 16)",
+       "Porte de arma de fogo conforme previsto em lei.",
+       "Guarda habilitado que cumpre as exigências legais."
+      ],
+      [
+       "Suspensão",
+       "Por restrição médica, decisão judicial ou justificativa do dirigente.",
+       "Laudo médico que impede o uso de arma."
+      ]
+     ],
+     "k": "O porte é autorizado conforme a lei, mas pode ser suspenso."
+    },
+    {
+     "t": "Cela separada × liberdade",
+     "i": [
+      [
+       "O que a lei garante",
+       "Cela isolada dos demais presos antes da condenação definitiva.",
+       "Guarda em prisão preventiva."
+      ],
+      [
+       "O que não garante",
+       "Não impede a prisão nem vale, por esse artigo, depois da condenação definitiva.",
+       "Condenado com trânsito em julgado."
+      ]
+     ],
+     "k": "A prerrogativa muda onde fica preso, não impede a prisão."
+    }
+   ]
   }
+ ],
+ "g": [
+  [
+   "patrulhamento preventivo",
+   "Presença da guarda para evitar infrações antes que ocorram."
+  ],
+  [
+   "uso progressivo da força",
+   "Usar só a força necessária, aumentando conforme a situação."
+  ],
+  [
+   "logradouros",
+   "Ruas, praças e outros espaços públicos."
+  ],
+  [
+   "dominiais",
+   "Bens do patrimônio público sem destinação específica."
+  ],
+  [
+   "corregedoria",
+   "Órgão de controle interno que apura faltas."
+  ],
+  [
+   "ouvidoria",
+   "Órgão independente que recebe reclamações e denúncias."
+  ],
+  [
+   "consórcio público",
+   "Associação de entes públicos para atuar em conjunto."
+  ],
+  [
+   "flagrante delito",
+   "Crime visto enquanto acontece ou logo depois."
+  ],
+  [
+   "polícia judiciária",
+   "Função de investigar crimes e auxiliar a Justiça."
+  ]
  ]
 }
