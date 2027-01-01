@@ -925,14 +925,14 @@
   {
    "t": "Declarações: direitos da criança (1959) e dos povos indígenas (2007)",
    "r": [
-    "A Declaração dos Direitos da Criança, proclamada pela ONU em 20 de novembro de 1959, enuncia 10 princípios: igualdade e proteção contra discriminação; proteção especial para o desenvolvimento físico, mental e social em condições de liberdade e dignidade; direito a nome e nacionalidade; direito à previdência social, alimentação, habitação e assistência médica; cuidados especiais para a criança física ou mentalmente deficiente; amor e compreensão, preferencialmente sob a responsabilidade dos pais; direito à educação gratuita e compulsória, ao menos no grau primário, e a brincar; primazia de receber proteção e socorro; proteção contra negligência, crueldade e exploração, sendo vedado o trabalho antes de uma idade mínima adequada; proteção contra atos de discriminação racial, religiosa ou de qualquer outra natureza, e educação para a compreensão, tolerância, amizade entre os povos, paz e fraternidade universal.",
+    "A Declaração dos Direitos da Criança, proclamada pela ONU em 20 de novembro de 1959, enuncia 10 princípios: igualdade e proteção contra discriminação; proteção especial para o desenvolvimento físico, mental e social em condições de liberdade e dignidade; direito a nome e nacionalidade; direito à previdência social, alimentação, habitação e assistência médica; cuidados especiais para a criança incapacitada física, mental ou socialmente; amor e compreensão, preferencialmente sob a responsabilidade dos pais; direito à educação gratuita e compulsória, ao menos no grau primário, e a brincar; primazia de receber proteção e socorro; proteção contra negligência, crueldade e exploração, sendo vedado o trabalho antes de uma idade mínima adequada; proteção contra atos de discriminação racial, religiosa ou de qualquer outra natureza, e educação para a compreensão, tolerância, amizade entre os povos, paz e fraternidade universal.",
     "A Convenção sobre os Direitos da Criança, de 1989, foi promulgada no Brasil pelo Decreto 99.710/1990. Considera criança todo ser humano com menos de 18 anos de idade, salvo se, em conformidade com a lei aplicável à criança, a maioridade for alcançada antes (art. 1º). Art. 3º: todas as ações relativas às crianças devem considerar, primordialmente, o interesse maior da criança.",
-    "A Declaração das Nações Unidas sobre os Direitos dos Povos Indígenas foi adotada pela Assembleia Geral da ONU em 13 de setembro de 2007, por ampla maioria (143 votos a favor no dia; a ONU hoje informa 144; 4 contra e 11 abstenções), e o Brasil votou a favor. Reconhece o direito dos povos indígenas à autodeterminação (art. 3º), a manter e fortalecer suas instituições políticas, jurídicas, econômicas, sociais e culturais, o direito à nacionalidade, à não assimilação forçada nem à destruição de sua cultura (art. 8º) e aos territórios e recursos que tradicionalmente possuem (art. 26). É um instrumento de soft law, sem força vinculante de tratado.",
+    "A Declaração das Nações Unidas sobre os Direitos dos Povos Indígenas foi adotada pela Assembleia Geral da ONU em 13 de setembro de 2007, por ampla maioria (4 contra e 11 abstenções; a própria ONU cita ora 143, ora 144 votos a favor), e o Brasil votou a favor. Reconhece o direito dos povos indígenas à autodeterminação (art. 3º), a manter e fortalecer suas instituições políticas, jurídicas, econômicas, sociais e culturais, o direito à nacionalidade, à não assimilação forçada nem à destruição de sua cultura (art. 8º) e aos territórios e recursos que tradicionalmente possuem (art. 26). É um instrumento de soft law, sem força vinculante de tratado.",
     "Pelo princípio do consentimento livre, prévio e informado, os Estados devem consultar os povos indígenas antes de adotar medidas legislativas ou administrativas que os afetem (art. 19)."
    ],
    "p": [
     "Declaração da Criança de 1959: 10 princípios; Convenção de 1989: criança é quem tem menos de 18 anos (Decreto 99.710/1990).",
-    "Declaração dos Povos Indígenas: adotada em 13/09/2007, com 143 votos a favor (a ONU hoje informa 144), 4 contra e 11 abstenções; Brasil a favor.",
+    "Declaração dos Povos Indígenas: adotada em 13/09/2007, com 143 ou 144 votos a favor (a ONU cita os dois), 4 contra e 11 abstenções; Brasil a favor.",
     "Consentimento livre, prévio e informado: consulta aos povos indígenas antes de medidas que os afetem."
    ],
    "q": [
@@ -1050,7 +1050,8 @@
      "c": 1,
      "e": "Foi adotada como declaração da Assembleia Geral.\nPor que as outras erram:\n• Não é tratado submetido a ratificação.\n• Não é lei interna.\n• Súmula vinculante é do STF."
     }
-   ]
+   ],
+   "conf_nota": "Comparado em dez/2026 com a Declaração de 1959 (tradução publicada pelo UNICEF), a Declaração de 2007 (texto da ONU, em inglês) e o Decreto 99.710/1990. A conferência foi feita por IA, sem revisão humana."
   },
   {
    "t": "Lei 6.683/1979 (Lei da Anistia) e Lei 12.986/2014 (CNDH)",
