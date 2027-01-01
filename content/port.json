@@ -1830,6 +1830,63 @@
      ],
      "k": "É a ideia abstrata ou a imagem concreta que a representa?"
     }
+   ],
+   "q2": [
+    {
+     "q": "Na frase 'Até o chefe chegou cedo', a palavra 'até' pressupõe que:",
+     "a": [
+      "o chefe sempre chega cedo.",
+      "ninguém mais chegou.",
+      "não se esperava que o chefe chegasse cedo.",
+      "o chefe chegou atrasado."
+     ],
+     "c": 2,
+     "e": "'Até' marca a inclusão de algo inesperado.\nPor que as outras erram:\n• É o contrário do pressuposto.\n• Sugere que outros também chegaram.\n• A frase diz que chegou cedo."
+    },
+    {
+     "q": "O vizinho diz, com a porta aberta: 'Está frio aqui, não?'. O pedido implícito de fechar a porta é um:",
+     "a": [
+      "pressuposto.",
+      "eco lexical.",
+      "pleonasmo.",
+      "subentendido."
+     ],
+     "c": 3,
+     "e": "É uma insinuação que depende da situação e pode ser negada pelo falante.\nPor que as outras erram:\n• Não há palavra que marque a informação.\n• Não é repetição de palavra.\n• Não há redundância."
+    },
+    {
+     "q": "'Que ótimo, choveu justamente no dia do nosso piquenique!' é exemplo de:",
+     "a": [
+      "ironia.",
+      "paráfrase.",
+      "epígrafe.",
+      "homonímia."
+     ],
+     "c": 0,
+     "e": "Diz-se o contrário do que se pensa.\nPor que as outras erram:\n• Paráfrase é reescrita.\n• Epígrafe é citação que abre um texto.\n• Não há palavras de mesma forma."
+    },
+    {
+     "q": "Representar a liberdade por um pássaro voando é um caso de:",
+     "a": [
+      "pressuposição.",
+      "solecismo.",
+      "divisão silábica.",
+      "figurativização."
+     ],
+     "c": 3,
+     "e": "Um tema abstrato ganha forma concreta.\nPor que as outras erram:\n• Não há informação marcada.\n• É erro de sintaxe.\n• É tema de fonologia."
+    },
+    {
+     "q": "A frase citada no início de um livro, para introduzir o tema, chama-se:",
+     "a": [
+      "paródia.",
+      "epígrafe.",
+      "rodapé.",
+      "sumário."
+     ],
+     "c": 1,
+     "e": "É um recurso de intertextualidade.\nPor que as outras erram:\n• Paródia subverte um texto.\n• Rodapé é nota ao pé da página.\n• Sumário lista as partes."
+    }
    ]
   },
   {
@@ -1941,6 +1998,63 @@
       ]
      ],
      "k": "O recurso retoma algo ou liga ideias em sequência?"
+    }
+   ],
+   "q2": [
+    {
+     "q": "Em 'Os alunos estudaram, revisaram e fizeram a prova', o período é:",
+     "a": [
+      "simples, com uma oração.",
+      "composto, com duas orações.",
+      "composto, com três orações.",
+      "uma frase nominal."
+     ],
+     "c": 2,
+     "e": "Há três verbos principais: estudaram, revisaram e fizeram.\nPor que as outras erram:\n• Há mais de um verbo.\n• São três verbos.\n• Frase nominal não tem verbo."
+    },
+    {
+     "q": "É exemplo de frase nominal:",
+     "a": [
+      "Silêncio!",
+      "Faça silêncio.",
+      "Ele saiu.",
+      "Choveu muito."
+     ],
+     "c": 0,
+     "e": "Tem sentido completo sem verbo.\nPor que as outras erram:\n• Há o verbo fazer.\n• Há o verbo sair.\n• Há o verbo chover."
+    },
+    {
+     "q": "Num texto dissertativo-argumentativo, a tese costuma ser apresentada:",
+     "a": [
+      "apenas no título.",
+      "somente na última linha.",
+      "na introdução.",
+      "nas referências."
+     ],
+     "c": 2,
+     "e": "A introdução apresenta o tema e a tese.\nPor que as outras erram:\n• O título não substitui a tese.\n• A conclusão retoma a tese.\n• Referências indicam fontes."
+    },
+    {
+     "q": "Retomar 'o guarda' por 'ele' é um recurso de:",
+     "a": [
+      "coesão sequencial por conectivo.",
+      "incoerência.",
+      "mudança de tema.",
+      "coesão referencial."
+     ],
+     "c": 3,
+     "e": "O pronome aponta para um termo já citado.\nPor que as outras erram:\n• Conectivos ligam ideias em sequência.\n• A retomada ajuda a clareza.\n• O tema continua o mesmo."
+    },
+    {
+     "q": "Na progressão temática, o 'rema' é:",
+     "a": [
+      "a informação já conhecida.",
+      "a informação nova acrescentada.",
+      "o título do texto.",
+      "o erro de concordância."
+     ],
+     "c": 1,
+     "e": "O tema é o conhecido; o rema, o novo.\nPor que as outras erram:\n• Isso é o tema.\n• Não é o título.\n• Não se trata de erro."
     }
    ]
   },
@@ -2065,6 +2179,63 @@
      ],
      "k": "O destinatário está acima de quem escreve? Sim: Respeitosamente."
     }
+   ],
+   "q2": [
+    {
+     "q": "Um texto assinado, em jornal, que defende o ponto de vista do autor com argumentos é:",
+     "a": [
+      "artigo de opinião.",
+      "editorial.",
+      "notícia.",
+      "receita."
+     ],
+     "c": 0,
+     "e": "A assinatura e a argumentação caracterizam o artigo de opinião.\nPor que as outras erram:\n• O editorial é do veículo e em geral não é assinado.\n• A notícia informa fatos.\n• Receita é texto instrucional."
+    },
+    {
+     "q": "A campanha de vacinação que difunde uma ideia de interesse público é exemplo de:",
+     "a": [
+      "publicidade comercial.",
+      "carta pessoal.",
+      "editorial.",
+      "propaganda."
+     ],
+     "c": 3,
+     "e": "Propaganda difunde ideias e causas.\nPor que as outras erram:\n• Publicidade tem fim comercial.\n• Não há destinatário individual.\n• Não é opinião de jornal."
+    },
+    {
+     "q": "Num ofício dirigido a autoridade de mesma hierarquia, o fecho indicado é:",
+     "a": [
+      "Respeitosamente.",
+      "Atenciosamente.",
+      "Abraços.",
+      "Até logo."
+     ],
+     "c": 1,
+     "e": "'Atenciosamente' vale para mesma hierarquia ou inferior.\nPor que as outras erram:\n• É usado para autoridades superiores.\n• É informal.\n• É informal."
+    },
+    {
+     "q": "O tipo textual que orienta ações, com verbos no imperativo, é o:",
+     "a": [
+      "injuntivo.",
+      "narrativo.",
+      "descritivo.",
+      "argumentativo."
+     ],
+     "c": 0,
+     "e": "É o tipo dos manuais e receitas.\nPor que as outras erram:\n• Narra acontecimentos.\n• Caracteriza seres e lugares.\n• Defende uma tese."
+    },
+    {
+     "q": "O elemento que identifica a quem a carta se dirige, no início do texto, é o:",
+     "a": [
+      "fecho.",
+      "timbre.",
+      "vocativo.",
+      "rodapé."
+     ],
+     "c": 2,
+     "e": "Exemplo: 'Prezado Senhor'.\nPor que as outras erram:\n• O fecho encerra a carta.\n• O timbre identifica o órgão.\n• Rodapé fica no fim da página."
+    }
    ]
   },
   {
@@ -2187,6 +2358,63 @@
       ]
      ],
      "k": "Ponha a mão na garganta: vibrou? Sonora. Não vibrou: surda."
+    }
+   ],
+   "q2": [
+    {
+     "q": "A palavra 'chuva' tem:",
+     "a": [
+      "5 letras e 4 fonemas.",
+      "5 letras e 5 fonemas.",
+      "4 letras e 4 fonemas.",
+      "5 letras e 3 fonemas."
+     ],
+     "c": 0,
+     "e": "O dígrafo 'ch' representa um só som.\nPor que as outras erram:\n• O 'ch' conta como um fonema.\n• São cinco letras.\n• São quatro sons."
+    },
+    {
+     "q": "Em 'quase', o encontro 'ua' é:",
+     "a": [
+      "ditongo decrescente.",
+      "hiato.",
+      "ditongo crescente.",
+      "tritongo."
+     ],
+     "c": 2,
+     "e": "A semivogal vem antes da vogal na mesma sílaba.\nPor que as outras erram:\n• No decrescente, a vogal vem primeiro.\n• As duas letras estão na mesma sílaba.\n• Há só duas letras vocálicas no encontro."
+    },
+    {
+     "q": "A palavra 'médico', quanto à sílaba tônica, é:",
+     "a": [
+      "paroxítona.",
+      "oxítona.",
+      "monossílaba.",
+      "proparoxítona."
+     ],
+     "c": 3,
+     "e": "A tônica é a antepenúltima: mé-di-co.\nPor que as outras erram:\n• Paroxítona tem tônica na penúltima.\n• Oxítona tem tônica na última.\n• Tem três sílabas."
+    },
+    {
+     "q": "A separação silábica correta é:",
+     "a": [
+      "a-dvo-ga-do.",
+      "ad-vo-ga-do.",
+      "adv-o-ga-do.",
+      "ad-vog-a-do."
+     ],
+     "c": 1,
+     "e": "O encontro 'dv' é disjunto e se separa.\nPor que as outras erram:\n• Não há sílaba iniciada por 'dv'.\n• A divisão quebra a sílaba 'vo'.\n• O 'g' inicia a sílaba 'ga'."
+    },
+    {
+     "q": "É consoante surda:",
+     "a": [
+      "p.",
+      "b.",
+      "d.",
+      "g."
+     ],
+     "c": 0,
+     "e": "Na surda as cordas vocais não vibram.\nPor que as outras erram:\n• É sonora.\n• É sonora.\n• É sonora."
     }
    ]
   },
@@ -2315,6 +2543,63 @@
       ]
      ],
      "k": "Vem depois de “quando” ou “se” falando do futuro? Futuro do subjuntivo."
+    }
+   ],
+   "q2": [
+    {
+     "q": "Complete: 'Se eu tivesse tempo, ______ mais.'",
+     "a": [
+      "estudarei",
+      "estudo",
+      "estude",
+      "estudaria"
+     ],
+     "c": 3,
+     "e": "O imperfeito do subjuntivo pede o futuro do pretérito.\nPor que as outras erram:\n• O futuro do presente não combina com 'tivesse'.\n• O presente não expressa a hipótese.\n• Não forma a correlação."
+    },
+    {
+     "q": "Em 'Aspiro ao cargo de guarda', o verbo aspirar significa:",
+     "a": [
+      "respirar, sem preposição.",
+      "desejar, e exige a preposição 'a'.",
+      "cheirar, sem preposição.",
+      "rejeitar, com 'de'."
+     ],
+     "c": 1,
+     "e": "No sentido de almejar, é transitivo indireto.\nPor que as outras erram:\n• Respirar seria 'aspiro o ar'.\n• Não é o sentido da frase.\n• O sentido é de desejo."
+    },
+    {
+     "q": "Em 'O guarda entregou o relatório ao chefe', o verbo é:",
+     "a": [
+      "intransitivo.",
+      "de ligação.",
+      "transitivo direto e indireto.",
+      "transitivo direto, apenas."
+     ],
+     "c": 2,
+     "e": "Há objeto direto (o relatório) e indireto (ao chefe).\nPor que as outras erram:\n• O verbo pede complementos.\n• Não liga sujeito a predicativo.\n• Há também objeto indireto."
+    },
+    {
+     "q": "A regência correta do nome está em:",
+     "a": [
+      "Ele é favorável na proposta.",
+      "Ele é favorável à proposta.",
+      "Ele é favorável com a proposta.",
+      "Ele é favorável da proposta."
+     ],
+     "c": 1,
+     "e": "'Favorável' pede a preposição 'a', que se funde com o artigo.\nPor que as outras erram:\n• A preposição 'em' não é a exigida.\n• A preposição 'com' não é a exigida.\n• A preposição 'de' não é a exigida."
+    },
+    {
+     "q": "Está de acordo com a norma culta:",
+     "a": [
+      "Esqueci do documento.",
+      "Esqueci-me o documento.",
+      "Me esqueci o documento.",
+      "Esqueci-me do documento."
+     ],
+     "c": 3,
+     "e": "Quando pronominal, 'esquecer-se' pede 'de'.\nPor que as outras erram:\n• Sem pronome, o verbo não pede 'de'.\n• O pronominal exige 'de'.\n• Falta o 'de' e o pronome inicia a frase."
     }
    ]
   },
@@ -2459,6 +2744,63 @@
       ]
      ],
      "k": "O erro está na construção da frase ou na palavra?"
+    }
+   ],
+   "q2": [
+    {
+     "q": "'Forte como um touro' é exemplo de:",
+     "a": [
+      "comparação.",
+      "metáfora.",
+      "metonímia.",
+      "elipse."
+     ],
+     "c": 0,
+     "e": "Há o conectivo 'como'.\nPor que as outras erram:\n• A metáfora não usa conectivo.\n• Não há troca por proximidade.\n• Não há omissão."
+    },
+    {
+     "q": "'Voz doce' é exemplo de:",
+     "a": [
+      "hipérbole.",
+      "antítese.",
+      "sinestesia.",
+      "silepse."
+     ],
+     "c": 2,
+     "e": "Mistura sensações de audição e paladar.\nPor que as outras erram:\n• Não há exagero.\n• Não há oposição.\n• Não há concordância ideológica."
+    },
+    {
+     "q": "Em 'Na mesa, dois livros; na estante, um', há:",
+     "a": [
+      "pleonasmo.",
+      "polissíndeto.",
+      "anáfora.",
+      "zeugma."
+     ],
+     "c": 3,
+     "e": "Omite-se um termo já citado (livro).\nPor que as outras erram:\n• Não há redundância.\n• Não há excesso de conectivos.\n• Não há repetição no início das frases."
+    },
+    {
+     "q": "'Fazem dois anos que não o vejo' contém, segundo a norma culta:",
+     "a": [
+      "solecismo, por erro de concordância.",
+      "barbarismo, por erro de grafia.",
+      "cacofonia, por som desagradável.",
+      "estrangeirismo."
+     ],
+     "c": 0,
+     "e": "O verbo fazer indicando tempo é impessoal: 'faz dois anos'.\nPor que as outras erram:\n• As palavras estão bem grafadas.\n• O problema não é de som.\n• Não há palavra estrangeira."
+    },
+    {
+     "q": "'A gente vamos ao cinema' apresenta:",
+     "a": [
+      "metáfora.",
+      "eufemismo.",
+      "desvio de concordância (solecismo).",
+      "neologismo."
+     ],
+     "c": 2,
+     "e": "'A gente' pede verbo na terceira pessoa do singular.\nPor que as outras erram:\n• Não há sentido figurado.\n• Não há suavização.\n• Não há palavra nova."
     }
    ]
   }

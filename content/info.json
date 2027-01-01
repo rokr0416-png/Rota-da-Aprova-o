@@ -733,6 +733,63 @@
      "c": 3,
      "e": "RPO = quanto de dado posso perder (ponto no tempo).\nPor que as outras erram:\n• “o custo do backup, somando armazenamento”: não é custo.\n• “o número de servidores necessários para manter o serviço em funcionamento”: não é número de servidores.\n• “o tempo máximo de paralisação tolerável”: isso é o RTO.\nMacete: P de perda; T de tempo parado."
     }
+   ],
+   "q2": [
+    {
+     "q": "No Windows 11, o atalho Ctrl+Shift+N, no Explorador de Arquivos, serve para:",
+     "a": [
+      "renomear o arquivo.",
+      "criar uma nova pasta.",
+      "excluir definitivamente.",
+      "abrir o Gerenciador de Tarefas."
+     ],
+     "c": 1,
+     "e": "É o atalho de nova pasta.\nPor que as outras erram:\n• Renomear é F2.\n• Excluir sem Lixeira é Shift+Del.\n• O Gerenciador de Tarefas é Ctrl+Shift+Esc."
+    },
+    {
+     "q": "No Linux, o comando que mostra o diretório atual é:",
+     "a": [
+      "ls.",
+      "cd.",
+      "mkdir.",
+      "pwd."
+     ],
+     "c": 3,
+     "e": "pwd significa print working directory.\nPor que as outras erram:\n• ls lista o conteúdo.\n• cd muda de diretório.\n• mkdir cria diretório."
+    },
+    {
+     "q": "No Linux, o comando chmod é usado para:",
+     "a": [
+      "mudar o dono do arquivo.",
+      "instalar programas.",
+      "apagar diretórios.",
+      "alterar permissões de arquivos."
+     ],
+     "c": 3,
+     "e": "chmod muda o modo, isto é, as permissões.\nPor que as outras erram:\n• Mudar o dono é chown.\n• Instalar é feito com o apt.\n• Apagar diretório vazio é rmdir."
+    },
+    {
+     "q": "O backup incremental, em comparação com o diferencial, em regra:",
+     "a": [
+      "ocupa menos espaço, mas exige mais arquivos na restauração.",
+      "ocupa mais espaço e restaura com um único arquivo.",
+      "copia sempre todos os dados.",
+      "dispensa o backup completo."
+     ],
+     "c": 0,
+     "e": "A restauração precisa do último completo e de todos os incrementais.\nPor que as outras erram:\n• É o contrário.\n• Isso é o backup completo.\n• Depende de um completo como base."
+    },
+    {
+     "q": "O RTO (Recovery Time Objective) indica:",
+     "a": [
+      "a quantidade de dados que se pode perder.",
+      "o número de cópias do backup.",
+      "o tempo máximo tolerável de indisponibilidade.",
+      "o tamanho do disco de destino."
+     ],
+     "c": 2,
+     "e": "RTO mede o tempo parado.\nPor que as outras erram:\n• Perda de dados é o RPO.\n• Número de cópias é a regra 3-2-1.\n• Não é capacidade de disco."
+    }
    ]
   },
   {
@@ -806,6 +863,63 @@
      "c": 3,
      "e": "Só não grava histórico, cookies e formulários no aparelho.\nPor que as outras erram:\n• “torna o usuário invisível na internet, ocultando o endereço IP dos sites visitados”: não oculta o IP.\n• “dispensa antivírus, pois bloqueia o download de arquivos maliciosos”: não substitui antivírus.\n• “impede qualquer rastreamento, inclusive pelo provedor e pelos sites acessados”: provedor e sites continuam vendo."
     }
+   ],
+   "q2": [
+    {
+     "q": "No Google, o sinal de menos colado a uma palavra (-termo) serve para:",
+     "a": [
+      "buscar a frase exata.",
+      "excluir resultados com essa palavra.",
+      "limitar a um site.",
+      "buscar apenas imagens."
+     ],
+     "c": 1,
+     "e": "É o operador de exclusão.\nPor que as outras erram:\n• Frase exata usa aspas.\n• Limitar a site usa site:.\n• Não há relação com imagens."
+    },
+    {
+     "q": "O atalho que, nos principais navegadores, reabre a última aba fechada é:",
+     "a": [
+      "Ctrl+Shift+T.",
+      "Ctrl+T.",
+      "Ctrl+W.",
+      "Ctrl+J."
+     ],
+     "c": 0,
+     "e": "Ctrl+Shift+T recupera a aba fechada.\nPor que as outras erram:\n• Ctrl+T abre nova aba.\n• Ctrl+W fecha a aba.\n• Ctrl+J abre os downloads."
+    },
+    {
+     "q": "O protocolo responsável por traduzir nomes de domínio em endereços IP é o:",
+     "a": [
+      "DHCP.",
+      "FTP.",
+      "SMTP.",
+      "DNS."
+     ],
+     "c": 3,
+     "e": "O DNS funciona como uma agenda de nomes e endereços.\nPor que as outras erram:\n• DHCP atribui endereços automaticamente.\n• FTP transfere arquivos.\n• SMTP envia e-mail."
+    },
+    {
+     "q": "Um endereço IPv6 tem:",
+     "a": [
+      "32 bits.",
+      "64 bits.",
+      "128 bits.",
+      "256 bits."
+     ],
+     "c": 2,
+     "e": "O IPv6 ampliou o espaço de endereços para 128 bits.\nPor que as outras erram:\n• 32 bits é o IPv4.\n• Não é o tamanho do IPv6.\n• Não é o tamanho do IPv6."
+    },
+    {
+     "q": "A rede interna de uma organização, que usa tecnologias da Internet, é a:",
+     "a": [
+      "extranet.",
+      "intranet.",
+      "internet.",
+      "rede social."
+     ],
+     "c": 1,
+     "e": "A intranet é restrita aos membros da organização.\nPor que as outras erram:\n• A extranet dá acesso externo controlado.\n• A internet é a rede pública mundial.\n• Rede social é plataforma de relacionamento."
+    }
    ]
   },
   {
@@ -878,6 +992,63 @@
      ],
      "c": 2,
      "e": "Elástico: estica e encolhe com a demanda.\nPor que as outras erram:\n• “manter recursos fixos, independentemente da variação da demanda dos usuários”: é o oposto.\n• “funcionar sem internet”: a nuvem depende de rede.\n• “limitar o acesso a um só usuário”: atende muitos usuários."
+    }
+   ],
+   "q2": [
+    {
+     "q": "O ambiente em que o programador desenvolve e publica aplicações sem gerenciar servidores é o modelo:",
+     "a": [
+      "PaaS.",
+      "IaaS.",
+      "SaaS.",
+      "nuvem privada."
+     ],
+     "c": 0,
+     "e": "Plataforma como Serviço entrega o ambiente pronto para a aplicação.\nPor que as outras erram:\n• No IaaS o usuário gerencia o sistema operacional.\n• No SaaS o aplicativo já está pronto.\n• Nuvem privada é modelo de implantação, não de serviço."
+    },
+    {
+     "q": "A nuvem de uso exclusivo de uma única organização é a:",
+     "a": [
+      "pública.",
+      "privada.",
+      "híbrida.",
+      "comunitária."
+     ],
+     "c": 1,
+     "e": "A exclusividade define a nuvem privada.\nPor que as outras erram:\n• A pública atende vários clientes.\n• A híbrida combina modelos.\n• A comunitária é compartilhada por organizações com interesses comuns."
+    },
+    {
+     "q": "A característica da nuvem em que o consumo é medido e pode ser cobrado conforme o uso é o:",
+     "a": [
+      "autoatendimento sob demanda.",
+      "agrupamento de recursos.",
+      "amplo acesso por rede.",
+      "serviço mensurado."
+     ],
+     "c": 3,
+     "e": "É uma das cinco características do NIST.\nPor que as outras erram:\n• Autoatendimento é contratar sem intervenção humana.\n• Agrupamento é compartilhar recursos entre clientes.\n• Amplo acesso é usar de vários dispositivos pela rede."
+    },
+    {
+     "q": "O Gmail acessado pelo navegador é exemplo de:",
+     "a": [
+      "IaaS.",
+      "PaaS.",
+      "SaaS.",
+      "hardware local."
+     ],
+     "c": 2,
+     "e": "É um software pronto usado pela internet.\nPor que as outras erram:\n• IaaS entrega infraestrutura.\n• PaaS entrega plataforma de desenvolvimento.\n• O serviço roda nos servidores do provedor."
+    },
+    {
+     "q": "A dependência que dificulta trocar de provedor de nuvem é chamada de:",
+     "a": [
+      "elasticidade.",
+      "vendor lock-in.",
+      "phishing.",
+      "overclock."
+     ],
+     "c": 1,
+     "e": "O cliente fica preso às tecnologias do fornecedor.\nPor que as outras erram:\n• Elasticidade é aumentar ou reduzir recursos.\n• Phishing é golpe para roubar dados.\n• Overclock é acelerar o processador."
     }
    ]
   }
