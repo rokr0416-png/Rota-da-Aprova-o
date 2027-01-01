@@ -1260,6 +1260,63 @@
      "c": 3,
      "e": "Art. 12, §4º, I (EC 131/2023): cancelamento da naturalização por sentença, por fraude ou atentado à ordem constitucional.\nPor que as outras erram:\n• “casar com estrangeiro, quando houver mudança de domicílio para o país de origem do cônjuge e naturalização lá obtida”: casamento não faz perder.\n• “residir fora do País por mais de 5 anos consecutivos, ainda que a ausência decorra de estudos ou trabalho no exterior”: residir fora não faz perder.\n• “adquirir outra nacionalidade, em qualquer hipótese, inclusive nos casos de reconhecimento de nacionalidade originária pela lei estrangeira”: adquirir outra nacionalidade já não faz perder."
     }
+   ],
+   "q2": [
+    {
+     "q": "O filho de brasileiros nascido no exterior, enquanto os pais estão a serviço da República Federativa do Brasil, é:",
+     "a": [
+      "brasileiro naturalizado.",
+      "estrangeiro até os 18 anos.",
+      "apátrida.",
+      "brasileiro nato."
+     ],
+     "c": 3,
+     "e": "É o art. 12, I, b.\nPor que as outras erram:\n• Não precisa de naturalização.\n• Já é brasileiro desde o nascimento.\n• A Constituição lhe atribui nacionalidade."
+    },
+    {
+     "q": "O filho de estrangeiros nascido no Brasil, cujos pais NÃO estão a serviço de seu país, é:",
+     "a": [
+      "estrangeiro.",
+      "brasileiro naturalizado.",
+      "brasileiro nato.",
+      "português equiparado."
+     ],
+     "c": 2,
+     "e": "É o art. 12, I, a.\nPor que as outras erram:\n• O nascimento no território confere a nacionalidade.\n• Não há processo de naturalização.\n• A equiparação trata de portugueses residentes."
+    },
+    {
+     "q": "Os portugueses com residência permanente no País terão os direitos inerentes ao brasileiro:",
+     "a": [
+      "se houver reciprocidade em favor de brasileiros.",
+      "automaticamente e sem qualquer condição.",
+      "somente após 15 anos de residência.",
+      "apenas se renunciarem à nacionalidade portuguesa."
+     ],
+     "c": 0,
+     "e": "É o art. 12, §1º.\nPor que as outras erram:\n• A reciprocidade é condição.\n• 15 anos é prazo da naturalização extraordinária.\n• Não se exige renúncia."
+    },
+    {
+     "q": "NÃO é cargo privativo de brasileiro nato:",
+     "a": [
+      "Presidente do Senado Federal.",
+      "Senador da República.",
+      "Ministro do STF.",
+      "oficial das Forças Armadas."
+     ],
+     "c": 1,
+     "e": "O art. 12, §3º, cita a presidência do Senado, não o cargo de Senador.\nPor que as outras erram:\n• Está no inciso III.\n• Está no inciso IV.\n• Está no inciso VI."
+    },
+    {
+     "q": "Quem renunciou à nacionalidade brasileira por pedido expresso:",
+     "a": [
+      "nunca mais poderá ser brasileiro.",
+      "só pode readquiri-la após 15 anos.",
+      "torna-se automaticamente português.",
+      "pode readquirir a nacionalidade originária, nos termos da lei."
+     ],
+     "c": 3,
+     "e": "É o art. 12, §5º.\nPor que as outras erram:\n• A Constituição permite a reaquisição.\n• Não há esse prazo.\n• Uma coisa não decorre da outra."
+    }
    ]
   },
   {
@@ -1269,7 +1326,7 @@
     "Art. 18, §4º: a criação, a incorporação, a fusão e o desmembramento de Municípios far-se-ão por lei estadual, dentro do período determinado por lei complementar federal, e dependerão de consulta prévia, mediante plebiscito, às populações dos Municípios envolvidos, após divulgação dos Estudos de Viabilidade Municipal, apresentados e publicados na forma da lei.",
     "Art. 19: é vedado à União, aos Estados, ao Distrito Federal e aos Municípios estabelecer cultos religiosos ou igrejas, subvencioná-los, embaraçar-lhes o funcionamento ou manter com eles ou seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de interesse público; recusar fé aos documentos públicos; e criar distinções entre brasileiros ou preferências entre si.",
     "Art. 20, bens da União: os que atualmente lhe pertencem e os que lhe vierem a ser atribuídos; as terras devolutas indispensáveis à defesa das fronteiras, das fortificações e construções militares, das vias federais de comunicação e à preservação ambiental; os lagos, rios e correntes de água em terrenos de seu domínio ou que banhem mais de um Estado, sirvam de limites com outros países ou se estendam a território estrangeiro; as ilhas fluviais e lacustres nas zonas limítrofes com outros países; as praias marítimas; as ilhas oceânicas e costeiras (excluídas as que contenham sede de Municípios); os recursos naturais da plataforma continental e da zona econômica exclusiva; o mar territorial; os terrenos de marinha e seus acrescidos; os potenciais de energia hidráulica; os recursos minerais, inclusive os do subsolo; as cavidades naturais subterrâneas e os sítios arqueológicos e pré-históricos; as terras tradicionalmente ocupadas pelos índios.",
-    "Art. 20, §1º: é assegurada, nos termos da lei, à União, aos Estados, ao DF e aos Municípios, a participação no resultado da exploração de petróleo ou gás natural, de recursos hídricos para fins de geração de energia elétrica e de outros recursos minerais no respectivo território, plataforma continental, mar territorial ou zona econômica exclusiva, ou compensação financeira por essa exploração."
+    "Art. 20, §1º: é assegurada, nos termos da lei, à União, aos Estados, ao DF e aos Municípios, a participação no resultado da exploração de petróleo ou gás natural, de recursos hídricos para fins de geração de energia elétrica e de outros recursos minerais no respectivo território, plataforma continental, mar territorial ou zona econômica exclusiva, ou compensação financeira por essa exploração. §2º: a faixa de até 150 km de largura ao longo das fronteiras terrestres (faixa de fronteira) é considerada fundamental para a defesa do território nacional."
    ],
    "p": [
     "Autonomia: União, Estados, DF e Municípios; criação de Município por lei estadual, com plebiscito e Estudos de Viabilidade Municipal.",
@@ -1331,6 +1388,63 @@
      ],
      "c": 3,
      "e": "Art. 18, §2º: os Territórios integram a União.\nPor que as outras erram:\n• “pertencem aos Municípios”: não pertencem a Municípios.\n• “são entes autônomos”: não têm autonomia de ente.\n• “pertencem aos Estados”: não pertencem a Estados."
+    }
+   ],
+   "q2": [
+    {
+     "q": "A faixa de fronteira, considerada fundamental para a defesa do território, tem largura de até:",
+     "a": [
+      "150 quilômetros.",
+      "50 quilômetros.",
+      "100 quilômetros.",
+      "200 quilômetros."
+     ],
+     "c": 0,
+     "e": "É o art. 20, §2º.\nPor que as outras erram:\n• 50 km não é a largura constitucional.\n• 100 km não é a largura constitucional.\n• 200 milhas lembra a zona econômica exclusiva, não a fronteira terrestre."
+    },
+    {
+     "q": "Os Estados podem incorporar-se, subdividir-se ou desmembrar-se mediante:",
+     "a": [
+      "decreto do Governador.",
+      "emenda à Constituição Estadual, apenas.",
+      "lei ordinária da Assembleia Legislativa.",
+      "plebiscito da população diretamente interessada e lei complementar do Congresso Nacional."
+     ],
+     "c": 3,
+     "e": "É o art. 18, §3º.\nPor que as outras erram:\n• O Executivo estadual não decide sozinho.\n• A mudança depende de consulta popular e do Congresso.\n• A lei exigida é complementar federal."
+    },
+    {
+     "q": "É vedado aos entes da Federação:",
+     "a": [
+      "colaborar, na forma da lei, em ações de interesse público com igrejas.",
+      "instituir símbolos próprios.",
+      "recusar fé aos documentos públicos.",
+      "criar distritos."
+     ],
+     "c": 2,
+     "e": "É o art. 19, II.\nPor que as outras erram:\n• A colaboração de interesse público é ressalvada.\n• Símbolos próprios são permitidos.\n• Municípios podem criar distritos."
+    },
+    {
+     "q": "A Capital Federal é:",
+     "a": [
+      "o Distrito Federal.",
+      "Brasília.",
+      "Goiânia.",
+      "o Rio de Janeiro."
+     ],
+     "c": 1,
+     "e": "É o art. 18, §1º.\nPor que as outras erram:\n• A Constituição diz Brasília, não o Distrito Federal.\n• Goiânia é capital de Goiás.\n• O Rio foi capital no passado."
+    },
+    {
+     "q": "Os potenciais de energia hidráulica pertencem:",
+     "a": [
+      "à União.",
+      "ao Estado onde se localizam.",
+      "ao Município onde se localizam.",
+      "ao proprietário do terreno."
+     ],
+     "c": 0,
+     "e": "É o art. 20, VIII.\nPor que as outras erram:\n• Não são bens estaduais.\n• Não são bens municipais.\n• O dono do solo não é dono do potencial."
     }
    ]
   },
@@ -1406,6 +1520,63 @@
      "c": 1,
      "e": "Art. 31, §3º: 60 dias por ano.\nPor que as outras erram:\n• “120 dias”: não são 120.\n• “30 dias”: não são 30.\n• “90 dias”: não são 90."
     }
+   ],
+   "q2": [
+    {
+     "q": "Os serviços locais de gás canalizado são explorados:",
+     "a": [
+      "pelos Municípios.",
+      "pela União, exclusivamente.",
+      "pelos Estados, diretamente ou mediante concessão.",
+      "por medida provisória estadual."
+     ],
+     "c": 2,
+     "e": "É o art. 25, §2º, que veda medida provisória para regulamentá-los.\nPor que as outras erram:\n• A competência é estadual.\n• Não é competência exclusiva da União.\n• A Constituição veda medida provisória nesse caso."
+    },
+    {
+     "q": "As regiões metropolitanas podem ser instituídas:",
+     "a": [
+      "pela União, por decreto.",
+      "pelos Municípios, por lei orgânica.",
+      "pelo Senado, por resolução.",
+      "pelos Estados, mediante lei complementar."
+     ],
+     "c": 3,
+     "e": "É o art. 25, §3º.\nPor que as outras erram:\n• A competência é estadual.\n• Municípios não as instituem.\n• O Senado não tem essa atribuição."
+    },
+    {
+     "q": "A posse do Governador de Estado ocorre em:",
+     "a": [
+      "1º de janeiro do ano subsequente.",
+      "6 de janeiro do ano subsequente ao da eleição.",
+      "1º de fevereiro.",
+      "15 de março."
+     ],
+     "c": 1,
+     "e": "É o art. 28, na redação da EC 111/2021.\nPor que as outras erram:\n• 1º de janeiro é a posse do Prefeito.\n• 1º de fevereiro não é a data constitucional.\n• 15 de março é uma data antiga, não vigente."
+    },
+    {
+     "q": "O limite máximo de Vereadores em Município com até 15.000 habitantes é:",
+     "a": [
+      "9.",
+      "7.",
+      "11.",
+      "13."
+     ],
+     "c": 0,
+     "e": "É o art. 29, IV, a.\nPor que as outras erram:\n• 7 não é o limite constitucional.\n• 11 vale para mais de 15.000 até 30.000.\n• 13 vale para mais de 30.000 até 50.000."
+    },
+    {
+     "q": "O não envio do repasse ao Legislativo municipal até o dia 20 de cada mês constitui:",
+     "a": [
+      "crime de responsabilidade do Presidente da Câmara.",
+      "mera irregularidade contábil.",
+      "infração dos Vereadores.",
+      "crime de responsabilidade do Prefeito."
+     ],
+     "c": 3,
+     "e": "É o art. 29-A, §2º, II.\nPor que as outras erram:\n• O Presidente da Câmara responde pelo limite de folha.\n• A Constituição trata como crime de responsabilidade.\n• O repasse cabe ao Executivo."
+    }
    ]
   },
   {
@@ -1476,6 +1647,63 @@
      ],
      "c": 0,
      "e": "Art. 41, §3º: disponibilidade com remuneração proporcional ao tempo de serviço.\nPor que as outras erram:\n• “nenhuma, pois a disponibilidade não assegura remuneração durante o período de afastamento”: há remuneração.\n• “reduzida à metade, independentemente do tempo de serviço”: não é metade fixa.\n• “integral por 5 anos”: não é integral nem por prazo de 5 anos."
+    }
+   ],
+   "q2": [
+    {
+     "q": "O servidor investido no mandato de Vereador, havendo compatibilidade de horários:",
+     "a": [
+      "deve pedir exoneração.",
+      "é afastado sem remuneração.",
+      "acumula as vantagens do cargo com a remuneração do mandato.",
+      "só pode receber a remuneração do cargo."
+     ],
+     "c": 2,
+     "e": "É o art. 38, III.\nPor que as outras erram:\n• Não há exoneração obrigatória.\n• Com compatibilidade não há afastamento.\n• Também recebe o subsídio do mandato."
+    },
+    {
+     "q": "O servidor eleito Deputado Estadual:",
+     "a": [
+      "pode acumular se houver compatibilidade de horários.",
+      "ficará afastado do cargo, emprego ou função.",
+      "perde o cargo efetivo.",
+      "escolhe livremente se vai se afastar."
+     ],
+     "c": 1,
+     "e": "É o art. 38, I.\nPor que as outras erram:\n• A acumulação por compatibilidade é regra do Vereador.\n• Há afastamento, não perda.\n• O afastamento é obrigatório."
+    },
+    {
+     "q": "No afastamento para mandato eletivo, o tempo de serviço é contado para todos os efeitos, EXCETO para:",
+     "a": [
+      "promoção por merecimento.",
+      "aposentadoria.",
+      "promoção por antiguidade.",
+      "disponibilidade."
+     ],
+     "c": 0,
+     "e": "É o art. 38, IV.\nPor que as outras erram:\n• Conta para aposentadoria.\n• Conta para antiguidade.\n• Conta para os demais efeitos."
+    },
+    {
+     "q": "Invalidada por sentença judicial a demissão do servidor estável, ele será:",
+     "a": [
+      "readaptado.",
+      "aproveitado em cargo inferior.",
+      "aposentado compulsoriamente.",
+      "reintegrado."
+     ],
+     "c": 3,
+     "e": "É o art. 41, §2º.\nPor que as outras erram:\n• Readaptação decorre de limitação física ou mental.\n• A reintegração é ao cargo, não a cargo inferior.\n• Não há aposentadoria como consequência."
+    },
+    {
+     "q": "O regime próprio de previdência dos servidores efetivos tem caráter:",
+     "a": [
+      "facultativo e individual.",
+      "contributivo e solidário.",
+      "assistencial e gratuito.",
+      "privado e complementar."
+     ],
+     "c": 1,
+     "e": "É o art. 40, caput.\nPor que as outras erram:\n• A filiação não é facultativa.\n• Há contribuição.\n• O regime é público; a previdência complementar é outro."
     }
    ]
   }
