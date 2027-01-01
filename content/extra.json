@@ -1981,7 +1981,7 @@
     "Prioridade (art. 3º, §1º): atendimento preferencial imediato e individualizado; preferência na formulação e execução de políticas públicas; destinação privilegiada de recursos; viabilização de formas alternativas de participação; priorização do atendimento pela própria família; capacitação de recursos humanos; divulgação de informações; garantia de acesso à rede de serviços de saúde e de assistência social locais; prioridade no recebimento da restituição do Imposto de Renda. Entre os idosos, tem prioridade especial quem tem mais de 80 anos (§2º).",
     "Art. 4º: nenhuma pessoa idosa será objeto de negligência, discriminação, violência, crueldade ou opressão, e todo atentado aos seus direitos será punido na forma da lei. Art. 6º: todo cidadão tem a obrigação de comunicar à autoridade competente qualquer forma de violação a este Estatuto. Art. 7º: os Conselhos Nacional, Estaduais, do DF e Municipais da Pessoa Idosa zelam pelo cumprimento dos direitos.",
     "Art. 8º: o envelhecimento é direito personalíssimo e a sua proteção, um direito social. Art. 10: é obrigação do Estado e da sociedade assegurar à pessoa idosa a liberdade, o respeito e a dignidade. O direito à liberdade compreende, entre outras, a faculdade de ir, vir e estar nos logradouros públicos e espaços comunitários; opinião e expressão; crença e culto religioso; prática de esportes e diversões; participação na vida familiar e comunitária e na vida política; faculdade de buscar refúgio, auxílio e orientação.",
-    "Alimentos (arts. 11 a 14): a obrigação alimentar é solidária, e a pessoa idosa pode optar entre os prestadores. O acordo de alimentos referendado pelo Ministério Público tem força de título executivo extrajudicial. Se a pessoa idosa ou seus familiares não puderem prover o sustento, o Poder Público o faz no âmbito da assistência social."
+    "Alimentos (arts. 11 a 14): a obrigação alimentar é solidária, e a pessoa idosa pode optar entre os prestadores. O acordo de alimentos referendado pelo Promotor de Justiça ou pelo Defensor Público tem força de título executivo extrajudicial. Se a pessoa idosa ou seus familiares não puderem prover o sustento, o Poder Público o faz no âmbito da assistência social."
    ],
    "p": [
     "Idoso = 60 anos ou mais; prioridade especial = acima de 80 anos.",
@@ -2045,13 +2045,70 @@
      "e": "O envelhecimento é direito personalíssimo, e sua proteção é um direito social (art. 8º).\nPor que as outras erram:\n• “Faculdade do Estado”, “dever apenas da família” e “direito exclusivo dos aposentados” restringem ou invertem a garantia do art. 8º."
     }
    ],
-   "k": "leg-16"
+   "k": "leg-16",
+   "q2": [
+    {
+     "q": "A garantia de prioridade assegurada à pessoa idosa compreende, entre outros:",
+     "a": [
+      "a internação obrigatória em entidade de longa permanência.",
+      "a isenção de todos os tributos.",
+      "a preferência absoluta sobre crianças e adolescentes.",
+      "a priorização do atendimento pela própria família, em detrimento do atendimento asilar."
+     ],
+     "c": 3,
+     "e": "É o art. 3º, §1º, V, que excetua quem não tem família ou condições de se manter.\nPor que as outras erram:\n• A lei prefere a família à instituição.\n• Há prioridade na restituição do Imposto de Renda, não isenção geral.\n• O Estatuto não estabelece essa precedência."
+    },
+    {
+     "q": "O dever de comunicar à autoridade competente uma violação ao Estatuto que tenha testemunhado é:",
+     "a": [
+      "de todo cidadão.",
+      "apenas dos profissionais de saúde.",
+      "somente dos familiares.",
+      "exclusivo do Conselho da Pessoa Idosa."
+     ],
+     "c": 0,
+     "e": "É o art. 6º.\nPor que as outras erram:\n• Os serviços de saúde têm ainda a notificação compulsória, mas o dever é geral.\n• O dever não se limita à família.\n• O Conselho zela pelos direitos; não tem exclusividade na comunicação."
+    },
+    {
+     "q": "O direito ao respeito, previsto no Estatuto, consiste na:",
+     "a": [
+      "faculdade de ir, vir e estar nos logradouros públicos.",
+      "prática de esportes e de diversões.",
+      "inviolabilidade da integridade física, psíquica e moral, com preservação da imagem e da autonomia.",
+      "participação na vida política."
+     ],
+     "c": 2,
+     "e": "É o art. 10, §2º.\nPor que as outras erram:\n• Ir e vir é aspecto do direito à liberdade.\n• Esportes e diversões integram a liberdade.\n• Participação política integra a liberdade."
+    },
+    {
+     "q": "Se a pessoa idosa e seus familiares não tiverem condições econômicas de prover o sustento, esse provimento cabe:",
+     "a": [
+      "ao Conselho Tutelar.",
+      "ao poder público, no âmbito da assistência social.",
+      "ao Ministério Público, com recursos próprios.",
+      "a entidades privadas, obrigatoriamente."
+     ],
+     "c": 1,
+     "e": "É o art. 14.\nPor que as outras erram:\n• O Conselho Tutelar trata de crianças e adolescentes.\n• O Ministério Público não paga alimentos.\n• Não há obrigação imposta a entidades privadas."
+    },
+    {
+     "q": "Zelar pelo cumprimento dos direitos definidos no Estatuto é atribuição expressa:",
+     "a": [
+      "dos Conselhos Tutelares.",
+      "dos Tribunais de Contas.",
+      "dos Conselhos Nacional, Estaduais, do Distrito Federal e Municipais da Pessoa Idosa.",
+      "das Juntas Comerciais."
+     ],
+     "c": 2,
+     "e": "É o art. 7º.\nPor que as outras erram:\n• Conselho Tutelar é órgão do ECA.\n• Tribunais de Contas fiscalizam contas públicas.\n• Juntas Comerciais registram empresas."
+    }
+   ]
   },
   {
    "t": "Pessoa Idosa: saúde, educação, cultura, trabalho e profissionalização (arts. 15 a 28)",
    "r": [
     "Art. 15: é assegurada a atenção integral à saúde da pessoa idosa, por intermédio do SUS, garantido o acesso universal e igualitário. Incumbe ao Poder Público fornecer gratuitamente medicamentos, especialmente os de uso continuado, próteses, órteses e outros recursos relativos ao tratamento, habilitação ou reabilitação. Art. 16: à pessoa idosa internada ou em observação é assegurado o direito a acompanhante, em tempo integral, segundo o critério médico.",
-    "Art. 17: à pessoa idosa que esteja no domínio de suas faculdades mentais é assegurado o direito de optar pelo tratamento de saúde que lhe for reputado mais favorável. Art. 19: os casos de suspeita ou confirmação de violência contra pessoas idosas serão objeto de notificação compulsória pelos serviços de saúde públicos e privados à autoridade sanitária, bem como comunicados obrigatoriamente à autoridade policial, ao Ministério Público e aos Conselhos Municipal, Estadual e Nacional da Pessoa Idosa.",
+    "Art. 17: à pessoa idosa que esteja no domínio de suas faculdades mentais é assegurado o direito de optar pelo tratamento de saúde que lhe for reputado mais favorável. Art. 19: os casos de suspeita ou confirmação de violência contra pessoas idosas serão objeto de notificação compulsória pelos serviços de saúde públicos e privados à autoridade sanitária, bem como comunicados obrigatoriamente a qualquer destes órgãos: autoridade policial, Ministério Público ou Conselho Municipal, Estadual ou Nacional da Pessoa Idosa.",
     "Art. 20: a pessoa idosa tem direito a educação, cultura, esporte, lazer, diversões, espetáculos, produtos e serviços que respeitem sua peculiar condição de idade. Art. 23: a participação em atividades culturais e de lazer será proporcionada mediante descontos de pelo menos 50% nos ingressos para eventos artísticos, culturais, esportivos e de lazer, além de acesso preferencial aos locais.",
     "Art. 26: a pessoa idosa tem direito ao exercício de atividade profissional, respeitadas suas condições físicas, intelectuais e psíquicas. Art. 27: na admissão em qualquer trabalho ou emprego é vedada a discriminação e a fixação de limite máximo de idade, inclusive para concursos, ressalvados os casos em que a natureza do cargo o exigir. Parágrafo único: o primeiro critério de desempate em concurso público será a idade, com preferência para a pessoa de idade mais elevada.",
     "Art. 28: o Poder Público criará e estimulará programas de profissionalização especializada para pessoas idosas, aproveitando seus potenciais e habilidades para atividades regulares e remuneradas, preparação para aposentadoria e estímulo às empresas privadas para admissão de pessoas idosas."
@@ -2118,7 +2175,64 @@
      "e": "O idoso internado ou em observação tem direito a acompanhante em tempo integral, segundo o critério médico (art. 16).\nPor que as outras erram:\n• Acompanhante só em fins de semana, por 2 horas ou apenas visitas semanais restringem o direito que a lei garante."
     }
    ],
-   "k": "leg-17"
+   "k": "leg-17",
+   "q2": [
+    {
+     "q": "Quanto aos planos de saúde, o Estatuto veda:",
+     "a": [
+      "a adesão de maiores de 80 anos.",
+      "a cobertura de atendimento domiciliar.",
+      "qualquer reajuste anual.",
+      "a discriminação da pessoa idosa pela cobrança de valores diferenciados em razão da idade."
+     ],
+     "c": 3,
+     "e": "É o art. 15, §3º.\nPor que as outras erram:\n• Vedar a adesão seria discriminação, não a regra da lei.\n• O atendimento domiciliar é incentivado, não vedado.\n• A vedação é à diferenciação por idade, não a todo reajuste."
+    },
+    {
+     "q": "Nos atendimentos de saúde, os maiores de 80 anos têm preferência especial sobre as demais pessoas idosas:",
+     "a": [
+      "sem qualquer exceção.",
+      "exceto em caso de emergência.",
+      "somente em hospitais privados.",
+      "apenas com autorização médica prévia."
+     ],
+     "c": 1,
+     "e": "É o art. 15, §7º.\nPor que as outras erram:\n• Há exceção expressa para a emergência.\n• A regra vale para todo atendimento de saúde.\n• Não se exige autorização."
+    },
+    {
+     "q": "Quando a pessoa idosa não estiver em condições de optar pelo tratamento, não tiver curador nem familiar conhecido, a escolha cabe:",
+     "a": [
+      "ao próprio médico, que comunicará o fato ao Ministério Público.",
+      "ao delegado de polícia.",
+      "ao Conselho Tutelar.",
+      "ao diretor da operadora do plano de saúde."
+     ],
+     "c": 0,
+     "e": "É o art. 17, parágrafo único, IV.\nPor que as outras erram:\n• A autoridade policial não decide tratamento.\n• O Conselho Tutelar não atende pessoas idosas.\n• A operadora não tem essa atribuição."
+    },
+    {
+     "q": "Quando o Poder Público tiver interesse em ouvir pessoa idosa enferma, deve:",
+     "a": [
+      "exigir o comparecimento ao órgão.",
+      "promover o contato na residência dela.",
+      "aguardar a recuperação, suspendendo seus direitos.",
+      "intimá-la por edital."
+     ],
+     "c": 1,
+     "e": "É vedado exigir o comparecimento (art. 15, §5º, I). Se o interesse for do idoso, faz-se representar por procurador.\nPor que as outras erram:\n• A exigência de comparecimento é proibida.\n• Não há suspensão de direitos.\n• O edital não é a forma prevista."
+    },
+    {
+     "q": "Os programas de preparação dos trabalhadores para a aposentadoria devem começar com antecedência mínima de:",
+     "a": [
+      "1 ano.",
+      "3 meses.",
+      "2 anos.",
+      "5 anos."
+     ],
+     "c": 0,
+     "e": "É o art. 28, II.\nPor que as outras erram:\n• 3 meses é inferior ao mínimo legal.\n• 2 anos não é o prazo da lei.\n• 5 anos não é o prazo da lei."
+    }
+   ]
   },
   {
    "t": "Pessoa Idosa: previdência, assistência, habitação e transporte (arts. 29 a 42)",
@@ -2191,7 +2305,64 @@
      "e": "A reserva nos estacionamentos públicos e privados é de, no mínimo, 5% das vagas (art. 41).\nPor que as outras erram:\n• 10% é a de assentos no transporte coletivo.\n• 2% é a reserva para pessoas com deficiência.\n• 20% não é percentual dessa lei."
     }
    ],
-   "k": "leg-18"
+   "k": "leg-18",
+   "q2": [
+    {
+     "q": "As unidades residenciais reservadas a pessoas idosas nos programas habitacionais devem situar-se, preferencialmente:",
+     "a": [
+      "no último pavimento.",
+      "na zona rural.",
+      "ao lado de unidades de saúde, obrigatoriamente.",
+      "no pavimento térreo."
+     ],
+     "c": 3,
+     "e": "É o art. 38, parágrafo único.\nPor que as outras erram:\n• O último pavimento dificultaria o acesso.\n• A lei não define zona.\n• Não há essa obrigação."
+    },
+    {
+     "q": "A gratuidade no transporte coletivo urbano para maiores de 65 anos não alcança:",
+     "a": [
+      "os serviços semiurbanos regulares.",
+      "os serviços urbanos em fins de semana.",
+      "os serviços seletivos e especiais prestados paralelamente aos regulares.",
+      "os idosos sem carteirinha específica, que tenham outro documento."
+     ],
+     "c": 2,
+     "e": "É a ressalva do art. 39.\nPor que as outras erram:\n• Os semiurbanos regulares estão incluídos.\n• Não há restrição por dia.\n• Basta qualquer documento pessoal que prove a idade."
+    },
+    {
+     "q": "A data-base dos aposentados e pensionistas, segundo o Estatuto, é:",
+     "a": [
+      "1º de janeiro.",
+      "1º de outubro.",
+      "1º de maio.",
+      "15 de junho."
+     ],
+     "c": 2,
+     "e": "É o art. 32.\nPor que as outras erram:\n• Janeiro não é a data fixada pelo Estatuto.\n• 1º de outubro é lembrado como dia do idoso, não como data-base.\n• A data não está na lei como data-base."
+    },
+    {
+     "q": "No transporte interestadual, a pessoa idosa com renda de até 2 salários mínimos que exceder as vagas gratuitas tem direito a desconto de, no mínimo:",
+     "a": [
+      "20% no valor da passagem.",
+      "30% no valor da passagem.",
+      "100% no valor da passagem.",
+      "50% no valor da passagem."
+     ],
+     "c": 3,
+     "e": "É o art. 40, II.\nPor que as outras erram:\n• 20% é inferior ao mínimo.\n• 30% também é inferior ao mínimo.\n• 100% corresponde à gratuidade, limitada a 2 vagas."
+    },
+    {
+     "q": "Para o cálculo da renda familiar per capita do benefício assistencial, o benefício já concedido a outro membro idoso da família nos termos do art. 34:",
+     "a": [
+      "é computado integralmente.",
+      "não é computado.",
+      "é computado pela metade.",
+      "impede a concessão de um segundo benefício."
+     ],
+     "c": 1,
+     "e": "É o art. 34, parágrafo único.\nPor que as outras erram:\n• A lei manda excluir o valor.\n• Não há cômputo parcial.\n• Justamente por não ser computado, o segundo benefício é possível."
+    }
+   ]
   },
   {
    "t": "Pessoa Idosa: medidas de proteção e entidades de atendimento (arts. 43 a 55)",
@@ -2199,7 +2370,7 @@
     "Art. 43: as medidas de proteção são aplicáveis sempre que os direitos forem ameaçados ou violados por ação ou omissão da sociedade ou do Estado; por falta, omissão ou abuso da família, curador ou entidade de atendimento; ou em razão de sua condição pessoal. Art. 45: o Ministério Público ou o Poder Judiciário, a requerimento daquele, poderá determinar: encaminhamento à família ou curador, mediante termo de responsabilidade; orientação, apoio e acompanhamento temporários; requisição de tratamento de saúde; inclusão em programa de auxílio a usuários de drogas; abrigo em entidade; abrigo temporário.",
     "Entidades de atendimento (arts. 48 a 50): as entidades governamentais e não governamentais de assistência à pessoa idosa ficam sujeitas à inscrição de seus programas, junto ao órgão competente da Vigilância Sanitária e ao Conselho Municipal da Pessoa Idosa. A entidade que desenvolve programa de institucionalização de longa permanência adotará os princípios da preservação dos vínculos familiares, atendimento personalizado em pequenos grupos, manutenção da pessoa idosa na mesma instituição, participação em atividades comunitárias e observância dos direitos e garantias.",
     "Art. 50: obrigações das entidades, entre outras: celebrar contrato escrito de prestação de serviço com a pessoa idosa, especificando o tipo de atendimento, as obrigações da entidade e prestações e o preço; observar os direitos e as garantias; fornecer vestuário adequado, higiene e alimentação; oferecer instalações físicas em condições adequadas de habitabilidade; oferecer atendimento personalizado; diligenciar no sentido da preservação dos vínculos familiares; manter arquivo de anotações com data e circunstâncias do atendimento, nome, idade, parentes e demais dados.",
-    "Art. 35: o contrato de prestação de serviços entre a entidade e a pessoa idosa pode prever a participação no custeio de até 70% de qualquer benefício previdenciário ou assistencial recebido, sem que o valor possa exceder esse limite. Arts. 52 a 55: as entidades estão sujeitas à fiscalização pelo Conselho da Pessoa Idosa, pelo Ministério Público e pela Vigilância Sanitária. Penalidades à entidade governamental: advertência, afastamento provisório e definitivo do dirigente, fechamento de unidade ou interdição de programa; à não governamental: advertência, multa, suspensão parcial ou total do repasse de verbas públicas, interdição de unidade ou suspensão de programa, proibição de atendimento a idosos a bem do interesse público."
+    "Art. 35: toda entidade de longa permanência ou casa-lar deve firmar contrato com a pessoa idosa; nas filantrópicas e casas-lares é facultada a cobrança de participação no custeio, na forma definida pelo Conselho, sem exceder 70% de qualquer benefício previdenciário ou assistencial recebido. Arts. 52 a 55: as entidades estão sujeitas à fiscalização pelo Conselho da Pessoa Idosa, pelo Ministério Público e pela Vigilância Sanitária. Penalidades à entidade governamental: advertência, afastamento provisório e definitivo do dirigente, fechamento de unidade ou interdição de programa; à não governamental: advertência, multa, suspensão parcial ou total do repasse de verbas públicas, interdição de unidade ou suspensão de programa, proibição de atendimento a idosos a bem do interesse público."
    ],
    "p": [
     "As medidas de proteção são aplicadas quando os direitos são ameaçados por ação ou omissão da sociedade/Estado, falta ou abuso da família/curador/entidade, ou em razão da condição pessoal.",
@@ -2263,15 +2434,72 @@
      "e": "A prestação de serviços entre a entidade de longa permanência e o idoso é formalizada por contrato escrito (art. 50, I), que especifica o tipo de atendimento, as obrigações da entidade e o preço.\nPor que as outras erram:\n• Acordo verbal, portaria da entidade e decisão do Conselho Tutelar não são a forma da lei."
     }
    ],
-   "k": "leg-19"
+   "k": "leg-19",
+   "q2": [
+    {
+     "q": "As entidades de atendimento à pessoa idosa devem inscrever seus programas perante:",
+     "a": [
+      "a Vigilância Sanitária e o Conselho Municipal da Pessoa Idosa.",
+      "a Junta Comercial e a Receita Federal, apenas.",
+      "a Delegacia de Polícia.",
+      "o Tribunal de Justiça."
+     ],
+     "c": 0,
+     "e": "É o art. 48, parágrafo único.\nPor que as outras erram:\n• O registro empresarial não substitui a inscrição do programa.\n• Não se inscreve programa em delegacia.\n• Não se inscreve programa no Tribunal."
+    },
+    {
+     "q": "É penalidade aplicável a entidade não governamental de atendimento que descumpra o Estatuto:",
+     "a": [
+      "afastamento definitivo de dirigentes, como pena própria das governamentais.",
+      "prisão administrativa dos funcionários.",
+      "multa.",
+      "perda automática do imóvel."
+     ],
+     "c": 2,
+     "e": "O art. 55, II, prevê advertência, multa, suspensão de verbas, interdição ou suspensão e proibição de atendimento.\nPor que as outras erram:\n• O afastamento de dirigentes está listado para as governamentais.\n• Não há prisão administrativa.\n• A lei não prevê perda do imóvel."
+    },
+    {
+     "q": "As instituições filantrópicas ou sem fins lucrativos que prestam serviço às pessoas idosas têm direito a:",
+     "a": [
+      "isenção de fiscalização.",
+      "assistência judiciária gratuita.",
+      "participação de 100% nos benefícios dos abrigados.",
+      "foro privilegiado."
+     ],
+     "c": 1,
+     "e": "É o art. 51.\nPor que as outras erram:\n• Continuam sujeitas à fiscalização.\n• A participação é limitada a 70%.\n• Não existe foro privilegiado para entidades."
+    },
+    {
+     "q": "É princípio das entidades de longa permanência:",
+     "a": [
+      "o isolamento do idoso em relação à comunidade.",
+      "a transferência periódica entre instituições.",
+      "o atendimento padronizado em grandes alas.",
+      "o atendimento personalizado e em pequenos grupos."
+     ],
+     "c": 3,
+     "e": "É o art. 49, II.\nPor que as outras erram:\n• A lei manda participar de atividades comunitárias.\n• A regra é manter o idoso na mesma instituição.\n• O atendimento deve ser personalizado."
+    },
+    {
+     "q": "Identificada situação de abandono moral ou material por parte dos familiares, a entidade deve:",
+     "a": [
+      "comunicar ao Ministério Público.",
+      "encerrar o contrato e liberar a pessoa idosa.",
+      "reter os documentos do abrigado.",
+      "aumentar a participação no custeio para 100%."
+     ],
+     "c": 0,
+     "e": "É o art. 50, XVI.\nPor que as outras erram:\n• Abandonar o abrigado seria violação grave.\n• Reter documentos para garantir dívida pode ser crime.\n• A participação não pode passar de 70%."
+    }
+   ]
   },
   {
    "t": "Pessoa Idosa: acesso à Justiça e crimes em espécie (arts. 69 a 77 e 93 a 108)",
    "r": [
-    "Art. 71: é assegurada prioridade na tramitação dos processos e procedimentos e na execução dos atos e diligências judiciais em que figure como parte ou interveniente pessoa com idade igual ou superior a 60 anos, em qualquer instância. A prioridade se estende ao cônjuge ou companheiro supérstite. Aos maiores de 80 anos, prioridade especial (§5º). Art. 75: nos processos em que não for parte, o Ministério Público atuará obrigatoriamente, sob pena de nulidade.",
+    "Art. 71: é assegurada prioridade na tramitação dos processos e procedimentos e na execução dos atos e diligências judiciais em que figure como parte ou interveniente pessoa com idade igual ou superior a 60 anos, em qualquer instância. A prioridade não cessa com a morte, estendendo-se ao cônjuge ou companheiro sobrevivente maior de 60 anos. Aos maiores de 80 anos, prioridade especial (§5º). Art. 75: nos processos em que não for parte, o Ministério Público atuará obrigatoriamente, sob pena de nulidade.",
     "Crimes: art. 94: aos crimes do Estatuto aplicam-se, no que couber, o CP e o CPP; a Lei 9.099/1995 não se aplica aos crimes previstos no Estatuto nem aos crimes praticados com violência contra a pessoa idosa, qualquer que seja a pena (redação da Lei 15.163/2025). Art. 95: os crimes são de ação penal pública incondicionada, não se aplicando os arts. 181 e 182 do Código Penal (escusas absolutórias).",
     "Art. 96: discriminar a pessoa idosa, impedindo ou dificultando seu acesso a operações bancárias, meios de transporte, direito de contratar ou outro meio necessário ao exercício da cidadania, por motivo de idade: reclusão de 6 meses a 1 ano e multa. Quem desdenhar, humilhar, menosprezar ou discriminar pessoa idosa, por qualquer motivo, incorre na mesma pena (§1º). Aumento de 1/3 se a vítima estiver sob os cuidados ou responsabilidade do agente (§2º). Art. 97: deixar de prestar assistência, quando possível sem risco pessoal, em situação de iminente perigo, ou recusar, retardar ou dificultar assistência à saúde: detenção de 6 meses a 1 ano e multa; aumentada de metade se resultar lesão grave e triplicada se resultar morte.",
-    "Art. 98: abandonar a pessoa idosa em hospitais, casas de saúde, entidades de longa permanência ou congêneres, ou não prover suas necessidades básicas, quando obrigado por lei ou mandado: detenção de 6 meses a 3 anos e multa. Art. 99: expor a perigo a integridade e a saúde da pessoa idosa, submetendo-a a condições desumanas ou degradantes, privando-a de alimentos e cuidados indispensáveis ou sujeitando-a a trabalho excessivo: reclusão de 2 a 5 anos e multa; lesão grave: reclusão de 3 a 7 anos; morte: reclusão de 8 a 14 anos (redação da Lei 15.163/2025).",
+    "Art. 98: abandonar a pessoa idosa em hospitais, casas de saúde, entidades de longa permanência ou congêneres, ou não prover suas necessidades básicas, quando obrigado por lei ou mandado: detenção de 6 meses a 3 anos e multa. Art. 99: expor a perigo a integridade e a saúde da pessoa idosa, submetendo-a a condições desumanas ou degradantes, privando-a de alimentos e cuidados indispensáveis ou sujeitando-a a trabalho excessivo: reclusão de 2 a 5 anos; lesão grave: reclusão de 3 a 7 anos; morte: reclusão de 8 a 14 anos (redação da Lei 15.163/2025).",
     "Art. 102: apropriar-se de ou desviar bens, proventos, pensão ou rendimento da pessoa idosa, dando-lhes aplicação diversa da finalidade: reclusão de 1 a 4 anos e multa. Art. 104: reter o cartão magnético de conta bancária relativa a benefícios, proventos ou pensão da pessoa idosa, bem como qualquer outro documento, com objetivo de assegurar recebimento ou ressarcimento de dívida: detenção de 6 meses a 2 anos e multa. Art. 105: exibir ou veicular informações ou imagens depreciativas ou injuriosas à pessoa idosa: detenção de 1 a 3 anos e multa.",
     "Art. 106: induzir pessoa idosa sem discernimento de seus atos a outorgar procuração para administração de bens ou deles dispor livremente: reclusão de 2 a 4 anos. Art. 107: coagir, de qualquer modo, a pessoa idosa a doar, contratar, testar ou outorgar procuração: reclusão de 2 a 5 anos. Art. 108: lavrar ato notarial que envolva pessoa idosa sem discernimento de seus atos, sem a devida representação legal: reclusão de 2 a 4 anos."
    ],
@@ -2337,7 +2565,64 @@
      "e": "A Lei 9.099/1995 não se aplica aos crimes do Estatuto nem aos praticados com violência contra o idoso, qualquer que seja a pena (art. 94, redação da Lei 15.163/2025).\nPor que as outras erram:\n• “Aplica-se a todos os crimes de menor potencial ofensivo” e “aplica-se até 4 anos” descrevem a regra anterior.\n• “Apenas a transação penal” cria uma divisão que a lei não faz: os institutos da Lei 9.099 ficam todos afastados."
     }
    ],
-   "k": "leg-20"
+   "k": "leg-20",
+   "q2": [
+    {
+     "q": "A intimação do Ministério Público, nos processos regidos pelo Estatuto, será:",
+     "a": [
+      "sempre pessoal.",
+      "sempre por edital.",
+      "feita apenas por publicação no diário.",
+      "dispensada quando não for parte."
+     ],
+     "c": 0,
+     "e": "É o art. 76.\nPor que as outras erram:\n• O edital não é a forma prevista.\n• A lei exige intimação pessoal.\n• Mesmo não sendo parte, o MP atua obrigatoriamente."
+    },
+    {
+     "q": "Negar emprego a alguém por motivo de idade, quando a vítima é protegida pelo Estatuto, é:",
+     "a": [
+      "mera infração trabalhista.",
+      "fato atípico.",
+      "crime punido com reclusão de 6 meses a 1 ano e multa.",
+      "contravenção punida só com multa."
+     ],
+     "c": 2,
+     "e": "É o art. 100, II.\nPor que as outras erram:\n• Além das consequências trabalhistas, é crime.\n• A lei tipifica a conduta.\n• A pena é de reclusão e multa."
+    },
+    {
+     "q": "Na omissão de socorro à pessoa idosa (art. 97), se resulta morte, a pena é:",
+     "a": [
+      "aumentada de um terço.",
+      "triplicada.",
+      "aumentada de metade.",
+      "a mesma do homicídio."
+     ],
+     "c": 1,
+     "e": "O parágrafo único aumenta de metade se resulta lesão grave e triplica se resulta morte.\nPor que as outras erram:\n• Um terço é o aumento do art. 96, §2º.\n• Metade é o aumento para lesão grave.\n• Não se aplica a pena do homicídio."
+    },
+    {
+     "q": "Negar o acolhimento de pessoa idosa porque ela se recusa a outorgar procuração à entidade é crime punido com:",
+     "a": [
+      "reclusão de 2 a 5 anos.",
+      "reclusão de 8 a 14 anos.",
+      "apenas advertência administrativa.",
+      "detenção de 6 meses a 1 ano e multa."
+     ],
+     "c": 3,
+     "e": "É o art. 103.\nPor que as outras erram:\n• 2 a 5 anos é a pena da coação para doar ou outorgar procuração.\n• 8 a 14 anos é a pena dos maus-tratos com morte.\n• A conduta é crime."
+    },
+    {
+     "q": "A negativa de crédito motivada por superendividamento da pessoa idosa:",
+     "a": [
+      "é crime punido com reclusão.",
+      "é crime apenas se o idoso tiver mais de 80 anos.",
+      "é sempre crime de apropriação.",
+      "não constitui crime de discriminação."
+     ],
+     "c": 3,
+     "e": "É o art. 96, §3º.\nPor que as outras erram:\n• A lei afasta expressamente o crime.\n• A idade superior a 80 anos não muda a regra.\n• Negar crédito não é apropriar-se de bens."
+    }
+   ]
   },
   {
    "t": "Maria da Penha: objeto, âmbito de incidência e formas de violência (arts. 1º a 7º)",
