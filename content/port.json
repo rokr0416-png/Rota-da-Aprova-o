@@ -572,7 +572,7 @@
     "Ditongo: vogal + semivogal na mesma sílaba (pai, céu). Hiato: duas vogais em sílabas diferentes (sa-í-da, po-e-ta). Tritongo: três sons vocálicos (Para-guai).",
     "Dígrafos: duas letras, um som (ch, lh, nh, rr, ss, sc, sç, xc e, quando o u não é pronunciado, qu e gu). Não se separam ch, lh, nh nem ditongos; separam-se rr, ss, sc, sç, xc e hiatos.",
     "Oxítonas acentuam-se se terminadas em a, e, o, em (e plurais): café, cipó, também. Paroxítonas: acentuam-se as terminadas em l, n, r, x, ps, ã(s), ão(s), i(s), um, uns, us, on(s) e ditongos (útil, hífen, tórax, órfã, táxi, álbum, vírus, jóquei). Proparoxítonas: todas são acentuadas (lâmpada).",
-    "I e u tônicos de hiato são acentuados quando ficam sozinhos na sílaba ou com s (saída, país), salvo antes de nh (rainha). Após o Acordo, os ditongos abertos éi, ói de paroxítonas perderam o acento (ideia, heroico) e o trema caiu.",
+    "I e u tônicos de hiato são acentuados quando ficam sozinhos na sílaba ou com s (saída, país), salvo antes de nh (rainha) e, nas paroxítonas, depois de ditongo (feiura). Após o Acordo, os ditongos abertos éi, ói de paroxítonas perderam o acento (ideia, heroico) e o trema caiu.",
     "Acento diferencial mantido: “pôde” (passado) × “pode” (presente); “pôr” (verbo) × “por” (preposição)."
    ],
    "p": [
@@ -754,7 +754,7 @@
      "k": "A frase fala de ontem ou de hoje? Ontem: pôde. Hoje ou em geral: pode."
     }
    ],
-   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial para comparar e sem revisão humana."
+   "conf_nota": "Em jan/2027, as regras de acentuação e do trema foram comparadas com o Acordo Ortográfico no Planalto (Decreto 6.583/2008). O restante foi só revisado por IA, sem revisão humana."
   },
   {
    "t": "Crase e pontuação",
@@ -762,7 +762,7 @@
     "COMO RESOLVER:\nCrase:\n1. O termo anterior pede “a”?\n2. A palavra seguinte aceita artigo “a”? Troque por masculino: se virar “ao”, há crase.\nVírgula: ache primeiro sujeito, verbo e complemento; não os separe.",
     "EXEMPLO RESOLVIDO: “Fui ___ escola.”\nMasculino: “Fui ao colégio”. Virou “ao”, então “Fui à escola”.",
     "Crase é a fusão da preposição “a” com o artigo “a(s)” ou com pronomes (aquele, aquilo, a qual). Só ocorre antes de palavra feminina que admite artigo e quando o termo regente exige a preposição.",
-    "Crase obrigatória: horas (às 8h), locuções adverbiais, prepositivas e conjuntivas femininas (à noite, às vezes, à medida que, à frente de) e antes de “aquele(s)/aquela(s)” (àquele).",
+    "Crase obrigatória: horas (às 8h) e locuções adverbiais, prepositivas e conjuntivas femininas (à noite, às vezes, à medida que, à frente de). Com “aquele(s), aquela(s), aquilo”, há crase só quando o termo regente pede “a”: “Fui àquele lugar”, mas “Vi aquele lugar”.",
     "Crase proibida: antes de masculino, verbo, pronome pessoal, artigo indefinido, palavras repetidas (cara a cara) e expressões com “casa” e “terra” sem adjunto.",
     "Truque: troque o termo por um verbo que peça “da” (voltar da → à). “Volto da Bahia” → “Vou à Bahia”. “Volto de Roma” → “Vou a Roma”.",
     "Vírgula: separa aposto explicativo, vocativo, adjunto adverbial deslocado e orações intercaladas. Não separa sujeito do verbo, nem verbo do complemento."
@@ -2248,7 +2248,7 @@
      "e": "Exemplo: 'Prezado Senhor'.\nPor que as outras erram:\n• O fecho encerra a carta.\n• O timbre identifica o órgão.\n• Rodapé fica no fim da página."
     }
    ],
-   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial para comparar e sem revisão humana."
+   "conf_nota": "Em jan/2027, os fechos do ofício foram comparados com trechos de guias oficiais que reproduzem o Manual de Redação da Presidência. O restante foi só revisado por IA, sem revisão humana."
   },
   {
    "t": "Fonologia: classificação dos fonemas, encontros vocálicos e consonantais, dígrafos e divisão silábica",

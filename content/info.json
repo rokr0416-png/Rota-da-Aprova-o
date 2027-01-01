@@ -136,7 +136,7 @@
      "e": "RAM é a memória de trabalho, volátil.\nPor que as outras erram:\n• “um dispositivo de armazenamento permanente, como o HD ou o SSD do computador”: HD e SSD é que são permanentes.\n• “um periférico de saída”: não é periférico.\n• “somente de leitura”: só leitura é a ROM."
     }
    ],
-   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial, sem teste nos programas e sem revisão humana."
+   "conf_nota": "Em jan/2027, parte dos atalhos do Windows 11 foi comparada com trechos de páginas da Microsoft, e os comandos básicos com a ajuda do próprio Linux. O restante foi só revisado por IA. Sem teste nos programas e sem revisão humana."
   },
   {
    "t": "Aplicativos de escritório e Google Workspace",
@@ -269,7 +269,7 @@
      "e": "É a chave primária: não repete nem fica vazia.\nPor que as outras erram:\n• “chave estrangeira”: liga a outra tabela.\n• “tabela”: é o conjunto de registros.\n• “consulta”: é uma busca."
     }
    ],
-   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial, sem teste nos programas e sem revisão humana."
+   "conf_nota": "Em jan/2027, F5, Shift+F5 e Ctrl+M do PowerPoint foram comparados com trechos de páginas da Microsoft. O restante foi só revisado por IA. Sem teste nos programas e sem revisão humana."
   },
   {
    "t": "Redes de computadores e Internet",
@@ -401,7 +401,7 @@
      "e": "Ctrl+Shift+T traz de volta a aba fechada.\nPor que as outras erram:\n• “abre janela anônima”: anônima é Ctrl+Shift+N.\n• “fecha a guia atual, enviando o conteúdo ao histórico do navegador”: fechar é Ctrl+W.\n• “abre nova guia em branco”: nova aba é Ctrl+T."
     }
    ],
-   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial, sem teste nos programas e sem revisão humana."
+   "conf_nota": "Em jan/2027, as aspas na busca e Ctrl+Shift+T e Ctrl+Shift+N foram comparados com trechos da ajuda do Google. O restante foi só revisado por IA. Sem teste nos programas e sem revisão humana."
   },
   {
    "t": "Correio eletrônico, mensageria e computação em nuvem",
@@ -410,7 +410,7 @@
     "EXEMPLO: Para avisar várias pessoas sem expor os endereços, use Cco.",
     "E-mail: Para (destinatários), Cc (cópia, visível a todos), Cco (cópia oculta, não aparece aos demais). Clientes: Thunderbird e Outlook (o antigo Email do Windows foi descontinuado).",
     "SMTP envia e-mails. POP3 baixa as mensagens para o computador. IMAP mantém as mensagens no servidor e sincroniza entre dispositivos.",
-    "Mensageria: WhatsApp, Telegram, Discord e Teams (o Skype foi encerrado em 2025). WhatsApp usa criptografia de ponta a ponta nas conversas; no Telegram, ela só vale nos “chats secretos”.",
+    "Mensageria: WhatsApp, Telegram, Discord e Teams (o Skype foi encerrado em 2025). WhatsApp usa criptografia de ponta a ponta nas conversas; no Telegram, as conversas só têm ponta a ponta nos “chats secretos” (as chamadas também são protegidas).",
     "Nuvem: IaaS (infraestrutura: servidores virtuais, rede, armazenamento), PaaS (plataforma para desenvolver e executar aplicações) e SaaS (software pronto, acessado pelo navegador, como Gmail e Google Docs).",
     "Modelos de implementação: nuvem pública, privada, híbrida e comunitária. Características: elasticidade, acesso por rede, autosserviço e uso medido."
    ],
@@ -533,7 +533,7 @@
      "e": "Híbrido = mistura.\nPor que as outras erram:\n• “local”: local não é modelo de nuvem.\n• “pública”: só provedor.\n• “comunitária”: organizações parceiras."
     }
    ],
-   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial, sem teste nos programas e sem revisão humana."
+   "conf_nota": "Em jan/2027, o fim do Skype e do Email do Windows, a criptografia do Telegram e os modelos de nuvem foram comparados com trechos de páginas da Microsoft, do Telegram e do NIST. O restante foi só revisado por IA. Sem teste nos programas e sem revisão humana."
   },
   {
    "t": "Segurança da informação",
@@ -796,7 +796,7 @@
      "e": "RTO mede o tempo parado.\nPor que as outras erram:\n• Perda de dados é o RPO.\n• Número de cópias é a regra 3-2-1.\n• Não é capacidade de disco."
     }
    ],
-   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial, sem teste nos programas e sem revisão humana."
+   "conf_nota": "Em jan/2027, parte dos atalhos do Windows 11 foi comparada com trechos de páginas da Microsoft, e os comandos básicos com a ajuda do próprio Linux. O restante foi só revisado por IA. Sem teste nos programas e sem revisão humana."
   },
   {
    "t": "Internet: sites de busca, navegadores, grupos de discussão, redes sociais e protocolos",
@@ -927,7 +927,7 @@
      "e": "A intranet é restrita aos membros da organização.\nPor que as outras erram:\n• A extranet dá acesso externo controlado.\n• A internet é a rede pública mundial.\n• Rede social é plataforma de relacionamento."
     }
    ],
-   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial, sem teste nos programas e sem revisão humana."
+   "conf_nota": "Em jan/2027, atalhos, operadores de busca e portas foram comparados, em parte, com trechos de páginas do Google, da Mozilla, da IANA e da RFC 6409. O restante foi só revisado por IA. Sem teste nos programas e sem revisão humana."
   },
   {
    "t": "Computação em nuvem: provedoras, modelos de serviço e de implementação",
@@ -1058,7 +1058,7 @@
      "e": "O cliente fica preso às tecnologias do fornecedor.\nPor que as outras erram:\n• Elasticidade é aumentar ou reduzir recursos.\n• Phishing é golpe para roubar dados.\n• Overclock é acelerar o processador."
     }
    ],
-   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial, sem teste nos programas e sem revisão humana."
+   "conf_nota": "Em jan/2027, as características e os modelos de implantação foram comparados com trechos de publicações do NIST. O restante foi só revisado por IA. Sem teste nos programas e sem revisão humana."
   }
  ]
 }
