@@ -183,7 +183,8 @@
      ],
      "k": "O problema está na frase ou é uma palavra que simplesmente tem vários usos? Se a frase deixa você sem saber qual sentido vale, é ambiguidade."
     }
-   ]
+   ],
+   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial para comparar e sem revisão humana."
   },
   {
    "t": "Tipos e gêneros textuais; coesão e coerência",
@@ -348,7 +349,8 @@
      ],
      "k": "As partes estão ligadas (forma) ou fazem sentido juntas (ideia)? Ligação: coesão. Sentido: coerência."
     }
-   ]
+   ],
+   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial para comparar e sem revisão humana."
   },
   {
    "t": "Variedade linguística, semântica e figuras de linguagem",
@@ -559,7 +561,8 @@
      ],
      "k": "Você está falando COM a autoridade ou SOBRE ela?"
     }
-   ]
+   ],
+   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial para comparar e sem revisão humana."
   },
   {
    "t": "Fonologia, ortografia e acentuação",
@@ -567,9 +570,9 @@
     "COMO RESOLVER:\n1. Separe as sílabas.\n2. Fale a palavra e marque a sílaba forte.\n3. Classifique (oxítona, paroxítona, proparoxítona) e aplique a regra.",
     "EXEMPLO RESOLVIDO: “lâmpada”: LÂM-pa-da.\nForte na antepenúltima: proparoxítona, logo acentuada.",
     "Ditongo: vogal + semivogal na mesma sílaba (pai, céu). Hiato: duas vogais em sílabas diferentes (sa-í-da, po-e-ta). Tritongo: três sons vocálicos (Para-guai).",
-    "Dígrafos: duas letras, um som (ch, lh, nh, rr, ss, sc, sç, xc, qu, gu). Não se separam ch, lh, nh nem ditongos; separam-se rr, ss, sc, sç, xc e hiatos.",
-    "Oxítonas acentuam-se se terminadas em a, e, o, em (e plurais): café, cipó, também. Paroxítonas: acentuam-se as terminadas em l, n, r, x, ps, ã(s), ão(s), i(s), um, uns, us e ditongos (útil, hífen, tórax, órfã, táxi, álbum, vírus, jóquei). Proparoxítonas: todas são acentuadas (lâmpada).",
-    "Hiatos com i/u tônicos são acentuados (saída, país). Após o Acordo, os ditongos abertos éi, ói de paroxítonas perderam o acento (ideia, heroico) e o trema caiu.",
+    "Dígrafos: duas letras, um som (ch, lh, nh, rr, ss, sc, sç, xc e, quando o u não é pronunciado, qu e gu). Não se separam ch, lh, nh nem ditongos; separam-se rr, ss, sc, sç, xc e hiatos.",
+    "Oxítonas acentuam-se se terminadas em a, e, o, em (e plurais): café, cipó, também. Paroxítonas: acentuam-se as terminadas em l, n, r, x, ps, ã(s), ão(s), i(s), um, uns, us, on(s) e ditongos (útil, hífen, tórax, órfã, táxi, álbum, vírus, jóquei). Proparoxítonas: todas são acentuadas (lâmpada).",
+    "I e u tônicos de hiato são acentuados quando ficam sozinhos na sílaba ou com s (saída, país), salvo antes de nh (rainha). Após o Acordo, os ditongos abertos éi, ói de paroxítonas perderam o acento (ideia, heroico) e o trema caiu.",
     "Acento diferencial mantido: “pôde” (passado) × “pode” (presente); “pôr” (verbo) × “por” (preposição)."
    ],
    "p": [
@@ -750,7 +753,8 @@
      ],
      "k": "A frase fala de ontem ou de hoje? Ontem: pôde. Hoje ou em geral: pode."
     }
-   ]
+   ],
+   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial para comparar e sem revisão humana."
   },
   {
    "t": "Crase e pontuação",
@@ -931,7 +935,8 @@
      ],
      "k": "O nome é chamado ou explicado? Chamado: vocativo. Explicado: aposto."
     }
-   ]
+   ],
+   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial para comparar e sem revisão humana."
   },
   {
    "t": "Morfologia: classes de palavras, formação de palavras e verbos",
@@ -1128,14 +1133,15 @@
      ],
      "k": "Dá para trocar o “que” por “o qual”? Relativo. Dá para trocar a oração toda por “isso”? Integrante."
     }
-   ]
+   ],
+   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial para comparar e sem revisão humana."
   },
   {
    "t": "Sintaxe: termos da oração, coordenação e subordinação",
    "r": [
     "COMO RESOLVER:\n1. Ache o verbo.\n2. Pergunte “quem?” ao verbo: é o sujeito.\n3. Veja o que o verbo pede.\n4. Em oração subordinada, troque por “isso”, um adjetivo ou um advérbio.",
     "EXEMPLO RESOLVIDO: “Os alunos entregaram a prova.”\nQuem entregou? Os alunos (sujeito).\nEntregaram o quê? A prova (objeto direto).",
-    "Termos essenciais: sujeito e predicado. Integrantes: objeto direto, objeto indireto, complemento nominal, agente da passiva. Acessórios: adjunto adnominal, adjunto adverbial, aposto, vocativo.",
+    "Termos essenciais: sujeito e predicado. Integrantes: objeto direto, objeto indireto, complemento nominal, agente da passiva. Acessórios: adjunto adnominal, adjunto adverbial, aposto. O vocativo é um termo à parte: não faz parte do sujeito nem do predicado.",
     "Tipos de sujeito: simples, composto, desinencial (oculto), indeterminado. Oração sem sujeito: fenômeno da natureza (“Choveu”), haver no sentido de existir e fazer/haver indicando tempo.",
     "Predicado verbal (verbo de ação), nominal (verbo de ligação + predicativo) e verbo-nominal (ação e estado ao mesmo tempo).",
     "Coordenação: aditiva (e), adversativa (mas, porém), alternativa (ou), conclusiva (logo, portanto), explicativa (pois, porque).",
@@ -1340,7 +1346,8 @@
      ],
      "k": "A segunda oração contraria, conclui ou justifica a primeira?"
     }
-   ]
+   ],
+   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial para comparar e sem revisão humana."
   },
   {
    "t": "Concordância, regência e colocação pronominal",
@@ -1526,7 +1533,8 @@
      ],
      "k": "Há palavra que atrai o pronome (não, nunca, já, que, quando)? Próclise. Verbo abrindo a frase: ênclise, ou mesóclise se for futuro."
     }
-   ]
+   ],
+   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial para comparar e sem revisão humana."
   },
   {
    "t": "Reescrita de frases: substituição, deslocamento e paralelismo",
@@ -1707,7 +1715,8 @@
      ],
      "k": "Os itens da lista têm a mesma forma gramatical?"
     }
-   ]
+   ],
+   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial para comparar e sem revisão humana."
   },
   {
    "t": "Situação comunicativa, pressuposição, inferência, ambiguidade, ironia, figurativização e intertextualidade",
@@ -1887,7 +1896,8 @@
      "c": 1,
      "e": "É um recurso de intertextualidade.\nPor que as outras erram:\n• Paródia subverte um texto.\n• Rodapé é nota ao pé da página.\n• Sumário lista as partes."
     }
-   ]
+   ],
+   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial para comparar e sem revisão humana."
   },
   {
    "t": "Estrutura textual: frase, oração, período, parágrafo, progressão temática e produção textual",
@@ -2056,7 +2066,8 @@
      "c": 1,
      "e": "O tema é o conhecido; o rema, o novo.\nPor que as outras erram:\n• Isso é o tema.\n• Não é o título.\n• Não se trata de erro."
     }
-   ]
+   ],
+   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial para comparar e sem revisão humana."
   },
   {
    "t": "Gêneros textuais: cartaz, anúncio, propaganda, editorial, artigo de opinião, artigo de divulgação científica, ofício e carta",
@@ -2236,7 +2247,8 @@
      "c": 2,
      "e": "Exemplo: 'Prezado Senhor'.\nPor que as outras erram:\n• O fecho encerra a carta.\n• O timbre identifica o órgão.\n• Rodapé fica no fim da página."
     }
-   ]
+   ],
+   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial para comparar e sem revisão humana."
   },
   {
    "t": "Fonologia: classificação dos fonemas, encontros vocálicos e consonantais, dígrafos e divisão silábica",
@@ -2244,7 +2256,7 @@
     "COMO RESOLVER:\n1. Fale a palavra devagar.\n2. Conte sons, não só letras.\n3. Separe as sílabas: cada uma tem uma vogal.",
     "EXEMPLO RESOLVIDO: “chave”: 5 letras, 4 sons (ch é um som só).\nDivisão: cha-ve.",
     "Fonema é a menor unidade sonora distintiva da língua; letra é a representação gráfica. Fonemas: vogais (som livre, orais ou nasais, tônicas ou átonas), semivogais (i e u, apoiados em vogal na mesma sílaba) e consoantes (som com obstrução à passagem do ar). Classificação das consoantes quanto ao modo de articulação: oclusivas (p, b, t, d, k, g), fricativas (f, v, s, z, x, j), africadas, laterais (l, lh), vibrantes (r, rr) e nasais (m, n, nh); quanto ao ponto de articulação: bilabiais, labiodentais, linguodentais, alveolares, palatais e velares; quanto à vibração das cordas vocais: sonoras (b, d, g, v, z, j) e surdas (p, t, k, f, s, x).",
-    "Encontro vocálico: ditongo (vogal + semivogal na mesma sílaba: pai, pau, rei; crescente quando a semivogal vem antes: quase, série), tritongo (semivogal + vogal + semivogal na mesma sílaba: Paraguai, Uruguai) e hiato (duas vogais em sílabas diferentes: sa-ú-de, po-e-ta). Encontro consonantal: duas consoantes seguidas na mesma palavra (pneu, prato, atleta). Dígrafo: duas letras para um único fonema (ch, lh, nh, rr, ss, sc, sç, xc, qu, gu e as vogais nasais am, an, em, en, im, in, om, on, um, un).",
+    "Encontro vocálico: ditongo (vogal + semivogal na mesma sílaba: pai, pau, rei; crescente quando a semivogal vem antes: quase, série), tritongo (semivogal + vogal + semivogal na mesma sílaba: Paraguai, Uruguai) e hiato (duas vogais em sílabas diferentes: sa-ú-de, po-e-ta). Encontro consonantal: duas consoantes seguidas na mesma palavra (pneu, prato, atleta). Dígrafo: duas letras para um único fonema (ch, lh, nh, rr, ss, sc, sç, xc, qu, gu e as vogais nasais am, an, em, en, im, in, om, on, um, un). Em qu e gu só há dígrafo quando o u não é pronunciado (queijo, guerra; em quase e água há dois sons).",
     "Divisão silábica: separam-se as letras dos dígrafos rr, ss, sc, sç, xc (car-ro, pas-sa, nas-cer, cres-ço, ex-ce-ção) e dos encontros consonantais disjuntos (ap-to, ad-vo-ga-do, rit-mo); não se separam os dígrafos ch, lh, nh, qu, gu (cha-ve, ba-ta-lha, ba-nha) nem os encontros consonantais perfeitos em que a segunda consoante é l ou r (pla-ne-ta, a-pro-var). Os ditongos e tritongos permanecem na mesma sílaba, e os hiatos se separam (sa-í-da).",
     "Classificação das palavras quanto ao número de sílabas: monossílaba, dissílaba, trissílaba e polissílaba; quanto à posição da sílaba tônica: oxítona (última), paroxítona (penúltima) e proparoxítona (antepenúltima). Em 'pneumonia' há encontro consonantal 'pn' e em 'queijo' o 'qu' é dígrafo, e o 'ei' é ditongo."
    ],
@@ -2416,7 +2428,8 @@
      "c": 0,
      "e": "Na surda as cordas vocais não vibram.\nPor que as outras erram:\n• É sonora.\n• É sonora.\n• É sonora."
     }
-   ]
+   ],
+   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial para comparar e sem revisão humana."
   },
   {
    "t": "Emprego de tempos e modos verbais; transitividade e regência de verbos e nomes",
@@ -2601,7 +2614,8 @@
      "c": 3,
      "e": "Quando pronominal, 'esquecer-se' pede 'de'.\nPor que as outras erram:\n• Sem pronome, o verbo não pede 'de'.\n• O pronominal exige 'de'.\n• Falta o 'de' e o pronome inicia a frase."
     }
-   ]
+   ],
+   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial para comparar e sem revisão humana."
   },
   {
    "t": "Estilística: figuras de linguagem e vícios de linguagem",
@@ -2802,7 +2816,8 @@
      "c": 2,
      "e": "'A gente' pede verbo na terceira pessoa do singular.\nPor que as outras erram:\n• Não há sentido figurado.\n• Não há suavização.\n• Não há palavra nova."
     }
-   ]
+   ],
+   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial para comparar e sem revisão humana."
   }
  ],
  "g": [

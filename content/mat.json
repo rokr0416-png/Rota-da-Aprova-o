@@ -200,7 +200,8 @@
      "c": 1,
      "e": "Passo 1: veja as diferenças entre termos vizinhos: 5 − 3 = 2; 9 − 5 = 4; 15 − 9 = 6; 23 − 15 = 8.\nPasso 2: as diferenças (2, 4, 6, 8) não são constantes, mas crescem de 2 em 2. A próxima diferença é 10.\nPasso 3: 23 + 10 = 33.\nPor que as outras erram: 31 repetiria a diferença 8; 34 e 35 pulariam de 8 para 11 ou 12, sem regra.\nQuando a soma fixa não funciona e a razão também não, olhe a diferença das diferenças."
     }
-   ]
+   ],
+   "conf_nota": "Contas e gabaritos conferidos por IA em dez/2026, sem revisão humana."
   },
   {
    "t": "Conjuntos numéricos e operações fundamentais",
@@ -331,7 +332,8 @@
      "c": 1,
      "e": "Passo 1: multiplique os números: 4 × 5 = 20.\nPasso 2: sinais iguais dão positivo.\nResultado: +20.\nPor que as outras erram:\n• “9”: somou e ignorou a operação: 4 + 5.\n• “−9”: somou os negativos.\n• “−20”: errou o sinal: menos com menos dá mais."
     }
-   ]
+   ],
+   "conf_nota": "Contas e gabaritos conferidos por IA em dez/2026, sem revisão humana."
   },
   {
    "t": "Regra de três simples e porcentagem",
@@ -461,7 +463,8 @@
      "c": 3,
      "e": "Imagine R$ 100.\nPasso 1: +10% → 110.\nPasso 2: +10% de 110 = 11 → 121.\nPasso 3: subiu 21%.\nPor que as outras erram:\n• “11%”: não considera os dois aumentos de 10%.\n• “10%”: é só um aumento.\n• “20%”: somou os aumentos; o 2º incide sobre 110."
     }
-   ]
+   ],
+   "conf_nota": "Contas e gabaritos conferidos por IA em dez/2026, sem revisão humana."
   },
   {
    "t": "Resolução de problemas e geometria básica",
@@ -592,7 +595,8 @@
      "c": 2,
      "e": "x + 2x = 33.\n3x = 33.\nx = 11. Confira: 11 + 22 = 33.\nPor que as outras erram:\n• “22”: é o dobro do número.\n• “10”: 10 + 20 = 30.\n• “16,5”: é 33 ÷ 2: ignorou o dobro."
     }
-   ]
+   ],
+   "conf_nota": "Contas e gabaritos conferidos por IA em dez/2026, sem revisão humana."
   },
   {
    "t": "Sistema de medidas e sistema monetário brasileiro",
@@ -722,7 +726,8 @@
      "c": 2,
      "e": "O real se divide em 100 centavos.\nPor isso R$ 0,50 são 50 centavos.\nPor que as outras erram:\n• “1.000 centavos”: seriam 10 reais.\n• “10 centavos”: seriam 10 centavos de real.\n• “50 centavos”: 50 centavos são meio real."
     }
-   ]
+   ],
+   "conf_nota": "Contas e gabaritos conferidos por IA em dez/2026, sem revisão humana."
   },
   {
    "t": "Fundamentos de estatística",
@@ -853,7 +858,8 @@
      "c": 2,
      "e": "Tempo pede continuidade: a linha liga um período ao outro e mostra se subiu ou caiu.\nPor que as outras erram:\n• “pizza”: mostra partes de um todo.\n• “dispersão”: mostra relação entre duas variáveis.\n• “barras horizontais apenas”: servem para comparar categorias.\nMacete: evolução no tempo = linhas."
     }
-   ]
+   ],
+   "conf_nota": "Contas e gabaritos conferidos por IA em dez/2026, sem revisão humana."
   }
  ]
 }
