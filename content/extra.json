@@ -1265,7 +1265,64 @@
      "e": "O Sisnad articula, integra, organiza e coordena as atividades de prevenção, atenção e reinserção social e também de repressão da produção não autorizada e do tráfico ilícito (art. 3º).\nPor que as outras erram:\n• Fiscalização apenas de farmácias e tratamento exclusivo em hospitais militares não são as finalidades.\n• A lei não legaliza o consumo: as drogas continuam proibidas (art. 2º)."
     }
    ],
-   "k": "leg-10"
+   "k": "leg-10",
+   "q2": [
+    {
+     "q": "Quanto ao plantio de vegetais dos quais se possam extrair drogas para fins medicinais ou científicos, é correto afirmar que:",
+     "a": [
+      "é livre para qualquer universidade, sem necessidade de autorização.",
+      "cabe ao Município autorizá-lo, por prazo indeterminado.",
+      "é proibido em qualquer hipótese, inclusive para pesquisa.",
+      "a União pode autorizá-lo, em local e prazo predeterminados e mediante fiscalização."
+     ],
+     "c": 3,
+     "e": "A União pode autorizar o plantio, a cultura e a colheita exclusivamente para fins medicinais ou científicos, em local e prazo predeterminados, mediante fiscalização (art. 2º, parágrafo único).\nPor que as outras erram:\n• Não há liberdade de plantio sem autorização.\n• A competência é da União, e o prazo é predeterminado.\n• A lei admite expressamente os fins medicinais e científicos."
+    },
+    {
+     "q": "Os Sistemas de Políticas Públicas sobre Drogas dos Estados, do Distrito Federal e dos Municípios integram o Sisnad:",
+     "a": [
+      "obrigatoriamente, sem qualquer ato próprio.",
+      "somente por decisão judicial.",
+      "por adesão.",
+      "apenas quando o ente tiver mais de 100 mil habitantes."
+     ],
+     "c": 2,
+     "e": "O Sisnad inclui, por adesão, os sistemas estaduais, distrital e municipais (art. 3º, §1º).\nPor que as outras erram:\n• A lei fala em adesão, não em integração automática.\n• Não há exigência de decisão judicial.\n• A lei não fixa critério de população."
+    },
+    {
+     "q": "É competência da União, no âmbito da Lei de Drogas:",
+     "a": [
+      "formular e coordenar a execução da Política Nacional sobre Drogas.",
+      "julgar administrativamente o usuário flagrado com droga.",
+      "vedar que Estados e Municípios tenham conselhos sobre drogas.",
+      "elaborar sozinha o Plano Nacional, sem ouvir os demais entes e a sociedade."
+     ],
+     "c": 0,
+     "e": "Compete à União formular e coordenar a execução da Política Nacional sobre Drogas e coordenar o Sisnad (art. 8º-A, I e III).\nPor que as outras erram:\n• A lei não prevê julgamento administrativo pela União.\n• Estados, DF e Municípios constituem conselhos de políticas sobre drogas.\n• O plano é elaborado em parceria com Estados, DF, Municípios e sociedade."
+    },
+    {
+     "q": "Constituem atividades de prevenção do uso indevido de drogas aquelas direcionadas para:",
+     "a": [
+      "a punição exemplar do usuário e a sua exposição pública.",
+      "a internação preventiva de jovens em situação de risco.",
+      "o controle de fronteiras e a erradicação de plantações.",
+      "a redução dos fatores de vulnerabilidade e risco e o fortalecimento dos fatores de proteção."
+     ],
+     "c": 3,
+     "e": "É o conceito do art. 18.\nPor que as outras erram:\n• Punir e expor o usuário não é prevenção e contraria o respeito aos direitos fundamentais.\n• A lei não prevê internação preventiva.\n• São medidas de repressão, não a definição legal de prevenção."
+    },
+    {
+     "q": "Entre os princípios e diretrizes das atividades de prevenção, a lei reconhece como resultados desejáveis:",
+     "a": [
+      "apenas a abstinência definitiva de toda a população.",
+      "o registro policial de todos os usuários.",
+      "o não uso, o retardamento do uso e a redução de riscos.",
+      "a substituição da prevenção pela repressão."
+     ],
+     "c": 2,
+     "e": "O art. 19, VI, reconhece o não uso, o retardamento do uso e a redução de riscos como resultados desejáveis.\nPor que as outras erram:\n• A lei não exige a abstinência como único resultado.\n• Não há previsão de registro policial como resultado preventivo.\n• Prevenção e repressão convivem; uma não substitui a outra."
+    }
+   ]
   },
   {
    "t": "Lei de Drogas: atenção, reinserção social e internação (arts. 20 a 26-A)",
@@ -1273,7 +1330,7 @@
     "Art. 20: constituem atividades de atenção ao usuário e dependente as que visem à melhoria da qualidade de vida e à redução dos riscos e dos danos associados ao uso. Art. 21: reinserção social é o conjunto de ações que visam à integração do usuário ou dependente de drogas às redes sociais. Art. 22: entre os princípios da atenção estão o respeito ao usuário e a elaboração de projeto terapêutico individualizado.",
     "Art. 23-A: o tratamento é ordenado em uma rede de atenção à saúde, com prioridade para as modalidades ambulatoriais. A internação ocorre de forma excepcional, em unidades de saúde ou hospitais gerais dotados de equipes multidisciplinares, e somente quando a avaliação médica concluir pela insuficiência dos recursos extra-hospitalares.",
     "Internação voluntária: com declaração escrita da pessoa de que optou por esse regime. Internação involuntária: sem o consentimento do dependente, a pedido de familiar ou responsável legal ou, na absoluta falta deles, de servidor público da área de saúde, da assistência social ou de órgãos públicos integrantes do Sisnad, com exceção dos servidores da área de segurança pública, que constate a existência de motivos que justifiquem a medida.",
-    "A internação involuntária exige decisão formalizada de médico responsável, dura no máximo 90 dias, tempo necessário à desintoxicação, e deve ser comunicada no prazo de 72 horas ao Ministério Público, à Defensoria Pública e a outros órgãos de fiscalização. A família pode requerer a interrupção a qualquer tempo. É vedada a internação em comunidades terapêuticas acolhedoras.",
+    "A internação involuntária exige decisão formalizada de médico responsável, dura no máximo 90 dias, tempo necessário à desintoxicação, e deve ser comunicada no prazo de 72 horas ao Ministério Público, à Defensoria Pública e a outros órgãos de fiscalização. A família pode requerer a interrupção a qualquer tempo. É vedada a internação em comunidades terapêuticas acolhedoras. Todas as internações e altas, voluntárias ou não, são informadas em até 72 horas ao Ministério Público, à Defensoria Pública e a outros órgãos de fiscalização (art. 23-A, §7º).",
     "Art. 23-B: o atendimento na rede de saúde depende de avaliação multidisciplinar e de Plano Individual de Atendimento (PIA), elaborado no prazo de 30 dias. Art. 26-A: o acolhimento em comunidade terapêutica acolhedora caracteriza-se pela adesão e permanência voluntárias, formalizadas por escrito."
    ],
    "p": [
@@ -1338,7 +1395,64 @@
      "e": "O Plano Individual de Atendimento (PIA) é elaborado no prazo de 30 dias (art. 23-B, §6º).\nPor que as outras erram:\n• 72 horas é o prazo de comunicação da internação involuntária.\n• 90 dias é a duração máxima da internação involuntária.\n• 5 dias não é prazo dessa regra."
     }
    ],
-   "k": "leg-11"
+   "k": "leg-11",
+   "q2": [
+    {
+     "q": "O tratamento do usuário ou dependente de drogas deve ser ordenado em uma rede de atenção à saúde, com prioridade para:",
+     "a": [
+      "a internação involuntária.",
+      "as modalidades de tratamento ambulatorial.",
+      "o acolhimento em unidades prisionais.",
+      "a internação em comunidades terapêuticas."
+     ],
+     "c": 1,
+     "e": "A prioridade é o tratamento ambulatorial, e a internação é excepcional (art. 23-A).\nPor que as outras erram:\n• A internação involuntária é medida excepcional.\n• Prisão não é modalidade de tratamento.\n• É vedada qualquer internação em comunidade terapêutica."
+    },
+    {
+     "q": "Sobre o término da internação voluntária, é correto afirmar que se dá:",
+     "a": [
+      "por determinação do médico responsável ou por solicitação escrita de quem quer interromper o tratamento.",
+      "somente por ordem judicial.",
+      "apenas após o cumprimento de 90 dias.",
+      "somente com a concordância da família e do Ministério Público."
+     ],
+     "c": 0,
+     "e": "É o que prevê o art. 23-A, §4º, II.\nPor que as outras erram:\n• Não se exige ordem judicial.\n• O limite de 90 dias é da internação involuntária.\n• A lei não condiciona a saída voluntária à família ou ao Ministério Público."
+    },
+    {
+     "q": "Na internação involuntária, a família ou o representante legal:",
+     "a": [
+      "não pode pedir a interrupção antes de 90 dias.",
+      "pode, a qualquer tempo, requerer ao médico a interrupção do tratamento.",
+      "só pode pedir a interrupção por ação judicial.",
+      "pode determinar diretamente a alta, sem o médico."
+     ],
+     "c": 1,
+     "e": "O art. 23-A, §5º, IV, permite requerer ao médico a interrupção a qualquer tempo.\nPor que as outras erram:\n• Não há carência: o pedido pode ser feito a qualquer tempo.\n• O requerimento é feito ao médico, sem ação judicial.\n• O pedido é dirigido ao médico; a família não dá alta por conta própria."
+    },
+    {
+     "q": "Não são elegíveis para o acolhimento em comunidade terapêutica acolhedora:",
+     "a": [
+      "pessoas que aderiram voluntariamente por escrito.",
+      "pessoas em vulnerabilidade social.",
+      "pessoas que passaram por avaliação médica prévia.",
+      "pessoas com comprometimentos graves que exijam atenção médico-hospitalar contínua ou de emergência."
+     ],
+     "c": 3,
+     "e": "Esses casos devem ser encaminhados à rede de saúde (art. 26-A, §1º).\nPor que as outras erram:\n• A adesão voluntária e escrita é requisito do acolhimento.\n• O ambiente é vocacionado justamente ao usuário em vulnerabilidade social.\n• A avaliação médica prévia é exigência, não impedimento."
+    },
+    {
+     "q": "É característica do acolhimento em comunidade terapêutica acolhedora:",
+     "a": [
+      "a permanência obrigatória até a alta médica.",
+      "a dispensa do plano individual de atendimento.",
+      "a vedação de isolamento físico do usuário ou dependente.",
+      "a realização de internação involuntária de curta duração."
+     ],
+     "c": 2,
+     "e": "O isolamento físico é vedado (art. 26-A, VI).\nPor que as outras erram:\n• A adesão e a permanência são voluntárias.\n• O plano individual de atendimento é exigido.\n• Nenhuma modalidade de internação é permitida nesses locais."
+    }
+   ]
   },
   {
    "t": "Lei de Drogas: crimes do usuário e disposições gerais (arts. 27 a 32)",
@@ -1346,11 +1460,11 @@
     "Art. 27: as penas previstas neste Capítulo poderão ser aplicadas isolada ou cumulativamente, bem como substituídas a qualquer tempo, ouvidos o Ministério Público e o defensor. Art. 28: quem adquirir, guardar, tiver em depósito, transportar ou trouxer consigo, para consumo pessoal, drogas sem autorização ou em desacordo com determinação legal ou regulamentar será submetido a advertência sobre os efeitos das drogas, prestação de serviços à comunidade e medida educativa de comparecimento a programa ou curso educativo. Na mesma pena incorre quem, para seu consumo pessoal, semeia, cultiva ou colhe plantas destinadas à preparação de pequena quantidade de substância ou produto capaz de causar dependência (§1º).",
     "Para determinar se a droga destinava-se a consumo pessoal, o juiz atenderá à natureza e à quantidade da substância apreendida, ao local e às condições em que se desenvolveu a ação, às circunstâncias sociais e pessoais, bem como à conduta e aos antecedentes do agente (§2º).",
     "As penas de prestação de serviços à comunidade e de comparecimento a programa ou curso educativo serão aplicadas pelo prazo máximo de 5 meses (§3º) e, em caso de reincidência, de 10 meses (§4º). Se o agente se recusar injustificadamente a cumprir as medidas, o juiz poderá submetê-lo, sucessivamente, a admoestação verbal e multa (§6º).",
-    "Art. 29: a multa é fixada em 40 a 100 dias-multa, cada um valendo de 1/30 a 3 vezes o maior salário mínimo mensal. Art. 30: prescrevem em 2 anos a imposição e a execução das penas, observado o Código Penal quanto à interrupção.",
-    "Art. 31: é indispensável licença prévia da autoridade sanitária para produção, extração, fabricação, transformação, preparação, posse, guarda, transporte, importação e outras atividades com drogas. Art. 32: as plantações ilícitas serão imediatamente destruídas pelo delegado de polícia na forma do art. 50-A, e as glebas poderão ser expropriadas, na forma do art. 243 da Constituição."
+    "Atenção: o STF (Tema 506, RE 635.659, 2024) decidiu que portar maconha para consumo pessoal não é crime, e sim ilícito administrativo, sujeito a advertência e a curso educativo; presume-se usuário quem tiver até 40 gramas ou seis plantas fêmeas, presunção que admite prova em contrário. Para as demais drogas, o art. 28 segue como está. Art. 29: a multa é fixada em 40 a 100 dias-multa, cada um valendo de 1/30 a 3 vezes o maior salário mínimo mensal. Art. 30: prescrevem em 2 anos a imposição e a execução das penas, observado o Código Penal quanto à interrupção.",
+    "Art. 31: é indispensável licença prévia da autoridade competente para produção, extração, fabricação, transformação, preparação, posse, guarda, transporte, importação e outras atividades com drogas. Art. 32: as plantações ilícitas serão imediatamente destruídas pelo delegado de polícia na forma do art. 50-A, e as glebas poderão ser expropriadas, na forma do art. 243 da Constituição."
    ],
    "p": [
-    "Para o usuário não há pena de prisão: só advertência, prestação de serviços e medida educativa.",
+    "Para o usuário não há pena de prisão: só advertência, prestação de serviços e medida educativa. No caso da maconha para consumo pessoal, o STF decidiu que nem crime é (Tema 506).",
     "Prazo máximo das medidas: 5 meses; reincidente, 10 meses.",
     "Prescrição do art. 28: 2 anos."
    ],
@@ -1411,7 +1525,64 @@
      "e": "As glebas com plantações ilícitas podem ser expropriadas na forma do art. 243 da Constituição Federal (art. 32, §4º).\nPor que as outras erram:\n• Art. 5º da CF trata de direitos e garantias individuais.\n• Art. 37 trata da Administração Pública.\n• Art. 144 trata da segurança pública."
     }
    ],
-   "k": "leg-12"
+   "k": "leg-12",
+   "q2": [
+    {
+     "q": "Nas penas do art. 28 incorre também quem, para consumo pessoal:",
+     "a": [
+      "cultiva plantas em grande escala para dividir com terceiros mediante pagamento.",
+      "fabrica maquinário destinado à preparação de drogas.",
+      "financia a produção de drogas por outra pessoa.",
+      "semeia, cultiva ou colhe plantas destinadas à preparação de pequena quantidade de droga."
+     ],
+     "c": 3,
+     "e": "É a regra do art. 28, §1º (para a maconha, observar o Tema 506 do STF).\nPor que as outras erram:\n• Cultivo para vender é conduta de tráfico.\n• Maquinário é o crime do art. 34.\n• Financiamento é o crime do art. 36."
+    },
+    {
+     "q": "Se o agente se recusar injustificadamente a cumprir as medidas educativas do art. 28, o juiz poderá submetê-lo, sucessivamente, a:",
+     "a": [
+      "multa e prisão.",
+      "admoestação verbal e multa.",
+      "prisão simples e admoestação.",
+      "internação compulsória e multa."
+     ],
+     "c": 1,
+     "e": "O art. 28, §6º, prevê admoestação verbal e, depois, multa.\nPor que as outras erram:\n• Não há prisão para quem descumpre as medidas.\n• A lei não prevê prisão simples.\n• A recusa não autoriza internação."
+    },
+    {
+     "q": "A multa aplicada a quem se recusa a cumprir as medidas do art. 28 é fixada entre:",
+     "a": [
+      "40 e 100 dias-multa.",
+      "10 e 360 dias-multa.",
+      "500 e 1.500 dias-multa.",
+      "100 e 300 dias-multa."
+     ],
+     "c": 0,
+     "e": "O art. 29 fixa de 40 a 100 dias-multa, cada um de um trinta avos até 3 vezes o maior salário mínimo.\nPor que as outras erram:\n• 10 a 360 é a regra geral do Código Penal.\n• 500 a 1.500 é a multa do tráfico.\n• 100 a 300 é a multa do art. 33, §2º."
+    },
+    {
+     "q": "A prestação de serviços à comunidade prevista no art. 28 será cumprida, preferencialmente, em entidades que se ocupem:",
+     "a": [
+      "da repressão policial ao tráfico.",
+      "da administração de estabelecimentos prisionais.",
+      "da prevenção do consumo ou da recuperação de usuários e dependentes de drogas.",
+      "de atividades empresariais com fins lucrativos."
+     ],
+     "c": 2,
+     "e": "O art. 28, §5º, indica programas e entidades, públicos ou privados sem fins lucrativos, voltados à prevenção ou à recuperação.\nPor que as outras erram:\n• A prestação não é feita em órgãos de repressão.\n• Não se cumpre em administração prisional.\n• Entidades privadas precisam ser sem fins lucrativos."
+    },
+    {
+     "q": "O juiz determinará ao Poder Público que coloque à disposição do infrator do art. 28, gratuitamente:",
+     "a": [
+      "internação em comunidade terapêutica por 90 dias.",
+      "estabelecimento de saúde, preferencialmente ambulatorial, para tratamento especializado.",
+      "vaga em estabelecimento prisional com ala de tratamento.",
+      "auxílio financeiro mensal durante o cumprimento das medidas."
+     ],
+     "c": 1,
+     "e": "É o art. 28, §7º.\nPor que as outras erram:\n• Comunidade terapêutica não interna, e o dispositivo fala em estabelecimento de saúde.\n• O art. 28 não admite prisão.\n• Não há previsão de auxílio financeiro."
+    }
+   ]
   },
   {
    "t": "Lei de Drogas: crimes de tráfico e correlatos (arts. 33 a 40-A)",
@@ -1419,7 +1590,7 @@
     "Art. 33, caput: importar, exportar, remeter, preparar, produzir, fabricar, adquirir, vender, expor à venda, oferecer, ter em depósito, transportar, trazer consigo, guardar, prescrever, ministrar, entregar a consumo ou fornecer drogas, ainda que gratuitamente, sem autorização ou em desacordo com determinação legal ou regulamentar: reclusão de 5 a 15 anos e pagamento de 500 a 1.500 dias-multa. Nas mesmas penas incorre quem fornece matéria-prima, insumo ou produto químico, semeia ou cultiva plantas destinadas à preparação de drogas, ou utiliza local ou bem de que tem a propriedade, posse, administração, guarda ou vigilância, para o tráfico (§1º).",
     "Induzir, instigar ou auxiliar alguém ao uso indevido de droga (§2º): detenção de 1 a 3 anos e multa de 100 a 300 dias-multa. Oferecer droga, eventualmente e sem objetivo de lucro, a pessoa de seu relacionamento, para juntos a consumirem (§3º): detenção de 6 meses a 1 ano e multa de 700 a 1.500 dias-multa, sem prejuízo das penas do art. 28. Tráfico privilegiado (§4º): redução de 1/6 a 2/3 se o agente é primário, de bons antecedentes, não se dedica a atividades criminosas nem integra organização criminosa.",
     "Art. 34 (maquinário, aparelho, instrumento ou objeto destinado à fabricação de drogas): reclusão de 3 a 10 anos e multa de 1.200 a 2.000 dias-multa. Art. 35 (associação de duas ou mais pessoas para praticar, reiteradamente ou não, os crimes dos arts. 33, caput e §1º, e 34): reclusão de 3 a 10 anos e multa de 700 a 1.200 dias-multa. Art. 36 (financiar ou custear a prática dos crimes dos arts. 33, caput e §1º, e 34): reclusão de 8 a 20 anos e multa de 1.500 a 4.000 dias-multa.",
-    "Art. 37 (colaborar, como informante, com grupo, organização ou associação destinados ao tráfico): reclusão de 2 a 6 anos e multa de 300 a 700 dias-multa. Art. 38 (prescrever ou ministrar drogas culposamente, ou em doses excessivas ou em desacordo com a determinação legal): detenção de 6 meses a 2 anos e multa de 50 a 200 dias-multa. Art. 39 (conduzir embarcação ou aeronave após o consumo de drogas, expondo a dano potencial a incolumidade de outrem): detenção de 6 meses a 3 anos, apreensão do veículo, suspensão da habilitação e multa de 200 a 400 dias-multa; com veículo de transporte coletivo de passageiros, a pena é de 4 a 6 anos e multa de 400 a 600 dias-multa.",
+    "Art. 37 (colaborar, como informante, com grupo, organização ou associação destinados ao tráfico): reclusão de 2 a 6 anos e multa de 300 a 700 dias-multa. Art. 38 (prescrever ou ministrar drogas culposamente, ou em doses excessivas ou em desacordo com a determinação legal): detenção de 6 meses a 2 anos e multa de 50 a 200 dias-multa. Art. 39 (conduzir embarcação ou aeronave após o consumo de drogas, expondo a dano potencial a incolumidade de outrem): detenção de 6 meses a 3 anos, apreensão do veículo, cassação da habilitação ou proibição de obtê-la e multa de 200 a 400 dias-multa; com veículo de transporte coletivo de passageiros, a pena é de 4 a 6 anos e multa de 400 a 600 dias-multa.",
     "Art. 40: as penas dos arts. 33 a 37 são aumentadas de 1/6 a 2/3 se a natureza, a procedência da substância ou do produto apreendido e as circunstâncias do fato evidenciarem a transnacionalidade do delito; se o agente pratica o crime prevalecendo-se de função pública ou no desempenho de missão de educação, poder familiar, guarda ou vigilância; se praticado nas dependências ou imediações de estabelecimentos prisionais, de ensino ou hospitalares, de sedes de entidades sociais, culturais, recreativas, esportivas, ou beneficentes, de locais de trabalho coletivo, de recintos onde se realizem espetáculos ou diversões de qualquer natureza, de serviços de tratamento de dependentes de drogas ou de reinserção social, de unidades militares ou policiais ou em transportes públicos; se o crime envolver violência, grave ameaça, emprego de arma de fogo; se o crime tiver caráter interestadual ou internacional; se envolver ou visar a atingir criança ou adolescente ou a quem tenha, por qualquer motivo, diminuída ou suprimida a capacidade de entendimento e determinação; se o agente financiar ou custear o crime. Art. 40-A (Lei 15.358/2026): as penas dos arts. 33 a 37 são dobradas quando o crime é praticado por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada."
    ],
    "p": [
@@ -1484,7 +1655,64 @@
      "e": "As penas dos arts. 33 a 37 são dobradas quando o crime é praticado por integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada (art. 40-A, Lei 15.358/2026).\nPor que as outras erram:\n• Concurso de agentes, função pública e reincidência não dobram a pena do art. 40-A.\n• Função pública é causa de aumento de 1/6 a 2/3 do art. 40, não de dobro."
     }
    ],
-   "k": "leg-13"
+   "k": "leg-13",
+   "q2": [
+    {
+     "q": "Vender droga a agente policial disfarçado, quando há elementos probatórios razoáveis de conduta criminal preexistente:",
+     "a": [
+      "é fato atípico em qualquer hipótese.",
+      "configura apenas o crime do art. 28.",
+      "configura crime equiparado ao tráfico (art. 33, §1º, IV).",
+      "configura o crime de colaboração como informante (art. 37)."
+     ],
+     "c": 2,
+     "e": "A figura foi incluída pela Lei 13.964/2019 no art. 33, §1º, IV.\nPor que as outras erram:\n• A lei tipifica expressamente essa venda.\n• O art. 28 trata de consumo pessoal, não de venda.\n• O art. 37 trata do informante."
+    },
+    {
+     "q": "Duas ou mais pessoas que se associam para praticar o tráfico, reiteradamente ou não, cometem o crime de:",
+     "a": [
+      "financiamento do tráfico, punido com reclusão de 8 a 20 anos.",
+      "colaboração como informante, punido com reclusão de 2 a 6 anos.",
+      "tráfico privilegiado, com redução de um sexto a dois terços.",
+      "associação para o tráfico, punido com reclusão de 3 a 10 anos (art. 35)."
+     ],
+     "c": 3,
+     "e": "O art. 35 exige duas ou mais pessoas e admite a prática reiterada ou não.\nPor que as outras erram:\n• Financiar é a conduta do art. 36.\n• Informante é o art. 37.\n• O privilégio do art. 33, §4º, é causa de redução, não a associação."
+    },
+    {
+     "q": "Prescrever ou ministrar, culposamente, drogas sem que delas necessite o paciente é crime punido com:",
+     "a": [
+      "detenção de 6 meses a 2 anos e multa.",
+      "reclusão de 5 a 15 anos e multa.",
+      "detenção de 1 a 3 anos e multa.",
+      "advertência e medida educativa."
+     ],
+     "c": 0,
+     "e": "É o art. 38; o juiz comunica a condenação ao conselho profissional.\nPor que as outras erram:\n• 5 a 15 anos é a pena do tráfico, que é doloso.\n• 1 a 3 anos é a pena de induzir ao uso.\n• Essas são medidas do art. 28."
+    },
+    {
+     "q": "É causa de aumento de pena nos crimes dos arts. 33 a 37:",
+     "a": [
+      "o agente ser reincidente em crime culposo.",
+      "a droga ser apreendida durante a noite.",
+      "o agente ter confessado espontaneamente.",
+      "o crime ter sido praticado nas imediações de estabelecimento de ensino."
+     ],
+     "c": 3,
+     "e": "O art. 40, III, aumenta a pena de um sexto a dois terços nas dependências ou imediações de escolas, hospitais, presídios e outros locais.\nPor que as outras erram:\n• A reincidência não está entre as causas do art. 40.\n• O horário não é causa de aumento.\n• Confissão é atenuante no Código Penal, não aumento."
+    },
+    {
+     "q": "Conduzir embarcação ou aeronave de transporte coletivo de passageiros após consumir drogas, expondo a dano potencial a incolumidade de outrem, é punido com pena de:",
+     "a": [
+      "4 a 6 anos e 400 a 600 dias-multa.",
+      "6 meses a 3 anos e 200 a 400 dias-multa.",
+      "1 a 3 anos e 100 a 300 dias-multa.",
+      "3 a 10 anos e 700 a 1.200 dias-multa."
+     ],
+     "c": 0,
+     "e": "É a forma agravada do art. 39, parágrafo único.\nPor que as outras erram:\n• Essa é a pena do art. 39 quando o veículo não é de transporte coletivo.\n• Essa é a pena do art. 33, §2º.\n• Essa é a pena da associação para o tráfico."
+    }
+   ]
   },
   {
    "t": "Lei de Drogas: disposições processuais (arts. 41 a 47)",
@@ -1556,7 +1784,64 @@
      "e": "Se, por dependência, o agente não tinha a plena capacidade de entendimento, a pena pode ser reduzida de 1/3 a 2/3 (art. 46).\nPor que as outras erram:\n• “1/2” e “metade a 2/3” e “1/6 a 1/3” não são as frações da lei.\nMacete: incapacidade total isenta (art. 45); capacidade reduzida diminui a pena de 1/3 a 2/3 (art. 46)."
     }
    ],
-   "k": "leg-14"
+   "k": "leg-14",
+   "q2": [
+    {
+     "q": "Na fixação das penas da Lei de Drogas, o juiz considerará, com preponderância sobre o art. 59 do Código Penal:",
+     "a": [
+      "apenas os antecedentes criminais do agente.",
+      "a natureza e a quantidade da droga, a personalidade e a conduta social do agente.",
+      "o clamor público causado pelo crime.",
+      "a profissão e a renda do acusado."
+     ],
+     "c": 1,
+     "e": "É o art. 42.\nPor que as outras erram:\n• Os antecedentes não são o critério preponderante do art. 42.\n• Clamor público não é critério legal.\n• A condição econômica importa para a multa, não é o critério preponderante da pena."
+    },
+    {
+     "q": "O valor de cada dia-multa nos crimes dos arts. 33 a 39 não será inferior a um trinta avos nem superior a:",
+     "a": [
+      "3 vezes o maior salário mínimo.",
+      "10 vezes o maior salário mínimo.",
+      "5 vezes o maior salário mínimo.",
+      "um salário mínimo."
+     ],
+     "c": 2,
+     "e": "O art. 43 fixa o teto de 5 vezes o maior salário mínimo, e a multa pode ser aumentada até o décuplo se ineficaz.\nPor que as outras erram:\n• 3 vezes é o teto da multa do art. 29.\n• 10 vezes se confunde com o aumento até o décuplo.\n• O teto é maior que um salário mínimo."
+    },
+    {
+     "q": "A isenção de pena do art. 45, em razão de dependência ou de efeito de droga proveniente de caso fortuito ou força maior, aplica-se:",
+     "a": [
+      "somente aos crimes da própria Lei de Drogas.",
+      "a qualquer infração penal praticada pelo agente.",
+      "somente ao crime do art. 28.",
+      "somente a crimes culposos."
+     ],
+     "c": 1,
+     "e": "O art. 45 diz expressamente “qualquer que tenha sido a infração penal praticada”.\nPor que as outras erram:\n• A lei não limita aos crimes nela previstos.\n• Não se restringe ao uso pessoal.\n• Não há restrição a crimes culposos."
+    },
+    {
+     "q": "Absolvido o agente por inimputabilidade decorrente de dependência, reconhecida por perícia, o juiz:",
+     "a": [
+      "deverá decretar sua prisão preventiva.",
+      "deverá determinar internação por no mínimo 2 anos.",
+      "poderá determinar, na sentença, o encaminhamento para tratamento médico adequado.",
+      "não poderá determinar qualquer medida."
+     ],
+     "c": 2,
+     "e": "É o art. 45, parágrafo único.\nPor que as outras erram:\n• A absolvição não gera prisão preventiva.\n• A lei não fixa prazo mínimo de internação.\n• A lei permite o encaminhamento para tratamento."
+    },
+    {
+     "q": "Nos crimes dos arts. 33, caput e §1º, e 34 a 37, segundo o texto do art. 44, o livramento condicional é vedado:",
+     "a": [
+      "a qualquer condenado.",
+      "ao réu primário.",
+      "somente a quem não colaborou com a investigação.",
+      "ao reincidente específico."
+     ],
+     "c": 3,
+     "e": "O livramento é possível após dois terços da pena, vedado ao reincidente específico (art. 44, parágrafo único).\nPor que as outras erram:\n• O primário pode obtê-lo, cumpridos os requisitos.\n• O réu primário não é o excluído.\n• A colaboração não é requisito do livramento."
+    }
+   ]
   },
   {
    "t": "Lei de Drogas: procedimento penal e apreensão de bens (arts. 48 a 62-A)",
@@ -1566,7 +1851,7 @@
     "Art. 51: o inquérito policial será concluído no prazo de 30 dias, se o indiciado estiver preso, e de 90 dias, quando solto; esses prazos podem ser duplicados pelo juiz, ouvido o Ministério Público, mediante pedido justificado da autoridade de polícia judiciária. Art. 53: em qualquer fase da persecução criminal, mediante autorização judicial e ouvido o Ministério Público, são permitidas a infiltração por agentes de polícia em tarefas de investigação e a não atuação policial sobre os portadores de drogas, seus precursores químicos ou outros produtos utilizados em sua produção, que se encontrem no território brasileiro, com a finalidade de identificar e responsabilizar maior número de integrantes de operações de tráfico.",
     "Art. 54: recebidos em juízo os autos do inquérito policial, de Comissão Parlamentar de Inquérito ou peças de informação, dar-se-á vista ao Ministério Público para, no prazo de 10 dias, adotar uma das providências: requerer o arquivamento, requisitar as diligências que entender necessárias ou oferecer denúncia, arrolando até 5 testemunhas. Art. 55: oferecida a denúncia, o juiz ordena a notificação do acusado para oferecer defesa prévia, por escrito, no prazo de 10 dias, podendo arrolar até 5 testemunhas.",
     "Art. 56: recebida a denúncia, o juiz designa dia e hora para a audiência de instrução e julgamento, ordenando a citação pessoal do acusado, a intimação do Ministério Público, do assistente, se for o caso, e requisitando os laudos periciais. A audiência será realizada dentro dos 30 dias seguintes ao recebimento da denúncia, salvo se determinada a realização de avaliação para atestar dependência de drogas, quando se realizará em 90 dias. Art. 57: encerrada a instrução, o Ministério Público e a defesa têm 20 minutos cada, prorrogáveis por mais 10. Art. 58: encerrados os debates, o juiz proferirá sentença em audiência ou no prazo de 10 dias. Art. 59: nos crimes dos arts. 33, caput e §1º, e 34 a 37, o réu não poderá apelar sem recolher-se à prisão, salvo se for primário e de bons antecedentes, assim reconhecido na sentença.",
-    "Arts. 60 a 62-A (bens): o juiz, de ofício, a requerimento do Ministério Público ou mediante representação da autoridade de polícia judiciária, havendo indícios suficientes, pode decretar medidas assecuratórias relativas a bens, direitos ou valores do acusado. Ao acusado cabe provar a origem lícita dos bens, no prazo de 5 dias. A alienação dos bens apreendidos é determinada pelo juiz no prazo de 30 dias. O dinheiro apreendido ou obtido com a venda de bens é depositado na Caixa Econômica Federal e transferido à conta única do Tesouro Nacional."
+    "Arts. 60 a 62-A (bens): o juiz, a requerimento do Ministério Público ou do assistente de acusação, ou mediante representação da autoridade de polícia judiciária, havendo suspeita de que sejam produto ou proveito do crime, pode decretar medidas assecuratórias relativas a bens, direitos ou valores do acusado. Ao acusado cabe provar a origem lícita dos bens, no prazo de 5 dias. A alienação dos bens apreendidos é determinada pelo juiz no prazo de 30 dias. O dinheiro apreendido ou obtido com a venda de bens é depositado na Caixa Econômica Federal e transferido à conta única do Tesouro Nacional."
    ],
    "p": [
     "Prazos de inquérito: 30 dias (preso) e 90 dias (solto), duplicáveis.",
@@ -1630,7 +1915,64 @@
      "e": "Para o usuário (art. 28) lavra-se termo circunstanciado, sem impor prisão em flagrante (art. 48, §2º).\nPor que as outras erram:\n• Auto de prisão em flagrante, prisão preventiva e manter o autor preso na delegacia contrariam o art. 48, §2º.\nO caso segue para o Juizado Especial Criminal."
     }
    ],
-   "k": "leg-15"
+   "k": "leg-15",
+   "q2": [
+    {
+     "q": "No crime de porte de droga para consumo pessoal, sem concurso com os crimes dos arts. 33 a 37, o processo segue:",
+     "a": [
+      "o rito do Juizado Especial Criminal (Lei 9.099/1995).",
+      "o rito do Tribunal do Júri.",
+      "o procedimento especial do tráfico, com defesa prévia.",
+      "o rito ordinário na Justiça Federal."
+     ],
+     "c": 0,
+     "e": "É o art. 48, §1º.\nPor que as outras erram:\n• O Júri julga crimes dolosos contra a vida.\n• O rito especial é o do tráfico.\n• A regra não remete à Justiça Federal."
+    },
+    {
+     "q": "Os prazos para conclusão do inquérito policial na Lei de Drogas:",
+     "a": [
+      "são improrrogáveis.",
+      "podem ser duplicados pelo juiz, ouvido o Ministério Público, a pedido justificado da autoridade policial.",
+      "podem ser duplicados pelo próprio delegado.",
+      "podem ser triplicados pelo Ministério Público."
+     ],
+     "c": 1,
+     "e": "É o art. 51, parágrafo único.\nPor que as outras erram:\n• A lei admite a duplicação.\n• Quem duplica é o juiz.\n• O Ministério Público é ouvido, não decide, e a lei fala em duplicação."
+    },
+    {
+     "q": "A infiltração de agentes de polícia em tarefas de investigação, nos crimes da Lei de Drogas, depende de:",
+     "a": [
+      "autorização judicial, ouvido o Ministério Público.",
+      "simples ordem do delegado.",
+      "autorização do Ministro da Justiça.",
+      "requerimento da defesa."
+     ],
+     "c": 0,
+     "e": "É o art. 53, I.\nPor que as outras erram:\n• A autoridade policial não autoriza sozinha.\n• Não há participação do Ministro.\n• Não depende de pedido da defesa."
+    },
+    {
+     "q": "Na audiência de instrução e julgamento, o Ministério Público e o defensor têm, para sustentação oral:",
+     "a": [
+      "10 minutos cada, sem prorrogação.",
+      "30 minutos cada, prorrogáveis por mais 30.",
+      "5 minutos cada, prorrogáveis por mais 5.",
+      "20 minutos cada, prorrogáveis por mais 10."
+     ],
+     "c": 3,
+     "e": "É o art. 57.\nPor que as outras erram:\n• O prazo é de 20 minutos e admite prorrogação.\n• 30 minutos excede o prazo legal.\n• 5 minutos é menos do que a lei prevê."
+    },
+    {
+     "q": "Recebidos em juízo os autos do inquérito, o Ministério Público, se oferecer denúncia, poderá arrolar até:",
+     "a": [
+      "8 testemunhas, no prazo de 5 dias.",
+      "3 testemunhas, no prazo de 15 dias.",
+      "5 testemunhas, no prazo de 10 dias.",
+      "5 testemunhas, no prazo de 30 dias."
+     ],
+     "c": 2,
+     "e": "O art. 54, III, fixa 10 dias e até 5 testemunhas.\nPor que as outras erram:\n• 8 é o número do rito ordinário do CPP.\n• Os números não correspondem à lei.\n• O prazo é de 10 dias, não 30."
+    }
+   ]
   },
   {
    "t": "Pessoa Idosa: disposições gerais, prioridade e direitos fundamentais (arts. 1º a 14)",
