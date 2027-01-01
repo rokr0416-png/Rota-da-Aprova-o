@@ -135,7 +135,41 @@
      "e": "Art. 5º, XLVII, a: pena de morte só em caso de guerra declarada.\nPor que as outras erram:\n• “em crimes hediondos”: não vale para crimes hediondos.\n• “em caso de homicídio qualificado”: não vale para homicídio.\n• “em caso de tráfico de drogas”: não vale para tráfico."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Reunião × Associação",
+     "i": [
+      [
+       "Reunião",
+       "Encontro temporário de pessoas; independe de autorização, mas exige aviso prévio.",
+       "Uma passeata pacífica numa praça."
+      ],
+      [
+       "Associação",
+       "Grupo com vínculo permanente; criação sem autorização. Só decisão judicial suspende ou dissolve.",
+       "Uma associação de moradores."
+      ]
+     ],
+     "k": "É um encontro que acaba ou um vínculo que permanece? Encontro: reunião. Vínculo: associação."
+    },
+    {
+     "t": "Sem graça nem anistia × Imprescritível",
+     "i": [
+      [
+       "Insuscetível de graça ou anistia",
+       "Não pode ser perdoado. Vale para tortura, tráfico, terrorismo e crimes hediondos.",
+       "Condenado por tráfico não pode receber anistia."
+      ],
+      [
+       "Imprescritível",
+       "Pode ser punido a qualquer tempo. Vale para racismo e ação de grupos armados contra a ordem constitucional.",
+       "O racismo pode ser processado mesmo muitos anos depois."
+      ]
+     ],
+     "k": "Lembre: racismo e grupos armados não prescrevem. Tortura, tráfico, terrorismo e hediondos não recebem graça nem anistia. Todos são inafiançáveis."
+    }
+   ]
   },
   {
    "t": "Remédios constitucionais e garantias processuais",
@@ -266,7 +300,57 @@
      "e": "Art. 5º, LXXIII: salvo má-fé, o autor fica isento de custas e do ônus da sucumbência.\nPor que as outras erram:\n• “assistência de advogado”: a ação popular exige advogado.\n• “ser cidadão em pleno gozo dos direitos políticos, bastando a capacidade civil para propor”: ser cidadão é requisito, não isenção.\n• “apresentar provas do alegado”: o autor precisa provar o que alega."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Habeas corpus × Habeas data",
+     "i": [
+      [
+       "Habeas corpus",
+       "Protege a liberdade de locomoção.",
+       "Prisão sem fundamento legal."
+      ],
+      [
+       "Habeas data",
+       "Dá acesso ou corrige informações da própria pessoa em registros públicos.",
+       "Órgão se recusa a mostrar o cadastro de quem pede."
+      ]
+     ],
+     "k": "O problema é ir e vir ou é informação sobre a própria pessoa?"
+    },
+    {
+     "t": "Mandado de segurança × Mandado de injunção",
+     "i": [
+      [
+       "Mandado de segurança",
+       "Protege direito líquido e certo não amparado por habeas corpus nem habeas data.",
+       "Candidato aprovado dentro das vagas é preterido."
+      ],
+      [
+       "Mandado de injunção",
+       "Cabe quando a falta de norma regulamentadora impede exercer o direito.",
+       "Direito previsto na Constituição que depende de lei ainda não feita."
+      ]
+     ],
+     "k": "Há direito certo sendo violado ou falta a lei que permita exercê-lo?"
+    },
+    {
+     "t": "Ação popular × Ação civil pública",
+     "i": [
+      [
+       "Ação popular",
+       "Proposta por qualquer cidadão para anular ato lesivo.",
+       "Eleitor questiona contrato que lesa o patrimônio público."
+      ],
+      [
+       "Ação civil pública",
+       "Proposta por Ministério Público, Defensoria, entes públicos e associações, entre outros, na defesa de interesses coletivos.",
+       "O MP aciona uma empresa por dano ambiental."
+      ]
+     ],
+     "k": "Quem entra com a ação? Cidadão: popular. Ministério Público ou entidade legitimada: civil pública."
+    }
+   ]
   },
   {
    "t": "Direitos sociais, nacionalidade e direitos políticos",
@@ -401,7 +485,41 @@
      "e": "Art. 7º, XIII, com a EC 141/2026: até 8 horas diárias e 40 semanais, com 2 repousos semanais.\nPor que as outras erram:\n• “6 horas diárias e 36 horas semanais”: não é o limite geral do inciso.\n• “8 horas diárias e 44 horas semanais”: 44 horas era a regra antiga.\n• “7 horas diárias e 42 horas semanais”: o limite semanal é 40; 42 é só etapa de transição."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Inalistável × Inelegível",
+     "i": [
+      [
+       "Inalistável",
+       "Não pode se inscrever como eleitor: estrangeiros e conscritos.",
+       "Jovem prestando o serviço militar obrigatório."
+      ],
+      [
+       "Inelegível",
+       "Não pode ser eleito. Inclui os inalistáveis e os analfabetos.",
+       "O analfabeto pode votar, mas não pode ser candidato."
+      ]
+     ],
+     "k": "Alistar-se é poder votar; ser elegível é poder ser votado."
+    },
+    {
+     "t": "Perda × Suspensão de direitos políticos",
+     "i": [
+      [
+       "Perda",
+       "Privação sem prazo definido para acabar.",
+       "Naturalização cancelada por sentença transitada em julgado."
+      ],
+      [
+       "Suspensão",
+       "Privação temporária, enquanto durar a causa.",
+       "Condenação criminal transitada em julgado, enquanto durarem os efeitos."
+      ]
+     ],
+     "k": "A causa tem prazo ou acaba? Então é suspensão. Cassação é sempre vedada."
+    }
+   ]
   },
   {
    "t": "Organização político-administrativa e repartição de competências",
@@ -533,7 +651,41 @@
      "e": "Art. 29: dois turnos, 10 dias de intervalo, 2/3 da Câmara.\nPor que as outras erram:\n• “dois turnos, por maioria absoluta, com interstício mínimo de trinta dias entre as votações”: quórum e prazo errados.\n• “três turnos, por três quintos dos membros, com interstício mínimo de quinze dias entre eles”: não são três turnos nem 3/5.\n• “turno único, por maioria simples, após parecer favorável da comissão competente da Câmara”: turno único não atende a Constituição.\nMacete: 2 turnos, 10 dias, 2/3."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Competência exclusiva × privativa",
+     "i": [
+      [
+       "Exclusiva (art. 21)",
+       "Da União, para administrar. Indelegável.",
+       "Emitir moeda."
+      ],
+      [
+       "Privativa (art. 22)",
+       "Da União, para legislar. Lei complementar pode autorizar os Estados em questões específicas.",
+       "Legislar sobre trânsito e direito penal."
+      ]
+     ],
+     "k": "Pode ser delegada aos Estados? Privativa pode; exclusiva não."
+    },
+    {
+     "t": "Competência comum × concorrente",
+     "i": [
+      [
+       "Comum (art. 23)",
+       "Todos os entes, inclusive Municípios, agem na mesma matéria.",
+       "Cuidar da saúde e proteger o meio ambiente."
+      ],
+      [
+       "Concorrente (art. 24)",
+       "União, Estados e DF legislam: a União faz normas gerais e os Estados complementam.",
+       "Legislar sobre educação."
+      ]
+     ],
+     "k": "O verbo é fazer (cuidar, proteger) ou é legislar?"
+    }
+   ]
   },
   {
    "t": "Administração Pública e servidores (arts. 37 a 41)",
@@ -667,7 +819,41 @@
      "e": "Art. 37, XVI, b, com a EC 138/2025: professor pode acumular com outro cargo de qualquer natureza.\nPor que as outras erram:\n• “somente outro cargo de professor, desde que haja compatibilidade de horários entre ambos”: outras acumulações passaram a caber.\n• “apenas cargo técnico ou científico”: a exigência de cargo técnico ou científico foi retirada.\n• “nenhum outro cargo, emprego ou função pública”: há exceções permitidas."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Estabilidade × Estágio probatório",
+     "i": [
+      [
+       "Estágio probatório",
+       "Período em que o servidor é avaliado no cargo.",
+       "Os primeiros anos após a posse por concurso."
+      ],
+      [
+       "Estabilidade",
+       "Garantia adquirida após 3 anos de efetivo exercício e avaliação especial.",
+       "O servidor só perde o cargo nas hipóteses da Constituição."
+      ]
+     ],
+     "k": "Um é o período de avaliação; o outro é a garantia que vem depois."
+    },
+    {
+     "t": "Cargo em comissão × Função de confiança",
+     "i": [
+      [
+       "Cargo em comissão",
+       "Livre nomeação e exoneração; pode ser ocupado por quem não é concursado, respeitados os percentuais mínimos da lei para servidores de carreira.",
+       "Um assessor nomeado sem concurso."
+      ],
+      [
+       "Função de confiança",
+       "Exercida exclusivamente por servidor de cargo efetivo.",
+       "Um agente concursado designado chefe de setor."
+      ]
+     ],
+     "k": "Quem pode ocupar? A função de confiança é só de servidor efetivo."
+    }
+   ]
   },
   {
    "t": "Organização dos Poderes e funções essenciais à Justiça",
@@ -799,7 +985,41 @@
      "e": "Art. 127, §1º: unidade, indivisibilidade e independência funcional.\nPor que as outras erram:\n• “hierarquia, disciplina e subordinação”: o MP não é regido por hierarquia funcional.\n• “anualidade, universalidade, unidade e exclusividade orçamentárias”: são princípios orçamentários.\n• “legalidade, moralidade”: são princípios da Administração em geral."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Crime comum × Crime de responsabilidade (Presidente)",
+     "i": [
+      [
+       "Crime comum",
+       "Julgado pelo STF.",
+       "Um delito previsto no Código Penal, ligado ao exercício do mandato."
+      ],
+      [
+       "Crime de responsabilidade",
+       "Julgado pelo Senado Federal.",
+       "Ato que atenta contra a Constituição, como contra a lei orçamentária."
+      ]
+     ],
+     "k": "É crime das leis penais ou infração político-administrativa? A Câmara autoriza, por 2/3, nos dois casos."
+    },
+    {
+     "t": "Advocacia Pública × Defensoria Pública",
+     "i": [
+      [
+       "Advocacia Pública",
+       "Representa e assessora juridicamente o ente público.",
+       "A AGU defende a União numa ação."
+      ],
+      [
+       "Defensoria Pública",
+       "Orienta e defende juridicamente quem não pode pagar.",
+       "Defesa gratuita de um acusado sem recursos."
+      ]
+     ],
+     "k": "Quem é atendido: o ente público ou a pessoa necessitada?"
+    }
+   ]
   },
   {
    "t": "Segurança pública (art. 144, com a EC 142/2026) e defesa do Estado",
@@ -935,7 +1155,57 @@
      "e": "Art. 136, §2º: até 30 dias, prorrogável uma vez por igual período.\nPor que as outras erram:\n• “noventa dias”: não são 90 dias.\n• “sessenta dias, prorrogável indefinidamente pelo Presidente”: não há prorrogação indefinida.\n• “quinze dias, improrrogável”: o prazo máximo é de 30 dias."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Polícia ostensiva × Polícia judiciária",
+     "i": [
+      [
+       "Ostensiva",
+       "Policiamento visível, para prevenir e preservar a ordem.",
+       "Ronda da Polícia Militar."
+      ],
+      [
+       "Judiciária",
+       "Apura infrações penais e auxilia a Justiça. Cabe à Polícia Federal e às Polícias Civis.",
+       "Inquérito sobre um furto."
+      ]
+     ],
+     "k": "A ação é para prevenir à vista de todos ou para investigar o crime já ocorrido?"
+    },
+    {
+     "t": "Estado de defesa × Estado de sítio",
+     "i": [
+      [
+       "Estado de defesa",
+       "Presidente decreta e depois submete ao Congresso; atinge locais restritos e determinados.",
+       "Calamidade grave numa região."
+      ],
+      [
+       "Estado de sítio",
+       "Exige autorização prévia do Congresso, por maioria absoluta.",
+       "Comoção grave de repercussão nacional ou guerra."
+      ]
+     ],
+     "k": "O Congresso aprova depois (defesa) ou autoriza antes (sítio)?"
+    },
+    {
+     "t": "Guarda municipal × Polícia municipal",
+     "i": [
+      [
+       "Guarda municipal",
+       "Protege bens, serviços e instalações do Município, conforme a lei.",
+       "A GCM que vigia praças e escolas municipais."
+      ],
+      [
+       "Polícia municipal",
+       "Policiamento ostensivo e comunitário, com os requisitos do §8º-A (EC 142/2026).",
+       "Município que criou o órgão após cumprir as exigências."
+      ]
+     ],
+     "k": "A guarda é o §8º; a polícia municipal é o §8º-A e só existe se cumprir requisitos."
+    }
+   ]
   },
   {
    "t": "Princípios fundamentais (arts. 1º a 4º)",
@@ -1064,7 +1334,30 @@
      "e": "Art. 4º, parágrafo único: integração dos povos da América Latina.\nPor que as outras erram:\n• “dos países lusófonos apenas”: a Constituição não limita aos lusófonos.\n• “do Mercosul apenas”: o texto é mais amplo que o Mercosul.\n• “da Europa”: a Europa não é mencionada."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Fundamento × Objetivo × Princípio internacional",
+     "i": [
+      [
+       "Fundamento (art. 1º)",
+       "A base sobre a qual a República se constitui.",
+       "Dignidade da pessoa humana."
+      ],
+      [
+       "Objetivo (art. 3º)",
+       "A meta que a República busca alcançar.",
+       "Erradicar a pobreza."
+      ],
+      [
+       "Relações internacionais (art. 4º)",
+       "Regra de conduta do Brasil diante de outros países.",
+       "Não intervenção."
+      ]
+     ],
+     "k": "Objetivo começa com verbo. Fundamento é substantivo (SO-CI-DI-VA-PLU). Princípio internacional fala de relações entre países."
+    }
+   ]
   },
   {
    "t": "Complementos do edital: direitos sociais coletivos (arts. 8º a 11), eleições (arts. 15 e 16) e Municípios (art. 31)",
@@ -1196,7 +1489,25 @@
      "e": "Art. 31, §3º: sessenta dias por ano.\nPor que as outras erram:\n• “dez dias”: o prazo é maior que 10 dias.\n• “noventa dias”: não são 90.\n• “trinta dias”: não são 30."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Sindicato × Associação",
+     "i": [
+      [
+       "Sindicato",
+       "Exige registro e só pode haver um por categoria na mesma base territorial, nunca menor que um Município.",
+       "Sindicato dos servidores de um Município."
+      ],
+      [
+       "Associação",
+       "Não há limite de uma por território.",
+       "Duas associações de moradores no mesmo bairro."
+      ]
+     ],
+     "k": "Representa uma categoria e é único na base territorial? É sindicato."
+    }
+   ]
   },
   {
    "t": "Nacionalidade e símbolos (arts. 12 e 13)",
@@ -1327,7 +1638,41 @@
      "e": "É o art. 12, §5º.\nPor que as outras erram:\n• A Constituição permite a reaquisição.\n• Não há esse prazo.\n• Uma coisa não decorre da outra."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Brasileiro nato × naturalizado",
+     "i": [
+      [
+       "Nato",
+       "Nacionalidade originária.",
+       "Nascido no Brasil de pais estrangeiros que não estavam a serviço do país deles."
+      ],
+      [
+       "Naturalizado",
+       "Nacionalidade adquirida por pedido; não pode ocupar os cargos do art. 12, §3º.",
+       "Estrangeiro que se naturalizou e vira senador, mas não presidente do Senado."
+      ]
+     ],
+     "k": "Tem a nacionalidade pelo nascimento ou a pediu depois?"
+    },
+    {
+     "t": "Naturalização ordinária × extraordinária",
+     "i": [
+      [
+       "Ordinária",
+       "Para originários de país de língua portuguesa: 1 ano ininterrupto de residência e idoneidade moral. A lei prevê outras hipóteses.",
+       "Um angolano residente há 1 ano."
+      ],
+      [
+       "Extraordinária",
+       "Qualquer nacionalidade: mais de 15 anos ininterruptos, sem condenação penal, mediante pedido.",
+       "Um italiano residente há 16 anos."
+      ]
+     ],
+     "k": "Língua portuguesa e 1 ano, ou qualquer país e mais de 15 anos?"
+    }
+   ]
   },
   {
    "t": "Organização do Estado: Federação, vedações e bens da União (arts. 18 a 20)",
@@ -1457,7 +1802,41 @@
      "e": "É o art. 20, VIII.\nPor que as outras erram:\n• Não são bens estaduais.\n• Não são bens municipais.\n• O dono do solo não é dono do potencial."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Criar Estado × criar Município",
+     "i": [
+      [
+       "Estado",
+       "Plebiscito e aprovação do Congresso Nacional por lei complementar.",
+       "Divisão de um Estado em dois."
+      ],
+      [
+       "Município",
+       "Lei estadual, no período fixado por lei complementar federal, com estudos de viabilidade e plebiscito.",
+       "Distrito que se emancipa."
+      ]
+     ],
+     "k": "Estado passa pelo Congresso; Município, por lei estadual. Os dois exigem plebiscito."
+    },
+    {
+     "t": "Soberania × Autonomia",
+     "i": [
+      [
+       "Soberania",
+       "Poder supremo do Estado brasileiro, sem subordinação externa.",
+       "É fundamento da República (art. 1º)."
+      ],
+      [
+       "Autonomia",
+       "Capacidade de se organizar e governar dentro da Constituição.",
+       "O Município elabora sua Lei Orgânica."
+      ]
+     ],
+     "k": "Quem é soberana é a República; os entes são autônomos."
+    }
+   ]
   },
   {
    "t": "Estados e Municípios: autonomia, Lei Orgânica, Câmara e fiscalização (arts. 25 a 31)",
@@ -1589,7 +1968,25 @@
      "e": "É o art. 29-A, §2º, II.\nPor que as outras erram:\n• O Presidente da Câmara responde pelo limite de folha.\n• A Constituição trata como crime de responsabilidade.\n• O repasse cabe ao Executivo."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Controle externo × controle interno",
+     "i": [
+      [
+       "Externo",
+       "Feito pela Câmara Municipal, com auxílio do Tribunal de Contas.",
+       "Julgamento das contas do Prefeito."
+      ],
+      [
+       "Interno",
+       "Feito pelos sistemas do próprio Executivo.",
+       "A controladoria do Município confere os gastos."
+      ]
+     ],
+     "k": "Quem fiscaliza está fora ou dentro do Poder fiscalizado?"
+    }
+   ]
   },
   {
    "t": "Administração Pública: mandato eletivo, previdência e estabilidade (arts. 38 a 41)",
@@ -1718,7 +2115,168 @@
      "e": "É o art. 40, caput.\nPor que as outras erram:\n• A filiação não é facultativa.\n• Há contribuição.\n• O regime é público; a previdência complementar é outro."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Servidor eleito Prefeito × eleito Vereador",
+     "i": [
+      [
+       "Prefeito",
+       "Afasta-se do cargo e pode optar pela remuneração.",
+       "Guarda eleito prefeito escolhe qual salário receber."
+      ],
+      [
+       "Vereador",
+       "Com horários compatíveis, acumula as duas remunerações; sem compatibilidade, afasta-se e pode optar.",
+       "Guarda eleito vereador que trabalha em turno livre."
+      ]
+     ],
+     "k": "Vereador pode acumular se os horários permitirem; Prefeito sempre se afasta."
+    },
+    {
+     "t": "Reintegração × Recondução × Disponibilidade",
+     "i": [
+      [
+       "Reintegração",
+       "Retorno do estável cuja demissão foi invalidada por sentença.",
+       "Demissão anulada pelo juiz."
+      ],
+      [
+       "Recondução",
+       "Retorno do ocupante estável da vaga ao cargo de origem, sem indenização.",
+       "Quem ocupava a vaga do reintegrado volta ao que fazia."
+      ],
+      [
+       "Disponibilidade",
+       "O estável fica sem exercer cargo, com remuneração proporcional ao tempo de serviço, até ser aproveitado.",
+       "Cargo extinto."
+      ]
+     ],
+     "k": "Voltou por demissão anulada, voltou ao cargo anterior ou ficou aguardando vaga?"
+    }
+   ]
   }
+ ],
+ "g": [
+  [
+   "habeas corpus",
+   "Ação que protege a liberdade de ir e vir."
+  ],
+  [
+   "habeas data",
+   "Ação para acessar ou corrigir dados sobre a própria pessoa."
+  ],
+  [
+   "mandado de segurança",
+   "Ação para proteger direito líquido e certo não coberto por habeas corpus ou habeas data."
+  ],
+  [
+   "mandado de injunção",
+   "Ação contra a falta de norma que impede o exercício de um direito."
+  ],
+  [
+   "ação popular",
+   "Ação do cidadão para anular ato lesivo ao patrimônio público, à moralidade, ao meio ambiente ou ao patrimônio histórico e cultural."
+  ],
+  [
+   "ação civil pública",
+   "Ação em defesa de interesses coletivos, proposta pelo Ministério Público e outros legitimados."
+  ],
+  [
+   "soberania",
+   "Poder supremo do Estado, sem subordinação a outro."
+  ],
+  [
+   "cidadania",
+   "Participação da pessoa na vida política e no gozo de direitos."
+  ],
+  [
+   "pluralismo político",
+   "Convivência de diferentes ideias, grupos e partidos."
+  ],
+  [
+   "legalidade",
+   "A Administração só faz o que a lei permite."
+  ],
+  [
+   "impessoalidade",
+   "Atuar pelo interesse público, sem favorecer nem perseguir ninguém e sem promoção pessoal."
+  ],
+  [
+   "moralidade",
+   "Agir com honestidade e boa-fé, além de cumprir a lei."
+  ],
+  [
+   "publicidade",
+   "Dar transparência aos atos, salvo sigilo previsto."
+  ],
+  [
+   "eficiência",
+   "Fazer bem, com rapidez e bom uso dos recursos."
+  ],
+  [
+   "anistia",
+   "Perdão concedido por lei, que apaga os efeitos penais do fato."
+  ],
+  [
+   "graça",
+   "Perdão individual concedido pelo Presidente."
+  ],
+  [
+   "imprescritível|imprescritíveis",
+   "Que pode ser punido a qualquer tempo."
+  ],
+  [
+   "inafiançável|inafiançáveis",
+   "Que não admite liberdade mediante pagamento de fiança."
+  ],
+  [
+   "plebiscito",
+   "Consulta ao povo antes da decisão."
+  ],
+  [
+   "referendo",
+   "Consulta ao povo depois do ato, para confirmar ou rejeitar."
+  ],
+  [
+   "estado de sítio",
+   "Medida excepcional mais grave, com autorização prévia do Congresso."
+  ],
+  [
+   "estado de defesa",
+   "Medida excepcional em locais determinados, depois submetida ao Congresso."
+  ],
+  [
+   "intervenção federal",
+   "Afastamento temporário da autonomia de um ente, nas hipóteses da Constituição."
+  ],
+  [
+   "lei complementar",
+   "Lei exigida pela Constituição para certos temas, aprovada por maioria absoluta."
+  ],
+  [
+   "lei orgânica",
+   "A lei fundamental do Município."
+  ],
+  [
+   "trânsito em julgado",
+   "Momento em que não cabe mais recurso."
+  ],
+  [
+   "reintegração",
+   "Volta do servidor estável após a demissão ser invalidada."
+  ],
+  [
+   "recondução",
+   "Volta do servidor estável ao cargo que ocupava antes."
+  ],
+  [
+   "disponibilidade",
+   "Servidor estável sem cargo, com remuneração proporcional, aguardando aproveitamento."
+  ],
+  [
+   "autodeterminação",
+   "Direito de cada povo decidir o próprio destino."
+  ]
  ]
 }
