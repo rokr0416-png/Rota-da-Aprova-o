@@ -132,7 +132,8 @@
      "e": "Jovens, para a Lei 12.852/2013, são as pessoas de 15 a 29 anos.\nPor que as outras erram:\n• “12 e 18 anos” é a faixa de adolescência do ECA.\n• “16 e 30” e “18 e 24” são faixas que a lei não adota.\nMacete: 15 a 29. Criança, para o ECA, é quem tem até 12 anos incompletos."
     }
    ],
-   "k": "dh-4"
+   "k": "dh-4",
+   "conf": "dez/2026"
   },
   {
    "t": "Decretos 591/1992 e 592/1992 e as declarações e convenções internacionais",
@@ -265,7 +266,8 @@
      "e": "O Pacto de San José da Costa Rica (Convenção Americana) foi promulgado pelo Decreto 678/1992.\nPor que as outras erram:\n• 592/1992 promulgou o PIDCP.\n• 591/1992 promulgou o PIDESC.\n• 99.710/1990 promulgou a Convenção sobre os Direitos da Criança.\nOs decretos de 1992 se confundem: 591 e 592 são os Pactos; 678 é San José."
     }
    ],
-   "k": "dh-5"
+   "k": "dh-5",
+   "conf": "dez/2026"
   },
   {
    "t": "Declaração Universal dos Direitos Humanos (1948)",
@@ -524,7 +526,8 @@
      "c": 1,
      "e": "São o PIDCP e o PIDESC.\nPor que as outras erram:\n• Essas convenções são específicas.\n• É lei interna brasileira.\n• O Pacto de San José é do sistema interamericano."
     }
-   ]
+   ],
+   "conf": "dez/2026"
   },
   {
    "t": "Convenção Americana de Direitos Humanos (Pacto de San José da Costa Rica)",
@@ -654,7 +657,8 @@
      "c": 0,
      "e": "É o art. 52.\nPor que as outras erram:\n• 11 é o número de Ministros do STF.\n• 15 é o número da Corte Internacional de Justiça.\n• Cinco não é a composição."
     }
-   ]
+   ],
+   "conf": "dez/2026"
   },
   {
    "t": "CEDAW e Convenção de Belém do Pará",
@@ -784,7 +788,8 @@
      "c": 1,
      "e": "É o art. 16.\nPor que as outras erram:\n• Contraria o livre consentimento.\n• Os direitos são os mesmos.\n• A Convenção busca igualdade."
     }
-   ]
+   ],
+   "conf": "dez/2026"
   },
   {
    "t": "Convenção de Palermo (Decreto 5.015/2004) e protocolos",
@@ -913,7 +918,8 @@
      "c": 0,
      "e": "É o art. 24.\nPor que as outras erram:\n• O dispositivo trata das testemunhas.\n• A proteção referida é das testemunhas.\n• Não há essa restrição."
     }
-   ]
+   ],
+   "conf": "dez/2026"
   },
   {
    "t": "Declarações: direitos da criança (1959) e dos povos indígenas (2007)",
@@ -1173,7 +1179,8 @@
      "c": 0,
      "e": "É o entendimento de 2010, diferente do STF na ADPF 153.\nPor que as outras erram:\n• A Corte decidiu o contrário.\n• A ONU não revoga lei nacional.\n• Não é o fundamento da decisão."
     }
-   ]
+   ],
+   "conf": "dez/2026"
   },
   {
    "t": "Lei 9.474/1997 (Estatuto dos Refugiados)",
@@ -1303,7 +1310,8 @@
      "c": 3,
      "e": "É o art. 38, I; as outras são causas de perda (art. 39).\nPor que as outras erram:\n• Renúncia é perda.\n• É perda.\n• É perda."
     }
-   ]
+   ],
+   "conf": "dez/2026"
   },
   {
    "t": "Lei 12.852/2013 (Estatuto da Juventude)",
@@ -1433,7 +1441,8 @@
      "c": 2,
      "e": "Jovens são as pessoas de 15 a 29 anos (art. 1º, §1º).\nPor que as outras erram:\n• 21 não é o limite.\n• 24 não é o limite.\n• 35 ultrapassa o limite."
     }
-   ]
+   ],
+   "conf": "dez/2026"
   }
  ]
 }
