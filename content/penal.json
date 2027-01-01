@@ -135,7 +135,46 @@
      "e": "Art. 124: detenção de 1 a 3 anos.\nPor que as outras erram:\n• “reclusão de 6 a 20 anos”: é o homicídio simples.\n• “reclusão de 1 a 4 anos”: é o aborto provocado por terceiro com consentimento (art. 126).\n• “reclusão de 3 a 10 anos”: é o aborto provocado por terceiro sem consentimento (art. 125).\nMacete: sem consentimento é a pena mais alta."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Homicídio privilegiado × qualificado",
+     "i": [
+      [
+       "Privilegiado",
+       "Motivo social ou moral relevante, ou violenta emoção após injusta provocação: pena reduzida.",
+       "Reage logo em seguida a uma provocação grave."
+      ],
+      [
+       "Qualificado",
+       "Motivo, meio ou modo mais grave: nova faixa de pena.",
+       "Matar por motivo fútil ou à traição."
+      ]
+     ],
+     "k": "A circunstância diminui ou aumenta a reprovação?"
+    },
+    {
+     "t": "Infanticídio × Aborto × Homicídio",
+     "i": [
+      [
+       "Aborto",
+       "Interrompe a gravidez, antes do início do parto.",
+       "Feito no terceiro mês de gestação."
+      ],
+      [
+       "Infanticídio",
+       "A mãe mata o próprio filho, no parto ou logo após, sob o estado puerperal.",
+       "Logo após dar à luz, sob essa perturbação."
+      ],
+      [
+       "Homicídio",
+       "Morte de alguém já nascido ou nascendo, sem as condições do infanticídio.",
+       "A criança é morta por outra pessoa, sem a participação da mãe."
+      ]
+     ],
+     "k": "Antes do parto, no parto sob estado puerperal, ou fora disso?"
+    }
+   ]
   },
   {
    "t": "Lesão corporal e periclitação da vida e da saúde (arts. 129 a 137)",
@@ -268,7 +307,57 @@
      "e": "Maus-tratos (art. 136), com a Lei 15.163/2025: reclusão de 2 a 5 anos.\nPor que as outras erram:\n• “detenção de 2 meses a 1 ano”: é a pena da lesão culposa (art. 129, §6º).\n• “detenção de 6 meses a 2 anos”: não corresponde ao art. 136 atual.\n• “reclusão de 1 a 4 anos”: é a pena de outros crimes, como a apropriação indébita.\nMacete: arts. 133 e 136 passaram a ter a mesma escala: 2–5, 3–7, 8–14."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Lesão grave × gravíssima",
+     "i": [
+      [
+       "Grave",
+       "Mais de 30 dias sem as ocupações habituais, perigo de vida, debilidade permanente ou parto antecipado.",
+       "Fratura que afasta a pessoa por 40 dias."
+      ],
+      [
+       "Gravíssima",
+       "Incapacidade permanente para o trabalho, doença incurável, perda de membro ou função, deformidade ou aborto.",
+       "Perda da visão."
+      ]
+     ],
+     "k": "O dano passa ou é permanente?"
+    },
+    {
+     "t": "Lesão seguida de morte × Homicídio",
+     "i": [
+      [
+       "Lesão seguida de morte",
+       "Dolo de ferir, morte por culpa.",
+       "Um soco, a vítima cai, bate a cabeça e morre."
+      ],
+      [
+       "Homicídio doloso",
+       "Quer matar ou assume o risco.",
+       "Vários golpes de faca no peito."
+      ]
+     ],
+     "k": "O agente queria (ou aceitou) a morte?"
+    },
+    {
+     "t": "Abandono de incapaz × Omissão de socorro",
+     "i": [
+      [
+       "Abandono de incapaz",
+       "Quem cuida deixa o incapaz desprotegido.",
+       "Responsável deixa criança pequena sozinha na rua."
+      ],
+      [
+       "Omissão de socorro",
+       "Qualquer pessoa deixa de ajudar quando pode fazê-lo sem risco, ou de chamar a autoridade.",
+       "Passar por um ferido e não pedir ajuda."
+      ]
+     ],
+     "k": "O agente tinha a guarda da pessoa?"
+    }
+   ]
   },
   {
    "t": "Crimes contra a honra e contra a liberdade individual (arts. 138 a 154-B)",
@@ -401,7 +490,46 @@
      "e": "Perseguição (art. 147-A): reclusão de 6 meses a 2 anos e multa.\nPor que as outras erram:\n• “reclusão de 1 a 3 anos e multa”: não é a pena do art. 147-A.\n• “detenção de 3 meses a 1 ano e multa”: o art. 147-A prevê reclusão, não essa detenção.\n• “detenção de 1 a 3 meses e multa”: detenção de 1 a 3 meses lembra a violação de domicílio, que não é a perseguição."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Calúnia × Difamação × Injúria",
+     "i": [
+      [
+       "Calúnia",
+       "Imputar falsamente um fato definido como crime.",
+       "“Ele furtou o caixa ontem” (sabendo que é mentira)."
+      ],
+      [
+       "Difamação",
+       "Imputar fato ofensivo à reputação, que não é crime.",
+       "“Ele chega bêbado ao trabalho toda sexta.”"
+      ],
+      [
+       "Injúria",
+       "Ofender a dignidade, sem narrar fato.",
+       "“Seu imbecil.”"
+      ]
+     ],
+     "k": "Há um fato? É crime? Sem fato, só xingamento: injúria."
+    },
+    {
+     "t": "Constrangimento ilegal × Ameaça",
+     "i": [
+      [
+       "Constrangimento ilegal",
+       "Usa violência ou grave ameaça para obrigar ou impedir.",
+       "Obrigar alguém a apagar fotos sob ameaça."
+      ],
+      [
+       "Ameaça",
+       "Promete um mal injusto e grave.",
+       "“Você vai se arrepender, vou te bater.”"
+      ]
+     ],
+     "k": "Quer forçar uma conduta ou apenas intimidar?"
+    }
+   ]
   },
   {
    "t": "Furto, roubo, extorsão e dano (arts. 155 a 163)",
@@ -535,7 +663,41 @@
      "e": "Súmula 582 do STJ: basta a inversão da posse, ainda que breve, mesmo com perseguição e recuperação da coisa.\nPor que as outras erram:\n• “somente com a posse mansa e pacífica, ou seja, tranquila e sem perseguição ou vigilância”: a posse mansa e pacífica é dispensável.\n• “com a saída do agente do local do crime, ainda que a coisa tenha sido retomada logo em seguida”: o critério é a inversão da posse, não a saída do local.\n• “apenas se houver lesão corporal à vítima, em razão da violência empregada durante a subtração”: a lesão não é requisito da consumação."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Furto × Roubo",
+     "i": [
+      [
+       "Furto",
+       "Subtrai sem violência ou grave ameaça.",
+       "Levar o celular esquecido sobre a mesa."
+      ],
+      [
+       "Roubo",
+       "Subtrai com violência, ameaça ou reduzindo a resistência.",
+       "Levar o celular apontando uma faca."
+      ]
+     ],
+     "k": "Houve violência ou grave ameaça à pessoa?"
+    },
+    {
+     "t": "Roubo × Extorsão",
+     "i": [
+      [
+       "Roubo",
+       "O agente subtrai; a colaboração da vítima é dispensável.",
+       "Arranca a bolsa à força."
+      ],
+      [
+       "Extorsão",
+       "A vítima é obrigada a agir, tolerar ou deixar de fazer.",
+       "Obrigar a vítima a fazer uma transferência."
+      ]
+     ],
+     "k": "O bandido toma a coisa ou a vítima precisa fazer algo?"
+    }
+   ]
   },
   {
    "t": "Apropriação indébita, estelionato, receptação e disposições gerais (arts. 168 a 183)",
@@ -668,7 +830,46 @@
      "e": "Art. 183, I: não há imunidade no roubo, na extorsão e em crimes com violência ou grave ameaça.\nPor que as outras erram:\n• “à apropriação indébita”: sem violência, a imunidade pode valer.\n• “ao furto simples”: o furto não tem violência.\n• “ao dano, praticado contra ascendente ou descendente sem violência ou grave ameaça”: dano sem violência contra ascendente ou descendente é justamente alcançado."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Apropriação indébita × Estelionato × Furto",
+     "i": [
+      [
+       "Apropriação indébita",
+       "Recebe a posse licitamente e depois se apossa.",
+       "Pega um carro emprestado e decide vendê-lo."
+      ],
+      [
+       "Estelionato",
+       "Engana para que a própria vítima entregue a vantagem.",
+       "Vende pela internet um produto que não existe."
+      ],
+      [
+       "Furto",
+       "Subtrai a coisa.",
+       "Pega a carteira do bolso sem a vítima perceber."
+      ]
+     ],
+     "k": "Como a coisa chegou ao agente: com confiança, por engano ou tirada?"
+    },
+    {
+     "t": "Receptação dolosa × culposa",
+     "i": [
+      [
+       "Dolosa",
+       "Sabe da origem criminosa.",
+       "Compra um celular que sabe ser roubado."
+      ],
+      [
+       "Culposa",
+       "Deveria presumir pela natureza, preço ou condição de quem oferece.",
+       "Compra um celular novo por uma fração do preço, de um desconhecido."
+      ]
+     ],
+     "k": "Sabia que era produto de crime ou deveria desconfiar?"
+    }
+   ]
   },
   {
    "t": "Crimes praticados por funcionário público contra a Administração (arts. 312 a 327)",
@@ -800,7 +1001,46 @@
      "e": "Art. 327, caput: inclui quem exerce a função transitoriamente ou sem remuneração.\nPor que as outras erram:\n• “apenas se concursado, excluídos os ocupantes de cargo em comissão e de função de confiança”: comissionados também são funcionários para fins penais.\n• “apenas com remuneração”: a remuneração é dispensável.\n• “apenas em caráter permanente”: o exercício pode ser temporário."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Concussão × Corrupção passiva",
+     "i": [
+      [
+       "Concussão",
+       "Exige vantagem indevida.",
+       "“Pague, ou seu alvará não sai.”"
+      ],
+      [
+       "Corrupção passiva",
+       "Solicita, recebe ou aceita promessa.",
+       "“Não teria um agrado para agilizar?”"
+      ]
+     ],
+     "k": "O funcionário exige ou pede/aceita?"
+    },
+    {
+     "t": "Prevaricação × Condescendência × Corrupção privilegiada",
+     "i": [
+      [
+       "Prevaricação",
+       "Omite ou pratica ato para satisfazer interesse ou sentimento pessoal.",
+       "Não multa um amigo."
+      ],
+      [
+       "Condescendência criminosa",
+       "Por indulgência, deixa de responsabilizar subordinado.",
+       "Chefe releva a falta grave de um guarda por pena."
+      ],
+      [
+       "Corrupção passiva privilegiada",
+       "Cede a pedido ou influência de outrem.",
+       "Deixa de multar porque um vereador pediu."
+      ]
+     ],
+     "k": "O motivo é pessoal, é pena do subordinado ou é o pedido de alguém?"
+    }
+   ]
   },
   {
    "t": "Crimes praticados por particular contra a Administração em geral (arts. 328 a 337-A)",
@@ -933,7 +1173,46 @@
      "e": "Art. 330: detenção de 15 dias a 6 meses e multa.\nPor que as outras erram:\n• “detenção de 6 meses a 2 anos e multa”: é próxima do desacato, que é até 2 anos.\n• “multa apenas, sem pena privativa de liberdade”: há detenção além da multa.\n• “reclusão de 2 a 5 anos e multa”: não é a pena da desobediência."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Resistência × Desobediência × Desacato",
+     "i": [
+      [
+       "Resistência",
+       "Opõe-se a ato legal com violência ou ameaça.",
+       "Empurrar o agente para evitar a prisão."
+      ],
+      [
+       "Desobediência",
+       "Descumpre ordem legal, sem violência.",
+       "Recusar-se a parar quando o agente ordena."
+      ],
+      [
+       "Desacato",
+       "Ofende o funcionário no exercício da função ou por causa dela.",
+       "Xingar o guarda durante a abordagem."
+      ]
+     ],
+     "k": "Houve violência ou ameaça, só descumprimento ou ofensa?"
+    },
+    {
+     "t": "Contrabando × Descaminho",
+     "i": [
+      [
+       "Contrabando",
+       "Importar ou exportar mercadoria proibida.",
+       "Trazer produto de venda proibida no país."
+      ],
+      [
+       "Descaminho",
+       "Iludir o tributo de mercadoria permitida.",
+       "Trazer eletrônicos sem declarar."
+      ]
+     ],
+     "k": "A mercadoria é proibida ou o problema é o imposto?"
+    }
+   ]
   },
   {
    "t": "Inviolabilidade de correspondência, segredos e dispositivos informáticos (arts. 151 a 154-B)",
@@ -1064,7 +1343,25 @@
      "e": "Art. 154-A, §3º: conteúdo de comunicações privadas eleva para reclusão de 2 a 5 anos e multa.\nPor que as outras erram:\n• “reclusão de 6 a 20 anos”: é pena muito superior.\n• “reclusão de 1 a 4 anos e multa”: é a pena do caput.\n• “detenção de 1 a 6 meses”: o crime é punido com reclusão maior."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Violação de segredo profissional × Divulgação de segredo",
+     "i": [
+      [
+       "Segredo profissional",
+       "Revela o que soube pela função, ofício ou profissão.",
+       "Um advogado conta o que o cliente confiou."
+      ],
+      [
+       "Divulgação de segredo",
+       "Divulga conteúdo de documento ou correspondência confidencial de que é destinatário ou detentor.",
+       "Publica uma carta confidencial que recebeu."
+      ]
+     ],
+     "k": "O segredo veio da profissão ou de um documento recebido?"
+    }
+   ]
   },
   {
    "t": "Outros crimes contra o patrimônio (arts. 156 a 167 e 169 a 179)",
@@ -1198,7 +1495,25 @@
      "e": "Art. 174: reclusão de 1 a 3 anos e multa.\nPor que as outras erram:\n• “reclusão de 2 a 6 anos”: é a pena do abuso de incapazes (art. 173).\n• “detenção de 15 dias a 2 meses”: é a pena das outras fraudes (art. 176).\n• “multa apenas”: há reclusão além da multa."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Furto × Furto de coisa comum",
+     "i": [
+      [
+       "Furto",
+       "A coisa é totalmente alheia.",
+       "Levar a bicicleta do vizinho."
+      ],
+      [
+       "Furto de coisa comum",
+       "O agente é condômino, coerdeiro ou sócio.",
+       "Um herdeiro leva um bem da herança que estava com outro."
+      ]
+     ],
+     "k": "O agente é dono de parte da coisa?"
+    }
+   ]
   },
   {
    "t": "Código Penal: aborto qualificado, perigo de contágio, abandono de recém-nascido, atendimento emergencial e honra (arts. 127, 130, 134, 135-A, 141 a 145)",
@@ -1328,7 +1643,41 @@
      "e": "É o art. 141, §1º.\nPor que as outras erram:\n• O triplo é para redes sociais.\n• Um terço é o aumento do caput.\n• Há aumento expresso."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Perigo de contágio venéreo × de moléstia grave",
+     "i": [
+      [
+       "Venéreo (art. 130)",
+       "Expor por relação sexual ou ato libidinoso.",
+       "Manter relação sabendo estar contaminado."
+      ],
+      [
+       "Moléstia grave (art. 131)",
+       "Praticar ato capaz de contagiar, com o fim de transmitir moléstia grave que o próprio agente tem.",
+       "Agir de propósito para passar uma doença grave."
+      ]
+     ],
+     "k": "A transmissão é por ato sexual e doença venérea, ou outra moléstia grave com intenção de transmitir?"
+    },
+    {
+     "t": "Retratação na honra",
+     "i": [
+      [
+       "Calúnia e difamação",
+       "A retratação antes da sentença isenta de pena.",
+       "Quem acusou se desdiz a tempo."
+      ],
+      [
+       "Injúria",
+       "A retratação não isenta.",
+       "Pedir desculpas pelo xingamento não afasta a pena."
+      ]
+     ],
+     "k": "Há fato imputado? Calúnia e difamação admitem; injúria não."
+    }
+   ]
   },
   {
    "t": "Código Penal: redução a condição análoga à de escravo, tráfico de pessoas, extorsão indireta, apropriação previdenciária e receptação de animal (arts. 149, 149-A, 160, 168-A e 180-A)",
@@ -1458,7 +1807,25 @@
      "e": "É o art. 168-A, §2º; o §5º afasta o benefício do devedor contumaz.\nPor que as outras erram:\n• Depois do trânsito não se aplica essa regra do Código.\n• A regra exige pagamento antes da ação fiscal.\n• O devedor contumaz inscrito no Cadin é excluído."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Redução a condição análoga à de escravo × Tráfico de pessoas",
+     "i": [
+      [
+       "Art. 149",
+       "Submete a trabalho forçado, jornada exaustiva, condições degradantes ou prisão por dívida.",
+       "Trabalhador impedido de sair por dívida com o patrão."
+      ],
+      [
+       "Art. 149-A",
+       "Agencia, recruta, transporta ou acolhe, com violência, fraude ou abuso, para uma das finalidades da lei.",
+       "Recrutar com falsa promessa para explorar."
+      ]
+     ],
+     "k": "O foco é a exploração do trabalho ou o deslocamento e aliciamento para explorar?"
+    }
+   ]
   },
   {
    "t": "Código Penal: crimes funcionais complementares (arts. 313 a 315, 318, 319-A, 322, 324 a 326 e 335)",
@@ -1588,7 +1955,143 @@
      "e": "A conduta está descrita no art. 324.\nPor que as outras erram:\n• Abandono é deixar o cargo, não permanecer nele.\n• Não há revelação de segredo.\n• Não há extravio."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Peculato × Peculato mediante erro de outrem",
+     "i": [
+      [
+       "Peculato",
+       "Apropria-se ou desvia bem que tem em razão do cargo.",
+       "Tesoureiro desvia o caixa."
+      ],
+      [
+       "Mediante erro de outrem",
+       "Fica com o que recebeu por erro.",
+       "Contribuinte paga a mais e o servidor guarda a diferença."
+      ]
+     ],
+     "k": "Já tinha a posse pelo cargo ou recebeu por engano?"
+    },
+    {
+     "t": "Inserção de dados falsos × Modificação de sistema",
+     "i": [
+      [
+       "Art. 313-A",
+       "Funcionário autorizado insere ou altera dados para obter vantagem ou causar dano.",
+       "Apagar uma multa no cadastro."
+      ],
+      [
+       "Art. 313-B",
+       "Modifica o sistema ou programa sem autorização.",
+       "Alterar o software por conta própria."
+      ]
+     ],
+     "k": "Mexeu nos dados ou no programa?"
+    }
+   ]
   }
+ ],
+ "g": [
+  [
+   "calúnia",
+   "Imputar falsamente fato definido como crime."
+  ],
+  [
+   "difamação",
+   "Imputar fato ofensivo à reputação."
+  ],
+  [
+   "injúria",
+   "Ofender a dignidade ou o decoro."
+  ],
+  [
+   "furto",
+   "Subtrair coisa alheia móvel."
+  ],
+  [
+   "roubo",
+   "Subtrair com violência ou grave ameaça."
+  ],
+  [
+   "latrocínio",
+   "Roubo seguido de morte."
+  ],
+  [
+   "extorsão",
+   "Constranger a fazer ou deixar de fazer para obter vantagem econômica."
+  ],
+  [
+   "estelionato",
+   "Obter vantagem enganando a vítima."
+  ],
+  [
+   "receptação",
+   "Adquirir ou ocultar coisa produto de crime."
+  ],
+  [
+   "apropriação indébita",
+   "Apossar-se de coisa que recebeu licitamente."
+  ],
+  [
+   "peculato",
+   "Funcionário se apropria ou desvia bem em razão do cargo."
+  ],
+  [
+   "concussão",
+   "Funcionário exige vantagem indevida."
+  ],
+  [
+   "corrupção passiva",
+   "Funcionário solicita, recebe ou aceita vantagem indevida."
+  ],
+  [
+   "corrupção ativa",
+   "Particular oferece ou promete vantagem indevida."
+  ],
+  [
+   "prevaricação",
+   "Retardar, omitir ou praticar ato por interesse ou sentimento pessoal."
+  ],
+  [
+   "condescendência criminosa",
+   "Deixar de responsabilizar subordinado por indulgência."
+  ],
+  [
+   "advocacia administrativa",
+   "Patrocinar interesse privado perante a Administração."
+  ],
+  [
+   "resistência",
+   "Opor-se a ato legal com violência ou ameaça."
+  ],
+  [
+   "desobediência",
+   "Descumprir ordem legal de funcionário público."
+  ],
+  [
+   "desacato",
+   "Ofender funcionário público na função ou por causa dela."
+  ],
+  [
+   "contrabando",
+   "Importar ou exportar mercadoria proibida."
+  ],
+  [
+   "descaminho",
+   "Iludir o tributo de mercadoria permitida."
+  ],
+  [
+   "infanticídio",
+   "A mãe mata o filho no parto ou logo após, sob o estado puerperal."
+  ],
+  [
+   "feminicídio",
+   "Matar mulher por razões da condição do sexo feminino."
+  ],
+  [
+   "preterdoloso",
+   "Dolo na conduta e culpa no resultado mais grave."
+  ]
  ]
 }

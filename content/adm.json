@@ -132,6 +132,40 @@
      "c": 0,
      "e": "A lei é a fonte primária.\nPor que as outras erram:\n• “a jurisprudência”: é secundária.\n• “a doutrina”: é secundária.\n• “o costume”: o costume tem papel limitado e não pode contrariar a lei."
     }
+   ],
+   "nc": [
+    {
+     "t": "Desconcentração × Descentralização",
+     "i": [
+      [
+       "Desconcentração",
+       "Divide competências dentro da mesma pessoa jurídica, criando órgãos.",
+       "A Prefeitura cria uma nova secretaria."
+      ],
+      [
+       "Descentralização",
+       "Transfere a atividade para outra pessoa.",
+       "O Município cria uma autarquia de trânsito."
+      ]
+     ],
+     "k": "Continua na mesma pessoa jurídica? Desconcentração. Passa para outra? Descentralização."
+    },
+    {
+     "t": "Empresa pública × Sociedade de economia mista",
+     "i": [
+      [
+       "Empresa pública",
+       "Capital totalmente público; pode ter qualquer forma admitida em direito.",
+       "Caixa Econômica Federal."
+      ],
+      [
+       "Sociedade de economia mista",
+       "Capital público e privado, maioria do capital votante com o poder público; sempre S.A.",
+       "Banco do Brasil."
+      ]
+     ],
+     "k": "Há capital privado e a forma é sempre S.A.? É sociedade de economia mista."
+    }
    ]
   },
   {
@@ -262,6 +296,45 @@
      "c": 2,
      "e": "A eficiência entrou pela EC 19/1998 (reforma administrativa).\nPor que as outras erram:\n• “EC 45/2004”: é a reforma do Judiciário.\n• “EC 32/2001”: tratou de medidas provisórias.\n• “Constituição de 1988, no texto original”: o texto original não trazia a eficiência."
     }
+   ],
+   "nc": [
+    {
+     "t": "Legalidade para a Administração × para o particular",
+     "i": [
+      [
+       "Administração",
+       "Só faz o que a lei autoriza.",
+       "O fiscal só aplica multa prevista em lei."
+      ],
+      [
+       "Particular",
+       "Pode fazer tudo o que a lei não proíbe.",
+       "O comerciante escolhe a cor da fachada, se nenhuma norma proibir."
+      ]
+     ],
+     "k": "Quem está agindo? O agente precisa de autorização da lei; o cidadão só precisa não haver proibição."
+    },
+    {
+     "t": "Impessoalidade × Moralidade × Publicidade",
+     "i": [
+      [
+       "Impessoalidade",
+       "Agir pela finalidade pública, sem favorecer nem se promover.",
+       "Obra sem o nome do prefeito na placa de propaganda."
+      ],
+      [
+       "Moralidade",
+       "Agir com ética e boa-fé, mesmo quando a lei não detalha.",
+       "Não usar o cargo para beneficiar um parente."
+      ],
+      [
+       "Publicidade",
+       "Dar transparência aos atos, salvo sigilo previsto.",
+       "Publicar o edital do concurso."
+      ]
+     ],
+     "k": "O problema é favorecimento, desonestidade ou falta de transparência?"
+    }
    ]
   },
   {
@@ -390,6 +463,56 @@
      ],
      "c": 3,
      "e": "Fim diverso do previsto em lei: desvio de finalidade.\nPor que as outras erram:\n• “poder hierárquico”: hierarquia não é vício.\n• “excesso de poder”: excesso é ultrapassar a competência.\n• “convalidação”: convalidação corrige vício sanável."
+    }
+   ],
+   "nc": [
+    {
+     "t": "Poder hierárquico × disciplinar",
+     "i": [
+      [
+       "Hierárquico",
+       "Ordena, coordena, fiscaliza e corrige subordinados.",
+       "O comandante distribui as rondas."
+      ],
+      [
+       "Disciplinar",
+       "Apura e pune infrações de servidores e de quem tem vínculo especial.",
+       "Suspensão de um guarda após processo."
+      ]
+     ],
+     "k": "Organizar e dar ordens, ou punir uma infração?"
+    },
+    {
+     "t": "Poder disciplinar × de polícia",
+     "i": [
+      [
+       "Disciplinar",
+       "Alcança quem tem vínculo especial.",
+       "Penalidade a um servidor."
+      ],
+      [
+       "Polícia",
+       "Limita direitos de particulares em favor do interesse coletivo.",
+       "Interdição de um restaurante sem higiene."
+      ]
+     ],
+     "k": "A punição recai sobre quem tem vínculo com a Administração ou sobre o particular em geral?"
+    },
+    {
+     "t": "Excesso de poder × Desvio de finalidade",
+     "i": [
+      [
+       "Excesso de poder",
+       "O agente ultrapassa os limites da sua competência.",
+       "Aplica pena que só o superior poderia aplicar."
+      ],
+      [
+       "Desvio de finalidade",
+       "O agente é competente, mas busca fim diverso do previsto.",
+       "Remove um servidor para puni-lo por perseguição pessoal."
+      ]
+     ],
+     "k": "Foi além da competência ou usou a competência para outro fim?"
     }
    ]
   },
@@ -520,6 +643,40 @@
      ],
      "c": 0,
      "e": "Certidão, atestado e parecer são enunciativos: declaram ou opinam.\nPor que as outras erram:\n• “normativos”: normativos fixam regras gerais.\n• “negociais”: negociais atendem pedido do particular, como a licença.\n• “punitivos”: punitivos aplicam sanção."
+    }
+   ],
+   "nc": [
+    {
+     "t": "Licença × Autorização",
+     "i": [
+      [
+       "Licença",
+       "Ato vinculado e definitivo.",
+       "Licença para construir."
+      ],
+      [
+       "Autorização",
+       "Ato discricionário e precário.",
+       "Autorização para uso de uma praça em um evento."
+      ]
+     ],
+     "k": "Preencheu os requisitos e tem direito? Licença. Depende da conveniência? Autorização."
+    },
+    {
+     "t": "Ato complexo × composto",
+     "i": [
+      [
+       "Complexo",
+       "Vontades de órgãos diferentes se unem num único ato.",
+       "Nomeação que exige vontade de dois órgãos."
+      ],
+      [
+       "Composto",
+       "Há um ato principal e outro acessório, de verificação.",
+       "Parecer que depende de visto do chefe."
+      ]
+     ],
+     "k": "Órgãos diferentes formando um só ato, ou um ato principal que depende de outro que o confirma?"
     }
    ]
   },
@@ -652,7 +809,41 @@
      "e": "Lei 9.784/1999, art. 54: 5 anos, salvo má-fé.\nPor que as outras erram:\n• “3 anos, contados da ciência do ato pela autoridade competente, ainda que exista má-fé”: o prazo é de 5 e a má-fé afasta a decadência.\n• “10 anos, contados da data em que o ato foi praticado, mesmo havendo má-fé do beneficiário”: não são 10, e a má-fé faz diferença.\n• “2 anos, contados da publicação do ato, sem ressalva de qualquer hipótese de má-fé”: não são 2, e há ressalva de má-fé."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Anulação × Revogação",
+     "i": [
+      [
+       "Anulação",
+       "Retira ato ilegal; Administração ou Judiciário; efeitos retroativos.",
+       "Nomeação sem o concurso exigido."
+      ],
+      [
+       "Revogação",
+       "Retira ato legal, por conveniência; só a Administração; efeitos para o futuro.",
+       "Fim de uma permissão de uso que deixou de interessar."
+      ]
+     ],
+     "k": "O ato é ilegal ou só deixou de ser conveniente?"
+    },
+    {
+     "t": "Prescrição × Decadência",
+     "i": [
+      [
+       "Prescrição",
+       "Perda da pretensão pelo tempo.",
+       "Ação contra a Fazenda após 5 anos."
+      ],
+      [
+       "Decadência",
+       "Perda do próprio direito pelo tempo.",
+       "A União não pode mais anular ato favorável após 5 anos, salvo má-fé."
+      ]
+     ],
+     "k": "Perde-se a ação ou o próprio direito?"
+    }
+   ]
   },
   {
    "t": "Agentes públicos, cargo, emprego e função pública; órgãos públicos",
@@ -780,6 +971,45 @@
      ],
      "c": 2,
      "e": "Art. 37, IX: necessidade temporária de excepcional interesse público.\nPor que as outras erram:\n• “funções de confiança”: confiança é para servidor efetivo.\n• “qualquer vaga existente no quadro permanente”: vaga permanente pede concurso.\n• “cargos em comissão, de livre nomeação e exoneração, destinados a direção, chefia e assessoramento”: é o cargo em comissão."
+    }
+   ],
+   "nc": [
+    {
+     "t": "Cargo × Emprego × Função",
+     "i": [
+      [
+       "Cargo público",
+       "Criado por lei, regime estatutário.",
+       "Guarda municipal efetivo."
+      ],
+      [
+       "Emprego público",
+       "Vínculo pela CLT, com concurso.",
+       "Escriturário de um banco estatal."
+      ],
+      [
+       "Função pública",
+       "Conjunto de atribuições exercidas em nome do poder público.",
+       "Jurado durante o julgamento."
+      ]
+     ],
+     "k": "Estatuto, CLT ou só um conjunto de atribuições?"
+    },
+    {
+     "t": "Órgão × Entidade",
+     "i": [
+      [
+       "Órgão",
+       "Centro de competências sem personalidade jurídica.",
+       "Secretaria de Educação."
+      ],
+      [
+       "Entidade",
+       "Pessoa jurídica com direitos e obrigações próprios.",
+       "Uma autarquia."
+      ]
+     ],
+     "k": "Tem personalidade jurídica própria?"
     }
    ]
   },
@@ -912,7 +1142,41 @@
      "e": "Art. 6º, XL: leilão aliena bens imóveis ou móveis inservíveis ou apreendidos.\nPor que as outras erram:\n• “escolher trabalho técnico”: é o concurso.\n• “comprar bens comuns”: é o pregão.\n• “contratar obras e serviços de engenharia de grande porte”: obra de grande porte vai à concorrência."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Dispensa × Inexigibilidade",
+     "i": [
+      [
+       "Dispensa",
+       "A competição é possível, mas a lei permite contratar direto.",
+       "Compra urgente em situação de emergência."
+      ],
+      [
+       "Inexigibilidade",
+       "A competição é inviável.",
+       "Artista consagrado para um show."
+      ]
+     ],
+     "k": "Dava para competir? Dispensa. Não dava? Inexigibilidade."
+    },
+    {
+     "t": "Pregão × Concorrência",
+     "i": [
+      [
+       "Pregão",
+       "Obrigatório para bens e serviços comuns.",
+       "Compra de papel."
+      ],
+      [
+       "Concorrência",
+       "Usada para bens e serviços especiais e para obras.",
+       "Construção de uma ponte."
+      ]
+     ],
+     "k": "É bem ou serviço comum, fácil de descrever? Pregão."
+    }
+   ]
   },
   {
    "t": "Improbidade administrativa e processo administrativo",
@@ -1043,7 +1307,30 @@
      "e": "Art. 49: até 30 dias, prorrogável por igual período com motivação.\nPor que as outras erram:\n• “10 dias improrrogáveis”: 10 dias é o prazo do recurso.\n• “90 dias, contados da apresentação do recurso”: não são 90.\n• “60 dias improrrogáveis, contados do protocolo do requerimento do administrado interessado”: não são 60 improrrogáveis."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Art. 9º × art. 10 × art. 11 da improbidade",
+     "i": [
+      [
+       "Enriquecimento ilícito (art. 9º)",
+       "O agente obtém vantagem indevida.",
+       "Receber dinheiro para liberar um alvará."
+      ],
+      [
+       "Prejuízo ao erário (art. 10)",
+       "Há perda efetiva para os cofres públicos.",
+       "Autorizar compra superfaturada."
+      ],
+      [
+       "Violação de princípios (art. 11)",
+       "Conduta prevista que fere os deveres de honestidade, imparcialidade e legalidade.",
+       "Fraudar um concurso para favorecer alguém."
+      ]
+     ],
+     "k": "O agente ganhou, o erário perdeu ou só houve violação de princípio?"
+    }
+   ]
   },
   {
    "t": "Serviços públicos: conceito, princípios, concessão, permissão e autorização",
@@ -1172,7 +1459,41 @@
      "e": "Não se pode medir quanto cada pessoa usa.\nPor que as outras erram:\n• Não é individualizável.\n• É serviço público.\n• Não depende de autorização ao usuário."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Concessão × Permissão",
+     "i": [
+      [
+       "Concessão",
+       "Licitação por concorrência ou diálogo competitivo; pessoa jurídica ou consórcio; prazo determinado.",
+       "Empresa que opera uma rodovia."
+      ],
+      [
+       "Permissão",
+       "Delegação precária, mediante licitação; pode ser a pessoa física ou jurídica.",
+       "Permissionário de uma linha de transporte."
+      ]
+     ],
+     "k": "Contrato por prazo determinado com empresa, ou delegação precária?"
+    },
+    {
+     "t": "Uti universi × uti singuli",
+     "i": [
+      [
+       "Uti universi",
+       "Geral e indivisível, custeado por impostos.",
+       "Iluminação pública."
+      ],
+      [
+       "Uti singuli",
+       "Individual e divisível, pago por taxa ou tarifa.",
+       "Conta de água."
+      ]
+     ],
+     "k": "Dá para saber quanto cada pessoa usou?"
+    }
+   ]
   },
   {
    "t": "Servidores públicos: regimes estatutário, celetista e especial; deveres, penalidades e expediente funcional",
@@ -1302,7 +1623,173 @@
      "e": "É o art. 117, VIII.\nPor que as outras erram:\n• A lei fixa o segundo grau nesse dispositivo.\n• O alcance vai até o segundo grau.\n• Não há essa extensão."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Advertência × Suspensão × Demissão",
+     "i": [
+      [
+       "Advertência",
+       "Por escrito, para faltas mais leves.",
+       "Descumprir uma norma interna simples."
+      ],
+      [
+       "Suspensão",
+       "Reincidência em falta punida com advertência ou infração sem demissão; até 90 dias.",
+       "Repetir a falta já advertida."
+      ],
+      [
+       "Demissão",
+       "Faltas graves.",
+       "Abandono de cargo."
+      ]
+     ],
+     "k": "Pense na gravidade: leve, reincidente ou intermediária, gravíssima."
+    },
+    {
+     "t": "Ofício × Memorando × Requerimento",
+     "i": [
+      [
+       "Ofício",
+       "Comunicação oficial externa.",
+       "Prefeitura escreve ao Ministério Público."
+      ],
+      [
+       "Memorando",
+       "Comunicação interna entre unidades.",
+       "Um setor pede material a outro."
+      ],
+      [
+       "Requerimento",
+       "Instrumento para pedir algo à autoridade.",
+       "Servidor pede férias."
+      ]
+     ],
+     "k": "Sai do órgão, fica no órgão ou é um pedido?"
+    }
+   ]
   }
+ ],
+ "g": [
+  [
+   "desconcentração",
+   "Divisão de competências dentro da mesma pessoa jurídica."
+  ],
+  [
+   "descentralização",
+   "Transferência de atividade para outra pessoa."
+  ],
+  [
+   "autarquia|autarquias",
+   "Pessoa jurídica de direito público criada por lei para atividade típica do Estado."
+  ],
+  [
+   "empresa pública",
+   "Pessoa de direito privado com capital totalmente público."
+  ],
+  [
+   "sociedade de economia mista",
+   "S.A. com maioria do capital votante público."
+  ],
+  [
+   "legalidade",
+   "A Administração só faz o que a lei autoriza."
+  ],
+  [
+   "impessoalidade",
+   "Agir pela finalidade pública, sem favorecimento."
+  ],
+  [
+   "moralidade",
+   "Agir com ética e boa-fé."
+  ],
+  [
+   "publicidade",
+   "Transparência dos atos."
+  ],
+  [
+   "eficiência",
+   "Bom resultado com bom uso dos recursos."
+  ],
+  [
+   "autotutela",
+   "Poder de a Administração anular e revogar os próprios atos."
+  ],
+  [
+   "anulação",
+   "Retirada de ato ilegal."
+  ],
+  [
+   "revogação",
+   "Retirada de ato legal por conveniência e oportunidade."
+  ],
+  [
+   "convalidação",
+   "Correção de vício sanável."
+  ],
+  [
+   "decadência",
+   "Perda do próprio direito pelo tempo."
+  ],
+  [
+   "prescrição",
+   "Perda da pretensão pelo tempo."
+  ],
+  [
+   "imperatividade",
+   "O ato se impõe mesmo sem a concordância do destinatário."
+  ],
+  [
+   "autoexecutoriedade",
+   "Executar o ato sem ordem judicial, quando permitido."
+  ],
+  [
+   "coercibilidade",
+   "Possibilidade de impor o ato, inclusive com força."
+  ],
+  [
+   "discricionariedade",
+   "Margem de escolha dentro da lei."
+  ],
+  [
+   "licença",
+   "Ato vinculado e definitivo."
+  ],
+  [
+   "autorização",
+   "Ato discricionário e precário."
+  ],
+  [
+   "pregão",
+   "Modalidade para bens e serviços comuns."
+  ],
+  [
+   "concorrência",
+   "Modalidade para obras e para bens e serviços especiais."
+  ],
+  [
+   "leilão",
+   "Modalidade para vender bens."
+  ],
+  [
+   "diálogo competitivo",
+   "Modalidade em que a Administração debate soluções com os licitantes."
+  ],
+  [
+   "inexigibilidade",
+   "Contratação direta porque a competição é inviável."
+  ],
+  [
+   "dispensa",
+   "Contratação direta permitida por lei, embora pudesse haver competição."
+  ],
+  [
+   "concessão",
+   "Delegação de serviço por contrato e prazo determinado."
+  ],
+  [
+   "permissão",
+   "Delegação precária de serviço, mediante licitação."
+  ]
  ]
 }
