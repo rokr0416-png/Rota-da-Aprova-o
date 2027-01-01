@@ -856,7 +856,64 @@
     }
    ],
    "dhn": 1,
-   "k": "leg-47"
+   "k": "leg-47",
+   "q2": [
+    {
+     "q": "Para a Convenção de Palermo, uma infração é transnacional quando, entre outras hipóteses:",
+     "a": [
+      "é cometida num só Estado, mas produz efeitos substanciais em outro.",
+      "é praticada por qualquer pessoa estrangeira.",
+      "tem pena máxima inferior a um ano.",
+      "é cometida exclusivamente num Estado, sem efeitos fora dele."
+     ],
+     "c": 0,
+     "e": "É o art. 3º, item 2.\nPor que as outras erram:\n• A nacionalidade do autor não basta.\n• A pena não define a transnacionalidade.\n• É o contrário da transnacionalidade."
+    },
+    {
+     "q": "O grupo estruturado, para a Convenção de Palermo, é o formado de maneira não fortuita:",
+     "a": [
+      "apenas com hierarquia formal e estatuto escrito.",
+      "somente com composição permanente.",
+      "somente com mais de dez membros.",
+      "mesmo sem funções formalmente definidas entre os membros."
+     ],
+     "c": 3,
+     "e": "É o art. 2º, c: não exige funções formais, continuidade na composição nem estrutura elaborada.\nPor que as outras erram:\n• Não se exige estrutura formal.\n• Não se exige continuidade.\n• O grupo criminoso organizado parte de três pessoas."
+    },
+    {
+     "q": "A Convenção de Palermo exige que os Estados criminalizem, entre outras condutas:",
+     "a": [
+      "o porte de drogas para uso pessoal.",
+      "a dívida civil.",
+      "a lavagem do produto do crime.",
+      "a greve no serviço público."
+     ],
+     "c": 2,
+     "e": "É o art. 6º; também há a participação em grupo, a corrupção e a obstrução da justiça.\nPor que as outras erram:\n• Uso pessoal não é tratado.\n• Dívida civil não é crime.\n• Greve não é tratada."
+    },
+    {
+     "q": "Segundo a Convenção de Palermo, podem ser confiscados:",
+     "a": [
+      "somente o dinheiro em espécie.",
+      "o produto das infrações e os bens usados ou destinados a praticá-las.",
+      "apenas os bens adquiridos antes do crime.",
+      "nenhum bem convertido em outro."
+     ],
+     "c": 1,
+     "e": "É o art. 12, que alcança também os bens em que o produto foi convertido.\nPor que as outras erram:\n• O confisco não se limita a dinheiro.\n• O foco é o produto e os instrumentos.\n• Os bens convertidos também são alcançados."
+    },
+    {
+     "q": "A Convenção de Palermo prevê proteção contra represália ou intimidação para:",
+     "a": [
+      "testemunhas e, quando necessário, seus familiares e pessoas próximas.",
+      "somente os juízes.",
+      "apenas os acusados.",
+      "somente policiais estrangeiros."
+     ],
+     "c": 0,
+     "e": "É o art. 24.\nPor que as outras erram:\n• O dispositivo trata das testemunhas.\n• A proteção referida é das testemunhas.\n• Não há essa restrição."
+    }
+   ]
   },
   {
    "t": "Declarações: direitos da criança (1959) e dos povos indígenas (2007)",
@@ -929,7 +986,64 @@
     }
    ],
    "dhn": 1,
-   "k": "leg-48"
+   "k": "leg-48",
+   "q2": [
+    {
+     "q": "A Declaração dos Direitos da Criança, de 1959, assegura à criança, desde o nascimento, o direito a:",
+     "a": [
+      "votar.",
+      "trabalhar em qualquer idade.",
+      "um nome e uma nacionalidade.",
+      "dirigir veículos."
+     ],
+     "c": 2,
+     "e": "É um dos 10 princípios.\nPor que as outras erram:\n• O voto não é previsto.\n• Veda-se o trabalho antes da idade mínima.\n• Não há esse direito."
+    },
+    {
+     "q": "No âmbito da Convenção sobre os Direitos da Criança, as ações relativas às crianças devem considerar primordialmente:",
+     "a": [
+      "a vontade dos vizinhos.",
+      "o menor custo para o Estado.",
+      "a conveniência dos pais, sempre.",
+      "o interesse maior da criança."
+     ],
+     "c": 3,
+     "e": "É o art. 3º da Convenção de 1989.\nPor que as outras erram:\n• Não é critério.\n• O custo não prevalece.\n• O interesse da criança vem primeiro."
+    },
+    {
+     "q": "A Convenção sobre os Direitos da Criança de 1989 foi promulgada no Brasil pelo:",
+     "a": [
+      "Decreto 678/1992.",
+      "Decreto 4.377/2002.",
+      "Decreto 5.015/2004.",
+      "Decreto 99.710/1990."
+     ],
+     "c": 3,
+     "e": "É o decreto de promulgação.\nPor que as outras erram:\n• É o Pacto de San José.\n• É a CEDAW.\n• É a Convenção de Palermo."
+    },
+    {
+     "q": "A Declaração da ONU sobre os Direitos dos Povos Indígenas protege o direito de não sofrer:",
+     "a": [
+      "fiscalização ambiental.",
+      "alfabetização.",
+      "assimilação forçada ou destruição de sua cultura.",
+      "identificação civil."
+     ],
+     "c": 2,
+     "e": "É o art. 8º.\nPor que as outras erram:\n• Não é o tema do artigo.\n• A educação é um direito.\n• Não há essa vedação."
+    },
+    {
+     "q": "Quanto à sua força jurídica, a Declaração sobre os Povos Indígenas de 2007 é:",
+     "a": [
+      "tratado ratificado pelo Brasil com status de emenda.",
+      "instrumento de soft law, sem a força vinculante de tratado.",
+      "lei federal brasileira.",
+      "súmula vinculante."
+     ],
+     "c": 1,
+     "e": "Foi adotada como declaração da Assembleia Geral.\nPor que as outras erram:\n• Não é tratado submetido a ratificação.\n• Não é lei interna.\n• Súmula vinculante é do STF."
+    }
+   ]
   },
   {
    "t": "Lei 6.683/1979 (Lei da Anistia) e Lei 12.986/2014 (CNDH)",
@@ -1002,7 +1116,64 @@
     }
    ],
    "dhn": 1,
-   "k": "leg-49"
+   "k": "leg-49",
+   "q2": [
+    {
+     "q": "Para a Lei da Anistia, consideram-se conexos os crimes:",
+     "a": [
+      "de qualquer natureza relacionados com crimes políticos ou praticados por motivação política.",
+      "somente os patrimoniais.",
+      "apenas os cometidos por militares.",
+      "somente os crimes eleitorais."
+     ],
+     "c": 0,
+     "e": "É o art. 1º, §1º.\nPor que as outras erram:\n• Não se limita a uma natureza.\n• Não se limita a autores militares.\n• Crimes eleitorais estão no caput."
+    },
+    {
+     "q": "A defesa dos direitos humanos pelo CNDH:",
+     "a": [
+      "depende sempre de representação da vítima.",
+      "depende de autorização judicial.",
+      "independe de provocação das pessoas ofendidas.",
+      "só ocorre a pedido do Congresso."
+     ],
+     "c": 2,
+     "e": "É o art. 2º, §2º, da Lei 12.986/2014.\nPor que as outras erram:\n• O CNDH pode agir de ofício.\n• Não há essa exigência.\n• Não há essa condição."
+    },
+    {
+     "q": "É sanção que pode ser aplicada pelo CNDH:",
+     "a": [
+      "prisão preventiva.",
+      "perda dos direitos políticos.",
+      "multa penal.",
+      "censura pública."
+     ],
+     "c": 3,
+     "e": "O art. 6º prevê advertência, censura pública e recomendações de afastamento ou de não concessão de verbas.\nPor que as outras erram:\n• O CNDH não prende.\n• Não tem essa atribuição.\n• Multa penal é judicial."
+    },
+    {
+     "q": "O CNDH é composto por:",
+     "a": [
+      "9 membros.",
+      "22 membros.",
+      "15 membros.",
+      "33 membros."
+     ],
+     "c": 1,
+     "e": "São 11 de órgãos públicos e 11 da sociedade civil (art. 3º).\nPor que as outras erram:\n• Não é a composição.\n• 15 é o número do CNJ.\n• 33 é o número mínimo de Ministros do STJ."
+    },
+    {
+     "q": "A Corte Interamericana, no caso Gomes Lund, considerou que a Lei da Anistia:",
+     "a": [
+      "é incompatível com a Convenção Americana.",
+      "é plenamente compatível com a Convenção.",
+      "foi revogada pela ONU.",
+      "só vale para civis."
+     ],
+     "c": 0,
+     "e": "É o entendimento de 2010, diferente do STF na ADPF 153.\nPor que as outras erram:\n• A Corte decidiu o contrário.\n• A ONU não revoga lei nacional.\n• Não é o fundamento da decisão."
+    }
+   ]
   },
   {
    "t": "Lei 9.474/1997 (Estatuto dos Refugiados)",
@@ -1075,12 +1246,69 @@
     }
    ],
    "dhn": 1,
-   "k": "leg-50"
+   "k": "leg-50",
+   "q2": [
+    {
+     "q": "Os efeitos da condição de refugiado estendem-se ao cônjuge, ascendentes, descendentes e demais membros do grupo familiar dependentes, desde que:",
+     "a": [
+      "sejam maiores de idade.",
+      "falem português.",
+      "tenham emprego formal.",
+      "estejam em território nacional."
+     ],
+     "c": 3,
+     "e": "É o art. 2º da Lei 9.474/1997.\nPor que as outras erram:\n• Não há exigência de maioridade.\n• Idioma não é requisito.\n• Emprego não é requisito."
+    },
+    {
+     "q": "O protocolo emitido ao solicitante de refúgio:",
+     "a": [
+      "autoriza a estada até a decisão final do processo.",
+      "concede a nacionalidade brasileira.",
+      "vale apenas por 24 horas.",
+      "impede o trabalho no País."
+     ],
+     "c": 0,
+     "e": "É o art. 21.\nPor que as outras erram:\n• Não concede nacionalidade.\n• Vale até a decisão final.\n• Permite a carteira de trabalho provisória."
+    },
+    {
+     "q": "Quem preside o CONARE é o representante do:",
+     "a": [
+      "Ministério das Relações Exteriores.",
+      "ACNUR.",
+      "Ministério da Justiça.",
+      "Departamento de Polícia Federal."
+     ],
+     "c": 2,
+     "e": "É o art. 14, I.\nPor que as outras erram:\n• O MRE integra, mas não preside.\n• O ACNUR é convidado, com voz e sem voto.\n• A PF é membro."
+    },
+    {
+     "q": "Da decisão do CONARE sobre cessação ou perda da condição de refugiado cabe recurso ao Ministro da Justiça no prazo de:",
+     "a": [
+      "5 dias.",
+      "15 dias.",
+      "30 dias.",
+      "60 dias."
+     ],
+     "c": 1,
+     "e": "É o art. 40, contado do recebimento da notificação.\nPor que as outras erram:\n• O prazo não é de 5 dias.\n• Não é de 30 dias.\n• Não é de 60 dias."
+    },
+    {
+     "q": "É causa de CESSAÇÃO da condição de refugiado:",
+     "a": [
+      "renunciar ao refúgio.",
+      "sair do Brasil sem autorização.",
+      "exercer atividades contrárias à ordem pública.",
+      "voltar a valer-se da proteção do país de nacionalidade."
+     ],
+     "c": 3,
+     "e": "É o art. 38, I; as outras são causas de perda (art. 39).\nPor que as outras erram:\n• Renúncia é perda.\n• É perda.\n• É perda."
+    }
+   ]
   },
   {
    "t": "Lei 12.852/2013 (Estatuto da Juventude)",
    "r": [
-    "Art. 1º: o Estatuto institui os direitos dos jovens, os princípios e diretrizes das políticas públicas de juventude e o Sistema Nacional de Juventude (Sinajuve). §1º: para os efeitos da Lei, são consideradas jovens as pessoas com idade entre 15 e 29 anos de idade. §2º: aos adolescentes com idade entre 15 e 18 anos aplica-se preferencialmente o Estatuto da Criança e do Adolescente e, excepcionalmente, o Estatuto da Juventude, quando não conflitar com as normas de proteção integral do adolescente.",
+    "Art. 1º: o Estatuto institui os direitos dos jovens, os princípios e diretrizes das políticas públicas de juventude e o Sistema Nacional de Juventude (Sinajuve). §1º: para os efeitos da Lei, são consideradas jovens as pessoas com idade entre 15 e 29 anos de idade. §2º: aos adolescentes com idade entre 15 e 18 anos aplica-se o Estatuto da Criança e do Adolescente e, excepcionalmente, o Estatuto da Juventude, quando não conflitar com as normas de proteção integral do adolescente.",
     "Art. 2º, princípios: promoção da autonomia e emancipação dos jovens; valorização e promoção da participação social e política, de forma direta e por meio de suas representações; promoção da criatividade e da participação no desenvolvimento do País; reconhecimento do jovem como sujeito de direitos universais, geracionais e singulares; promoção do bem-estar, da experimentação e do desenvolvimento integral do jovem; respeito à identidade e à diversidade individual e coletiva da juventude; promoção da vida segura, da cultura da paz, da solidariedade e da não discriminação; valorização do diálogo e convívio do jovem com as demais gerações.",
     "Direitos do jovem: à cidadania, à participação social e política e à representação juvenil; à educação; à profissionalização, ao trabalho e à renda; à diversidade e à igualdade; à saúde; à cultura; à comunicação e à liberdade de expressão; ao desporto e ao lazer; ao território e à mobilidade; à sustentabilidade e ao meio ambiente; e à segurança pública e ao acesso à justiça.",
     "Direito à segurança pública e ao acesso à justiça: o jovem tem direito à vida, à integridade física e mental, à segurança, a viver em ambiente seguro e a ser protegido contra todas as formas de violência e discriminação; o poder público deve adotar ações de prevenção da violência contra jovens, com atenção aos que se encontram em situação de vulnerabilidade. O Sinajuve é composto pelos órgãos federais, estaduais, distritais e municipais de juventude e pelos conselhos de juventude."
@@ -1148,7 +1376,64 @@
     }
    ],
    "dhn": 1,
-   "k": "leg-51"
+   "k": "leg-51",
+   "q2": [
+    {
+     "q": "O Sistema Nacional de Juventude terá sua composição, organização, competência e funcionamento definidos:",
+     "a": [
+      "por emenda constitucional.",
+      "em regulamento.",
+      "pelo ECA.",
+      "por decisão judicial."
+     ],
+     "c": 1,
+     "e": "É o art. 39 da Lei 12.852/2013.\nPor que as outras erram:\n• Não exige emenda.\n• O ECA não trata do Sinajuve.\n• Não é matéria judicial."
+    },
+    {
+     "q": "É diretriz das políticas de segurança pública voltadas aos jovens:",
+     "a": [
+      "a redução da idade penal.",
+      "o toque de recolher obrigatório.",
+      "a prevenção e o enfrentamento da violência.",
+      "a exclusão das ações não governamentais."
+     ],
+     "c": 2,
+     "e": "É o art. 38, II.\nPor que as outras erram:\n• O Estatuto não prevê isso.\n• Não há essa diretriz.\n• Elas devem ser articuladas."
+    },
+    {
+     "q": "As políticas de segurança pública para jovens devem priorizar ações voltadas a jovens em situação de risco, vulnerabilidade social e:",
+     "a": [
+      "egressos do sistema penitenciário.",
+      "servidores públicos.",
+      "universitários com bolsa.",
+      "residentes no exterior."
+     ],
+     "c": 0,
+     "e": "É o art. 38, IV.\nPor que as outras erram:\n• Não é grupo priorizado no inciso.\n• Não é grupo priorizado no inciso.\n• Não é grupo priorizado no inciso."
+    },
+    {
+     "q": "O direito do jovem a viver em ambiente seguro inclui a garantia de sua:",
+     "a": [
+      "incolumidade física e mental.",
+      "aposentadoria antecipada.",
+      "isenção penal.",
+      "estabilidade no emprego."
+     ],
+     "c": 0,
+     "e": "É o art. 37.\nPor que as outras erram:\n• Não há essa previsão.\n• Não há isenção.\n• Não há essa estabilidade."
+    },
+    {
+     "q": "O Estatuto da Juventude alcança pessoas com até:",
+     "a": [
+      "21 anos.",
+      "24 anos.",
+      "29 anos.",
+      "35 anos."
+     ],
+     "c": 2,
+     "e": "Jovens são as pessoas de 15 a 29 anos (art. 1º, §1º).\nPor que as outras erram:\n• 21 não é o limite.\n• 24 não é o limite.\n• 35 ultrapassa o limite."
+    }
+   ]
   }
  ]
 }
