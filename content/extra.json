@@ -4769,7 +4769,64 @@
      "e": "O atendimento prioritário inclui a tramitação processual e a restituição de imposto de renda com prioridade, entre outros direitos (art. 9º).\nPor que as outras erram:\n• Dispensa de concurso, aposentadoria automática aos 50 anos e isenção total de impostos não existem no Estatuto."
     }
    ],
-   "k": "leg-37"
+   "k": "leg-37",
+   "q2": [
+    {
+     "q": "Em relação a tratamentos e institucionalização, a pessoa com deficiência:",
+     "a": [
+      "pode ser internada por decisão exclusiva da família.",
+      "deve aceitar qualquer tratamento indicado pelo poder público.",
+      "perde o direito de consentir se tiver deficiência intelectual.",
+      "não pode ser obrigada a se submeter a intervenção, tratamento ou institucionalização forçada."
+     ],
+     "c": 3,
+     "e": "É o art. 11; o consentimento é indispensável (art. 12).\nPor que as outras erram:\n• A família não pode impor internação.\n• O consentimento livre e esclarecido é exigido.\n• A deficiência não afeta a capacidade civil."
+    },
+    {
+     "q": "A pessoa com deficiência pode ser atendida sem consentimento prévio, livre e esclarecido:",
+     "a": [
+      "sempre que o hospital julgar conveniente.",
+      "em qualquer consulta de rotina.",
+      "em casos de risco de morte e de emergência em saúde.",
+      "quando não estiver acompanhada."
+     ],
+     "c": 2,
+     "e": "É o art. 13, resguardado o seu superior interesse.\nPor que as outras erram:\n• Conveniência não dispensa consentimento.\n• Rotina exige consentimento.\n• A falta de acompanhante não dispensa o consentimento."
+    },
+    {
+     "q": "Quanto às ações afirmativas, a pessoa com deficiência:",
+     "a": [
+      "não está obrigada a fruir os benefícios delas decorrentes.",
+      "é obrigada a concorrer por cota.",
+      "não pode recusar nenhum benefício.",
+      "perde direitos se recusar a cota."
+     ],
+     "c": 0,
+     "e": "É o art. 4º, §2º.\nPor que as outras erram:\n• O uso da cota é facultativo.\n• A lei permite não usufruir.\n• A recusa não gera perda de direitos."
+    },
+    {
+     "q": "Os direitos de atendimento prioritário estendem-se ao acompanhante ou atendente pessoal, EXCETO quanto a:",
+     "a": [
+      "proteção e socorro.",
+      "restituição de imposto de renda e tramitação processual.",
+      "atendimento em serviços ao público.",
+      "segurança no embarque."
+     ],
+     "c": 1,
+     "e": "É o art. 9º, §1º: os incisos VI e VII não se estendem.\nPor que as outras erram:\n• Proteção e socorro se estendem.\n• O atendimento ao público se estende.\n• O embarque está entre os direitos extensivos."
+    },
+    {
+     "q": "O símbolo nacional de identificação de pessoas com deficiências ocultas é:",
+     "a": [
+      "o cordão de fita com desenhos de girassóis, de uso opcional.",
+      "a pulseira vermelha, de uso obrigatório.",
+      "o crachá do INSS.",
+      "o adesivo com uma cadeira de rodas, obrigatório."
+     ],
+     "c": 0,
+     "e": "É o art. 2º-A; o uso não dispensa o documento comprobatório, se solicitado.\nPor que as outras erram:\n• Não há pulseira obrigatória.\n• O INSS não emite esse símbolo.\n• O girassol é opcional e distinto do símbolo de acessibilidade."
+    }
+   ]
   },
   {
    "t": "Pessoa com Deficiência: saúde, educação, moradia e trabalho (arts. 18 a 38)",
@@ -4842,7 +4899,64 @@
      "e": "O Estatuto garante igual remuneração por trabalho de igual valor (art. 34, §2º).\nPor que as outras erram:\n• “Trabalho em casa”, “trabalho noturno” e “qualquer trabalho” não são a expressão da lei: o critério é o valor do trabalho.\nO art. 34, §3º veda discriminação em todas as etapas, do recrutamento à ascensão profissional, e a exigência de aptidão plena."
     }
    ],
-   "k": "leg-38"
+   "k": "leg-38",
+   "q2": [
+    {
+     "q": "Nos processos seletivos para cursos superiores, o candidato com deficiência tem direito a:",
+     "a": [
+      "aprovação automática.",
+      "dispensa de todas as provas.",
+      "dilação de tempo, mediante prévia solicitação e comprovação da necessidade.",
+      "pontuação em dobro."
+     ],
+     "c": 2,
+     "e": "É o art. 30, V.\nPor que as outras erram:\n• A lei garante condições, não aprovação.\n• Não há dispensa das provas.\n• Não há pontuação em dobro."
+    },
+    {
+     "q": "Nos teatros e cinemas, o valor do ingresso cobrado da pessoa com deficiência:",
+     "a": [
+      "pode ser maior pelo assento especial.",
+      "é obrigatoriamente gratuito.",
+      "é sempre o dobro com acompanhante.",
+      "não pode ser superior ao cobrado das demais pessoas."
+     ],
+     "c": 3,
+     "e": "É o art. 44, §7º.\nPor que as outras erram:\n• Cobrar a mais é vedado.\n• Esse dispositivo não estabelece gratuidade.\n• Não há essa regra."
+    },
+    {
+     "q": "Os hotéis já existentes devem disponibilizar dormitórios acessíveis em proporção mínima de:",
+     "a": [
+      "2%, sem número mínimo.",
+      "5%, garantidas duas unidades.",
+      "50%.",
+      "10%, garantida pelo menos uma unidade."
+     ],
+     "c": 3,
+     "e": "É o art. 45, §1º.\nPor que as outras erram:\n• 2% é a proporção das vagas de estacionamento.\n• 5% não é o percentual da lei.\n• 50% não está previsto."
+    },
+    {
+     "q": "As locadoras de veículos devem oferecer um veículo adaptado para cada conjunto de:",
+     "a": [
+      "5 veículos.",
+      "50 veículos.",
+      "20 veículos da frota.",
+      "100 veículos."
+     ],
+     "c": 2,
+     "e": "É o art. 52.\nPor que as outras erram:\n• 5 não é a proporção legal.\n• 50 não é a proporção legal.\n• 100 não é a proporção legal."
+    },
+    {
+     "q": "É vedado, no acesso ao trabalho da pessoa com deficiência:",
+     "a": [
+      "exigir aptidão plena.",
+      "oferecer ambiente acessível.",
+      "pagar salário igual por trabalho de igual valor.",
+      "oferecer treinamento."
+     ],
+     "c": 0,
+     "e": "É o art. 34, §3º.\nPor que as outras erram:\n• O ambiente acessível é obrigatório.\n• A igual remuneração é direito.\n• O acesso a cursos é direito."
+    }
+   ]
   },
   {
    "t": "Pessoa com Deficiência: transporte, acessibilidade, curatela e crimes (arts. 46 a 48, 84 a 91)",
@@ -4914,14 +5028,71 @@
      "e": "A tomada de decisão apoiada é faculdade da pessoa com deficiência (art. 84, §2º).\nPor que as outras erram:\n• “Imposta pelo juiz”, “obrigatória a todos” e “exclusiva dos idosos” negam o caráter facultativo e o público do instituto.\nÉ diferente da curatela: na decisão apoiada a pessoa escolhe quem a apoia."
     }
    ],
-   "k": "leg-39"
+   "k": "leg-39",
+   "q2": [
+    {
+     "q": "As frotas de empresas de táxi devem reservar, de veículos acessíveis:",
+     "a": [
+      "2%.",
+      "10%.",
+      "5%.",
+      "25%."
+     ],
+     "c": 1,
+     "e": "É o art. 51; é proibida tarifa diferenciada.\nPor que as outras erram:\n• 2% é a reserva de vagas de estacionamento.\n• 5% não é o percentual da lei.\n• 25% não está previsto."
+    },
+    {
+     "q": "Quanto ao direito de voto da pessoa com deficiência, o Estatuto:",
+     "a": [
+      "cria seções exclusivas obrigatórias.",
+      "suspende o voto de quem está sob curatela.",
+      "proíbe auxílio de outra pessoa na votação.",
+      "assegura votar e ser votada e veda seções eleitorais exclusivas."
+     ],
+     "c": 3,
+     "e": "É o art. 76, §1º.\nPor que as outras erram:\n• Seções exclusivas são vedadas.\n• A curatela não alcança o voto.\n• A pedido, admite-se auxílio de pessoa escolhida."
+    },
+    {
+     "q": "Os curadores da pessoa com deficiência devem prestar contas ao juiz:",
+     "a": [
+      "a cada 5 anos.",
+      "somente ao fim da curatela.",
+      "anualmente.",
+      "apenas se o Ministério Público denunciar."
+     ],
+     "c": 2,
+     "e": "É o art. 84, §4º.\nPor que as outras erram:\n• O prazo é anual.\n• Não se espera o fim.\n• A prestação é obrigação periódica."
+    },
+    {
+     "q": "No crime de abandono de pessoa com deficiência (art. 90), se resulta morte, a pena é de reclusão de:",
+     "a": [
+      "8 a 14 anos, e multa.",
+      "2 a 5 anos.",
+      "1 a 3 anos.",
+      "3 a 7 anos."
+     ],
+     "c": 0,
+     "e": "É o art. 90, §2º, na redação de 2025.\nPor que as outras erram:\n• 2 a 5 anos é a pena do caput.\n• 1 a 3 anos é a pena da discriminação.\n• 3 a 7 anos é a pena se resulta lesão grave."
+    },
+    {
+     "q": "No crime de discriminação por deficiência, a pena é aumentada de um terço se:",
+     "a": [
+      "a vítima for maior de idade.",
+      "a vítima estiver sob cuidado e responsabilidade do agente.",
+      "o fato ocorrer em dia útil.",
+      "o agente for primário."
+     ],
+     "c": 1,
+     "e": "É o art. 88, §1º.\nPor que as outras erram:\n• A maioridade não é causa de aumento.\n• O dia é irrelevante.\n• A primariedade não aumenta pena."
+    }
+   ]
   },
   {
    "t": "Lei 7.716/1989: crimes de preconceito de raça ou de cor (arts. 1º a 14)",
    "r": [
     "Art. 1º: serão punidos, na forma da Lei, os crimes resultantes de discriminação ou preconceito de raça, cor, etnia, religião ou procedência nacional. Art. 2º-A (Lei 14.532/2023): injuriar alguém, ofendendo-lhe a dignidade ou o decoro, em razão de raça, cor, etnia ou procedência nacional: reclusão de 2 a 5 anos e multa. A pena é aumentada de metade se o crime for cometido mediante concurso de 2 ou mais pessoas.",
     "Art. 3º: impedir ou obstar o acesso de alguém, devidamente habilitado, a qualquer cargo da Administração Direta ou Indireta, bem como das concessionárias de serviços públicos: reclusão de 2 a 5 anos. Art. 4º: negar ou obstar emprego em empresa privada: reclusão de 2 a 5 anos. Art. 5º: recusar ou impedir acesso a estabelecimento comercial, negando-se a servir, atender ou receber cliente ou comprador: reclusão de 1 a 3 anos. Art. 6º: recusar, negar ou impedir a inscrição ou ingresso de aluno em estabelecimento de ensino público ou privado de qualquer grau: reclusão de 3 a 5 anos (agravada de 1/3 se contra menor de 18 anos). Art. 7º: impedir o acesso ou recusar hospedagem em hotel, pensão, estalagem ou qualquer estabelecimento similar: reclusão de 3 a 5 anos.",
-    "Arts. 8º a 12: impedir ou recusar o acesso a restaurantes, bares, confeitarias ou locais semelhantes abertos ao público (art. 8º); estabelecimentos esportivos, casas de diversões ou clubes sociais abertos ao público (art. 9º); salões de cabeleireiros, barbearias, termas ou casas de massagem (art. 10); entradas sociais em edifícios públicos ou residenciais e elevadores ou escadas de acesso aos mesmos (art. 11); entradas em estabelecimentos ou áreas comuns de transportes (art. 12): reclusão de 1 a 3 anos. Art. 13: impedir ou obstar o acesso de alguém ao serviço em qualquer ramo das Forças Armadas: reclusão de 2 a 4 anos. Art. 14: impedir ou obstar, por qualquer meio ou forma, o casamento ou convivência familiar e social: reclusão de 2 a 4 anos.",
+    "Arts. 8º a 12: impedir ou recusar o acesso a restaurantes, bares, confeitarias ou locais semelhantes abertos ao público (art. 8º); estabelecimentos esportivos, casas de diversões ou clubes sociais abertos ao público (art. 9º); salões de cabeleireiros, barbearias, termas ou casas de massagem (art. 10); entradas sociais em edifícios públicos ou residenciais e elevadores ou escadas de acesso aos mesmos (art. 11); acesso ou uso de transportes públicos (art. 12): reclusão de 1 a 3 anos. Art. 13: impedir ou obstar o acesso de alguém ao serviço em qualquer ramo das Forças Armadas: reclusão de 2 a 4 anos. Art. 14: impedir ou obstar, por qualquer meio ou forma, o casamento ou convivência familiar e social: reclusão de 2 a 4 anos.",
     "Art. 16: constituem efeitos da condenação a perda do cargo ou função pública, para o servidor público, e a suspensão do funcionamento do estabelecimento particular por prazo não superior a 3 meses. Art. 18: os efeitos não são automáticos, devendo ser motivadamente declarados na sentença. A prática de racismo é crime inafiançável e imprescritível (CF, art. 5º, XLII)."
    ],
    "p": [
@@ -4986,14 +5157,71 @@
      "e": "A prática de racismo é crime inafiançável e imprescritível (CF, art. 5º, XLII).\nPor que as outras erram:\n• “Afiançável pelo delegado” e “prescritível em 2 anos” contrariam a Constituição.\n• Racismo não é infração de menor potencial ofensivo."
     }
    ],
-   "k": "leg-40"
+   "k": "leg-40",
+   "q2": [
+    {
+     "q": "Quem, por preconceito, obstar a promoção funcional de servidor comete o crime previsto:",
+     "a": [
+      "apenas em lei administrativa.",
+      "no art. 3º, com reclusão de 2 a 5 anos.",
+      "no art. 5º, com reclusão de 1 a 3 anos.",
+      "no art. 14, com reclusão de 2 a 4 anos."
+     ],
+     "c": 1,
+     "e": "É o parágrafo único do art. 3º.\nPor que as outras erram:\n• É crime previsto na Lei 7.716.\n• O art. 5º trata de estabelecimento comercial.\n• O art. 14 trata de casamento e convivência."
+    },
+    {
+     "q": "Exigir, em anúncio de emprego, aparência própria de raça para atividade que não justifique a exigência sujeita o infrator a:",
+     "a": [
+      "reclusão de 2 a 5 anos.",
+      "detenção de 1 ano.",
+      "multa e prestação de serviços à comunidade.",
+      "apenas advertência."
+     ],
+     "c": 2,
+     "e": "É o art. 4º, §2º.\nPor que as outras erram:\n• Essa pena é a de negar emprego.\n• A lei não prevê essa detenção.\n• A sanção é multa e serviços à comunidade."
+    },
+    {
+     "q": "Se o crime de impedir a matrícula de aluno por preconceito é praticado contra menor de 18 anos, a pena é:",
+     "a": [
+      "reduzida de um terço.",
+      "aplicada em dobro.",
+      "a mesma, sem alteração.",
+      "agravada de um terço."
+     ],
+     "c": 3,
+     "e": "É o art. 6º, parágrafo único.\nPor que as outras erram:\n• A menoridade agrava.\n• A lei fixa um terço, não o dobro.\n• Há agravamento expresso."
+    },
+    {
+     "q": "Impedir o acesso às entradas sociais e elevadores de edifício residencial, por preconceito de raça, é punido com reclusão de:",
+     "a": [
+      "1 a 3 anos.",
+      "2 a 5 anos.",
+      "3 a 5 anos.",
+      "6 meses a 1 ano."
+     ],
+     "c": 0,
+     "e": "É o art. 11.\nPor que as outras erram:\n• 2 a 5 é a pena para cargo público e emprego.\n• 3 a 5 é a pena para escola e hotel.\n• A lei fixa 1 a 3 anos."
+    },
+    {
+     "q": "Recusar hospedagem em hotel por preconceito de cor é punido com reclusão de:",
+     "a": [
+      "1 a 3 anos.",
+      "2 a 4 anos.",
+      "2 a 5 anos.",
+      "3 a 5 anos."
+     ],
+     "c": 3,
+     "e": "É o art. 7º.\nPor que as outras erram:\n• 1 a 3 é a pena para bares e restaurantes.\n• 2 a 4 é a pena para Forças Armadas e casamento.\n• 2 a 5 é a pena para cargo e emprego."
+    }
+   ]
   },
   {
    "t": "Lei 7.716/1989: incitação, meios de comunicação e disposições finais (art. 20 e seguintes)",
    "r": [
     "Art. 20: praticar, induzir ou incitar a discriminação ou preconceito de raça, cor, etnia, religião ou procedência nacional: reclusão de 1 a 3 anos e multa. §1º: fabricar, comercializar, distribuir ou veicular símbolos, emblemas, ornamentos, distintivos ou propaganda que utilizem a cruz suástica ou gamada, para fins de divulgação do nazismo: reclusão de 2 a 5 anos e multa. §2º: se qualquer dos crimes é cometido por intermédio dos meios de comunicação social, de publicação em redes sociais, da rede mundial de computadores ou de publicação de qualquer natureza: reclusão de 2 a 5 anos e multa.",
-    "Art. 20, §2º-A (Lei 14.532/2023): se o crime for cometido no contexto de atividades esportivas, religiosas, artísticas ou culturais destinadas ao público: pena de reclusão de 2 a 5 anos, proibição de frequência, por 3 anos, a locais destinados a práticas esportivas, artísticas ou culturais destinadas ao público, conforme o caso, e multa. §3º: no caso do §2º, o juiz poderá determinar, ouvido o Ministério Público ou a pedido deste, ainda antes do inquérito policial, sob pena de desobediência: o recolhimento imediato ou a busca e apreensão dos exemplares do material respectivo; a cessação das respectivas transmissões radiofônicas, televisivas, eletrônicas ou da publicação por qualquer meio; a interdição das respectivas mensagens ou páginas de informação na rede mundial de computadores.",
-    "Art. 20-A: os crimes previstos na Lei terão as penas aumentadas de 1/3 até a metade, quando ocorrerem em contexto ou com intuito de descontração, diversão ou recreação. Art. 20-C: na interpretação desta Lei, o juiz deve considerar como discriminatória qualquer atitude ou tratamento dado à pessoa ou a grupos minoritários que cause constrangimento, humilhação, vergonha, medo ou exposição indevida, e que usualmente não se dispensaria a outros grupos em razão da cor, etnia, religião ou procedência.",
+    "Art. 20, §2º-A (Lei 14.532/2023): se o crime for cometido no contexto de atividades esportivas, religiosas, artísticas ou culturais destinadas ao público: pena de reclusão de 2 a 5 anos, proibição de frequência, por 3 anos, a locais destinados a práticas esportivas, artísticas ou culturais destinadas ao público, conforme o caso. §3º: no caso do §2º, o juiz poderá determinar, ouvido o Ministério Público ou a pedido deste, ainda antes do inquérito policial, sob pena de desobediência: o recolhimento imediato ou a busca e apreensão dos exemplares do material respectivo; a cessação das respectivas transmissões radiofônicas, televisivas, eletrônicas ou da publicação por qualquer meio; a interdição das respectivas mensagens ou páginas de informação na rede mundial de computadores.",
+    "Art. 20-A: os crimes previstos na Lei terão as penas aumentadas de 1/3 até a metade, quando ocorrerem em contexto ou com intuito de descontração, diversão ou recreação. Art. 20-B: as penas dos arts. 2º-A e 20 aumentam de 1/3 até a metade quando o crime é praticado por funcionário público no exercício das funções ou a pretexto de exercê-las. Art. 20-D: a vítima de racismo deve estar acompanhada de advogado ou defensor público em todos os atos processuais. Art. 20-C: na interpretação desta Lei, o juiz deve considerar como discriminatória qualquer atitude ou tratamento dado à pessoa ou a grupos minoritários que cause constrangimento, humilhação, vergonha, medo ou exposição indevida, e que usualmente não se dispensaria a outros grupos em razão da cor, etnia, religião ou procedência.",
     "Obs.: o STF, no HC 82.424 (caso Ellwanger), reconheceu que o antissemitismo é crime de racismo, por considerar que raça é conceito sociopolítico; e na ADO 26 e MI 4733 equiparou a homofobia e a transfobia ao racismo, enquanto não houver lei específica."
    ],
    "p": [
@@ -5058,7 +5286,64 @@
      "e": "É discriminatória a atitude que cause constrangimento, humilhação, vergonha, medo ou exposição indevida a pessoa ou a grupos minoritários e que usualmente não se dispensaria a outros grupos (art. 20-C).\nPor que as outras erram:\n• “Apenas prejuízo patrimonial”, “apenas lesão física” e “apenas prisão” reduzem o conceito a um só efeito."
     }
    ],
-   "k": "leg-41"
+   "k": "leg-41",
+   "q2": [
+    {
+     "q": "Quando os crimes da Lei 7.716 ocorrem em contexto ou com intuito de descontração ou recreação, as penas são:",
+     "a": [
+      "aumentadas de um terço até a metade.",
+      "reduzidas pela metade.",
+      "substituídas por advertência.",
+      "extintas, por falta de dolo."
+     ],
+     "c": 0,
+     "e": "É o art. 20-A, ligado ao chamado racismo recreativo.\nPor que as outras erram:\n• A lei agrava, não reduz.\n• Não há substituição por advertência.\n• A brincadeira não exclui o crime."
+    },
+    {
+     "q": "Obstar ou empregar violência contra práticas religiosas, por preconceito, é punido:",
+     "a": [
+      "apenas como lesão corporal.",
+      "somente com multa.",
+      "com as penas do art. 20, caput, sem prejuízo da pena da violência.",
+      "como contravenção."
+     ],
+     "c": 2,
+     "e": "É o art. 20, §2º-B.\nPor que as outras erram:\n• A violência é punida à parte, além desse crime.\n• A pena inclui reclusão.\n• É crime, não contravenção."
+    },
+    {
+     "q": "Se o crime do art. 20 for cometido no contexto de atividade esportiva destinada ao público, além da reclusão há:",
+     "a": [
+      "cassação da cidadania.",
+      "proibição de frequência a locais dessas atividades por 3 anos.",
+      "prisão perpétua.",
+      "suspensão dos direitos civis por 10 anos."
+     ],
+     "c": 1,
+     "e": "É o art. 20, §2º-A.\nPor que as outras erram:\n• Não existe cassação de cidadania.\n• A Constituição veda pena perpétua.\n• A lei não prevê isso."
+    },
+    {
+     "q": "Nos crimes dos arts. 2º-A e 20, praticados por funcionário público no exercício das funções, a pena é:",
+     "a": [
+      "aumentada de um terço até a metade.",
+      "a mesma.",
+      "reduzida de um terço.",
+      "convertida em sanção administrativa."
+     ],
+     "c": 0,
+     "e": "É o art. 20-B.\nPor que as outras erram:\n• Há aumento expresso.\n• A condição agrava.\n• A responsabilidade penal permanece."
+    },
+    {
+     "q": "Na hipótese de crime praticado por meios de comunicação ou internet, o juiz pode determinar, ainda antes do inquérito:",
+     "a": [
+      "a prisão perpétua do autor.",
+      "a interdição das respectivas mensagens ou páginas na internet.",
+      "o confisco de todos os bens do provedor.",
+      "o bloqueio de toda a internet no Município."
+     ],
+     "c": 1,
+     "e": "É o art. 20, §3º, III.\nPor que as outras erram:\n• Não existe prisão perpétua.\n• A medida recai sobre o conteúdo.\n• A medida é limitada às mensagens e páginas."
+    }
+   ]
   },
   {
    "t": "Estatuto da Igualdade Racial: objeto, conceitos e direitos fundamentais (Lei 12.288/2010)",
@@ -5130,14 +5415,71 @@
      "e": "Sinapir é o Sistema Nacional de Promoção da Igualdade Racial, que organiza e articula as ações e políticas do Estatuto.\nPor que as outras erram:\n• Sinarm é o Sistema Nacional de Armas.\n• Sinase é o Sistema Nacional de Atendimento Socioeducativo.\n• Sisnad é o Sistema Nacional de Políticas Públicas sobre Drogas."
     }
    ],
-   "k": "leg-42"
+   "k": "leg-42",
+   "q2": [
+    {
+     "q": "Desigualdade racial, para o Estatuto, é:",
+     "a": [
+      "qualquer diferença salarial entre cargos distintos.",
+      "somente a recusa de atendimento em estabelecimento comercial.",
+      "toda situação injustificada de diferenciação no acesso a bens, serviços e oportunidades por raça, cor, descendência ou origem.",
+      "a existência de ações afirmativas."
+     ],
+     "c": 2,
+     "e": "É o art. 1º, parágrafo único, II.\nPor que as outras erram:\n• Diferença justificada por cargo não é o conceito.\n• O conceito é bem mais amplo.\n• Ações afirmativas servem para corrigir a desigualdade."
+    },
+    {
+     "q": "Nos estabelecimentos de ensino fundamental e médio, públicos e privados, é obrigatório o estudo:",
+     "a": [
+      "apenas da história europeia.",
+      "de uma religião de matriz africana.",
+      "de um idioma africano.",
+      "da história geral da África e da população negra no Brasil."
+     ],
+     "c": 3,
+     "e": "É o art. 11.\nPor que as outras erram:\n• A obrigação é sobre África e população negra.\n• O ensino religioso não é imposto.\n• Não há exigência de idioma."
+    },
+    {
+     "q": "A participação dos Estados, do Distrito Federal e dos Municípios no Sinapir se dá:",
+     "a": [
+      "obrigatoriamente, por força da lei.",
+      "apenas por convênio com a ONU.",
+      "somente após plebiscito.",
+      "mediante adesão."
+     ],
+     "c": 3,
+     "e": "É o art. 47, §1º.\nPor que as outras erram:\n• A adesão é voluntária.\n• Não envolve a ONU.\n• Não há plebiscito."
+    },
+    {
+     "q": "É assegurada assistência religiosa aos praticantes de religiões de matriz africana internados em instituições coletivas:",
+     "a": [
+      "exceto aos presos.",
+      "inclusive àqueles submetidos a pena privativa de liberdade.",
+      "somente em hospitais privados.",
+      "apenas com ordem judicial."
+     ],
+     "c": 1,
+     "e": "É o art. 25.\nPor que as outras erram:\n• Os presos estão expressamente incluídos.\n• Vale também para hospitais e outras instituições.\n• Não se exige ordem judicial."
+    },
+    {
+     "q": "As ações de promoção da igualdade no mercado de trabalho assegurarão, entre os beneficiários:",
+     "a": [
+      "a exclusividade para homens.",
+      "o sorteio como critério único.",
+      "o princípio da proporcionalidade de gênero.",
+      "a idade mínima de 30 anos."
+     ],
+     "c": 2,
+     "e": "É o art. 39, §4º.\nPor que as outras erram:\n• A lei busca equilíbrio de gênero.\n• Sorteio não é critério previsto.\n• Não há essa idade mínima."
+    }
+   ]
   },
   {
    "t": "Abuso de autoridade: sujeitos ativos, ação penal, efeitos e responsabilidades (arts. 2º a 9º)",
    "r": [
-    "Art. 2º: é sujeito ativo do crime de abuso de autoridade qualquer agente público, servidor ou não, da administração direta, indireta ou fundacional de qualquer dos Poderes da União, dos Estados, do Distrito Federal, dos Municípios e de Território, compreendendo, mas não se limitando a: servidores públicos e militares ou pessoas a eles equiparadas; membros do Poder Legislativo; membros do Poder Executivo; membros do Poder Judiciário; membros do Ministério Público; e membros dos tribunais ou conselhos de contas. Reputa-se agente público, para os efeitos da Lei, todo aquele que exerce, ainda que transitoriamente ou sem remuneração, por eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, mandato, cargo, emprego ou função.",
+    "Art. 1º, §§1º e 2º: só há crime se o agente tiver a finalidade específica de prejudicar outrem, beneficiar a si mesmo ou a terceiro, ou agir por mero capricho ou satisfação pessoal; a divergência na interpretação da lei ou das provas não é abuso de autoridade. Art. 2º: é sujeito ativo do crime de abuso de autoridade qualquer agente público, servidor ou não, da administração direta, indireta ou fundacional de qualquer dos Poderes da União, dos Estados, do Distrito Federal, dos Municípios e de Território, compreendendo, mas não se limitando a: servidores públicos e militares ou pessoas a eles equiparadas; membros do Poder Legislativo; membros do Poder Executivo; membros do Poder Judiciário; membros do Ministério Público; e membros dos tribunais ou conselhos de contas. Reputa-se agente público, para os efeitos da Lei, todo aquele que exerce, ainda que transitoriamente ou sem remuneração, por eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, mandato, cargo, emprego ou função.",
     "Art. 3º: os crimes previstos na Lei são de ação penal pública incondicionada. A ação privada subsidiária da pública será admitida se a ação penal pública não for intentada no prazo legal, cabendo ao Ministério Público aditar a queixa, repudiá-la e oferecer denúncia substitutiva, intervir em todos os termos do processo, fornecer elementos de prova, interpor recurso e, a todo tempo, no caso de negligência do querelante, retomar a ação como parte principal. A ação privada subsidiária será exercida no prazo de 6 meses, contado da data em que se esgotar o prazo para oferecimento da denúncia.",
-    "Art. 4º: são efeitos da condenação tornar certa a obrigação de indenizar o dano causado pelo crime, fixando o juiz, quando possível, o valor mínimo para a reparação, considerando os prejuízos sofridos pelo ofendido; a inabilitação para o exercício de cargo, mandato ou função pública, pelo período de 1 a 5 anos; e a perda do cargo, do mandato ou da função pública. Os efeitos de inabilitação e de perda do cargo são condicionados à ocorrência de reincidência em crime de abuso de autoridade e não são automáticos, devendo ser declarados motivadamente na sentença.",
+    "Art. 4º: são efeitos da condenação tornar certa a obrigação de indenizar o dano causado pelo crime, devendo o juiz, a requerimento do ofendido, fixar na sentença o valor mínimo para a reparação, considerando os prejuízos sofridos pelo ofendido; a inabilitação para o exercício de cargo, mandato ou função pública, pelo período de 1 a 5 anos; e a perda do cargo, do mandato ou da função pública. Os efeitos de inabilitação e de perda do cargo são condicionados à ocorrência de reincidência em crime de abuso de autoridade e não são automáticos, devendo ser declarados motivadamente na sentença.",
     "Art. 5º: as penas restritivas de direitos substitutivas das privativas de liberdade previstas na Lei são a prestação de serviços à comunidade ou a entidades públicas e a suspensão do exercício do cargo, da função ou do mandato, pelo prazo de 1 a 6 meses, com a perda dos vencimentos e das vantagens. Art. 6º: as penas previstas na Lei serão aplicadas independentemente das sanções de natureza civil ou administrativa cabíveis. Art. 7º: as responsabilidades civil e administrativa são independentes da criminal, não se podendo mais questionar sobre a existência ou a autoria do fato quando essas questões tenham sido decididas no juízo criminal.",
     "Art. 8º: faz coisa julgada em âmbito cível, assim como no administrativo-disciplinar, a sentença penal que reconhecer ter sido o ato praticado em estado de necessidade, em legítima defesa, em estrito cumprimento de dever legal ou no exercício regular de direito. Art. 9º: decretar medida de privação da liberdade em manifesta desconformidade com as hipóteses legais: detenção de 1 a 4 anos e multa. Incorre na mesma pena a autoridade judiciária que, dentro de prazo razoável, deixar de relaxar a prisão manifestamente ilegal; substituir a prisão preventiva por medida cautelar diversa ou de conceder liberdade provisória, quando manifestamente cabível; ou deferir liminar ou ordem de habeas corpus, quando manifestamente cabível."
    ],
@@ -5203,7 +5545,64 @@
      "e": "A suspensão do exercício do cargo, função ou mandato, como pena restritiva de direitos, dura de 1 a 6 meses, com perda dos vencimentos e das vantagens (art. 5º, II).\nPor que as outras erram:\n• “30 dias”, “6 meses a 2 anos” e “1 a 3 anos” não são o prazo da lei.\nA outra pena restritiva é a prestação de serviços à comunidade ou a entidades públicas."
     }
    ],
-   "k": "leg-52"
+   "k": "leg-52",
+   "q2": [
+    {
+     "q": "Para que a conduta configure abuso de autoridade, exige-se que o agente atue:",
+     "a": [
+      "com a finalidade específica de prejudicar outrem, beneficiar a si ou a terceiro, ou por mero capricho ou satisfação pessoal.",
+      "apenas de forma culposa.",
+      "com qualquer erro, ainda que sem intenção.",
+      "somente com intenção de lucro."
+     ],
+     "c": 0,
+     "e": "É o art. 1º, §1º.\nPor que as outras erram:\n• A lei exige finalidade específica, incompatível com culpa.\n• O mero erro não basta.\n• O lucro não é a única finalidade."
+    },
+    {
+     "q": "A divergência na interpretação de lei ou na avaliação de fatos e provas:",
+     "a": [
+      "configura sempre abuso de autoridade.",
+      "não configura abuso de autoridade.",
+      "configura abuso se o tribunal reformar a decisão.",
+      "configura abuso apenas para juízes."
+     ],
+     "c": 1,
+     "e": "É o art. 1º, §2º.\nPor que as outras erram:\n• A lei exclui expressamente essa hipótese.\n• A reforma da decisão não gera crime.\n• A regra vale para todos os agentes."
+    },
+    {
+     "q": "Decretar condução coercitiva de testemunha manifestamente descabida ou sem prévia intimação é punido com:",
+     "a": [
+      "detenção de 1 a 4 anos e multa.",
+      "reclusão de 4 a 10 anos.",
+      "apenas censura.",
+      "detenção de 15 dias a 1 mês."
+     ],
+     "c": 0,
+     "e": "É o art. 10.\nPor que as outras erram:\n• A pena da lei é de detenção de 1 a 4 anos.\n• Há pena criminal.\n• A lei não fixa pena tão baixa."
+    },
+    {
+     "q": "Cumprir mandado de busca e apreensão domiciliar em que horário configura abuso de autoridade, segundo a Lei 13.869?",
+     "a": [
+      "Após as 18h ou antes das 6h.",
+      "Somente após a meia-noite.",
+      "Após as 21h ou antes das 5h.",
+      "Em qualquer horário de fim de semana."
+     ],
+     "c": 2,
+     "e": "É o art. 22, §1º, III.\nPor que as outras erram:\n• Os marcos da lei são 21h e 5h.\n• O limite começa às 21h.\n• O dia da semana não é o critério."
+    },
+    {
+     "q": "Deixar de entregar ao preso, no prazo de 24 horas, a nota de culpa:",
+     "a": [
+      "é mera irregularidade sem consequência.",
+      "é crime somente se o preso pedir.",
+      "só gera responsabilidade civil.",
+      "é crime de abuso de autoridade (art. 12)."
+     ],
+     "c": 3,
+     "e": "É o art. 12, parágrafo único, III, observada a finalidade específica do art. 1º.\nPor que as outras erram:\n• A lei tipifica a conduta.\n• Não depende de pedido.\n• Há responsabilidade penal, além da civil."
+    }
+   ]
   }
  ]
 }
