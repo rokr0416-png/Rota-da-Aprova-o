@@ -2635,7 +2635,7 @@
    "r": [
     "Art. 1º: o Sistema Nacional de Armas (Sinarm), instituído no Ministério da Justiça, no âmbito da Polícia Federal, tem circunscrição em todo o território nacional. Art. 2º: ao Sinarm compete, entre outras funções, identificar as características e propriedades das armas de fogo, cadastrar as autorizações de porte, as perdas, os furtos, roubos e outras ocorrências, cadastrar as apreensões e os armeiros e cadastrar mudanças de propriedade e comercialização.",
     "Art. 3º: é obrigatório o registro de arma de fogo no órgão competente. Parágrafo único: as armas de fogo de uso restrito serão registradas no Comando do Exército, na forma do regulamento. Art. 4º: para adquirir arma de fogo de uso permitido, o interessado deverá, além de declarar a efetiva necessidade, comprovar: I) idoneidade, com certidões negativas de antecedentes criminais das Justiças Federal, Estadual, Militar e Eleitoral e de não estar respondendo a inquérito policial ou processo criminal; II) ocupação lícita e residência certa; III) capacidade técnica e aptidão psicológica.",
-    "Art. 4º, §1º: a autorização de compra de arma de fogo é intransferível. §2º: a aquisição de munição somente poderá ser feita no calibre correspondente à arma registrada. Art. 28: é vedada a aquisição de arma de fogo por quem tem menos de 25 anos, salvo para os integrantes das entidades do art. 6º.",
+    "Art. 4º, §1º: a autorização de compra de arma de fogo é intransferível. §2º: a aquisição de munição somente poderá ser feita no calibre correspondente à arma registrada. Art. 28: é vedado ao menor de 25 anos adquirir arma de fogo, ressalvados os integrantes das instituições dos incisos I, II, III, V, VI, VII e X do art. 6º.",
     "Art. 5º: o certificado de Registro de Arma de Fogo, com validade em todo o território nacional, autoriza o proprietário a manter a arma exclusivamente no interior de sua residência ou domicílio, ou dependência desses, ou, ainda, no seu local de trabalho, desde que seja ele o titular ou o responsável legal pelo estabelecimento ou empresa. Em área rural, considera-se residência ou domicílio toda a extensão do respectivo imóvel (§5º). Art. 11: é cobrada taxa pelos serviços de registro, renovação, segunda via e porte, nos valores do Anexo da Lei.",
     "Art. 23: a classificação legal, técnica e geral, bem como a definição das armas de fogo e demais produtos controlados, de usos proibidos, restritos, permitidos ou obsoletos, será disciplinada em ato do chefe do Poder Executivo, mediante proposta do Comando do Exército. Art. 24: compete ao Comando do Exército autorizar e fiscalizar a produção, exportação, importação, desembaraço alfandegário e o comércio de armas de fogo e demais produtos controlados."
    ],
@@ -2701,7 +2701,64 @@
      "e": "A autorização de compra de arma de fogo é intransferível (art. 4º, §1º).\nPor que as outras erram:\n• Transferível a parentes ou a amigos contraria a lei.\n• “Permanente e irrevogável” não consta do Estatuto."
     }
    ],
-   "k": "leg-25"
+   "k": "leg-25",
+   "q2": [
+    {
+     "q": "Entre as competências do Sinarm está:",
+     "a": [
+      "julgar os crimes previstos no Estatuto do Desarmamento.",
+      "registrar as armas de fogo das Forças Armadas.",
+      "fabricar as armas usadas pelos órgãos de segurança pública.",
+      "cadastrar as apreensões de armas de fogo, inclusive as vinculadas a procedimentos policiais e judiciais."
+     ],
+     "c": 3,
+     "e": "É o art. 2º, VII.\nPor que as outras erram:\n• O Sinarm é um sistema de cadastro; não julga crimes.\n• As armas das Forças Armadas e Auxiliares constam de registros próprios (art. 2º, parágrafo único).\n• O Sinarm não fabrica armas."
+    },
+    {
+     "q": "A autorização de compra de arma de fogo deve ser concedida, ou recusada com fundamentação, no prazo de:",
+     "a": [
+      "10 dias corridos.",
+      "30 dias úteis, contados do requerimento.",
+      "90 dias úteis.",
+      "48 horas."
+     ],
+     "c": 1,
+     "e": "É o art. 4º, §6º.\nPor que as outras erram:\n• O prazo legal é de 30 dias úteis.\n• 90 dias não está previsto para essa decisão.\n• 48 horas é o prazo de envio de armas apreendidas ao Exército."
+    },
+    {
+     "q": "O certificado de registro de arma de fogo é expedido pela:",
+     "a": [
+      "Polícia Federal, precedido de autorização do Sinarm.",
+      "Polícia Civil, sem autorização prévia.",
+      "Guarda Municipal, mediante convênio.",
+      "Justiça Federal."
+     ],
+     "c": 0,
+     "e": "É o art. 5º, §1º.\nPor que as outras erram:\n• O registro é federal.\n• Guarda Municipal não expede registro.\n• O Judiciário não expede registro de arma."
+    },
+    {
+     "q": "Para a renovação do certificado de registro, os requisitos do art. 4º devem ser comprovados periodicamente, em período não inferior a:",
+     "a": [
+      "1 ano.",
+      "2 anos.",
+      "3 anos.",
+      "10 anos."
+     ],
+     "c": 2,
+     "e": "O art. 5º, §2º, fixa período não inferior a 3 anos, conforme o regulamento.\nPor que as outras erram:\n• 1 ano é menos que o mínimo legal.\n• 2 anos também é menos que o mínimo.\n• A lei fixa o mínimo em 3 anos; 10 anos não é o número da lei."
+    },
+    {
+     "q": "A comercialização de armas de fogo, acessórios e munições entre pessoas físicas:",
+     "a": [
+      "é livre entre parentes.",
+      "depende apenas de recibo assinado.",
+      "somente se efetiva mediante autorização do Sinarm.",
+      "é permitida sem autorização se a arma tiver registro."
+     ],
+     "c": 2,
+     "e": "É o art. 4º, §5º.\nPor que as outras erram:\n• Parentesco não dispensa autorização.\n• O recibo não substitui a autorização.\n• O registro não autoriza a transferência livre."
+    }
+   ]
   },
   {
    "t": "Estatuto do Desarmamento: porte de arma de fogo (arts. 6º a 10)",
@@ -2710,7 +2767,7 @@
     "Art. 6º, §5º: aos residentes em áreas rurais, maiores de 25 anos, que comprovem depender do emprego de arma de fogo para prover sua subsistência alimentar familiar, será autorizado o porte, na categoria caçador para subsistência, de arma de uso permitido, de tiro simples, com 1 ou 2 canos, de alma lisa e de calibre igual ou inferior a 16, desde que o interessado comprove a efetiva necessidade.",
     "Art. 7º: as armas de fogo utilizadas pelos empregados das empresas de segurança privada e de transporte de valores, constituídas na forma da lei, serão de propriedade, responsabilidade e guarda das respectivas empresas, somente podendo ser utilizadas quando em serviço, devendo essas observar as condições de uso e de armazenagem estabelecidas pelo órgão competente. O extravio deve ser comunicado à Polícia Federal em 24 horas.",
     "Art. 10: a autorização para o porte de arma de fogo de uso permitido, em todo o território nacional, é de competência da Polícia Federal e depende de autorização do Sinarm. A autorização exige comprovação de efetiva necessidade por exercício de atividade profissional de risco ou de ameaça à integridade física, atendimento dos requisitos do art. 4º e apresentação de documentação de propriedade da arma e de registro no órgão competente.",
-    "Art. 10, §2º: a autorização de porte perderá automaticamente a eficácia caso o portador seja detido ou abordado em estado de embriaguez ou sob efeito de substâncias químicas ou alucinógenas. A autorização de porte é pessoal, intransferível e revogável a qualquer tempo, e tem eficácia temporária e territorial limitada, nos termos de atos regulamentares."
+    "Art. 10, §2º: a autorização de porte perderá automaticamente a eficácia caso o portador seja detido ou abordado em estado de embriaguez ou sob efeito de substâncias químicas ou alucinógenas. Pelo regulamento, o porte é pessoal, intransferível e revogável; a lei admite que seja concedido com eficácia temporária e territorial limitada (art. 10, §1º)."
    ],
    "p": [
     "Regra: porte proibido em todo o território nacional, salvo exceções legais.",
@@ -2774,7 +2831,64 @@
      "e": "Na ADI 5538, o STF declarou inconstitucionais as distinções entre guardas municipais por número de habitantes do Município (art. 6º, III e IV).\nPor que as outras erram:\n• Idade, carga horária e gênero do agente não foram o critério discutido.\nResultado: o porte alcança as guardas municipais em geral, nas condições do regulamento."
     }
    ],
-   "k": "leg-26"
+   "k": "leg-26",
+   "q2": [
+    {
+     "q": "A autorização de porte para integrantes das guardas municipais está condicionada, entre outros requisitos:",
+     "a": [
+      "à formação funcional em estabelecimentos de ensino de atividade policial e à existência de mecanismos de fiscalização e controle interno.",
+      "à aprovação do porte pela Câmara Municipal.",
+      "ao tempo mínimo de 10 anos na carreira.",
+      "ao pagamento de taxa individual de porte."
+     ],
+     "c": 0,
+     "e": "É o art. 6º, §3º, com supervisão do Ministério da Justiça.\nPor que as outras erram:\n• A lei não submete o porte à Câmara.\n• Não há tempo mínimo de carreira.\n• Os integrantes do inciso III são isentos das taxas do art. 11 (§2º)."
+    },
+    {
+     "q": "As armas usadas por empregados de empresas de segurança privada:",
+     "a": [
+      "são de propriedade do vigilante, que pode portá-las de folga.",
+      "pertencem à Polícia Federal.",
+      "podem ser levadas para casa com autorização verbal do gerente.",
+      "são de propriedade, responsabilidade e guarda da empresa, e só podem ser usadas em serviço."
+     ],
+     "c": 3,
+     "e": "É o art. 7º; registro e porte são expedidos em nome da empresa.\nPor que as outras erram:\n• A propriedade é da empresa e o uso é restrito ao serviço.\n• A Polícia Federal expede os documentos, mas não é a dona.\n• Não há uso fora de serviço."
+    },
+    {
+     "q": "Perda, furto ou roubo de arma sob guarda de empresa de segurança privada deve ser registrado e comunicado à Polícia Federal nas primeiras:",
+     "a": [
+      "48 horas.",
+      "24 horas depois de ocorrido o fato.",
+      "72 horas.",
+      "5 dias úteis."
+     ],
+     "c": 1,
+     "e": "É o art. 7º, §1º; a omissão configura o crime do art. 13, parágrafo único.\nPor que as outras erram:\n• 48 horas é o prazo de envio de armas apreendidas ao Exército.\n• 72 horas não é o prazo desse dispositivo.\n• O prazo legal é contado em horas: 24."
+    },
+    {
+     "q": "O caçador para subsistência que der outro uso à arma:",
+     "a": [
+      "sofre apenas advertência administrativa.",
+      "responde somente por omissão de cautela.",
+      "responde, conforme o caso, por porte ilegal ou disparo de arma de fogo de uso permitido.",
+      "não comete infração, pois o porte é amplo."
+     ],
+     "c": 2,
+     "e": "É o art. 6º, §6º.\nPor que as outras erram:\n• A lei prevê responsabilização penal.\n• Omissão de cautela trata de menor ou pessoa com deficiência mental.\n• O porte é concedido só para a subsistência."
+    },
+    {
+     "q": "Como regra do art. 28, é vedado adquirir arma de fogo ao menor de:",
+     "a": [
+      "18 anos, sem exceções.",
+      "25 anos, ressalvados os integrantes das instituições indicadas na própria norma.",
+      "21 anos, ressalvados os militares.",
+      "30 anos, sem exceções."
+     ],
+     "c": 1,
+     "e": "O art. 28 fixa 25 anos e ressalva integrantes de órgãos como Forças Armadas, polícias e guardas municipais.\nPor que as outras erram:\n• A idade da lei é 25, e há exceções.\n• 21 anos não é o limite legal.\n• 30 anos não é o limite legal."
+    }
+   ]
   },
   {
    "t": "Estatuto do Desarmamento: crimes de posse, porte, disparo e omissão (arts. 12 a 16)",
@@ -2846,7 +2960,64 @@
      "e": "Omissão de cautela (art. 13): detenção de 1 a 2 anos e multa.\nPor que as outras erram:\n• “Reclusão de 2 a 4 anos” é a do porte ilegal e do disparo.\n• “Detenção de 1 a 3 anos” é a da posse irregular.\n• “Reclusão de 3 a 6 anos” é a do uso restrito.\nO crime é deixar de observar cautelas para que menor de 18 anos ou pessoa com deficiência mental se apodere da arma."
     }
    ],
-   "k": "leg-27"
+   "k": "leg-27",
+   "q2": [
+    {
+     "q": "Quem possui arma de fogo de uso permitido, em desacordo com a lei, dentro da própria residência, responde por:",
+     "a": [
+      "porte ilegal (art. 14), punido com reclusão.",
+      "comércio ilegal (art. 17).",
+      "omissão de cautela (art. 13).",
+      "posse irregular (art. 12), punida com detenção."
+     ],
+     "c": 3,
+     "e": "Na residência, ou no local de trabalho do titular ou responsável, há posse, não porte.\nPor que as outras erram:\n• Porte ocorre fora desses limites.\n• Não há atividade comercial.\n• Omissão de cautela envolve menor ou pessoa com deficiência mental."
+    },
+    {
+     "q": "O disparo de arma de fogo em via pública só configura o crime do art. 15 quando:",
+     "a": [
+      "a conduta não tem como finalidade a prática de outro crime.",
+      "o disparo atinge alguém.",
+      "a arma é de uso restrito.",
+      "o autor não tem registro da arma."
+     ],
+     "c": 0,
+     "e": "A ressalva está no próprio art. 15: se o disparo é meio para outro crime, responde-se por este.\nPor que as outras erram:\n• Não se exige resultado lesivo.\n• O tipo do art. 15 não depende da classe da arma.\n• O registro não afasta o crime de disparo."
+    },
+    {
+     "q": "Portar arma de fogo de uso permitido com numeração raspada configura:",
+     "a": [
+      "apenas o porte ilegal do art. 14.",
+      "omissão de cautela.",
+      "o crime do art. 16, §1º, IV.",
+      "infração administrativa."
+     ],
+     "c": 2,
+     "e": "A lei equipara a conduta à do art. 16, com reclusão de 3 a 6 anos.\nPor que as outras erram:\n• A numeração raspada desloca o fato para o art. 16.\n• Não se trata de descuido com menor.\n• É crime, não mera infração."
+    },
+    {
+     "q": "Entregar, ainda que gratuitamente, arma de fogo a adolescente é conduta punida:",
+     "a": [
+      "nas mesmas penas do art. 16.",
+      "com a pena da omissão de cautela.",
+      "apenas como contravenção penal.",
+      "com a pena da posse irregular."
+     ],
+     "c": 0,
+     "e": "É o art. 16, §1º, V.\nPor que as outras erram:\n• Na omissão de cautela há descuido, não entrega.\n• Há crime previsto no Estatuto.\n• A posse irregular tem pena menor e outra conduta."
+    },
+    {
+     "q": "Se as condutas do art. 16 envolverem arma de fogo de uso proibido, a pena é de:",
+     "a": [
+      "reclusão de 3 a 6 anos.",
+      "reclusão de 4 a 12 anos.",
+      "detenção de 1 a 3 anos.",
+      "reclusão de 8 a 16 anos."
+     ],
+     "c": 1,
+     "e": "É o art. 16, §2º.\nPor que as outras erram:\n• 3 a 6 anos é a pena para uso restrito.\n• 1 a 3 anos é a pena da posse irregular.\n• 8 a 16 anos é a pena do tráfico internacional."
+    }
+   ]
   },
   {
    "t": "Estatuto do Desarmamento: comércio ilegal, tráfico internacional e disposições gerais (arts. 17 a 37)",
@@ -2854,8 +3025,8 @@
     "Art. 17 (comércio ilegal de arma de fogo): adquirir, alugar, receber, transportar, conduzir, ocultar, ter em depósito, desmontar, montar, remontar, adulterar, vender, expor à venda, ou de qualquer forma utilizar, em proveito próprio ou alheio, no exercício de atividade comercial ou industrial, arma de fogo, acessório ou munição, sem autorização ou em desacordo com determinação legal ou regulamentar: reclusão de 6 a 12 anos e multa. Equipara-se à atividade comercial ou industrial, para efeito deste artigo, qualquer forma de prestação de serviços, fabricação ou comércio irregular ou clandestino, inclusive o exercido em residência.",
     "Art. 18 (tráfico internacional de arma de fogo): importar, exportar, favorecer a entrada ou saída do território nacional, a qualquer título, de arma de fogo, acessório ou munição, sem autorização da autoridade competente: reclusão de 8 a 16 anos e multa. Art. 19: nos crimes previstos nos arts. 17 e 18, a pena é aumentada da metade se a arma de fogo, acessório ou munição forem de uso proibido ou restrito. Art. 20: nos crimes previstos nos arts. 14, 15, 16, 17 e 18, a pena é aumentada da metade se forem praticados por integrante dos órgãos e empresas referidos nos arts. 6º, 7º e 8º ou se o agente for reincidente específico em crimes dessa natureza.",
     "Art. 22: o Ministério da Justiça poderá celebrar convênios com os Estados e o DF para o cumprimento do disposto na Lei. Art. 25: as armas de fogo apreendidas, após a elaboração do laudo pericial e sua juntada aos autos, quando não mais interessarem à persecução penal, serão encaminhadas pelo juiz competente ao Comando do Exército, no prazo máximo de 48 horas, para destruição ou doação aos órgãos de segurança pública ou às Forças Armadas, na forma do regulamento.",
-    "Art. 28: é vedada a venda de arma de fogo e munição a pessoa com menos de 25 anos, salvo para os integrantes das instituições do art. 6º. Arts. 31 e 32: os possuidores e proprietários de arma de fogo poderão, a qualquer tempo, entregá-la à Polícia Federal, mediante recibo e, presumindo-se de boa-fé, serão indenizados; o possuidor ou proprietário de arma de fogo que, de forma espontânea, entregá-la à Polícia Federal terá extinta a punibilidade de eventual posse irregular. Art. 33: multa de R$ 100.000,00 a R$ 300.000,00 a quem promover transporte, venda ou fabricação irregular.",
-    "Art. 34: os promotores ou responsáveis por eventos em locais fechados, com aglomeração superior a 1.000 pessoas, adotarão, sob pena de responsabilidade, as providências necessárias para evitar o ingresso de pessoas armadas, sendo essa a regra geral de impedir o ingresso de pessoas armadas. Art. 35: é proibida a comercialização de arma de fogo e munição em todo o território nacional, salvo para as entidades do art. 6º; esse dispositivo estava condicionado a referendo popular, realizado em 23 de outubro de 2005, quando a maioria votou pelo NÃO à proibição, mantendo-se a comercialização."
+    "Art. 28: é vedado ao menor de 25 anos adquirir arma de fogo, ressalvados os integrantes das instituições dos incisos I, II, III, V, VI, VII e X do art. 6º. Arts. 31 e 32: os possuidores e proprietários de arma de fogo poderão, a qualquer tempo, entregá-la à Polícia Federal, mediante recibo e, presumindo-se de boa-fé, serão indenizados; o possuidor ou proprietário de arma de fogo que, de forma espontânea, entregá-la à Polícia Federal terá extinta a punibilidade de eventual posse irregular. Art. 33: multa de R$ 100.000,00 a R$ 300.000,00 à empresa de transporte que leve arma ou munição sem autorização e à empresa de armamentos que faça publicidade estimulando o uso indiscriminado.",
+    "Art. 34: os promotores ou responsáveis por eventos em locais fechados, com aglomeração superior a 1.000 pessoas, adotarão, sob pena de responsabilidade, as providências necessárias para evitar o ingresso de pessoas armadas. Art. 35: é proibida a comercialização de arma de fogo e munição em todo o território nacional, salvo para as entidades do art. 6º; esse dispositivo estava condicionado a referendo popular, realizado em 23 de outubro de 2005, quando a maioria votou pelo NÃO à proibição, mantendo-se a comercialização."
    ],
    "p": [
     "Comércio ilegal: reclusão de 6 a 12 anos; tráfico internacional: reclusão de 8 a 16 anos.",
@@ -2919,7 +3090,64 @@
      "e": "As armas apreendidas, quando não mais interessarem à persecução penal, são enviadas pelo juiz ao Comando do Exército em até 48 horas, para destruição ou doação (art. 25).\nPor que as outras erram:\n• 24 horas, 10 dias e 30 dias não são o prazo da lei.\nA remessa só ocorre depois do laudo pericial e de sua juntada aos autos."
     }
    ],
-   "k": "leg-28"
+   "k": "leg-28",
+   "q2": [
+    {
+     "q": "Para o crime de comércio ilegal de arma de fogo, equipara-se à atividade comercial ou industrial:",
+     "a": [
+      "somente o comércio exercido por empresa registrada.",
+      "apenas a venda em feiras livres.",
+      "somente a importação.",
+      "qualquer prestação de serviços, fabricação ou comércio irregular ou clandestino, inclusive em residência."
+     ],
+     "c": 3,
+     "e": "É o art. 17, §1º.\nPor que as outras erram:\n• A equiparação alcança justamente o comércio clandestino.\n• Não há limitação a feiras.\n• Importação sem autorização é o art. 18."
+    },
+    {
+     "q": "Vender arma de fogo, sem autorização, a policial disfarçado, havendo elementos razoáveis de conduta criminal preexistente:",
+     "a": [
+      "é fato atípico, por ser crime impossível.",
+      "é punido com a mesma pena do comércio ilegal (art. 17, §2º).",
+      "é apenas infração administrativa.",
+      "configura somente o art. 13."
+     ],
+     "c": 1,
+     "e": "A Lei 13.964/2019 incluiu a figura do agente disfarçado.\nPor que as outras erram:\n• A lei tipifica expressamente a conduta.\n• Há crime, não só infração.\n• O art. 13 trata de omissão de cautela."
+    },
+    {
+     "q": "São vedadas a fabricação, a venda e a importação de brinquedos, réplicas e simulacros que:",
+     "a": [
+      "tenham qualquer formato de arma, mesmo para coleção autorizada.",
+      "sejam feitos de plástico.",
+      "custem acima de determinado valor.",
+      "possam ser confundidos com armas de fogo."
+     ],
+     "c": 3,
+     "e": "É o art. 26, que excetua réplicas para instrução, adestramento ou coleção autorizada.\nPor que as outras erram:\n• A coleção de usuário autorizado é exceção expressa.\n• O material não é critério.\n• O preço não é critério."
+    },
+    {
+     "q": "Promotores de eventos em locais fechados devem adotar providências para evitar o ingresso de pessoas armadas quando a aglomeração for superior a:",
+     "a": [
+      "100 pessoas.",
+      "500 pessoas.",
+      "1.000 pessoas.",
+      "10.000 pessoas."
+     ],
+     "c": 2,
+     "e": "É o art. 34.\nPor que as outras erram:\n• 100 não é o número legal.\n• 500 não é o número legal.\n• O limite é bem menor que 10.000."
+    },
+    {
+     "q": "Quem autoriza, excepcionalmente, a aquisição de armas de fogo de uso restrito é o:",
+     "a": [
+      "Comando do Exército.",
+      "Sinarm.",
+      "Ministério da Justiça.",
+      "Delegado de Polícia Civil."
+     ],
+     "c": 0,
+     "e": "É o art. 27.\nPor que as outras erram:\n• O Sinarm trata do cadastro e das armas de uso permitido.\n• A competência legal é do Comando do Exército.\n• A Polícia Civil não tem essa atribuição."
+    }
+   ]
   },
   {
    "t": "ECA: proteção integral e princípios (arts. 1º a 6º)",
