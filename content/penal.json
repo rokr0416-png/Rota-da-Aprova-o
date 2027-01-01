@@ -1197,8 +1197,8 @@
     "Art. 127 (forma qualificada): as penas dos arts. 125 (aborto provocado por terceiro sem consentimento) e 126 (com consentimento) são aumentadas de um terço, se, em consequência do aborto ou dos meios empregados para provocá-lo, a gestante sofre lesão corporal de natureza grave; e são duplicadas, se, por qualquer dessas causas, lhe sobrevém a morte.",
     "Art. 130 (perigo de contágio venéreo): expor alguém, por meio de relações sexuais ou qualquer ato libidinoso, a contágio de moléstia venérea, de que sabe ou deve saber que está contaminado: detenção de 3 meses a 1 ano, ou multa. Se é intenção do agente transmitir a moléstia: reclusão de 1 a 4 anos e multa. Somente se procede mediante representação. Art. 134 (exposição ou abandono de recém-nascido): expor ou abandonar recém-nascido, para ocultar desonra própria: detenção de 6 meses a 2 anos; lesão corporal de natureza grave: detenção de 1 a 3 anos; morte: detenção de 2 a 6 anos.",
     "Art. 135-A (condicionamento de atendimento médico-hospitalar emergencial): exigir cheque-caução, nota promissória ou qualquer garantia, bem como o preenchimento prévio de formulários administrativos, como condição para o atendimento médico-hospitalar emergencial: detenção de 3 meses a 1 ano e multa. A pena é aumentada até o dobro se da negativa de atendimento resulta lesão corporal de natureza grave, e até o triplo se resulta a morte (Lei 12.653/2012).",
-    "Honra, disposições comuns: Art. 141: as penas são aumentadas de 1/3 se qualquer dos crimes é cometido contra o Presidente da República ou chefe de governo estrangeiro; contra funcionário público, em razão de suas funções; na presença de várias pessoas, ou por meio que facilite a divulgação; contra criança, adolescente, pessoa maior de 60 anos ou com deficiência (exceto na injúria qualificada do art. 140, §3º). Se o crime é cometido mediante paga ou promessa de recompensa, aplica-se a pena em dobro. Se cometido ou divulgado em redes sociais da rede mundial de computadores, aplica-se em triplo a pena.",
-    "Art. 142: não constituem injúria ou difamação punível a ofensa irrogada em juízo, na discussão da causa, pela parte ou por seu procurador; a opinião desfavorável da crítica literária, artística ou científica, salvo quando inequívoca a intenção de injuriar ou difamar; e o conceito desfavorável emitido por funcionário público, em apreciação ou informação que preste no cumprimento de dever do ofício. Art. 143: o querelado que, antes da sentença, se retrata cabalmente da calúnia ou da difamação fica isento de pena (a injúria não admite retratação). Art. 145: nos crimes contra a honra somente se procede mediante queixa, salvo no caso de injúria real com lesão corporal; procede-se mediante requisição do Ministro da Justiça, no caso do art. 141, I, e mediante representação do ofendido, no caso do art. 141, II."
+    "Honra, disposições comuns: Art. 141: as penas são aumentadas de 1/3 se qualquer dos crimes é cometido contra o Presidente da República ou chefe de governo estrangeiro; contra funcionário público, em razão de suas funções, ou contra os Presidentes do Senado, da Câmara dos Deputados ou do STF; na presença de várias pessoas, ou por meio que facilite a divulgação; contra criança, adolescente, pessoa maior de 60 anos ou com deficiência (exceto na injúria qualificada do art. 140, §3º). Se o crime é cometido mediante paga ou promessa de recompensa, aplica-se a pena em dobro. Se cometido ou divulgado em redes sociais da rede mundial de computadores, aplica-se em triplo a pena. Se cometido contra a mulher por razões da condição do sexo feminino, aplica-se em dobro (§3º).",
+    "Art. 142: não constituem injúria ou difamação punível a ofensa irrogada em juízo, na discussão da causa, pela parte ou por seu procurador; a opinião desfavorável da crítica literária, artística ou científica, salvo quando inequívoca a intenção de injuriar ou difamar; e o conceito desfavorável emitido por funcionário público, em apreciação ou informação que preste no cumprimento de dever do ofício. Art. 143: o querelado que, antes da sentença, se retrata cabalmente da calúnia ou da difamação fica isento de pena (a injúria não admite retratação). Art. 145: nos crimes contra a honra somente se procede mediante queixa, salvo no caso de injúria real com lesão corporal; procede-se mediante requisição do Ministro da Justiça, no caso do art. 141, I, e mediante representação do ofendido, no caso do art. 141, II, e no do art. 140, §3º."
    ],
    "p": [
     "Aborto qualificado: pena aumentada de 1/3 (lesão grave) ou duplicada (morte) nos arts. 125 e 126.",
@@ -1261,6 +1261,63 @@
      "c": 2,
      "e": "Art. 134: detenção de 6 meses a 2 anos.\nPor que as outras erram:\n• “reclusão de 4 a 8 anos”: é a fraude eletrônica.\n• “detenção de 1 a 3 meses, sem multa”: é a pena da violação de domicílio.\n• “reclusão de 1 a 4 anos”: é a faixa de outros crimes, como a receptação antiga.\nMacete: lesão grave: 1 a 3; morte: 2 a 6."
     }
+   ],
+   "q2": [
+    {
+     "q": "No crime de perigo de contágio venéreo, se é intenção do agente transmitir a moléstia, a pena é de:",
+     "a": [
+      "detenção de 3 meses a 1 ano, ou multa.",
+      "reclusão de 1 a 4 anos e multa.",
+      "reclusão de 2 a 8 anos.",
+      "detenção de 6 meses a 2 anos."
+     ],
+     "c": 1,
+     "e": "É o art. 130, §1º.\nPor que as outras erram:\n• Essa é a pena da forma simples.\n• 2 a 8 anos não é a pena do art. 130.\n• Essa é a pena do abandono de recém-nascido."
+    },
+    {
+     "q": "O perigo de contágio venéreo (art. 130) é de ação penal:",
+     "a": [
+      "pública condicionada à representação.",
+      "pública incondicionada.",
+      "privada.",
+      "pública condicionada à requisição do Ministro da Justiça."
+     ],
+     "c": 0,
+     "e": "É o art. 130, §2º.\nPor que as outras erram:\n• A lei exige representação.\n• Não se procede mediante queixa.\n• A requisição é prevista em outros casos, como a honra do Presidente."
+    },
+    {
+     "q": "Nos crimes contra a honra, a regra é que somente se procede mediante:",
+     "a": [
+      "representação.",
+      "requisição do Ministro da Justiça.",
+      "ação pública incondicionada.",
+      "queixa."
+     ],
+     "c": 3,
+     "e": "É o art. 145, com as exceções do próprio artigo.\nPor que as outras erram:\n• A representação é exceção (ex.: funcionário público em razão das funções).\n• A requisição é exceção para o Presidente e chefe de governo estrangeiro.\n• Incondicionada só se a injúria real causar lesão, conforme o regime da lesão."
+    },
+    {
+     "q": "NÃO constitui injúria ou difamação punível:",
+     "a": [
+      "a ofensa publicada em rede social contra vizinho.",
+      "a ofensa dita em praça pública durante discussão.",
+      "a opinião desfavorável da crítica literária, salvo intenção inequívoca de injuriar ou difamar.",
+      "a calúnia feita em processo."
+     ],
+     "c": 2,
+     "e": "É o art. 142, II.\nPor que as outras erram:\n• Rede social agrava a pena.\n• A praça pública não está nas exclusões.\n• O art. 142 não exclui a calúnia."
+    },
+    {
+     "q": "Se o crime contra a honra é cometido mediante paga ou promessa de recompensa, a pena é aplicada:",
+     "a": [
+      "em triplo.",
+      "aumentada de um terço.",
+      "em dobro.",
+      "sem alteração."
+     ],
+     "c": 2,
+     "e": "É o art. 141, §1º.\nPor que as outras erram:\n• O triplo é para redes sociais.\n• Um terço é o aumento do caput.\n• Há aumento expresso."
+    }
    ]
   },
   {
@@ -1269,8 +1326,8 @@
     "Art. 149 (redução a condição análoga à de escravo): reduzir alguém a condição análoga à de escravo, quer submetendo-o a trabalhos forçados ou a jornada exaustiva, quer sujeitando-o a condições degradantes de trabalho, quer restringindo, por qualquer meio, sua locomoção em razão de dívida contraída com o empregador ou preposto: reclusão de 2 a 8 anos e multa, além da pena correspondente à violência. Nas mesmas penas incorre quem cerceia o uso de qualquer meio de transporte por parte do trabalhador, com o fim de retê-lo no local de trabalho, ou mantém vigilância ostensiva no local de trabalho ou se apodera de documentos ou objetos pessoais do trabalhador, com o fim de retê-lo. A pena é aumentada de metade se o crime é cometido contra criança ou adolescente, ou por motivo de preconceito de raça, cor, etnia, religião ou origem.",
     "Art. 149-A (tráfico de pessoas, Lei 13.344/2016): agenciar, aliciar, recrutar, transportar, transferir, comprar, alojar ou acolher pessoa, mediante grave ameaça, violência, coação, fraude ou abuso, com a finalidade de remover-lhe órgãos, tecidos ou partes do corpo; submetê-la a trabalho em condições análogas à de escravo; submetê-la a qualquer tipo de servidão; adoção ilegal; ou exploração sexual: reclusão de 4 a 8 anos e multa. A pena é aumentada de 1/3 até a metade se o crime for cometido por funcionário público no exercício das funções, contra criança, adolescente, pessoa idosa ou com deficiência, com prevalecimento de relações de parentesco, domésticas, de autoridade ou hierárquicas, ou se a vítima for retirada do território nacional; e reduzida de 1/3 a 2/3 se o agente for primário e não integrar organização criminosa.",
     "Art. 160 (extorsão indireta): exigir ou receber, como garantia de dívida, abusando da situação de alguém, documento que pode dar causa a procedimento criminal contra a vítima ou contra terceiro: reclusão de 1 a 3 anos e multa.",
-    "Art. 168-A (apropriação indébita previdenciária): deixar de repassar à previdência social as contribuições recolhidas dos contribuintes, no prazo e forma legais ou convencionais: reclusão de 2 a 5 anos e multa. Incorre nas mesmas penas quem deixar de recolher, no prazo legal, contribuição ou outra importância destinada à previdência social que tenha sido descontada de pagamento efetuado a segurados, a terceiros ou arrecadada do público. É extinta a punibilidade se o agente, espontaneamente, declara, confessa e efetua o pagamento antes do início da ação fiscal.",
-    "Art. 180-A (receptação de animal): adquirir, receber, transportar, conduzir, ocultar, ter em depósito ou vender, com a finalidade de produção ou comercialização, semovente domesticável de produção, ainda que abatido ou dividido em partes, que deve saber ser produto de crime: reclusão de 3 a 8 anos e multa (pena dada pela Lei 15.397/2026)."
+    "Art. 168-A (apropriação indébita previdenciária): deixar de repassar à previdência social as contribuições recolhidas dos contribuintes, no prazo e forma legais ou convencionais: reclusão de 2 a 5 anos e multa. Incorre nas mesmas penas quem deixar de recolher, no prazo legal, contribuição ou outra importância destinada à previdência social que tenha sido descontada de pagamento efetuado a segurados, a terceiros ou arrecadada do público. É extinta a punibilidade se o agente, espontaneamente, declara, confessa e efetua o pagamento antes do início da ação fiscal (a extinção não alcança o devedor contumaz inscrito no Cadin, §5º).",
+    "Art. 180-A (receptação de animal): adquirir, receber, transportar, conduzir, ocultar, ter em depósito ou vender, com a finalidade de produção ou comercialização, semovente domesticável de produção, ainda que abatido ou dividido em partes, ou animal doméstico, que sabe ou deve saber ser produto de crime: reclusão de 3 a 8 anos e multa (pena dada pela Lei 15.397/2026)."
    ],
    "p": [
     "Trabalho análogo ao de escravo: reclusão de 2 a 8 anos e multa, além da pena da violência; tráfico de pessoas: reclusão de 4 a 8 anos e multa.",
@@ -1333,6 +1390,63 @@
      "c": 3,
      "e": "Art. 180-A, com a Lei 15.397/2026: reclusão de 3 a 8 anos e multa.\nPor que as outras erram:\n• “reclusão de 2 a 5 anos e multa”: era a pena antiga.\n• “detenção de 1 a 3 anos”: não há essa detenção.\n• “reclusão de 1 a 4 anos”: não é a faixa do art. 180-A."
     }
+   ],
+   "q2": [
+    {
+     "q": "Incorre nas penas do art. 149 quem:",
+     "a": [
+      "paga salário com atraso de um dia.",
+      "exige uso de uniforme.",
+      "concede férias fora do período desejado.",
+      "mantém vigilância ostensiva no local de trabalho com o fim de reter o trabalhador."
+     ],
+     "c": 3,
+     "e": "É o art. 149, §1º, II.\nPor que as outras erram:\n• Atraso isolado não é retenção.\n• Uniforme não restringe a liberdade.\n• É matéria trabalhista, não esse crime."
+    },
+    {
+     "q": "A pena da redução a condição análoga à de escravo é aumentada de metade quando o crime é cometido:",
+     "a": [
+      "em zona rural.",
+      "contra criança ou adolescente.",
+      "por empregador pessoa jurídica.",
+      "durante a noite."
+     ],
+     "c": 1,
+     "e": "É o art. 149, §2º, I.\nPor que as outras erram:\n• O local não aumenta a pena.\n• A natureza do empregador não está entre as causas.\n• O horário é irrelevante."
+    },
+    {
+     "q": "No tráfico de pessoas, a pena é reduzida de um a dois terços se o agente:",
+     "a": [
+      "for primário e não integrar organização criminosa.",
+      "confessar o crime.",
+      "for funcionário público.",
+      "agir sem violência."
+     ],
+     "c": 0,
+     "e": "É o art. 149-A, §2º.\nPor que as outras erram:\n• A confissão é atenuante, não essa causa de redução.\n• Ser funcionário público aumenta a pena.\n• A fraude também configura o crime; isso não reduz."
+    },
+    {
+     "q": "É finalidade que caracteriza o tráfico de pessoas (art. 149-A):",
+     "a": [
+      "a cobrança de dívida civil.",
+      "a obtenção de visto turístico.",
+      "a adoção ilegal.",
+      "a contratação formal de trabalhador."
+     ],
+     "c": 2,
+     "e": "Está no inciso IV.\nPor que as outras erram:\n• Cobrar dívida não é finalidade do tipo.\n• Não há previsão sobre visto.\n• Contratação regular é lícita."
+    },
+    {
+     "q": "A apropriação indébita previdenciária tem a punibilidade extinta se o agente, espontaneamente, confessa e paga:",
+     "a": [
+      "depois do trânsito em julgado.",
+      "somente após a sentença.",
+      "a qualquer tempo, mesmo sendo devedor contumaz.",
+      "antes do início da ação fiscal."
+     ],
+     "c": 3,
+     "e": "É o art. 168-A, §2º; o §5º afasta o benefício do devedor contumaz.\nPor que as outras erram:\n• Depois do trânsito não se aplica essa regra do Código.\n• A regra exige pagamento antes da ação fiscal.\n• O devedor contumaz inscrito no Cadin é excluído."
+    }
    ]
   },
   {
@@ -1342,7 +1456,7 @@
     "Art. 314 (extravio, sonegação ou inutilização de livro ou documento): extraviar livro oficial ou qualquer documento, de que tem a guarda em razão do cargo; sonegá-lo ou inutilizá-lo, total ou parcialmente: reclusão de 1 a 4 anos, se o fato não constitui crime mais grave. Art. 315 (emprego irregular de verbas ou rendas públicas): dar às verbas ou rendas públicas aplicação diversa da estabelecida em lei: detenção de 1 a 3 meses, ou multa.",
     "Art. 318 (facilitação de contrabando ou descaminho): facilitar, com infração de dever funcional, a prática de contrabando ou descaminho (art. 334): reclusão de 3 a 8 anos e multa. Art. 319-A: deixar o Diretor de Penitenciária e/ou agente público de cumprir seu dever de vedar ao preso o acesso a aparelho telefônico, de rádio ou similar, que permita a comunicação com outros presos ou com o ambiente externo: detenção de 3 meses a 1 ano.",
     "Art. 322 (violência arbitrária): praticar violência, no exercício de função ou a pretexto de exercê-la: detenção de 6 meses a 3 anos, além da pena correspondente à violência. Art. 324 (exercício funcional ilegalmente antecipado ou prolongado): entrar no exercício de função pública antes de satisfeitas as exigências legais, ou continuar a exercê-la, sem autorização, depois de saber oficialmente que foi exonerado, removido, substituído ou suspenso: detenção de 15 dias a 1 mês, ou multa.",
-    "Art. 325 (violação de sigilo funcional): revelar fato de que tem ciência em razão do cargo e que deva permanecer em segredo, ou facilitar-lhe a revelação: detenção de 6 meses a 2 anos, ou multa, se o fato não constitui crime mais grave; se da ação ou omissão resulta dano à Administração Pública ou a outrem: reclusão de 2 a 6 anos e multa. Art. 326 (violação do sigilo de proposta de concorrência): devassar o sigilo de proposta de concorrência pública, ou proporcionar a terceiro o ensejo de devassá-lo: detenção de 3 meses a 1 ano e multa. Art. 335 (impedimento, perturbação ou fraude de concorrência): impedir, perturbar ou fraudar concorrência pública ou venda em hasta pública, afastando ou procurando afastar concorrente ou licitante, por meio de violência, grave ameaça, fraude ou oferecimento de vantagem: detenção de 6 meses a 2 anos, ou multa, além da pena correspondente à violência."
+    "Art. 325 (violação de sigilo funcional): revelar fato de que tem ciência em razão do cargo e que deva permanecer em segredo, ou facilitar-lhe a revelação: detenção de 6 meses a 2 anos, ou multa, se o fato não constitui crime mais grave; se da ação ou omissão resulta dano à Administração Pública ou a outrem: reclusão de 2 a 6 anos e multa. Art. 326 (violação do sigilo de proposta de concorrência): devassar o sigilo de proposta de concorrência pública, ou proporcionar a terceiro o ensejo de devassá-lo: detenção de 3 meses a 1 ano e multa. Art. 335 (impedimento, perturbação ou fraude de concorrência): impedir, perturbar ou fraudar concorrência pública ou venda em hasta pública, afastando ou procurando afastar concorrente ou licitante, por meio de violência, grave ameaça, fraude ou oferecimento de vantagem: detenção de 6 meses a 2 anos, ou multa, além da pena correspondente à violência. Observação de estudo: em matéria de licitações, a doutrina considera os arts. 326 e 335 superados pelos crimes dos arts. 337-E a 337-P; a prova de lei seca ainda pode cobrar o texto."
    ],
    "p": [
     "Peculato mediante erro de outrem: reclusão de 1 a 4 anos; inserção de dados falsos: reclusão de 2 a 12 anos; modificação não autorizada de sistema: detenção de 3 meses a 2 anos.",
@@ -1404,6 +1518,63 @@
      ],
      "c": 0,
      "e": "Art. 322: a pena é de detenção de 6 meses a 3 anos, além da correspondente à violência.\nPor que as outras erram:\n• “apenas se houver lesão grave”: a lesão grave não é requisito.\n• “em substituição à pena da violência”: as penas se somam, não se substituem.\n• “sem prejuízo de multa apenas”: o texto acrescenta a pena da violência, não multa."
+    }
+   ],
+   "q2": [
+    {
+     "q": "No art. 313-B (modificação não autorizada de sistema), se da alteração resulta dano para a Administração ou para o administrado, as penas são:",
+     "a": [
+      "aplicadas em dobro.",
+      "aumentadas de um terço até a metade.",
+      "reduzidas de um terço.",
+      "substituídas por advertência."
+     ],
+     "c": 1,
+     "e": "É o parágrafo único do art. 313-B.\nPor que as outras erram:\n• O aumento é de um terço até a metade.\n• O dano agrava.\n• Não há substituição."
+    },
+    {
+     "q": "Permitir, mediante empréstimo de senha, o acesso de pessoa não autorizada a banco de dados da Administração é:",
+     "a": [
+      "violação de sigilo funcional (art. 325, §1º).",
+      "emprego irregular de verbas.",
+      "violência arbitrária.",
+      "peculato mediante erro de outrem."
+     ],
+     "c": 0,
+     "e": "O art. 325, §1º, I, equipara a conduta.\nPor que as outras erram:\n• Não envolve verbas.\n• Não há violência.\n• Não há apropriação de valor recebido por erro."
+    },
+    {
+     "q": "Se da violação de sigilo funcional resulta dano à Administração Pública ou a outrem, a pena é de:",
+     "a": [
+      "detenção de 6 meses a 2 anos, ou multa.",
+      "reclusão de 2 a 6 anos e multa.",
+      "detenção de 1 a 3 meses.",
+      "reclusão de 8 a 16 anos."
+     ],
+     "c": 1,
+     "e": "É o art. 325, §2º.\nPor que as outras erram:\n• Essa é a pena da forma simples.\n• Essa é a pena do emprego irregular de verbas.\n• Não é a faixa desse crime."
+    },
+    {
+     "q": "O Diretor de Penitenciária que deixa de vedar ao preso o acesso a aparelho telefônico comete crime punido com:",
+     "a": [
+      "reclusão de 3 a 8 anos.",
+      "apenas multa.",
+      "detenção de 3 meses a 1 ano.",
+      "detenção de 15 dias a 1 mês."
+     ],
+     "c": 2,
+     "e": "É o art. 319-A.\nPor que as outras erram:\n• 3 a 8 anos é a pena da facilitação de contrabando.\n• Há pena de detenção.\n• Essa é a pena do exercício funcional antecipado, em regra."
+    },
+    {
+     "q": "O servidor que continua a exercer a função depois de saber oficialmente que foi exonerado comete:",
+     "a": [
+      "exercício funcional ilegalmente antecipado ou prolongado (art. 324).",
+      "abandono de função (art. 323).",
+      "violação de sigilo (art. 325).",
+      "extravio de documento (art. 314)."
+     ],
+     "c": 0,
+     "e": "A conduta está descrita no art. 324.\nPor que as outras erram:\n• Abandono é deixar o cargo, não permanecer nele.\n• Não há revelação de segredo.\n• Não há extravio."
     }
    ]
   }
