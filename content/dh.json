@@ -338,7 +338,64 @@
     }
    ],
    "dhn": 1,
-   "k": "leg-43"
+   "k": "leg-43",
+   "q2": [
+    {
+     "q": "A Declaração Universal dos Direitos Humanos afirma que toda pessoa tem direito à vida, à liberdade e:",
+     "a": [
+      "à propriedade de armas.",
+      "à isenção de impostos.",
+      "à segurança pessoal.",
+      "ao emprego público."
+     ],
+     "c": 2,
+     "e": "É o art. 3º.\nPor que as outras erram:\n• Não há direito a armas na Declaração.\n• Não há isenção tributária.\n• Não há direito a cargo público específico."
+    },
+    {
+     "q": "Segundo a Declaração Universal, a instrução será gratuita pelo menos:",
+     "a": [
+      "nos graus elementares e fundamentais.",
+      "no ensino superior.",
+      "na pós-graduação.",
+      "apenas na educação de adultos."
+     ],
+     "c": 0,
+     "e": "É o art. 26, que torna obrigatória a instrução elementar.\nPor que as outras erram:\n• O ensino superior deve ser acessível conforme o mérito.\n• Não há previsão de gratuidade na pós.\n• A gratuidade alcança o ensino elementar e fundamental."
+    },
+    {
+     "q": "A Declaração Universal proíbe que alguém seja arbitrariamente:",
+     "a": [
+      "intimado para depor.",
+      "multado por trânsito.",
+      "convocado para votar.",
+      "preso, detido ou exilado."
+     ],
+     "c": 3,
+     "e": "É o art. 9º.\nPor que as outras erram:\n• A intimação regular não é arbitrária.\n• Multa regular não é o tema.\n• O voto é direito político."
+    },
+    {
+     "q": "Toda pessoa tem, segundo o art. 13 da Declaração, o direito de deixar qualquer país, inclusive o próprio, e:",
+     "a": [
+      "nele não mais entrar.",
+      "perder a nacionalidade.",
+      "pedir indenização.",
+      "a ele regressar."
+     ],
+     "c": 3,
+     "e": "É a liberdade de locomoção.\nPor que as outras erram:\n• O regresso é assegurado.\n• Sair não faz perder a nacionalidade.\n• Não há indenização prevista."
+    },
+    {
+     "q": "A Declaração Universal, como instrumento jurídico, é:",
+     "a": [
+      "um tratado sujeito a ratificação pelos Estados.",
+      "uma resolução da Assembleia Geral da ONU, que não nasceu como tratado.",
+      "uma emenda à Constituição brasileira.",
+      "uma convenção da OEA."
+     ],
+     "c": 1,
+     "e": "Foi proclamada pela Assembleia Geral, e é a base do sistema internacional de proteção.\nPor que as outras erram:\n• Não foi submetida a ratificação.\n• É documento internacional da ONU.\n• A OEA aprovou a Declaração Americana e a Convenção de San José."
+    }
+   ]
   },
   {
    "t": "Pactos Internacionais: Decretos 592/1992 (PIDCP) e 591/1992 (PIDESC)",
@@ -410,7 +467,64 @@
     }
    ],
    "dhn": 1,
-   "k": "leg-44"
+   "k": "leg-44",
+   "q2": [
+    {
+     "q": "Segundo o PIDCP, a pessoa presa por infração penal tem direito de ser julgada em prazo razoável ou:",
+     "a": [
+      "de ser deportada.",
+      "de permanecer presa sem limite.",
+      "de ser posta em liberdade.",
+      "de escolher o juiz."
+     ],
+     "c": 2,
+     "e": "É o art. 9º, item 3.\nPor que as outras erram:\n• Deportação não é a consequência.\n• A prisão sem limite contraria o Pacto.\n• Não há escolha do juiz."
+    },
+    {
+     "q": "O PIDCP proíbe submeter uma pessoa, sem seu livre consentimento, a:",
+     "a": [
+      "experiências médicas ou científicas.",
+      "serviço militar.",
+      "pagamento de tributos.",
+      "identificação civil."
+     ],
+     "c": 0,
+     "e": "É o art. 7º, ao lado da proibição da tortura.\nPor que as outras erram:\n• O serviço militar tem tratamento próprio no art. 8º.\n• Tributos não são tratados ali.\n• A identificação não é vedada."
+    },
+    {
+     "q": "Segundo o PIDCP, as pessoas processadas devem, salvo circunstâncias excepcionais, ser:",
+     "a": [
+      "mantidas com os condenados.",
+      "liberadas sem processo.",
+      "julgadas por tribunal militar.",
+      "separadas das pessoas condenadas."
+     ],
+     "c": 3,
+     "e": "É o art. 10, item 2.\nPor que as outras erram:\n• A regra é a separação.\n• O processo continua.\n• Não há previsão de tribunal militar."
+    },
+    {
+     "q": "Para a realização dos direitos do PIDESC, cada Estado compromete-se a adotar medidas até:",
+     "a": [
+      "o máximo de seus recursos disponíveis.",
+      "1% do orçamento.",
+      "o valor fixado pela ONU.",
+      "o prazo de um ano."
+     ],
+     "c": 0,
+     "e": "É o art. 2º, que fundamenta a realização progressiva.\nPor que as outras erram:\n• Não há percentual fixo.\n• A ONU não fixa o valor.\n• Não há prazo de um ano para todos os direitos."
+    },
+    {
+     "q": "A Carta Internacional dos Direitos Humanos é formada pela Declaração Universal e:",
+     "a": [
+      "pela Convenção de Palermo e pela CEDAW.",
+      "pelos dois Pactos Internacionais de 1966.",
+      "pela Lei da Anistia.",
+      "apenas pelo Pacto de San José."
+     ],
+     "c": 1,
+     "e": "São o PIDCP e o PIDESC.\nPor que as outras erram:\n• Essas convenções são específicas.\n• É lei interna brasileira.\n• O Pacto de San José é do sistema interamericano."
+    }
+   ]
   },
   {
    "t": "Convenção Americana de Direitos Humanos (Pacto de San José da Costa Rica)",
@@ -483,7 +597,64 @@
     }
    ],
    "dhn": 1,
-   "k": "leg-45"
+   "k": "leg-45",
+   "q2": [
+    {
+     "q": "Segundo a Convenção Americana, a vida deve ser protegida pela lei, em geral, desde:",
+     "a": [
+      "o nascimento com vida.",
+      "os 18 anos.",
+      "o momento da concepção.",
+      "o registro civil."
+     ],
+     "c": 2,
+     "e": "É o art. 4º, item 1.\nPor que as outras erram:\n• A Convenção fala em concepção.\n• A proteção não depende da maioridade.\n• O registro é ato posterior."
+    },
+    {
+     "q": "A Convenção Americana veda a aplicação da pena de morte:",
+     "a": [
+      "apenas a estrangeiros.",
+      "somente a mulheres.",
+      "a quem era menor de 18 anos ou maior de 70 no momento do delito, e à mulher grávida.",
+      "a nenhuma pessoa em específico."
+     ],
+     "c": 2,
+     "e": "É o art. 4º, item 5.\nPor que as outras erram:\n• A nacionalidade não é critério.\n• A vedação para mulheres é no estado de gravidez.\n• Há grupos expressamente protegidos."
+    },
+    {
+     "q": "Quem tem direito de submeter um caso à decisão da Corte Interamericana?",
+     "a": [
+      "Qualquer pessoa, diretamente.",
+      "Os Estados Partes e a Comissão.",
+      "Somente o Secretário-Geral da OEA.",
+      "Organizações não governamentais, diretamente."
+     ],
+     "c": 1,
+     "e": "É o art. 61.\nPor que as outras erram:\n• A pessoa peticiona à Comissão.\n• O Secretário não submete casos.\n• ONGs peticionam à Comissão."
+    },
+    {
+     "q": "A sentença da Corte Interamericana é:",
+     "a": [
+      "sujeita a recurso à ONU.",
+      "mera recomendação.",
+      "revisável pelo tribunal do país.",
+      "definitiva e inapelável."
+     ],
+     "c": 3,
+     "e": "É o art. 67.\nPor que as outras erram:\n• Não há recurso à ONU.\n• Os Estados se comprometem a cumpri-la.\n• O tribunal nacional não a revisa."
+    },
+    {
+     "q": "A Corte Interamericana compõe-se de:",
+     "a": [
+      "sete juízes.",
+      "onze juízes.",
+      "quinze juízes.",
+      "cinco juízes."
+     ],
+     "c": 0,
+     "e": "É o art. 52.\nPor que as outras erram:\n• 11 é o número de Ministros do STF.\n• 15 é o número da Corte Internacional de Justiça.\n• Cinco não é a composição."
+    }
+   ]
   },
   {
    "t": "CEDAW e Convenção de Belém do Pará",
@@ -556,7 +727,64 @@
     }
    ],
    "dhn": 1,
-   "k": "leg-46"
+   "k": "leg-46",
+   "q2": [
+    {
+     "q": "Segundo a CEDAW, as medidas especiais destinadas a proteger a maternidade:",
+     "a": [
+      "são consideradas discriminação contra o homem.",
+      "não se consideram discriminatórias.",
+      "são proibidas.",
+      "valem por no máximo um ano."
+     ],
+     "c": 1,
+     "e": "É o art. 4º, item 2.\nPor que as outras erram:\n• A Convenção afasta expressamente a ideia de discriminação.\n• São admitidas.\n• Não há esse prazo."
+    },
+    {
+     "q": "O órgão criado pela CEDAW para examinar os progressos na sua aplicação é:",
+     "a": [
+      "o Comitê sobre a Eliminação da Discriminação contra a Mulher.",
+      "a Corte Interamericana.",
+      "o Conselho de Segurança.",
+      "a Comissão Interamericana de Mulheres."
+     ],
+     "c": 0,
+     "e": "É o art. 17.\nPor que as outras erram:\n• A Corte é do sistema da OEA.\n• O Conselho de Segurança cuida da paz internacional.\n• Essa comissão atua na Convenção de Belém do Pará."
+    },
+    {
+     "q": "A Convenção de Belém do Pará reconhece que toda mulher tem direito a uma vida livre de violência:",
+     "a": [
+      "somente na esfera privada.",
+      "apenas no trabalho.",
+      "tanto na esfera pública como na privada.",
+      "somente contra agentes do Estado."
+     ],
+     "c": 2,
+     "e": "É o art. 3º.\nPor que as outras erram:\n• A proteção alcança as duas esferas.\n• Não se restringe ao trabalho.\n• Alcança também particulares."
+    },
+    {
+     "q": "Pela Convenção de Belém do Pará, petições sobre violação dos deveres do art. 7º podem ser apresentadas:",
+     "a": [
+      "somente pelo Presidente da República.",
+      "apenas à ONU.",
+      "diretamente à Corte, por qualquer pessoa.",
+      "à Comissão Interamericana de Direitos Humanos, por qualquer pessoa, grupo ou ONG reconhecida."
+     ],
+     "c": 3,
+     "e": "É o art. 12.\nPor que as outras erram:\n• Não é exclusividade de autoridades.\n• O mecanismo é interamericano.\n• Pessoas peticionam à Comissão."
+    },
+    {
+     "q": "A CEDAW exige que os Estados assegurem a homens e mulheres, quanto ao casamento:",
+     "a": [
+      "autorização do pai da mulher.",
+      "o mesmo direito de escolher o cônjuge, com livre e pleno consentimento.",
+      "direitos diferentes na dissolução.",
+      "idade mínima menor para a mulher."
+     ],
+     "c": 1,
+     "e": "É o art. 16.\nPor que as outras erram:\n• Contraria o livre consentimento.\n• Os direitos são os mesmos.\n• A Convenção busca igualdade."
+    }
+   ]
   },
   {
    "t": "Convenção de Palermo (Decreto 5.015/2004) e protocolos",

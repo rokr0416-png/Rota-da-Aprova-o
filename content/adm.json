@@ -1046,7 +1046,7 @@
    "t": "Serviços públicos: conceito, princípios, concessão, permissão e autorização",
    "r": [
     "Serviço público é a atividade material prestada pelo Estado, direta ou indiretamente, para satisfazer necessidades coletivas, sob regime predominantemente de direito público. Art. 175 da CF: incumbe ao Poder Público, na forma da lei, diretamente ou sob regime de concessão ou permissão, sempre através de licitação, a prestação de serviços públicos. A lei dispõe sobre o regime das empresas concessionárias e permissionárias, o caráter especial de seu contrato e de sua prorrogação, a política tarifária e a obrigação de manter serviço adequado.",
-    "Lei 8.987/1995, art. 6º: serviço adequado é o que satisfaz as condições de regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia na sua prestação e modicidade das tarifas. Não se caracteriza como descontinuidade a interrupção em situação de emergência ou após prévio aviso, quando motivada por razões de ordem técnica ou de segurança das instalações e por inadimplemento do usuário, considerado o interesse da coletividade.",
+    "Lei 8.987/1995, art. 6º: serviço adequado é o que satisfaz as condições de regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia na sua prestação e modicidade das tarifas. Não se caracteriza como descontinuidade a interrupção em situação de emergência ou após prévio aviso, quando motivada por razões de ordem técnica ou de segurança das instalações e por inadimplemento do usuário, considerado o interesse da coletividade. O corte por inadimplemento não pode começar na sexta, no sábado, no domingo, em feriado ou na véspera (§4º).",
     "Concessão de serviço público: delegação, feita pelo poder concedente, mediante licitação, na modalidade concorrência ou diálogo competitivo, à pessoa jurídica ou consórcio de empresas que demonstre capacidade para seu desempenho, por sua conta e risco e por prazo determinado. Permissão: delegação, a título precário, mediante licitação, da prestação de serviços públicos, feita pelo poder concedente à pessoa física ou jurídica que demonstre capacidade para seu desempenho, por sua conta e risco; formalizada mediante contrato de adesão, com precariedade e revogabilidade unilateral. Autorização: ato administrativo unilateral, discricionário e precário.",
     "Classificações: serviços próprios (executados pelo Estado) e impróprios; exclusivos e não exclusivos; uti universi (gerais, indivisíveis, custeados por impostos, como iluminação pública) e uti singuli (individuais, divisíveis, remunerados por taxa ou tarifa). Tarifa é a remuneração pelo serviço delegado, de natureza contratual. Parceria público-privada (Lei 11.079/2004): concessão patrocinada (tarifa dos usuários e contraprestação do parceiro público) e administrativa (a Administração é usuária direta ou indireta); valor mínimo do contrato de R$ 10 milhões, prazo de 5 a 35 anos e vedada a PPP que tenha por objeto único o fornecimento de mão de obra, de equipamentos ou a execução de obra pública."
    ],
@@ -1110,6 +1110,63 @@
      ],
      "c": 2,
      "e": "Lei 11.079/2004, art. 2º, §4º, I: mínimo de R$ 10 milhões.\nPor que as outras erram:\n• “R$ 5 milhões”: está abaixo do mínimo.\n• “R$ 1 milhão”: está abaixo do mínimo.\n• “R$ 100 milhões”: não é o piso legal."
+    }
+   ],
+   "q2": [
+    {
+     "q": "A interrupção do serviço público por inadimplemento do usuário, após prévio aviso, NÃO pode ter início:",
+     "a": [
+      "em dias úteis pela manhã.",
+      "na segunda-feira.",
+      "na sexta-feira, no fim de semana, em feriado ou na véspera de feriado.",
+      "na quarta-feira."
+     ],
+     "c": 2,
+     "e": "É o art. 6º, §4º, da Lei 8.987/1995.\nPor que as outras erram:\n• Dias úteis comuns admitem o corte.\n• A segunda não está na vedação.\n• A quarta não está na vedação, salvo se for feriado ou véspera."
+    },
+    {
+     "q": "A atualidade, como requisito do serviço adequado, compreende:",
+     "a": [
+      "a modernidade das técnicas e instalações, sua conservação e a melhoria e expansão do serviço.",
+      "a manutenção da tarifa mais baixa possível.",
+      "o atendimento sem interrupções.",
+      "o tratamento cortês ao usuário."
+     ],
+     "c": 0,
+     "e": "É o art. 6º, §2º.\nPor que as outras erram:\n• Isso é a modicidade.\n• Isso é a continuidade.\n• Isso é a cortesia."
+    },
+    {
+     "q": "A concessão de serviço público pode ser outorgada a:",
+     "a": [
+      "qualquer pessoa física.",
+      "somente a autarquias.",
+      "apenas a fundações públicas.",
+      "pessoa jurídica ou consórcio de empresas."
+     ],
+     "c": 3,
+     "e": "É o art. 2º, II; a permissão é que admite pessoa física.\nPor que as outras erram:\n• Pessoa física pode ser permissionária, não concessionária.\n• A concessão é delegação a quem demonstre capacidade, não restrita a autarquias.\n• Não é restrita a fundações."
+    },
+    {
+     "q": "Na PPP administrativa:",
+     "a": [
+      "somente o usuário final paga, por tarifa.",
+      "não há contraprestação do parceiro público.",
+      "a Administração Pública é usuária direta ou indireta dos serviços.",
+      "o objeto pode ser apenas o fornecimento de mão de obra."
+     ],
+     "c": 2,
+     "e": "É a definição da Lei 11.079/2004.\nPor que as outras erram:\n• Tarifa com contraprestação é a concessão patrocinada.\n• Há contraprestação pública.\n• A lei veda PPP só de mão de obra."
+    },
+    {
+     "q": "A iluminação pública é exemplo de serviço:",
+     "a": [
+      "uti singuli, remunerado por tarifa individual.",
+      "uti universi, geral e indivisível.",
+      "exclusivamente privado.",
+      "prestado apenas por autorização ao usuário."
+     ],
+     "c": 1,
+     "e": "Não se pode medir quanto cada pessoa usa.\nPor que as outras erram:\n• Não é individualizável.\n• É serviço público.\n• Não depende de autorização ao usuário."
     }
    ]
   },
@@ -1182,6 +1239,63 @@
      ],
      "c": 1,
      "e": "Ofício: comunicação oficial externa. O Manual da Presidência (3ª ed.) unificou ofício e memorando no padrão ofício.\nPor que as outras erram:\n• “portaria”: portaria determina providências internas.\n• “ata”: ata registra reuniões.\n• “memorando”: memorando era a comunicação interna."
+    }
+   ],
+   "q2": [
+    {
+     "q": "É dever do servidor, no modelo da Lei 8.112/1990, cumprir as ordens superiores:",
+     "a": [
+      "exceto quando manifestamente ilegais.",
+      "em qualquer caso, sem análise.",
+      "somente quando concordar.",
+      "apenas se forem escritas."
+     ],
+     "c": 0,
+     "e": "É o art. 116, IV.\nPor que as outras erram:\n• A ordem manifestamente ilegal não deve ser cumprida.\n• A concordância pessoal não é condição.\n• Não se exige forma escrita."
+    },
+    {
+     "q": "Quando houver suspeita de envolvimento da autoridade superior numa irregularidade, o servidor deve:",
+     "a": [
+      "guardar silêncio.",
+      "comunicar apenas à imprensa.",
+      "abandonar o cargo.",
+      "levar o fato a outra autoridade competente para apuração."
+     ],
+     "c": 3,
+     "e": "É o art. 116, VI.\nPor que as outras erram:\n• Há dever de comunicar.\n• A lei indica autoridade competente.\n• Abandono de cargo é causa de demissão."
+    },
+    {
+     "q": "A inassiduidade habitual, no modelo da Lei 8.112/1990, é punida com:",
+     "a": [
+      "advertência.",
+      "demissão.",
+      "suspensão de 15 dias.",
+      "censura verbal."
+     ],
+     "c": 1,
+     "e": "É o art. 132, III.\nPor que as outras erram:\n• A falta é mais grave que as de advertência.\n• A suspensão de 15 dias é para recusa de inspeção médica.\n• Censura não está no rol de penalidades."
+    },
+    {
+     "q": "A ação disciplinar quanto às infrações puníveis com demissão prescreve em:",
+     "a": [
+      "180 dias.",
+      "2 anos.",
+      "5 anos.",
+      "10 anos."
+     ],
+     "c": 2,
+     "e": "É o art. 142, I, contado da data em que o fato se tornou conhecido.\nPor que as outras erram:\n• 180 dias é para advertência.\n• 2 anos é para suspensão.\n• O prazo disciplinar é de 5 anos, salvo se o fato também for crime."
+    },
+    {
+     "q": "É proibido ao servidor manter sob sua chefia imediata, em cargo de confiança, cônjuge, companheiro ou parente até o:",
+     "a": [
+      "quarto grau civil.",
+      "segundo grau civil.",
+      "primeiro grau, apenas.",
+      "sexto grau."
+     ],
+     "c": 1,
+     "e": "É o art. 117, VIII.\nPor que as outras erram:\n• A lei fixa o segundo grau nesse dispositivo.\n• O alcance vai até o segundo grau.\n• Não há essa extensão."
     }
    ]
   }
