@@ -194,7 +194,7 @@ const HELPERS=()=>{
     for(let j=0;j<5;j++){
       await pR.click('#q-dh-3-'+j+' .opt[data-i="0"]');await pR.waitForTimeout(150);
       const bad=await pR.evaluate(id=>!!document.querySelector('#q-'+id+' .exp.bad'),'dh-3-'+j);
-      const box=await pR.evaluate(id=>{const b=document.querySelector('#q-'+id+' .rulebox');return b?b.textContent:''},'dh-3-'+j);
+      const box=await pR.evaluate(id=>{const b=document.querySelector('#q-'+id+' .rulebox:not(.terms)');return b?b.textContent:''},'dh-3-'+j);
       if(bad){wrongSeen++;if(!(box.includes('Para recuperar')&&box.includes('Caderno de erros')&&box.length>80))consist=false}
       else if(box&&!box.includes('regra relacionada'))consist=false;
     }

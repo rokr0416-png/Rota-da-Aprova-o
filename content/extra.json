@@ -134,7 +134,25 @@
     }
    ],
    "k": "leg-1",
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Posse × Porte",
+     "i": [
+      [
+       "Posse",
+       "Manter a arma na residência ou no local de trabalho (titular ou responsável legal).",
+       "Revólver guardado em casa."
+      ],
+      [
+       "Porte",
+       "Levar a arma consigo fora desses locais.",
+       "Arma na cintura na rua."
+      ]
+     ],
+     "k": "A arma está em casa ou no trabalho do titular, ou circula com a pessoa?"
+    }
+   ]
   },
   {
    "t": "Lei 13.869/2019: abuso de autoridade (arts. 1º a 9º)",
@@ -268,7 +286,25 @@
     }
    ],
    "k": "leg-2",
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Abuso de autoridade × Erro de interpretação",
+     "i": [
+      [
+       "Abuso",
+       "Exige essa finalidade específica.",
+       "Prender alguém só por vingança pessoal."
+      ],
+      [
+       "Divergência",
+       "Interpretar a lei ou avaliar provas de modo diferente não é crime.",
+       "Decisão depois reformada por outro juiz."
+      ]
+     ],
+     "k": "Havia finalidade específica de prejudicar, beneficiar-se ou mero capricho?"
+    }
+   ]
   },
   {
    "t": "ECA, Lei 8.069/1990: direitos fundamentais, trabalho e prevenção (arts. 1º a 18, 60 a 69, 74 a 85)",
@@ -402,7 +438,25 @@
     }
    ],
    "k": "leg-3",
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Criança × Adolescente",
+     "i": [
+      [
+       "Criança",
+       "Até 12 anos incompletos.",
+       "11 anos."
+      ],
+      [
+       "Adolescente",
+       "De 12 a 18 anos.",
+       "12 anos completos."
+      ]
+     ],
+     "k": "Já completou 12 anos?"
+    }
+   ]
   },
   {
    "t": "ECA: medidas de proteção, ato infracional e medidas socioeducativas (arts. 98 a 114)",
@@ -536,7 +590,25 @@
     }
    ],
    "k": "leg-4",
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Medida de proteção × socioeducativa",
+     "i": [
+      [
+       "Proteção (art. 101)",
+       "Aplica-se à criança que pratica ato infracional e a quem teve direitos violados.",
+       "Criança de 10 anos que furtou."
+      ],
+      [
+       "Socioeducativa (art. 112)",
+       "Aplica-se ao adolescente autor de ato infracional.",
+       "Adolescente de 16 anos que furtou."
+      ]
+     ],
+     "k": "Quem praticou o ato: criança ou adolescente?"
+    }
+   ]
   },
   {
    "t": "Lei 11.343/2006 (Lei de Drogas) e Lei 13.840/2019",
@@ -669,7 +741,25 @@
     }
    ],
    "k": "leg-5",
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Uso pessoal (art. 28) × Tráfico (art. 33)",
+     "i": [
+      [
+       "Usuário",
+       "Sem pena de prisão; não há prisão em flagrante.",
+       "Pequena porção para consumo próprio."
+      ],
+      [
+       "Tráfico",
+       "Reclusão de 5 a 15 anos.",
+       "Venda de porções."
+      ]
+     ],
+     "k": "A destinação é o próprio consumo?"
+    }
+   ]
   },
   {
    "t": "Lei 11.340/2006: Lei Maria da Penha",
@@ -802,7 +892,30 @@
     }
    ],
    "k": "dh-0",
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Violência psicológica × moral × patrimonial",
+     "i": [
+      [
+       "Psicológica",
+       "Dano emocional, controle, humilhação.",
+       "Vigiar e isolar a mulher."
+      ],
+      [
+       "Moral",
+       "Calúnia, difamação ou injúria.",
+       "Xingá-la em público."
+      ],
+      [
+       "Patrimonial",
+       "Reter, subtrair ou destruir bens e documentos.",
+       "Rasgar os documentos dela."
+      ]
+     ],
+     "k": "Afeta a mente, a honra ou os bens?"
+    }
+   ]
   },
   {
    "t": "Lei 10.741/2003: Estatuto da Pessoa Idosa",
@@ -935,7 +1048,30 @@
     }
    ],
    "k": "dh-1",
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "60 × 65 × 80 anos",
+     "i": [
+      [
+       "60 anos",
+       "Já é pessoa idosa para o Estatuto.",
+       "Atendimento preferencial."
+      ],
+      [
+       "65 anos",
+       "Gratuidade no transporte coletivo urbano.",
+       "Mostrar documento com a idade."
+      ],
+      [
+       "Mais de 80",
+       "Prioridade especial entre os idosos.",
+       "Atendido antes de outro idoso."
+      ]
+     ],
+     "k": "Qual direito a questão cobra?"
+    }
+   ]
   },
   {
    "t": "Lei 12.288/2010 (Estatuto da Igualdade Racial) e Lei 7.716/1989",
@@ -1068,7 +1204,25 @@
     }
    ],
    "k": "dh-2",
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Injúria racial × Racismo (art. 20)",
+     "i": [
+      [
+       "Injúria racial (art. 2º-A)",
+       "Ofende a dignidade de alguém por raça, cor, etnia ou procedência.",
+       "Xingar uma pessoa por sua cor."
+      ],
+      [
+       "Art. 20",
+       "Praticar, induzir ou incitar discriminação.",
+       "Pregar que um grupo não deve frequentar um lugar."
+      ]
+     ],
+     "k": "Ofende uma pessoa determinada ou discrimina o grupo?"
+    }
+   ]
   },
   {
    "t": "Lei 13.146/2015: Estatuto da Pessoa com Deficiência",
@@ -1201,7 +1355,25 @@
     }
    ],
    "k": "dh-3",
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Impedimento × Barreira",
+     "i": [
+      [
+       "Impedimento",
+       "Característica de longo prazo: física, mental, intelectual ou sensorial.",
+       "Baixa visão."
+      ],
+      [
+       "Barreira",
+       "Obstáculo que limita a participação.",
+       "Calçada sem rampa."
+      ]
+     ],
+     "k": "Está na pessoa ou no ambiente e nas atitudes?"
+    }
+   ]
   },
   {
    "t": "Lei de Drogas: conceitos, Sisnad e prevenção (arts. 1º a 19-A)",
@@ -1332,7 +1504,25 @@
      "e": "O art. 19, VI, reconhece o não uso, o retardamento do uso e a redução de riscos como resultados desejáveis.\nPor que as outras erram:\n• A lei não exige a abstinência como único resultado.\n• Não há previsão de registro policial como resultado preventivo.\n• Prevenção e repressão convivem; uma não substitui a outra."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Proibição do plantio × Exceções",
+     "i": [
+      [
+       "Regra",
+       "Plantio, cultura, colheita e exploração são proibidos.",
+       "Cultivo sem autorização."
+      ],
+      [
+       "Exceção",
+       "Autorização legal ou regulamentar e uso estritamente ritualístico-religioso.",
+       "Cultivo autorizado para pesquisa."
+      ]
+     ],
+     "k": "Há autorização ou uso ritualístico-religioso?"
+    }
+   ]
   },
   {
    "t": "Lei de Drogas: atenção, reinserção social e internação (arts. 20 a 26-A)",
@@ -1463,7 +1653,41 @@
      "e": "O isolamento físico é vedado (art. 26-A, VI).\nPor que as outras erram:\n• A adesão e a permanência são voluntárias.\n• O plano individual de atendimento é exigido.\n• Nenhuma modalidade de internação é permitida nesses locais."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Internação voluntária × involuntária",
+     "i": [
+      [
+       "Voluntária",
+       "A pessoa declara por escrito que optou.",
+       "Pede para se internar."
+      ],
+      [
+       "Involuntária",
+       "Sem consentimento; decisão de médico, até 90 dias, comunicada em 72 horas.",
+       "Familiar pede a internação."
+      ]
+     ],
+     "k": "Houve consentimento do dependente?"
+    },
+    {
+     "t": "Internação × Comunidade terapêutica",
+     "i": [
+      [
+       "Internação",
+       "Excepcional, em unidade de saúde ou hospital geral.",
+       "Desintoxicação em hospital."
+      ],
+      [
+       "Comunidade terapêutica",
+       "Acolhe com adesão voluntária e escrita; não interna.",
+       "Pessoa que decide ser acolhida."
+      ]
+     ],
+     "k": "É tratamento em unidade de saúde ou acolhimento voluntário?"
+    }
+   ]
   },
   {
    "t": "Lei de Drogas: crimes do usuário e disposições gerais (arts. 27 a 32)",
@@ -1594,7 +1818,25 @@
      "e": "É o art. 28, §7º.\nPor que as outras erram:\n• Comunidade terapêutica não interna, e o dispositivo fala em estabelecimento de saúde.\n• O art. 28 não admite prisão.\n• Não há previsão de auxílio financeiro."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "5 meses × 10 meses (art. 28)",
+     "i": [
+      [
+       "5 meses",
+       "Prazo máximo de serviços à comunidade e curso educativo.",
+       "Primeira vez."
+      ],
+      [
+       "10 meses",
+       "Prazo máximo na reincidência.",
+       "Reincidente."
+      ]
+     ],
+     "k": "É reincidente?"
+    }
+   ]
   },
   {
    "t": "Lei de Drogas: crimes de tráfico e correlatos (arts. 33 a 40-A)",
@@ -1725,7 +1967,35 @@
      "e": "É a forma agravada do art. 39, parágrafo único.\nPor que as outras erram:\n• Essa é a pena do art. 39 quando o veículo não é de transporte coletivo.\n• Essa é a pena do art. 33, §2º.\n• Essa é a pena da associação para o tráfico."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Art. 34 × 35 × 36 × 37",
+     "i": [
+      [
+       "Maquinário (art. 34)",
+       "3 a 10 anos.",
+       "Prensa para fabricar droga."
+      ],
+      [
+       "Associação (art. 35)",
+       "3 a 10 anos.",
+       "Grupo organizado para traficar."
+      ],
+      [
+       "Financiamento (art. 36)",
+       "8 a 20 anos.",
+       "Bancar a compra da droga."
+      ],
+      [
+       "Informante (art. 37)",
+       "2 a 6 anos.",
+       "Avisar o grupo sobre a polícia."
+      ]
+     ],
+     "k": "Máquina, associação, dinheiro ou informação?"
+    }
+   ]
   },
   {
    "t": "Lei de Drogas: disposições processuais (arts. 41 a 47)",
@@ -1855,7 +2125,25 @@
      "e": "O livramento é possível após dois terços da pena, vedado ao reincidente específico (art. 44, parágrafo único).\nPor que as outras erram:\n• O primário pode obtê-lo, cumpridos os requisitos.\n• O réu primário não é o excluído.\n• A colaboração não é requisito do livramento."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Isenção × Redução de pena (arts. 45 e 46)",
+     "i": [
+      [
+       "Art. 45",
+       "Inteiramente incapaz: isento de pena.",
+       "Dependência que elimina o discernimento."
+      ],
+      [
+       "Art. 46",
+       "Capacidade reduzida: pena menor de 1/3 a 2/3.",
+       "Discernimento apenas diminuído."
+      ]
+     ],
+     "k": "A capacidade de entender era nula ou apenas reduzida?"
+    }
+   ]
   },
   {
    "t": "Lei de Drogas: procedimento penal e apreensão de bens (arts. 48 a 62-A)",
@@ -1987,7 +2275,25 @@
      "e": "O art. 54, III, fixa 10 dias e até 5 testemunhas.\nPor que as outras erram:\n• 8 é o número do rito ordinário do CPP.\n• Os números não correspondem à lei.\n• O prazo é de 10 dias, não 30."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Inquérito: preso × solto",
+     "i": [
+      [
+       "Preso",
+       "30 dias, podendo duplicar.",
+       "Flagrante com prisão mantida."
+      ],
+      [
+       "Solto",
+       "90 dias, podendo duplicar.",
+       "Investigado em liberdade."
+      ]
+     ],
+     "k": "O indiciado está preso?"
+    }
+   ]
   },
   {
    "t": "Pessoa Idosa: disposições gerais, prioridade e direitos fundamentais (arts. 1º a 14)",
@@ -2118,7 +2424,25 @@
      "e": "É o art. 7º.\nPor que as outras erram:\n• Conselho Tutelar é órgão do ECA.\n• Tribunais de Contas fiscalizam contas públicas.\n• Juntas Comerciais registram empresas."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Prioridade × Prioridade especial",
+     "i": [
+      [
+       "Prioridade",
+       "Toda pessoa idosa, a partir de 60.",
+       "Idoso de 65 anos."
+      ],
+      [
+       "Prioridade especial",
+       "Maiores de 80 anos, antes dos demais idosos.",
+       "Idoso de 85 anos."
+      ]
+     ],
+     "k": "A idade passa de 80?"
+    }
+   ]
   },
   {
    "t": "Pessoa Idosa: saúde, educação, cultura, trabalho e profissionalização (arts. 15 a 28)",
@@ -2249,7 +2573,25 @@
      "e": "É o art. 28, II.\nPor que as outras erram:\n• 3 meses é inferior ao mínimo legal.\n• 2 anos não é o prazo da lei.\n• 5 anos não é o prazo da lei."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Meia-entrada × Gratuidade",
+     "i": [
+      [
+       "Desconto de 50%",
+       "Mínimo em ingressos culturais, esportivos e de lazer.",
+       "Cinema."
+      ],
+      [
+       "Gratuidade",
+       "Transporte coletivo urbano a partir de 65 anos.",
+       "Ônibus da cidade."
+      ]
+     ],
+     "k": "É lazer e cultura ou transporte urbano?"
+    }
+   ]
   },
   {
    "t": "Pessoa Idosa: previdência, assistência, habitação e transporte (arts. 29 a 42)",
@@ -2380,7 +2722,46 @@
      "e": "É o art. 34, parágrafo único.\nPor que as outras erram:\n• A lei manda excluir o valor.\n• Não há cômputo parcial.\n• Justamente por não ser computado, o segundo benefício é possível."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Transporte urbano × interestadual",
+     "i": [
+      [
+       "Urbano e semiurbano",
+       "Gratuidade a partir de 65 anos; 10% dos assentos reservados.",
+       "Ônibus municipal."
+      ],
+      [
+       "Interestadual",
+       "2 vagas gratuitas por veículo para renda até 2 salários mínimos e desconto mínimo de 50% para os demais dessa renda.",
+       "Viagem para outro Estado."
+      ]
+     ],
+     "k": "Dentro da cidade ou entre Estados?"
+    },
+    {
+     "t": "3% × 5% × 10% (pessoa idosa)",
+     "i": [
+      [
+       "3%",
+       "Unidades habitacionais.",
+       "Programa de moradia."
+      ],
+      [
+       "5%",
+       "Vagas de estacionamento.",
+       "Estacionamento público."
+      ],
+      [
+       "10%",
+       "Assentos no transporte coletivo.",
+       "Bancos do ônibus."
+      ]
+     ],
+     "k": "Casa, vaga ou assento?"
+    }
+   ]
   },
   {
    "t": "Pessoa Idosa: medidas de proteção e entidades de atendimento (arts. 43 a 55)",
@@ -2510,7 +2891,25 @@
      "e": "É o art. 50, XVI.\nPor que as outras erram:\n• Abandonar o abrigado seria violação grave.\n• Reter documentos para garantir dívida pode ser crime.\n• A participação não pode passar de 70%."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Quando proteger × Quem determina",
+     "i": [
+      [
+       "Motivo (art. 43)",
+       "Direitos ameaçados ou violados por sociedade, Estado, família, curador, entidade ou pela própria condição.",
+       "Idoso abandonado pela família."
+      ],
+      [
+       "Autoridade",
+       "O Ministério Público, ou o Judiciário a requerimento dele.",
+       "Promotor determina acompanhamento."
+      ]
+     ],
+     "k": "A pergunta é o motivo ou a autoridade?"
+    }
+   ]
   },
   {
    "t": "Pessoa Idosa: acesso à Justiça e crimes em espécie (arts. 69 a 77 e 93 a 108)",
@@ -2642,7 +3041,30 @@
      "e": "É o art. 96, §3º.\nPor que as outras erram:\n• A lei afasta expressamente o crime.\n• A idade superior a 80 anos não muda a regra.\n• Negar crédito não é apropriar-se de bens."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Abandono × Apropriação × Coação",
+     "i": [
+      [
+       "Abandono (art. 98)",
+       "Deixar em hospital ou instituição sem prover o necessário.",
+       "Largar o idoso no hospital."
+      ],
+      [
+       "Apropriação (art. 102)",
+       "Desviar bens, pensão ou rendimento.",
+       "Ficar com a aposentadoria."
+      ],
+      [
+       "Coação (art. 107)",
+       "Forçar a doar, contratar, testar ou dar procuração.",
+       "Obrigar a assinar uma doação."
+      ]
+     ],
+     "k": "Deixou sem cuidado, desviou bens ou forçou um ato?"
+    }
+   ]
   },
   {
    "t": "Maria da Penha: objeto, âmbito de incidência e formas de violência (arts. 1º a 7º)",
@@ -2772,7 +3194,30 @@
      "e": "É o art. 6º.\nPor que as outras erram:\n• A Lei 9.099 nem se aplica a esses crimes.\n• A lei trata o tema como de interesse público.\n• Há repercussão penal e civil."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Unidade doméstica × Família × Relação íntima",
+     "i": [
+      [
+       "Unidade doméstica",
+       "Convívio permanente no mesmo espaço, mesmo sem parentesco.",
+       "Empregada agredida na casa."
+      ],
+      [
+       "Família",
+       "Laços de parentesco, naturais, por afinidade ou vontade.",
+       "Agressão pelo irmão."
+      ],
+      [
+       "Relação íntima de afeto",
+       "Não exige morar junto.",
+       "Ex-namorado."
+      ]
+     ],
+     "k": "Onde ou com quem está o vínculo?"
+    }
+   ]
   },
   {
    "t": "Maria da Penha: assistência, atendimento policial e procedimentos (arts. 8º a 12-C)",
@@ -2903,7 +3348,25 @@
      "e": "É o art. 9º, §2º, II.\nPor que as outras erram:\n• A lei não cria aposentadoria.\n• O objetivo é preservar o emprego.\n• Não há previsão de transferir o agressor no trabalho."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "48 horas × 24 horas",
+     "i": [
+      [
+       "48 horas",
+       "Delegado remete ao juiz o pedido de medidas protetivas.",
+       "Após o registro da ocorrência."
+      ],
+      [
+       "24 horas",
+       "Juiz é comunicado do afastamento determinado fora de sede de comarca.",
+       "Delegado ou policial afasta o agressor."
+      ]
+     ],
+     "k": "É o envio do pedido ou a comunicação do afastamento feito pela polícia?"
+    }
+   ]
   },
   {
    "t": "Maria da Penha: medidas protetivas de urgência (arts. 18 a 24-A)",
@@ -3034,7 +3497,25 @@
      "e": "É o art. 21, parágrafo único.\nPor que as outras erram:\n• A lei proíbe exatamente isso.\n• Nem com concordância é permitido.\n• A intimação cabe aos órgãos oficiais."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Medida que obriga o agressor × que protege a ofendida",
+     "i": [
+      [
+       "Obriga o agressor (art. 22)",
+       "Restrições impostas a ele.",
+       "Proibição de se aproximar."
+      ],
+      [
+       "Protege a ofendida (arts. 23 e 24)",
+       "Providências em favor dela e do patrimônio.",
+       "Encaminhar a programa de proteção."
+      ]
+     ],
+     "k": "Sobre quem recai a ordem?"
+    }
+   ]
   },
   {
    "t": "Maria da Penha: Ministério Público, advogado, Juizados e disposições finais (arts. 13 a 17 e 25 a 46)",
@@ -3165,7 +3646,25 @@
      "e": "É o art. 17, que também veda o pagamento isolado de multa.\nPor que as outras erram:\n• A pena de prisão é cabível.\n• A preventiva é admitida pelo art. 20.\n• O comparecimento é previsto na própria lei."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Lesão corporal × Crime que exige representação",
+     "i": [
+      [
+       "Lesão corporal doméstica",
+       "Ação pública incondicionada (Súmula 542 do STJ).",
+       "Segue mesmo sem a vontade da vítima."
+      ],
+      [
+       "Com representação",
+       "A renúncia só vale perante o juiz, antes do recebimento da denúncia, ouvido o MP.",
+       "Audiência específica para isso."
+      ]
+     ],
+     "k": "A vítima precisa representar?"
+    }
+   ]
   },
   {
    "t": "Estatuto do Desarmamento: Sinarm, registro e aquisição (arts. 1º a 5º e 11 a 11-A)",
@@ -3296,7 +3795,25 @@
      "e": "É o art. 4º, §5º.\nPor que as outras erram:\n• Parentesco não dispensa autorização.\n• O recibo não substitui a autorização.\n• O registro não autoriza a transferência livre."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Sinarm × Exército (registro)",
+     "i": [
+      [
+       "Uso permitido",
+       "Registro no Sinarm, pela Polícia Federal.",
+       "Arma comum para defesa em casa."
+      ],
+      [
+       "Uso restrito",
+       "Registro no Comando do Exército.",
+       "Armamento de uso controlado."
+      ]
+     ],
+     "k": "A arma é de uso permitido ou restrito?"
+    }
+   ]
   },
   {
    "t": "Estatuto do Desarmamento: porte de arma de fogo (arts. 6º a 10)",
@@ -3427,7 +3944,25 @@
      "e": "O art. 28 fixa 25 anos e ressalva integrantes de órgãos como Forças Armadas, polícias e guardas municipais.\nPor que as outras erram:\n• A idade da lei é 25, e há exceções.\n• 21 anos não é o limite legal.\n• 30 anos não é o limite legal."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Registro × Autorização de porte",
+     "i": [
+      [
+       "Registro",
+       "Manter a arma em casa ou no local de trabalho.",
+       "Arma guardada."
+      ],
+      [
+       "Porte",
+       "Levar consigo, nas exceções da lei; perde a eficácia se abordado embriagado.",
+       "Agente autorizado em serviço."
+      ]
+     ],
+     "k": "Autoriza ter ou andar armado?"
+    }
+   ]
   },
   {
    "t": "Estatuto do Desarmamento: crimes de posse, porte, disparo e omissão (arts. 12 a 16)",
@@ -3557,7 +4092,35 @@
      "e": "É o art. 16, §2º.\nPor que as outras erram:\n• 3 a 6 anos é a pena para uso restrito.\n• 1 a 3 anos é a pena da posse irregular.\n• 8 a 16 anos é a pena do tráfico internacional."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Penas dos arts. 12, 13, 14 e 16",
+     "i": [
+      [
+       "Posse permitida (art. 12)",
+       "Detenção de 1 a 3 anos.",
+       "Arma sem registro em casa."
+      ],
+      [
+       "Omissão de cautela (art. 13)",
+       "Detenção de 1 a 2 anos.",
+       "Deixar arma ao alcance de criança."
+      ],
+      [
+       "Porte permitido (art. 14)",
+       "Reclusão de 2 a 4 anos.",
+       "Arma na rua sem autorização."
+      ],
+      [
+       "Restrito ou proibido (art. 16)",
+       "Restrito: 3 a 6; proibido: 4 a 12 anos.",
+       "Arma de uso restrito."
+      ]
+     ],
+     "k": "Detenção é para os mais leves: posse permitida e omissão de cautela."
+    }
+   ]
   },
   {
    "t": "Estatuto do Desarmamento: comércio ilegal, tráfico internacional e disposições gerais (arts. 17 a 37)",
@@ -3688,7 +4251,25 @@
      "e": "É o art. 27.\nPor que as outras erram:\n• O Sinarm trata do cadastro e das armas de uso permitido.\n• A competência legal é do Comando do Exército.\n• A Polícia Civil não tem essa atribuição."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Comércio ilegal × Tráfico internacional",
+     "i": [
+      [
+       "Comércio ilegal (art. 17)",
+       "6 a 12 anos, no exercício de atividade comercial ou industrial.",
+       "Loja vendendo armas sem autorização."
+      ],
+      [
+       "Tráfico internacional (art. 18)",
+       "8 a 16 anos, entrada ou saída do país.",
+       "Trazer armas do exterior."
+      ]
+     ],
+     "k": "A arma cruza a fronteira?"
+    }
+   ]
   },
   {
    "t": "ECA: proteção integral e princípios (arts. 1º a 6º)",
@@ -3818,7 +4399,25 @@
      "e": "É o art. 2º, parágrafo único, que alcança até os 21 anos em casos expressos.\nPor que as outras erram:\n• Adolescente é quem tem entre 12 e 18 anos.\n• Há hipóteses, como a internação até os 21.\n• O estudo não é critério."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Proteção integral × Prioridade absoluta",
+     "i": [
+      [
+       "Proteção integral",
+       "Criança e adolescente têm todos os direitos fundamentais, com proteção total.",
+       "Direito a se desenvolver com dignidade."
+      ],
+      [
+       "Prioridade absoluta",
+       "Vêm primeiro no socorro, no atendimento, nas políticas e nos recursos.",
+       "Socorro primeiro em um desastre."
+      ]
+     ],
+     "k": "É a doutrina geral ou a ordem de atendimento?"
+    }
+   ]
   },
   {
    "t": "ECA: direito à vida e à saúde (arts. 7º a 14)",
@@ -3949,7 +4548,25 @@
      "e": "É o art. 12, que cita expressamente essas unidades.\nPor que as outras erram:\n• A lei assegura tempo integral.\n• Não há proibição.\n• Não se exige ordem judicial."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Comunicar ao Conselho Tutelar × Encaminhar à Justiça",
+     "i": [
+      [
+       "Conselho Tutelar",
+       "Recebe casos suspeitos ou confirmados de maus-tratos.",
+       "Hospital nota sinais de agressão."
+      ],
+      [
+       "Justiça da Infância",
+       "Recebe a mãe que deseja entregar o filho para adoção.",
+       "Gestante que manifesta essa vontade."
+      ]
+     ],
+     "k": "É suspeita de maus-tratos ou entrega para adoção?"
+    }
+   ]
   },
   {
    "t": "ECA: liberdade, respeito, dignidade e castigo físico (arts. 15 a 18-B)",
@@ -4079,7 +4696,25 @@
      "e": "O art. 18-A alcança pais, família ampliada, responsáveis, agentes públicos e qualquer cuidador.\nPor que as outras erram:\n• Os agentes socioeducativos estão expressamente incluídos.\n• Integram a família ampliada ou os responsáveis.\n• É pessoa encarregada de educar."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Castigo físico × Tratamento cruel ou degradante",
+     "i": [
+      [
+       "Castigo físico",
+       "Força física com sofrimento ou lesão.",
+       "Bater."
+      ],
+      [
+       "Cruel ou degradante",
+       "Humilha, ameaça gravemente ou ridiculariza.",
+       "Expor a criança ao ridículo."
+      ]
+     ],
+     "k": "Houve força no corpo ou humilhação?"
+    }
+   ]
   },
   {
    "t": "ECA: direito à profissionalização e à proteção no trabalho (arts. 60 a 69)",
@@ -4210,7 +4845,30 @@
      "e": "É o art. 68.\nPor que as outras erram:\n• A lei exige ausência de fins lucrativos nas não governamentais.\n• Não há exclusividade federal.\n• Não há exclusividade sindical."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "14 × 16 × 18 anos no trabalho",
+     "i": [
+      [
+       "14 anos",
+       "Somente como aprendiz.",
+       "Programa de aprendizagem."
+      ],
+      [
+       "16 anos",
+       "Trabalho comum, sem noturno, perigoso ou insalubre.",
+       "Auxiliar em escritório de dia."
+      ],
+      [
+       "18 anos",
+       "Permite noturno, perigoso e insalubre.",
+       "Vigia noturno."
+      ]
+     ],
+     "k": "Que tipo de trabalho?"
+    }
+   ]
   },
   {
    "t": "ECA: prevenção especial, diversões, produtos e autorização para viajar (arts. 74 a 85)",
@@ -4341,7 +4999,25 @@
      "e": "É o art. 84, II.\nPor que as outras erram:\n• A passagem não substitui a autorização.\n• O Conselho Tutelar não autoriza viagens.\n• A autorização do outro genitor é exigida."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Viajar: menor de 16 × 16 ou mais",
+     "i": [
+      [
+       "Menor de 16",
+       "Não sai da comarca desacompanhado sem autorização judicial, salvo exceções legais.",
+       "14 anos viajando só."
+      ],
+      [
+       "16 ou 17",
+       "A regra do art. 83 não exige essa autorização no território nacional.",
+       "17 anos em viagem nacional."
+      ]
+     ],
+     "k": "A idade exige autorização para sair da comarca sozinho?"
+    }
+   ]
   },
   {
    "t": "ECA: medidas de proteção (arts. 98 a 102) e acolhimento (arts. 19 e 101)",
@@ -4471,7 +5147,25 @@
      "e": "É o art. 100.\nPor que as outras erram:\n• O afastamento é excepcional.\n• O custo não é o critério.\n• Medidas de proteção não são punição."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Acolhimento × Internação",
+     "i": [
+      [
+       "Acolhimento",
+       "Proteção, sem privar a liberdade; reavaliação a cada 3 meses; até 18 meses em regra.",
+       "Criança afastada de situação de risco."
+      ],
+      [
+       "Internação",
+       "Socioeducativa e privativa de liberdade; até 3 anos.",
+       "Adolescente por ato grave."
+      ]
+     ],
+     "k": "É proteção ou medida socioeducativa?"
+    }
+   ]
   },
   {
    "t": "ECA: ato infracional, direitos e garantias processuais (arts. 103 a 111)",
@@ -4601,7 +5295,25 @@
      "e": "É o art. 173, parágrafo único.\nPor que as outras erram:\n• A sentença vem depois do processo.\n• Não dispensa o registro.\n• O Conselho Tutelar não lavra esse registro."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Flagrante × Ordem judicial",
+     "i": [
+      [
+       "Flagrante",
+       "Apreendido durante ou logo após o ato infracional.",
+       "Pego furtando."
+      ],
+      [
+       "Ordem escrita",
+       "Decisão fundamentada do juiz.",
+       "Mandado de apreensão."
+      ]
+     ],
+     "k": "Como o adolescente foi privado de liberdade?"
+    }
+   ]
   },
   {
    "t": "ECA: medidas socioeducativas (arts. 112 a 114)",
@@ -4732,7 +5444,30 @@
      "e": "É o art. 114, parágrafo único.\nPor que as outras erram:\n• Exige provas suficientes de autoria e materialidade.\n• Também exige provas suficientes.\n• Também está entre os incisos II a VI, que exigem provas."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Semiliberdade × Liberdade assistida × Internação",
+     "i": [
+      [
+       "Liberdade assistida",
+       "Fica em liberdade, com orientador; mínimo de 6 meses.",
+       "Acompanhamento em casa."
+      ],
+      [
+       "Semiliberdade",
+       "Recolhe-se à unidade, com atividades externas.",
+       "Estuda fora e volta à noite."
+      ],
+      [
+       "Internação",
+       "Privação de liberdade; máximo de 3 anos.",
+       "Unidade fechada."
+      ]
+     ],
+     "k": "Quanto a liberdade é limitada?"
+    }
+   ]
   },
   {
    "t": "Pessoa com Deficiência: conceitos, igualdade e atendimento prioritário (arts. 1º a 9º)",
@@ -4863,7 +5598,25 @@
      "e": "É o art. 2º-A; o uso não dispensa o documento comprobatório, se solicitado.\nPor que as outras erram:\n• Não há pulseira obrigatória.\n• O INSS não emite esse símbolo.\n• O girassol é opcional e distinto do símbolo de acessibilidade."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Avaliação biopsicossocial × apenas médica",
+     "i": [
+      [
+       "Biopsicossocial",
+       "Equipe multiprofissional considera impedimentos, fatores e participação.",
+       "Analisa as barreiras do dia a dia."
+      ],
+      [
+       "Só médica",
+       "Não é o critério da lei.",
+       "Olhar apenas o diagnóstico."
+      ]
+     ],
+     "k": "O laudo considera só o corpo ou também o contexto?"
+    }
+   ]
   },
   {
    "t": "Pessoa com Deficiência: saúde, educação, moradia e trabalho (arts. 18 a 38)",
@@ -4994,7 +5747,25 @@
      "e": "É o art. 34, §3º.\nPor que as outras erram:\n• O ambiente acessível é obrigatório.\n• A igual remuneração é direito.\n• O acesso a cursos é direito."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "3% moradia × 2% vagas (PcD)",
+     "i": [
+      [
+       "3%",
+       "Mínimo das unidades habitacionais.",
+       "Programa habitacional."
+      ],
+      [
+       "2%",
+       "Mínimo das vagas de estacionamento, com ao menos 1.",
+       "Estacionamento público."
+      ]
+     ],
+     "k": "É casa ou estacionamento?"
+    }
+   ]
   },
   {
    "t": "Pessoa com Deficiência: transporte, acessibilidade, curatela e crimes (arts. 46 a 48, 84 a 91)",
@@ -5124,7 +5895,25 @@
      "e": "É o art. 88, §1º.\nPor que as outras erram:\n• A maioridade não é causa de aumento.\n• O dia é irrelevante.\n• A primariedade não aumenta pena."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Curatela × Capacidade civil",
+     "i": [
+      [
+       "Curatela",
+       "Extraordinária; só atos patrimoniais e negociais.",
+       "Venda de um imóvel."
+      ],
+      [
+       "Fora dela",
+       "Direitos ao corpo, casamento, voto e outros permanecem.",
+       "Decidir se casa."
+      ]
+     ],
+     "k": "A curatela atinge quais atos?"
+    }
+   ]
   },
   {
    "t": "Lei 7.716/1989: crimes de preconceito de raça ou de cor (arts. 1º a 14)",
@@ -5254,7 +6043,30 @@
      "e": "É o art. 7º.\nPor que as outras erram:\n• 1 a 3 é a pena para bares e restaurantes.\n• 2 a 4 é a pena para Forças Armadas e casamento.\n• 2 a 5 é a pena para cargo e emprego."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Penas: escola × emprego × comércio",
+     "i": [
+      [
+       "Escola e hospedagem",
+       "3 a 5 anos.",
+       "Recusar matrícula ou hotel."
+      ],
+      [
+       "Cargo público e emprego privado",
+       "2 a 5 anos.",
+       "Negar vaga."
+      ],
+      [
+       "Comércio, bares, clubes",
+       "1 a 3 anos.",
+       "Recusar atendimento."
+      ]
+     ],
+     "k": "Decore por faixa."
+    }
+   ]
   },
   {
    "t": "Lei 7.716/1989: incitação, meios de comunicação e disposições finais (art. 20 e seguintes)",
@@ -5384,7 +6196,25 @@
      "e": "É o art. 20, §3º, III.\nPor que as outras erram:\n• Não existe prisão perpétua.\n• A medida recai sobre o conteúdo.\n• A medida é limitada às mensagens e páginas."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Art. 20 simples × por meios de comunicação",
+     "i": [
+      [
+       "Simples",
+       "Reclusão de 1 a 3 anos.",
+       "Incitação numa conversa presencial."
+      ],
+      [
+       "Com divulgação",
+       "Reclusão de 2 a 5 anos.",
+       "Postagem em rede social."
+      ]
+     ],
+     "k": "Foi divulgado em mídia, rede social ou internet?"
+    }
+   ]
   },
   {
    "t": "Estatuto da Igualdade Racial: objeto, conceitos e direitos fundamentais (Lei 12.288/2010)",
@@ -5514,7 +6344,25 @@
      "e": "É o art. 39, §4º.\nPor que as outras erram:\n• A lei busca equilíbrio de gênero.\n• Sorteio não é critério previsto.\n• Não há essa idade mínima."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Igualdade de oportunidades × Ação afirmativa",
+     "i": [
+      [
+       "Igualdade de oportunidades",
+       "O que o Estatuto quer garantir à população negra.",
+       "Acesso igual a trabalho."
+      ],
+      [
+       "Ação afirmativa",
+       "Programa ou medida especial para corrigir desigualdades.",
+       "Reserva de vagas."
+      ]
+     ],
+     "k": "É o objetivo ou a medida especial para alcançá-lo?"
+    }
+   ]
   },
   {
    "t": "Abuso de autoridade: sujeitos ativos, ação penal, efeitos e responsabilidades (arts. 2º a 9º)",
@@ -5645,7 +6493,115 @@
      "e": "É o art. 12, parágrafo único, III, observada a finalidade específica do art. 1º.\nPor que as outras erram:\n• A lei tipifica a conduta.\n• Não depende de pedido.\n• Há responsabilidade penal, além da civil."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Ação pública × queixa subsidiária",
+     "i": [
+      [
+       "Regra",
+       "Ação pública incondicionada.",
+       "MP oferece a denúncia."
+      ],
+      [
+       "Subsidiária",
+       "Se o MP não age no prazo, a vítima pode oferecer queixa em até 6 meses.",
+       "MP fica inerte."
+      ]
+     ],
+     "k": "O Ministério Público agiu no prazo?"
+    }
+   ]
   }
+ ],
+ "g": [
+  [
+   "posse irregular",
+   "Manter a arma em casa ou no local de trabalho."
+  ],
+  [
+   "porte de arma|porte ilegal",
+   "Levar a arma consigo."
+  ],
+  [
+   "sinarm",
+   "Sistema Nacional de Armas, na Polícia Federal."
+  ],
+  [
+   "dolo específico",
+   "Intenção com uma finalidade definida em lei."
+  ],
+  [
+   "ato infracional",
+   "Conduta descrita como crime ou contravenção, praticada por menor de 18 anos."
+  ],
+  [
+   "inimputáveis|inimputável",
+   "Que não responde penalmente."
+  ],
+  [
+   "internação provisória",
+   "Privação de liberdade antes da sentença, por até 45 dias."
+  ],
+  [
+   "liberdade assistida",
+   "Acompanhamento do adolescente em liberdade por orientador."
+  ],
+  [
+   "semiliberdade",
+   "Regime com recolhimento e atividades externas."
+  ],
+  [
+   "acolhimento institucional",
+   "Medida protetiva provisória, sem privação de liberdade."
+  ],
+  [
+   "medidas protetivas",
+   "Ordens urgentes para proteger a vítima."
+  ],
+  [
+   "tráfico privilegiado",
+   "Tráfico com pena reduzida por requisitos pessoais do agente."
+  ],
+  [
+   "dias-multa",
+   "Unidade de cálculo da pena de multa."
+  ],
+  [
+   "sursis",
+   "Suspensão condicional da pena."
+  ],
+  [
+   "indulto",
+   "Perdão coletivo concedido pelo Presidente."
+  ],
+  [
+   "anistia",
+   "Perdão concedido por lei."
+  ],
+  [
+   "curatela",
+   "Proteção legal para atos patrimoniais e negociais."
+  ],
+  [
+   "desenho universal",
+   "Produtos e ambientes pensados para todos usarem."
+  ],
+  [
+   "tecnologia assistiva",
+   "Recursos que ampliam a autonomia da pessoa com deficiência."
+  ],
+  [
+   "ações afirmativas",
+   "Medidas especiais para corrigir desigualdades."
+  ],
+  [
+   "notificação compulsória",
+   "Comunicação obrigatória do caso à autoridade."
+  ],
+  [
+   "sisnad",
+   "Sistema Nacional de Políticas Públicas sobre Drogas."
+  ]
  ]
 }
