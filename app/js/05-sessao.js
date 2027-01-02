@@ -1,5 +1,17 @@
 /* sessão (não persistida) */
 var REVFEITA=null; /* tópico cuja revisão vencida acabou de ser concluída */
+/* revisão vencida abre com o outro grupo de questões, em branco. Vale se o grupo atual tem resposta anterior ao dia da revisão;
+   é conferido uma vez por visita (PREP), para não trocar as questões enquanto a pessoa responde */
+var PREP=null;
+function prepararRevisao(o){
+  if(PREP===o.key)return;PREP=o.key;
+  if(!isDue(o.key))return;
+  var t=S.top[o.key],velha=curQ(o).some(function(q){var r=S.ans[q.id];return r&&(!r.t||iso(new Date(r.t))<t.due)});
+  if(!velha)return;
+  var nset=((t.set||0)+1)%o.sets.length,ids=(o.sets[nset]||o.sets[0]).map(function(q){return q.id});
+  ids.forEach(function(x){delete ELIM[x]});
+  emit('topic.question_set_changed',o.key,{set:nset,dom:status(o)===3,clear:ids});
+}
 var OPEN={},TMP={},ELIM={},ERRLIST=[],FLAGLIST=[],CONFIRM=false,FILT={q:'',s:'all'},IDX=null;
 function isMob(){return !!(window.matchMedia&&window.matchMedia('(max-width:520px)').matches)}
 function norm(x){return String(x).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}

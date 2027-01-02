@@ -20,7 +20,7 @@ function render(){
 }
 function onRoute(){
   var r=route();
-  TMP={};CONFIRM=false;if(r.v==='erros')SHUF={};Plano.aoNavegar(r.v);
+  TMP={};CONFIRM=false;PREP=null;if(r.v==='erros')SHUF={};Plano.aoNavegar(r.v);
   if(r.v==='erros'){ERRLIST=Object.keys(S.err).filter(function(k){return QMAP[k]}).sort(function(a,b){return QMAP[a].o.n-QMAP[b].o.n});
     FLAGLIST=Object.keys(S.flag||{}).filter(function(k){return QMAP[k]&&S.flag[k]&&!S.err[k]}).sort(function(a,b){return QMAP[a].o.n-QMAP[b].o.n})}
   Simulado.aoNavegar(r.v);
