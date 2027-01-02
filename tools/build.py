@@ -4,7 +4,7 @@
 Uso:  python3 tools/build.py
 
 Gera em dist/:
-  site/               tudo o que vai para o GitHub Pages: index.html, version.json, sw.js,
+  site/               tudo o que vai para o Firebase Hosting: index.html, version.json, sw.js,
                       manifest.webmanifest, icons/, .nojekyll
   artifact.html       fragmento para publicar como artefato do Claude
 """
@@ -122,7 +122,7 @@ def main():
     sw = read(os.path.join(APP, 'sw.js')).replace('/*BUILD*/', bid)
     sw = sw.replace('/*VENDOR*/', ''.join(", 'vendor/%s'" % n for n in vendor))
 
-    # dist/site = exatamente o que vai para o GitHub Pages
+    # dist/site = exatamente o que vai para o Firebase Hosting
     site = os.path.join(DIST, 'site')
     if os.path.isdir(site):
         shutil.rmtree(site)

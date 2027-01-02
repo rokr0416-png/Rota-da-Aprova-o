@@ -16,14 +16,14 @@ app/        index.html (esqueleto), styles.css, sw.js (funcionar sem internet), 
                 dentro deles e o resto do app só usa o que o `return` de cada um expõe
 tools/      build.py  (valida o conteúdo e monta dist/), make_icons.py (gera os ícones)
 tests/      e2e.js    (testes de ponta a ponta com Playwright)
-.github/    pages.yml (publica no GitHub Pages a cada push na main)
+.github/    pages.yml (testa e publica no Firebase Hosting a cada push na main)
 dist/       resultado do build (não vai para o git)
 ```
 
 ## Comandos
 
 ```
-python3 tools/build.py        # valida e gera dist/site/ (vai para o Pages) e dist/artifact.html
+python3 tools/build.py        # valida e gera dist/site/ (vai para o Firebase Hosting) e dist/artifact.html
 npm install && npx playwright install chromium   # só na primeira vez
 node tests/e2e.js             # roda os testes
 ```
@@ -35,17 +35,13 @@ node tests/e2e.js             # roda os testes
 - Cada questão: `q` (enunciado), `a` (4 alternativas diferentes), `c` (índice 0 a 3 da correta), `e` (explicação).
 - O `build.py` recusa o build se alguma regra for violada e mostra a distribuição do gabarito (A/B/C/D). Procure manter equilibrado.
 
-## Publicação (GitHub Pages)
+## Publicação (Firebase Hosting)
 
-1. Crie o repositório e envie estes arquivos para a branch `main`.
-2. Em **Settings > Pages**, em *Build and deployment > Source*, escolha **GitHub Actions**.
-3. A cada push na `main`, o `pages.yml` roda o build e publica. O endereço fica em `https://rokr0416-png.github.io/Rota-da-Aprova-o/`.
+A cada push na `main`, o `pages.yml` roda o build e os testes e publica em `https://rotadb-eb676.web.app/`. A publicação usa o segredo `FIREBASE_SERVICE_ACCOUNT` (**Settings > Secrets and variables > Actions**), de uma conta de serviço com **Firebase Hosting Admin** e **API Keys Viewer**. Sem o segredo, os testes rodam e nada é publicado.
 
 Quem já abriu o app recebe um aviso "Há uma versão nova do app" (compara `version.json`) e atualiza com um toque. A tela **Dados > Versão do app** tem o botão "Verificar atualização".
 
-### Firebase Hosting (em migração)
-
-Com o segredo `FIREBASE_SERVICE_ACCOUNT` em **Settings > Secrets and variables > Actions**, cada push na `main` também publica em `https://rotadb-eb676.web.app/`. A conta de serviço precisa de **Firebase Hosting Admin** e **API Keys Viewer**. O endereço novo não enxerga o progresso salvo no endereço antigo: sincronize ou baixe o arquivo antes.
+O GitHub Pages deixou de ser atualizado. Quem ainda usa o endereço antigo deve sincronizar ou baixar o arquivo em **Dados** antes de ele sair do ar.
 
 ## Progresso e sincronização entre aparelhos
 
@@ -57,16 +53,14 @@ Regras: revisões, respostas e erros dos aparelhos se somam; plano e marcações
 
 **Recuperação:** baixe o arquivo em **Dados** (contém estado, eventos e legado). Ao importar, escolha juntar ou substituir. O app também guarda cópias antes de ações destrutivas.
 
-**Limites:** a sessão do login fica salva no aparelho. Todos os sites em `usuario.github.io` compartilham a mesma origem e o mesmo armazenamento.
-
-O GitHub Pages gratuito exige repositório público. Isso torna público o conteúdo (questões e textos), mas não o progresso, que fica no seu aparelho e, com o login, na sua conta.
+**Limites:** a sessão do login fica salva no aparelho.
 
 ## Sincronizar pela conta Google (Firebase)
 
 Fica **desligado** enquanto `app/nuvem.json` for `null`. Para ligar, em console.firebase.google.com:
 
 1. Crie um projeto no plano Spark.
-2. Em **Authentication**, ative o provedor Google e autorize o domínio `rokr0416-png.github.io`.
+2. Em **Authentication**, ative o provedor Google e autorize o domínio do site (`rotadb-eb676.web.app`).
 3. Crie o **Firestore** em modo de produção (região `southamerica-east1`).
 4. Em **Rules**, cole o conteúdo de `firestore.rules` e publique.
 5. Adicione um app Web e copie o `firebaseConfig` para `app/nuvem.json`, como JSON (nomes entre aspas). A chave de API do Firebase identifica o projeto e não é segredo; quem protege os dados são as regras. Nunca coloque ali chave de conta de serviço.
@@ -74,8 +68,6 @@ Fica **desligado** enquanto `app/nuvem.json` for `null`. Para ligar, em console.
 Depois do login, o progresso sobe e desce sozinho em **Dados**. O login fica salvo no aparelho; em aparelho que não é seu, toque em Sair (o progresso local continua lá). Os eventos ficam em `users/<uid>/lotes`, em documentos que o app não altera nem apaga.
 
 Testes, nos emuladores oficiais (precisa de Java 21): `npm run test:nuvem`. Rodam também na publicação. Não cobrem a janela de login do Google nem o projeto real.
-
-**Limite:** todos os sites em `rokr0416-png.github.io` dividem a mesma origem, então também alcançam o login salvo.
 
 ## Plano de estudos fixo
 
