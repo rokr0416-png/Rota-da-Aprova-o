@@ -133,7 +133,30 @@
     }
    ],
    "k": "dh-4",
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Criança × Adolescente × Jovem",
+     "i": [
+      [
+       "Criança (ECA)",
+       "Até 12 anos incompletos.",
+       "10 anos."
+      ],
+      [
+       "Adolescente (ECA)",
+       "De 12 a 18 anos.",
+       "16 anos: também é jovem."
+      ],
+      [
+       "Jovem (Estatuto da Juventude)",
+       "De 15 a 29 anos.",
+       "25 anos."
+      ]
+     ],
+     "k": "Qual lei e qual faixa?"
+    }
+   ]
   },
   {
    "t": "Decretos 591/1992 e 592/1992 e as declarações e convenções internacionais",
@@ -267,7 +290,41 @@
     }
    ],
    "k": "dh-5",
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Declaração × Pacto (ou Convenção)",
+     "i": [
+      [
+       "Declaração",
+       "Proclama princípios; não nasce como tratado.",
+       "Declaração Universal de 1948."
+      ],
+      [
+       "Pacto ou Convenção",
+       "Tratado que obriga os Estados que aderem.",
+       "PIDCP."
+      ]
+     ],
+     "k": "Nasceu como proclamação ou como tratado que vincula?"
+    },
+    {
+     "t": "Tratado com valor de emenda × os demais",
+     "i": [
+      [
+       "Com o rito do §3º",
+       "Equivale a emenda constitucional.",
+       "Convenção sobre os Direitos das Pessoas com Deficiência."
+      ],
+      [
+       "Sem o rito",
+       "Para o STF, os de direitos humanos ficam acima das leis e abaixo da Constituição.",
+       "Pacto de San José."
+      ]
+     ],
+     "k": "Passou pelo rito de 3/5, em dois turnos, nas duas Casas?"
+    }
+   ]
   },
   {
    "t": "Declaração Universal dos Direitos Humanos (1948)",
@@ -398,7 +455,30 @@
      "e": "Foi proclamada pela Assembleia Geral, e é a base do sistema internacional de proteção.\nPor que as outras erram:\n• Não foi submetida a ratificação.\n• É documento internacional da ONU.\n• A OEA aprovou a Declaração Americana e a Convenção de San José."
     }
    ],
-   "conf_nota": "Artigos comparados em dez/2026 com a tradução em português divulgada pela ONU. A conferência foi feita por IA, sem revisão humana."
+   "conf_nota": "Artigos comparados em dez/2026 com a tradução em português divulgada pela ONU. A conferência foi feita por IA, sem revisão humana.",
+   "nc": [
+    {
+     "t": "Art. 5º × art. 9º × art. 11 da DUDH",
+     "i": [
+      [
+       "Art. 5º",
+       "Proíbe tortura e tratamento cruel.",
+       "Agressão para obter confissão."
+      ],
+      [
+       "Art. 9º",
+       "Proíbe prisão, detenção ou exílio arbitrários.",
+       "Prisão sem motivo legal."
+      ],
+      [
+       "Art. 11",
+       "Presunção de inocência.",
+       "Acusado não é culpado antes da prova em julgamento."
+      ]
+     ],
+     "k": "Tortura, prisão arbitrária ou presunção de inocência?"
+    }
+   ]
   },
   {
    "t": "Pactos Internacionais: Decretos 592/1992 (PIDCP) e 591/1992 (PIDESC)",
@@ -528,7 +608,25 @@
      "e": "São o PIDCP e o PIDESC.\nPor que as outras erram:\n• Essas convenções são específicas.\n• É lei interna brasileira.\n• O Pacto de San José é do sistema interamericano."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "PIDCP × PIDESC",
+     "i": [
+      [
+       "PIDCP (Decreto 592)",
+       "Direitos civis e políticos, de aplicação imediata.",
+       "Vida, liberdade, voto."
+      ],
+      [
+       "PIDESC (Decreto 591)",
+       "Direitos econômicos, sociais e culturais, de realização progressiva.",
+       "Trabalho, saúde, educação."
+      ]
+     ],
+     "k": "É liberdade a respeitar já ou direito social a realizar aos poucos?"
+    }
+   ]
   },
   {
    "t": "Convenção Americana de Direitos Humanos (Pacto de San José da Costa Rica)",
@@ -659,7 +757,41 @@
      "e": "É o art. 52.\nPor que as outras erram:\n• 11 é o número de Ministros do STF.\n• 15 é o número da Corte Internacional de Justiça.\n• Cinco não é a composição."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Comissão IDH × Corte IDH",
+     "i": [
+      [
+       "Comissão",
+       "Sede em Washington; recebe petições e pode levar o caso à Corte.",
+       "Uma vítima apresenta petição."
+      ],
+      [
+       "Corte",
+       "Sede em San José; órgão judicial que julga os casos.",
+       "Sentença contra um Estado."
+      ]
+     ],
+     "k": "Quem recebe a denúncia da pessoa e quem julga?"
+    },
+    {
+     "t": "Prisão por dívida",
+     "i": [
+      [
+       "Dívida comum",
+       "Não gera prisão.",
+       "Cartão de crédito atrasado."
+      ],
+      [
+       "Pensão alimentícia",
+       "Pode gerar prisão.",
+       "Pai que deixa de pagar sem justificativa."
+      ]
+     ],
+     "k": "A regra é proibir; a exceção da Convenção é a pensão alimentícia."
+    }
+   ]
   },
   {
    "t": "CEDAW e Convenção de Belém do Pará",
@@ -790,7 +922,25 @@
      "e": "É o art. 16.\nPor que as outras erram:\n• Contraria o livre consentimento.\n• Os direitos são os mesmos.\n• A Convenção busca igualdade."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "CEDAW × Belém do Pará",
+     "i": [
+      [
+       "CEDAW",
+       "ONU, 1979; Decreto 4.377/2002; trata da discriminação contra a mulher.",
+       "Barrar mulher em uma seleção."
+      ],
+      [
+       "Belém do Pará",
+       "OEA, 1994; Decreto 1.973/1996; trata da violência contra a mulher.",
+       "Agressão em casa ou no trabalho."
+      ]
+     ],
+     "k": "Discriminação (ONU) ou violência (OEA)?"
+    }
+   ]
   },
   {
    "t": "Convenção de Palermo (Decreto 5.015/2004) e protocolos",
@@ -920,7 +1070,25 @@
      "e": "É o art. 24.\nPor que as outras erram:\n• O dispositivo trata das testemunhas.\n• A proteção referida é das testemunhas.\n• Não há essa restrição."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Tráfico de pessoas × Contrabando de migrantes",
+     "i": [
+      [
+       "Tráfico de pessoas",
+       "A finalidade é explorar a vítima; pode ocorrer sem cruzar fronteira.",
+       "Aliciar para trabalho forçado."
+      ],
+      [
+       "Contrabando de migrantes",
+       "Promover entrada ilegal em outro país para obter benefício.",
+       "Cobrar para atravessar pessoas pela fronteira."
+      ]
+     ],
+     "k": "Há exploração da pessoa ou travessia ilegal paga?"
+    }
+   ]
   },
   {
    "t": "Declarações: direitos da criança (1959) e dos povos indígenas (2007)",
@@ -1051,7 +1219,25 @@
      "e": "Foi adotada como declaração da Assembleia Geral.\nPor que as outras erram:\n• Não é tratado submetido a ratificação.\n• Não é lei interna.\n• Súmula vinculante é do STF."
     }
    ],
-   "conf_nota": "Comparado em dez/2026 com a Declaração de 1959 (tradução publicada pelo UNICEF), a Declaração de 2007 (texto da ONU, em inglês) e o Decreto 99.710/1990. A conferência foi feita por IA, sem revisão humana."
+   "conf_nota": "Comparado em dez/2026 com a Declaração de 1959 (tradução publicada pelo UNICEF), a Declaração de 2007 (texto da ONU, em inglês) e o Decreto 99.710/1990. A conferência foi feita por IA, sem revisão humana.",
+   "nc": [
+    {
+     "t": "Declaração de 1959 × Convenção de 1989",
+     "i": [
+      [
+       "Declaração (1959)",
+       "10 princípios.",
+       "Proteção especial para a criança."
+      ],
+      [
+       "Convenção (1989)",
+       "Tratado; criança é quem tem menos de 18 anos, salvo maioridade antes pela lei aplicável.",
+       "Decreto 99.710/1990."
+      ]
+     ],
+     "k": "Princípios ou tratado com definição de idade?"
+    }
+   ]
   },
   {
    "t": "Lei 6.683/1979 (Lei da Anistia) e Lei 12.986/2014 (CNDH)",
@@ -1182,7 +1368,41 @@
      "e": "É o entendimento de 2010, diferente do STF na ADPF 153.\nPor que as outras erram:\n• A Corte decidiu o contrário.\n• A ONU não revoga lei nacional.\n• Não é o fundamento da decisão."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Anistiados × excluídos",
+     "i": [
+      [
+       "Alcançados",
+       "Crimes políticos ou conexos e eleitorais, de 2/9/1961 a 15/8/1979.",
+       "Punido por opinião política no período."
+      ],
+      [
+       "Excetuados",
+       "Condenados por terrorismo, assalto, sequestro e atentado pessoal.",
+       "Condenado por sequestro."
+      ]
+     ],
+     "k": "O crime foi político ou está na lista de exceções?"
+    },
+    {
+     "t": "STF × Corte IDH sobre a Anistia",
+     "i": [
+      [
+       "STF (ADPF 153)",
+       "A lei foi recepcionada pela Constituição.",
+       "Decisão brasileira."
+      ],
+      [
+       "Corte IDH (Gomes Lund)",
+       "É incompatível com a Convenção Americana.",
+       "Decisão internacional."
+      ]
+     ],
+     "k": "Quem disse que vale e quem disse que é incompatível?"
+    }
+   ]
   },
   {
    "t": "Lei 9.474/1997 (Estatuto dos Refugiados)",
@@ -1313,7 +1533,41 @@
      "e": "É o art. 38, I; as outras são causas de perda (art. 39).\nPor que as outras erram:\n• Renúncia é perda.\n• É perda.\n• É perda."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Refugiado × Solicitante de refúgio",
+     "i": [
+      [
+       "Solicitante",
+       "Aguarda a decisão; o protocolo autoriza a estada.",
+       "Pedido feito na fronteira."
+      ],
+      [
+       "Refugiado",
+       "Teve a condição reconhecida.",
+       "Pedido deferido pelo CONARE."
+      ]
+     ],
+     "k": "Já houve decisão do CONARE?"
+    },
+    {
+     "t": "Deportação × Princípio do non-refoulement",
+     "i": [
+      [
+       "Deportação",
+       "Retirada de estrangeiro em situação irregular.",
+       "Visto vencido, em casos comuns."
+      ],
+      [
+       "Non-refoulement",
+       "Proíbe enviar para onde a vida ou a liberdade esteja ameaçada.",
+       "Não devolver quem foge de perseguição."
+      ]
+     ],
+     "k": "Para onde a pessoa seria mandada é perigoso?"
+    }
+   ]
   },
   {
    "t": "Lei 12.852/2013 (Estatuto da Juventude)",
@@ -1444,7 +1698,75 @@
      "e": "Jovens são as pessoas de 15 a 29 anos (art. 1º, §1º).\nPor que as outras erram:\n• 21 não é o limite.\n• 24 não é o limite.\n• 35 ultrapassa o limite."
     }
    ],
-   "conf": "dez/2026"
+   "conf": "dez/2026",
+   "nc": [
+    {
+     "t": "Estatuto da Juventude × ECA aos 15–18",
+     "i": [
+      [
+       "ECA",
+       "Aplica-se ao adolescente de 15 a 18 anos.",
+       "Jovem de 16 anos."
+      ],
+      [
+       "Estatuto da Juventude",
+       "Aplica-se excepcionalmente, sem conflitar com a proteção integral.",
+       "Direito que complementa o ECA."
+      ]
+     ],
+     "k": "Qual vale primeiro para o adolescente?"
+    }
+   ]
   }
+ ],
+ "g": [
+  [
+   "anistia",
+   "Perdão concedido por lei a determinados fatos."
+  ],
+  [
+   "refugiado|refugiados",
+   "Pessoa fora do país por fundado temor de perseguição ou grave violação de direitos humanos."
+  ],
+  [
+   "conare",
+   "Comitê Nacional para os Refugiados."
+  ],
+  [
+   "cndh",
+   "Conselho Nacional dos Direitos Humanos."
+  ],
+  [
+   "pidcp",
+   "Pacto Internacional sobre Direitos Civis e Políticos."
+  ],
+  [
+   "pidesc",
+   "Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais."
+  ],
+  [
+   "cedaw",
+   "Convenção contra a discriminação da mulher."
+  ],
+  [
+   "sinajuve",
+   "Sistema Nacional de Juventude."
+  ],
+  [
+   "asilo",
+   "Proteção dada por um país a quem é perseguido."
+  ],
+  [
+   "deportação",
+   "Retirada de estrangeiro em situação irregular."
+  ],
+  [
+   "ratificação",
+   "Confirmação do tratado pelo Estado."
+  ],
+  [
+   "audiência de custódia",
+   "Apresentação do preso a um juiz sem demora."
+  ]
  ]
 }

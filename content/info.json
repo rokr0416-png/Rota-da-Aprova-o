@@ -136,7 +136,46 @@
      "e": "RAM é a memória de trabalho, volátil.\nPor que as outras erram:\n• “um dispositivo de armazenamento permanente, como o HD ou o SSD do computador”: HD e SSD é que são permanentes.\n• “um periférico de saída”: não é periférico.\n• “somente de leitura”: só leitura é a ROM."
     }
    ],
-   "conf_nota": "Em jan/2027, parte dos atalhos do Windows 11 foi comparada com trechos de páginas da Microsoft, e os comandos básicos com a ajuda do próprio Linux. O restante foi só revisado por IA. Sem teste nos programas e sem revisão humana."
+   "conf_nota": "Em jan/2027, parte dos atalhos do Windows 11 foi comparada com trechos de páginas da Microsoft, e os comandos básicos com a ajuda do próprio Linux. O restante foi só revisado por IA. Sem teste nos programas e sem revisão humana.",
+   "nc": [
+    {
+     "t": "RAM × ROM × HD/SSD",
+     "i": [
+      [
+       "RAM",
+       "Memória volátil para o que está em uso.",
+       "Programa aberto."
+      ],
+      [
+       "ROM",
+       "Memória de leitura, não volátil.",
+       "Instruções gravadas pelo fabricante."
+      ],
+      [
+       "HD/SSD",
+       "Armazenamento permanente.",
+       "Fotos salvas."
+      ]
+     ],
+     "k": "Apaga quando desliga? É a RAM."
+    },
+    {
+     "t": "Delete × Shift+Delete",
+     "i": [
+      [
+       "Delete",
+       "Envia à Lixeira.",
+       "Apagar um arquivo do HD e restaurar depois."
+      ],
+      [
+       "Shift+Delete",
+       "Exclui sem passar pela Lixeira.",
+       "O arquivo não aparece na Lixeira."
+      ]
+     ],
+     "k": "Dá para recuperar pela Lixeira?"
+    }
+   ]
   },
   {
    "t": "Aplicativos de escritório e Google Workspace",
@@ -269,7 +308,46 @@
      "e": "É a chave primária: não repete nem fica vazia.\nPor que as outras erram:\n• “chave estrangeira”: liga a outra tabela.\n• “tabela”: é o conjunto de registros.\n• “consulta”: é uma busca."
     }
    ],
-   "conf_nota": "Em jan/2027, F5, Shift+F5 e Ctrl+M do PowerPoint foram comparados com trechos de páginas da Microsoft. O restante foi só revisado por IA. Sem teste nos programas e sem revisão humana."
+   "conf_nota": "Em jan/2027, F5, Shift+F5 e Ctrl+M do PowerPoint foram comparados com trechos de páginas da Microsoft. O restante foi só revisado por IA. Sem teste nos programas e sem revisão humana.",
+   "nc": [
+    {
+     "t": "Referência relativa × absoluta × mista",
+     "i": [
+      [
+       "A1",
+       "Coluna e linha mudam ao copiar.",
+       "=A1 copiada para baixo vira =A2."
+      ],
+      [
+       "$A$1",
+       "Nada muda.",
+       "Taxa fixa numa célula."
+      ],
+      [
+       "$A1 ou A$1",
+       "Trava só a coluna ou só a linha.",
+       "$A1 copiada para o lado continua na coluna A."
+      ]
+     ],
+     "k": "Onde está o cifrão, aquilo fica travado."
+    },
+    {
+     "t": "Registro × Campo",
+     "i": [
+      [
+       "Registro",
+       "Linha: os dados de um item.",
+       "Todos os dados de um aluno."
+      ],
+      [
+       "Campo",
+       "Coluna: um tipo de dado.",
+       "A coluna “Telefone”."
+      ]
+     ],
+     "k": "Linha ou coluna?"
+    }
+   ]
   },
   {
    "t": "Redes de computadores e Internet",
@@ -401,7 +479,46 @@
      "e": "Ctrl+Shift+T traz de volta a aba fechada.\nPor que as outras erram:\n• “abre janela anônima”: anônima é Ctrl+Shift+N.\n• “fecha a guia atual, enviando o conteúdo ao histórico do navegador”: fechar é Ctrl+W.\n• “abre nova guia em branco”: nova aba é Ctrl+T."
     }
    ],
-   "conf_nota": "Em jan/2027, as aspas na busca e Ctrl+Shift+T e Ctrl+Shift+N foram comparados com trechos da ajuda do Google. O restante foi só revisado por IA. Sem teste nos programas e sem revisão humana."
+   "conf_nota": "Em jan/2027, as aspas na busca e Ctrl+Shift+T e Ctrl+Shift+N foram comparados com trechos da ajuda do Google. O restante foi só revisado por IA. Sem teste nos programas e sem revisão humana.",
+   "nc": [
+    {
+     "t": "Internet × Intranet × Extranet",
+     "i": [
+      [
+       "Internet",
+       "Rede pública mundial.",
+       "Um site aberto."
+      ],
+      [
+       "Intranet",
+       "Rede interna de uma organização.",
+       "Portal só para servidores."
+      ],
+      [
+       "Extranet",
+       "Parte da intranet liberada a pessoas de fora autorizadas.",
+       "Fornecedor com login e senha."
+      ]
+     ],
+     "k": "Quem pode entrar?"
+    },
+    {
+     "t": "DNS × DHCP",
+     "i": [
+      [
+       "DNS",
+       "Converte nome em endereço IP.",
+       "Ao digitar um site."
+      ],
+      [
+       "DHCP",
+       "Atribui IP ao aparelho automaticamente.",
+       "Ao conectar no Wi-Fi."
+      ]
+     ],
+     "k": "Traduz nome ou entrega um endereço?"
+    }
+   ]
   },
   {
    "t": "Correio eletrônico, mensageria e computação em nuvem",
@@ -533,7 +650,41 @@
      "e": "Híbrido = mistura.\nPor que as outras erram:\n• “local”: local não é modelo de nuvem.\n• “pública”: só provedor.\n• “comunitária”: organizações parceiras."
     }
    ],
-   "conf_nota": "Em jan/2027, o fim do Skype e do Email do Windows, a criptografia do Telegram e os modelos de nuvem foram comparados com trechos de páginas da Microsoft, do Telegram e do NIST. O restante foi só revisado por IA. Sem teste nos programas e sem revisão humana."
+   "conf_nota": "Em jan/2027, o fim do Skype e do Email do Windows, a criptografia do Telegram e os modelos de nuvem foram comparados com trechos de páginas da Microsoft, do Telegram e do NIST. O restante foi só revisado por IA. Sem teste nos programas e sem revisão humana.",
+   "nc": [
+    {
+     "t": "POP3 × IMAP",
+     "i": [
+      [
+       "POP3",
+       "Baixa as mensagens.",
+       "Ler no único computador."
+      ],
+      [
+       "IMAP",
+       "Mantém no servidor e sincroniza.",
+       "Ler no celular e no computador."
+      ]
+     ],
+     "k": "A mensagem vem para o aparelho ou fica sincronizada no servidor?"
+    },
+    {
+     "t": "Cc × Cco",
+     "i": [
+      [
+       "Cc",
+       "Cópia visível a todos.",
+       "Avisar o chefe abertamente."
+      ],
+      [
+       "Cco",
+       "Cópia oculta.",
+       "Enviar a muitos sem expor endereços."
+      ]
+     ],
+     "k": "Os outros podem ver esse destinatário?"
+    }
+   ]
   },
   {
    "t": "Segurança da informação",
@@ -665,7 +816,67 @@
      "e": "Assinatura digital: quem assinou, sem alteração e sem poder negar.\nPor que as outras erram:\n• “anonimato do signatário, ocultando a identidade de quem assinou o documento”: identifica, não esconde.\n• “somente confidencialidade”: sigilo é com criptografia do conteúdo.\n• “apenas disponibilidade”: não trata de acesso ao serviço."
     }
    ],
-   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial, sem teste nos programas e sem revisão humana."
+   "conf_nota": "Revisado por IA em dez/2026, sem fonte oficial, sem teste nos programas e sem revisão humana.",
+   "nc": [
+    {
+     "t": "Vírus × Worm × Trojan",
+     "i": [
+      [
+       "Vírus",
+       "Precisa de um arquivo hospedeiro.",
+       "Macro em um documento infectado."
+      ],
+      [
+       "Worm",
+       "Replica-se sozinho pela rede.",
+       "Infecta computadores sem clique."
+      ],
+      [
+       "Trojan",
+       "Finge ser programa legítimo.",
+       "“Jogo grátis” que abre acesso ao invasor."
+      ]
+     ],
+     "k": "Precisa de hospedeiro, se espalha sozinho ou se disfarça?"
+    },
+    {
+     "t": "Confidencialidade × Integridade × Disponibilidade",
+     "i": [
+      [
+       "Confidencialidade",
+       "Só quem pode acessa.",
+       "Vazamento de cadastro a viola."
+      ],
+      [
+       "Integridade",
+       "Sem alteração indevida.",
+       "Nota trocada no sistema a viola."
+      ],
+      [
+       "Disponibilidade",
+       "Acessível quando preciso.",
+       "Site derrubado a viola."
+      ]
+     ],
+     "k": "Foi visto, alterado ou ficou fora do ar?"
+    },
+    {
+     "t": "Criptografia simétrica × assimétrica",
+     "i": [
+      [
+       "Simétrica",
+       "A mesma chave cifra e decifra.",
+       "Arquivo protegido por uma senha compartilhada."
+      ],
+      [
+       "Assimétrica",
+       "Chave pública e chave privada.",
+       "Assinatura digital."
+      ]
+     ],
+     "k": "Uma chave ou um par?"
+    }
+   ]
   },
   {
    "t": "Gerenciamento de arquivos e pastas, atalhos e recuperação contra desastres (Windows 11 e Ubuntu)",
@@ -796,7 +1007,41 @@
      "e": "RTO mede o tempo parado.\nPor que as outras erram:\n• Perda de dados é o RPO.\n• Número de cópias é a regra 3-2-1.\n• Não é capacidade de disco."
     }
    ],
-   "conf_nota": "Em jan/2027, parte dos atalhos do Windows 11 foi comparada com trechos de páginas da Microsoft, e os comandos básicos com a ajuda do próprio Linux. O restante foi só revisado por IA. Sem teste nos programas e sem revisão humana."
+   "conf_nota": "Em jan/2027, parte dos atalhos do Windows 11 foi comparada com trechos de páginas da Microsoft, e os comandos básicos com a ajuda do próprio Linux. O restante foi só revisado por IA. Sem teste nos programas e sem revisão humana.",
+   "nc": [
+    {
+     "t": "Backup incremental × diferencial",
+     "i": [
+      [
+       "Incremental",
+       "Desde o último backup de qualquer tipo.",
+       "Quinta copia o que mudou desde quarta."
+      ],
+      [
+       "Diferencial",
+       "Desde o último completo.",
+       "Quinta copia o que mudou desde domingo."
+      ]
+     ],
+     "k": "Copia desde qual backup?"
+    },
+    {
+     "t": "RPO × RTO",
+     "i": [
+      [
+       "RPO",
+       "Quanto de dado se tolera perder, medido em tempo.",
+       "Aceitar perder até 1 hora de cadastros."
+      ],
+      [
+       "RTO",
+       "Quanto tempo se tolera ficar parado.",
+       "Voltar a funcionar em até 4 horas."
+      ]
+     ],
+     "k": "Dado perdido ou tempo parado?"
+    }
+   ]
   },
   {
    "t": "Internet: sites de busca, navegadores, grupos de discussão, redes sociais e protocolos",
@@ -927,7 +1172,51 @@
      "e": "A intranet é restrita aos membros da organização.\nPor que as outras erram:\n• A extranet dá acesso externo controlado.\n• A internet é a rede pública mundial.\n• Rede social é plataforma de relacionamento."
     }
    ],
-   "conf_nota": "Em jan/2027, atalhos, operadores de busca e portas foram comparados, em parte, com trechos de páginas do Google, da Mozilla, da IANA e da RFC 6409. O restante foi só revisado por IA. Sem teste nos programas e sem revisão humana."
+   "conf_nota": "Em jan/2027, atalhos, operadores de busca e portas foram comparados, em parte, com trechos de páginas do Google, da Mozilla, da IANA e da RFC 6409. O restante foi só revisado por IA. Sem teste nos programas e sem revisão humana.",
+   "nc": [
+    {
+     "t": "Aspas × sinal de menos × site: × filetype:",
+     "i": [
+      [
+       "Aspas",
+       "Frase exata.",
+       "“guarda municipal”"
+      ],
+      [
+       "Menos",
+       "Exclui termo.",
+       "guarda -trânsito"
+      ],
+      [
+       "site:",
+       "Limita ao domínio.",
+       "edital site:gov.br"
+      ],
+      [
+       "filetype:",
+       "Limita ao tipo de arquivo.",
+       "lei filetype:pdf"
+      ]
+     ],
+     "k": "Frase exata, excluir, lugar ou tipo?"
+    },
+    {
+     "t": "HTTP × HTTPS",
+     "i": [
+      [
+       "HTTP",
+       "Sem criptografia; porta 80.",
+       "Página sem cadeado."
+      ],
+      [
+       "HTTPS",
+       "Com TLS; porta 443. Cifrar não garante que o site é honesto.",
+       "Banco, mas também pode ser um site falso."
+      ]
+     ],
+     "k": "Vai cifrado?"
+    }
+   ]
   },
   {
    "t": "Computação em nuvem: provedoras, modelos de serviço e de implementação",
@@ -1058,7 +1347,170 @@
      "e": "O cliente fica preso às tecnologias do fornecedor.\nPor que as outras erram:\n• Elasticidade é aumentar ou reduzir recursos.\n• Phishing é golpe para roubar dados.\n• Overclock é acelerar o processador."
     }
    ],
-   "conf_nota": "Em jan/2027, as características e os modelos de implantação foram comparados com trechos de publicações do NIST. O restante foi só revisado por IA. Sem teste nos programas e sem revisão humana."
+   "conf_nota": "Em jan/2027, as características e os modelos de implantação foram comparados com trechos de publicações do NIST. O restante foi só revisado por IA. Sem teste nos programas e sem revisão humana.",
+   "nc": [
+    {
+     "t": "IaaS × PaaS × SaaS",
+     "i": [
+      [
+       "IaaS",
+       "Recebe infraestrutura e cuida do sistema e das aplicações.",
+       "Máquina virtual no Amazon EC2."
+      ],
+      [
+       "PaaS",
+       "Recebe a plataforma e cuida da sua aplicação.",
+       "Publicar um sistema sem configurar servidor."
+      ],
+      [
+       "SaaS",
+       "Apenas usa o software.",
+       "Gmail."
+      ]
+     ],
+     "k": "O que o cliente administra?"
+    },
+    {
+     "t": "Nuvem pública × privada × híbrida × comunitária",
+     "i": [
+      [
+       "Pública",
+       "Oferecida a vários clientes.",
+       "Serviço de um provedor."
+      ],
+      [
+       "Privada",
+       "Exclusiva de uma organização.",
+       "Nuvem própria de um órgão."
+      ],
+      [
+       "Híbrida",
+       "Combina pública e privada.",
+       "Dados sensíveis na privada, o resto na pública."
+      ],
+      [
+       "Comunitária",
+       "Compartilhada por organizações com interesses comuns.",
+       "Órgãos que dividem uma nuvem."
+      ]
+     ],
+     "k": "Para quem é a nuvem?"
+    }
+   ]
   }
+ ],
+ "g": [
+  [
+   "ram",
+   "Memória volátil usada pelos programas abertos."
+  ],
+  [
+   "rom",
+   "Memória de leitura, não volátil."
+  ],
+  [
+   "ssd",
+   "Armazenamento permanente sem partes móveis."
+  ],
+  [
+   "firewall",
+   "Filtra o tráfego de rede conforme regras."
+  ],
+  [
+   "antivírus",
+   "Detecta e remove programas maliciosos."
+  ],
+  [
+   "worm",
+   "Malware que se espalha sozinho."
+  ],
+  [
+   "trojan|cavalo de troia",
+   "Malware disfarçado de programa legítimo."
+  ],
+  [
+   "ransomware",
+   "Cifra dados e exige resgate."
+  ],
+  [
+   "spyware",
+   "Programa que espiona o usuário."
+  ],
+  [
+   "keylogger",
+   "Registra o que é digitado."
+  ],
+  [
+   "phishing",
+   "Golpe com mensagem ou site falso para roubar dados."
+  ],
+  [
+   "rootkit",
+   "Programa que esconde a presença de um invasor."
+  ],
+  [
+   "smtp",
+   "Protocolo de envio de e-mail."
+  ],
+  [
+   "pop3",
+   "Protocolo que baixa e-mails."
+  ],
+  [
+   "imap",
+   "Protocolo que sincroniza e-mails no servidor."
+  ],
+  [
+   "dns",
+   "Traduz nomes em endereços IP."
+  ],
+  [
+   "dhcp",
+   "Atribui endereço IP automaticamente."
+  ],
+  [
+   "ftp",
+   "Protocolo de transferência de arquivos."
+  ],
+  [
+   "https",
+   "Navegação web com criptografia."
+  ],
+  [
+   "cookies",
+   "Pequenos arquivos que guardam preferências do site."
+  ],
+  [
+   "cache",
+   "Cópia temporária para acelerar o acesso."
+  ],
+  [
+   "intranet",
+   "Rede interna de uma organização."
+  ],
+  [
+   "extranet",
+   "Acesso externo controlado à intranet."
+  ],
+  [
+   "iaas",
+   "Infraestrutura como serviço."
+  ],
+  [
+   "paas",
+   "Plataforma como serviço."
+  ],
+  [
+   "saas",
+   "Software como serviço."
+  ],
+  [
+   "backup incremental",
+   "Copia o que mudou desde o último backup."
+  ],
+  [
+   "backup diferencial",
+   "Copia o que mudou desde o último completo."
+  ]
  ]
 }
